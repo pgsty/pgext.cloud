@@ -6,6 +6,30 @@ weight: 300
 
 Check [PGSQL Repo](/repo/pgsql) to learn how to use the PGSQL APT repo.
 
+## 2026-12-05
+
+Debian 12/13 and Ubuntu 22.04/24.04/26.04 on amd64 and arm64.
+
+| Name | Old | New | Comment |
+| :--- | :---: | :---: | :--- |
+| pg_fts | 1.18.1 | 1.18.5 | PG17–19. Includes the four SQL updates from 1.18.1 and preserves existing indexes. |
+| pg_kpart | 1.0 | 2.0 | PG15–19. Uses the upstream PG19 planner hook. |
+| pg_dbms_job | 2.0 | 2.1 | PG15–19. Includes upstream worker accounting and scheduler recovery fixes. |
+| pljs | 1.0.5 | 1.0.6 | QuickJS Unicode normalization fixed. RPM covers PG15–19. On DEB, Pigsty supplies PG19 and PGDG supplies PG15–18. |
+| fsm_core | 1.2.0 | 1.4.0 | PG15–19. The SQL package now uses AGPL-3.0-only. Existing 1.2.0 databases can follow the upstream SQL update chain. |
+| provsql | 1.14.0 | 1.14.1 | PG15–19. Includes the upstream 1.14.1 fixes and requires uuid-ossp. |
+| timescaledb | 2.32.1 | 2.32.2 | TSL edition for PG16–18. Minimum server versions are 16.16, 17.12 and 18.7. PG15 retains 2.28.3. |
+| ivorysql-19 | - | 6.0 | IvorySQL 6.0 bundles the PG19.0 kernel and a private libpq under /usr/ivory-19. The PG18 kernel stays at 5.6. |
+| pg_anon | 3.3.2 | 3.4.0 | PG15–19. Existing databases must recreate anon as described in the upstream 3.4 upgrade guide. |
+| pgx_ulid | 0.3.0 | 0.3.1 | PG15–19. Installs upstream update scripts for 0.2.3 and 0.3.0 databases. |
+| pg_pinyin | 0.0.9 | 0.0.10 | PG15–19. Builds with upstream pgrx 0.20.1. The minimum versions are 15.20, 16.16, 17.12, 18.7 and 19.0. |
+| timescaledb_toolkit | 1.29.0 | 1.30.0 | PG16–19. Includes the upstream SQL update from 1.29.0. |
+| pg_turbovec | 2.16.4 | 2.17.0 | PG15–19. Adds indexed filter columns and preserves indexes when upgrading from 2.16.4. |
+| citus | 14.3.0 | 15.0.0 | PG15 moves from 13.5.0 to 13.6.0, PG16 from 14.3.0 to 14.4.1, and PG17–19 use 15.0.0. Upstream provides no in-place SQL update from 14.3-1 to 15.0-1 for citus or citus_columnar. |
+| pg_stat_ch | 0.4.2 | 0.4.3 | PG16–19. Restores error-event collection and fixes a queue lock crash. The SQL version remains 0.4. |
+| pg_lake | 3.7.3 | 3.7.4 | PG16–19. Installs eight SQL extensions and pgduck_server. Existing 3.7.3 Parquet files remain readable. |
+{.wide .expand}
+
 ## 2026-11-10
 
 | Name                   | Old          | New          | Comment                                         |
