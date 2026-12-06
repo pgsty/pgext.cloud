@@ -3,14 +3,16 @@ title: "cube"
 linkTitle: "cube"
 description: "data type for multidimensional cubes"
 weight: 3950
+pgext_generated: true
 categories: ["TYPE"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["CONTRIB"]
 page_width: full
 ---
 
-[**cube**](https://www.postgresql.org/docs/current/cube.html) : data type for multidimensional cubes
+[**cube**](https://www.postgresql.org/docs/current/cube.html) · data type for multidimensional cubes
 
 
 ## Overview
@@ -35,12 +37,12 @@ page_width: full
 
 ## Packages
 
-| **PG18** | **PG17** | **PG16** | **PG15** | **PG14** |
+| **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--------:|:--------:|:--------:|:--------:|:--------:|
-| {{< bg "1.5" "PostgreSQL 18: version 1.5" "green" >}} | {{< bg "1.5" "PostgreSQL 17: version 1.5" "green" >}} | {{< bg "1.5" "PostgreSQL 16: version 1.5" "green" >}} | {{< bg "1.5" "PostgreSQL 15: version 1.5" "green" >}} | {{< bg "1.5" "PostgreSQL 14: version 1.5" "green" >}} |
+| {{< bg "1.5" "PostgreSQL 19: version 1.5" "green" >}} | {{< bg "1.5" "PostgreSQL 18: version 1.5" "green" >}} | {{< bg "1.5" "PostgreSQL 17: version 1.5" "green" >}} | {{< bg "1.5" "PostgreSQL 16: version 1.5" "green" >}} | {{< bg "1.5" "PostgreSQL 15: version 1.5" "green" >}} |
 {.wide .expand}
 
-> [!Tip] This is a built-in contrib extension ship with the PostgreSQL kernel
+> [!Tip] This contrib extension ships with PostgreSQL.
 
 
 ## Install

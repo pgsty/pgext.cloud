@@ -3,21 +3,23 @@ title: "pg_tokenizer"
 linkTitle: "pg_tokenizer"
 description: "Tokenizers for full-text search"
 weight: 2170
+pgext_generated: true
 categories: ["FTS"]
+packaged: true
 languages: ["Rust"]
 licenses: ["Apache-2.0"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_tokenizer**](https://vchord.pgsty.com/docs/tokenizer) : Tokenizers for full-text search
+[**pg_tokenizer**](https://vchord.pgsty.com/docs/tokenizer) · Tokenizers for full-text search
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **2170** | {{< badge content="pg_tokenizer" link="https://vchord.pgsty.com/docs/tokenizer" >}} | {{< ext "pg_tokenizer" >}} | `1.1.0` | {{< category "FTS" >}} | {{< license "Apache-2.0" >}} | {{< language "Rust" >}} |
+| **2170** | {{< badge content="pg_tokenizer" link="https://vchord.pgsty.com/docs/tokenizer" >}} | {{< ext "pg_tokenizer" >}} | `1.3.0` | {{< category "FTS" >}} | {{< license "Apache-2.0" >}} | {{< language "Rust" >}} |
 {.wide .expand}
 
 
@@ -32,61 +34,82 @@ page_width: full
 |    **Schemas**    | `tokenizer_catalog` `tokenizer_data` |
 |   **See Also**    | {{< ext "pgroonga" >}} {{< ext "pg_jieba" >}} {{< ext "pg_cjk_parser" >}} {{< ext "zhparser" >}} {{< ext "pg_bigm" >}} {{< ext "pg_tiktoken" >}} {{< ext "pg_tiktoken_c" >}} {{< ext "unaccent" >}} {{< ext "dict_xsyn" >}} {{< ext "dict_int" >}} {{< ext "hunspell_cs_cz" >}} {{< ext "pg_kazsearch" >}} |
 
-> [!Note] Preload; fresh-install validation only; external Lindera 6 dictionaries.
+> [!Note] Preload required. External Lindera 7 format v3 dictionaries.
 
 
 ## Packages
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.1.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pg_tokenizer` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.1.0` | {{< bg "18" "pg_tokenizer_18" "green" >}} {{< bg "17" "pg_tokenizer_17" "green" >}} {{< bg "16" "pg_tokenizer_16" "green" >}} {{< bg "15" "pg_tokenizer_15" "green" >}} {{< bg "14" "pg_tokenizer_14" "green" >}} | `pg_tokenizer_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.1.0` | {{< bg "18" "postgresql-18-pg-tokenizer" "green" >}} {{< bg "17" "postgresql-17-pg-tokenizer" "green" >}} {{< bg "16" "postgresql-16-pg-tokenizer" "green" >}} {{< bg "15" "postgresql-15-pg-tokenizer" "green" >}} {{< bg "14" "postgresql-14-pg-tokenizer" "green" >}} | `postgresql-$v-pg-tokenizer` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.3.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_tokenizer` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.3.0` | {{< bg "19" "pg_tokenizer_19" "green" >}} {{< bg "18" "pg_tokenizer_18" "green" >}} {{< bg "17" "pg_tokenizer_17" "green" >}} {{< bg "16" "pg_tokenizer_16" "green" >}} {{< bg "15" "pg_tokenizer_15" "green" >}} | `pg_tokenizer_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.3.0` | {{< bg "19" "postgresql-19-pg-tokenizer" "green" >}} {{< bg "18" "postgresql-18-pg-tokenizer" "green" >}} {{< bg "17" "postgresql-17-pg-tokenizer" "green" >}} {{< bg "16" "postgresql-16-pg-tokenizer" "green" >}} {{< bg "15" "postgresql-15-pg-tokenizer" "green" >}} | `postgresql-$v-pg-tokenizer` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_tokenizer_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-tokenizer : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-tokenizer : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-tokenizer : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-tokenizer : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-tokenizer : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-tokenizer : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-tokenizer : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-tokenizer : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-tokenizer : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-tokenizer : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_tokenizer_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_tokenizer_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "pg_tokenizer_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-19-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-19-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-19-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-19-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-19-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-19-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-19-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-19-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-19-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-19-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-pg-tokenizer : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-pg-tokenizer : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_tokenizer_19` | `1.3.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 16.8 MiB | [pg_tokenizer_19-1.3.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_tokenizer_19-1.3.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_tokenizer_19` | `1.3.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 16.6 MiB | [pg_tokenizer_19-1.3.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_tokenizer_19-1.3.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_tokenizer_19` | `1.3.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 16.7 MiB | [pg_tokenizer_19-1.3.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_tokenizer_19-1.3.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_tokenizer_19` | `1.3.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 16.4 MiB | [pg_tokenizer_19-1.3.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_tokenizer_19-1.3.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-pg-tokenizer` | `1.3.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 12.1 MiB | [postgresql-19-pg-tokenizer_1.3.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-19-pg-tokenizer_1.3.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-pg-tokenizer` | `1.3.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.8 MiB | [postgresql-19-pg-tokenizer_1.3.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-19-pg-tokenizer_1.3.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-pg-tokenizer` | `1.3.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 12.1 MiB | [postgresql-19-pg-tokenizer_1.3.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-19-pg-tokenizer_1.3.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-pg-tokenizer` | `1.3.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.8 MiB | [postgresql-19-pg-tokenizer_1.3.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-19-pg-tokenizer_1.3.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-pg-tokenizer` | `1.3.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 13.1 MiB | [postgresql-19-pg-tokenizer_1.3.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-19-pg-tokenizer_1.3.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-pg-tokenizer` | `1.3.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 12.9 MiB | [postgresql-19-pg-tokenizer_1.3.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-19-pg-tokenizer_1.3.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-pg-tokenizer` | `1.3.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.1 MiB | [postgresql-19-pg-tokenizer_1.3.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-19-pg-tokenizer_1.3.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-pg-tokenizer` | `1.3.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 12.8 MiB | [postgresql-19-pg-tokenizer_1.3.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-19-pg-tokenizer_1.3.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-pg-tokenizer` | `1.3.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 13.1 MiB | [postgresql-19-pg-tokenizer_1.3.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-19-pg-tokenizer_1.3.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-pg-tokenizer` | `1.3.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 12.8 MiB | [postgresql-19-pg-tokenizer_1.3.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-19-pg-tokenizer_1.3.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_tokenizer_18` | `1.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 14.2 MiB | [pg_tokenizer_18-1.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_tokenizer_18-1.1.0-1PGSTY.el8.x86_64.rpm) |
-| `pg_tokenizer_18` | `1.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 14.5 MiB | [pg_tokenizer_18-1.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_tokenizer_18-1.1.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_tokenizer_18` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 13.3 MiB | [pg_tokenizer_18-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_tokenizer_18-1.1.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_tokenizer_18` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 13.9 MiB | [pg_tokenizer_18-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_tokenizer_18-1.1.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_tokenizer_18` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 13.2 MiB | [pg_tokenizer_18-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_tokenizer_18-1.1.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_tokenizer_18` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 13.8 MiB | [pg_tokenizer_18-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_tokenizer_18-1.1.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pg-tokenizer` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 12.1 MiB | [postgresql-18-pg-tokenizer_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.1.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pg-tokenizer` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 12.4 MiB | [postgresql-18-pg-tokenizer_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.1.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pg-tokenizer` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 12.2 MiB | [postgresql-18-pg-tokenizer_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.1.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-pg-tokenizer` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 12.4 MiB | [postgresql-18-pg-tokenizer_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.1.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-pg-tokenizer` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 13.2 MiB | [postgresql-18-pg-tokenizer_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.1.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-pg-tokenizer` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 13.7 MiB | [postgresql-18-pg-tokenizer_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.1.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-pg-tokenizer` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.1 MiB | [postgresql-18-pg-tokenizer_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.1.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-pg-tokenizer` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 13.6 MiB | [postgresql-18-pg-tokenizer_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.1.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-pg-tokenizer` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 13.1 MiB | [postgresql-18-pg-tokenizer_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.1.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-pg-tokenizer` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 13.6 MiB | [postgresql-18-pg-tokenizer_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.1.0-1PGSTY~resolute_arm64.deb) |
+| `pg_tokenizer_18` | `1.3.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 16.8 MiB | [pg_tokenizer_18-1.3.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_tokenizer_18-1.3.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_tokenizer_18` | `1.3.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 16.6 MiB | [pg_tokenizer_18-1.3.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_tokenizer_18-1.3.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_tokenizer_18` | `1.3.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 16.8 MiB | [pg_tokenizer_18-1.3.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_tokenizer_18-1.3.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_tokenizer_18` | `1.3.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 16.6 MiB | [pg_tokenizer_18-1.3.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_tokenizer_18-1.3.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_tokenizer_18` | `1.3.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 16.7 MiB | [pg_tokenizer_18-1.3.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_tokenizer_18-1.3.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_tokenizer_18` | `1.3.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 16.4 MiB | [pg_tokenizer_18-1.3.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_tokenizer_18-1.3.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-pg-tokenizer` | `1.3.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 12.1 MiB | [postgresql-18-pg-tokenizer_1.3.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.3.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-pg-tokenizer` | `1.3.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.7 MiB | [postgresql-18-pg-tokenizer_1.3.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.3.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pg-tokenizer` | `1.3.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 12.1 MiB | [postgresql-18-pg-tokenizer_1.3.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.3.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-pg-tokenizer` | `1.3.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.8 MiB | [postgresql-18-pg-tokenizer_1.3.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.3.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-pg-tokenizer` | `1.3.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 13.2 MiB | [postgresql-18-pg-tokenizer_1.3.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.3.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pg-tokenizer` | `1.3.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 12.9 MiB | [postgresql-18-pg-tokenizer_1.3.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.3.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pg-tokenizer` | `1.3.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.1 MiB | [postgresql-18-pg-tokenizer_1.3.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.3.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-pg-tokenizer` | `1.3.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 12.8 MiB | [postgresql-18-pg-tokenizer_1.3.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.3.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-pg-tokenizer` | `1.3.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 13.1 MiB | [postgresql-18-pg-tokenizer_1.3.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.3.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pg-tokenizer` | `1.3.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 12.8 MiB | [postgresql-18-pg-tokenizer_1.3.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-18-pg-tokenizer_1.3.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -94,22 +117,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_tokenizer_17` | `1.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 14.2 MiB | [pg_tokenizer_17-1.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_tokenizer_17-1.1.0-1PGSTY.el8.x86_64.rpm) |
-| `pg_tokenizer_17` | `1.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 14.5 MiB | [pg_tokenizer_17-1.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_tokenizer_17-1.1.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_tokenizer_17` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 13.3 MiB | [pg_tokenizer_17-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_tokenizer_17-1.1.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_tokenizer_17` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 13.9 MiB | [pg_tokenizer_17-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_tokenizer_17-1.1.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_tokenizer_17` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 13.2 MiB | [pg_tokenizer_17-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_tokenizer_17-1.1.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_tokenizer_17` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 13.8 MiB | [pg_tokenizer_17-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_tokenizer_17-1.1.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pg-tokenizer` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 12.1 MiB | [postgresql-17-pg-tokenizer_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.1.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pg-tokenizer` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 12.4 MiB | [postgresql-17-pg-tokenizer_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.1.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pg-tokenizer` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 12.2 MiB | [postgresql-17-pg-tokenizer_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.1.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-pg-tokenizer` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 12.4 MiB | [postgresql-17-pg-tokenizer_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.1.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-pg-tokenizer` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 13.2 MiB | [postgresql-17-pg-tokenizer_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.1.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-pg-tokenizer` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 13.7 MiB | [postgresql-17-pg-tokenizer_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.1.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-pg-tokenizer` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.1 MiB | [postgresql-17-pg-tokenizer_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.1.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-pg-tokenizer` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 13.6 MiB | [postgresql-17-pg-tokenizer_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.1.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-pg-tokenizer` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 13.1 MiB | [postgresql-17-pg-tokenizer_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.1.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-pg-tokenizer` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 13.6 MiB | [postgresql-17-pg-tokenizer_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.1.0-1PGSTY~resolute_arm64.deb) |
+| `pg_tokenizer_17` | `1.3.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 16.8 MiB | [pg_tokenizer_17-1.3.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_tokenizer_17-1.3.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_tokenizer_17` | `1.3.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 16.6 MiB | [pg_tokenizer_17-1.3.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_tokenizer_17-1.3.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_tokenizer_17` | `1.3.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 16.8 MiB | [pg_tokenizer_17-1.3.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_tokenizer_17-1.3.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_tokenizer_17` | `1.3.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 16.6 MiB | [pg_tokenizer_17-1.3.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_tokenizer_17-1.3.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_tokenizer_17` | `1.3.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 16.7 MiB | [pg_tokenizer_17-1.3.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_tokenizer_17-1.3.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_tokenizer_17` | `1.3.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 16.4 MiB | [pg_tokenizer_17-1.3.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_tokenizer_17-1.3.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-pg-tokenizer` | `1.3.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 12.1 MiB | [postgresql-17-pg-tokenizer_1.3.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.3.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-pg-tokenizer` | `1.3.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.7 MiB | [postgresql-17-pg-tokenizer_1.3.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.3.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-pg-tokenizer` | `1.3.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 12.1 MiB | [postgresql-17-pg-tokenizer_1.3.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.3.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-pg-tokenizer` | `1.3.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.7 MiB | [postgresql-17-pg-tokenizer_1.3.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.3.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-pg-tokenizer` | `1.3.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 13.1 MiB | [postgresql-17-pg-tokenizer_1.3.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.3.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-pg-tokenizer` | `1.3.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 12.9 MiB | [postgresql-17-pg-tokenizer_1.3.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.3.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-pg-tokenizer` | `1.3.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.1 MiB | [postgresql-17-pg-tokenizer_1.3.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.3.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-pg-tokenizer` | `1.3.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 12.9 MiB | [postgresql-17-pg-tokenizer_1.3.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.3.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-pg-tokenizer` | `1.3.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 13.1 MiB | [postgresql-17-pg-tokenizer_1.3.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.3.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-pg-tokenizer` | `1.3.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 12.8 MiB | [postgresql-17-pg-tokenizer_1.3.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-17-pg-tokenizer_1.3.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -117,22 +140,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_tokenizer_16` | `1.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 14.2 MiB | [pg_tokenizer_16-1.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_tokenizer_16-1.1.0-1PGSTY.el8.x86_64.rpm) |
-| `pg_tokenizer_16` | `1.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 14.5 MiB | [pg_tokenizer_16-1.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_tokenizer_16-1.1.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_tokenizer_16` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 13.3 MiB | [pg_tokenizer_16-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_tokenizer_16-1.1.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_tokenizer_16` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 13.9 MiB | [pg_tokenizer_16-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_tokenizer_16-1.1.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_tokenizer_16` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 13.2 MiB | [pg_tokenizer_16-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_tokenizer_16-1.1.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_tokenizer_16` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 13.8 MiB | [pg_tokenizer_16-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_tokenizer_16-1.1.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-16-pg-tokenizer` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 12.1 MiB | [postgresql-16-pg-tokenizer_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.1.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-16-pg-tokenizer` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 12.4 MiB | [postgresql-16-pg-tokenizer_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.1.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-16-pg-tokenizer` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 12.1 MiB | [postgresql-16-pg-tokenizer_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.1.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-16-pg-tokenizer` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 12.4 MiB | [postgresql-16-pg-tokenizer_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.1.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-16-pg-tokenizer` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 13.2 MiB | [postgresql-16-pg-tokenizer_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.1.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-16-pg-tokenizer` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 13.7 MiB | [postgresql-16-pg-tokenizer_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.1.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-16-pg-tokenizer` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.1 MiB | [postgresql-16-pg-tokenizer_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.1.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-pg-tokenizer` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 13.6 MiB | [postgresql-16-pg-tokenizer_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.1.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-16-pg-tokenizer` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 13.1 MiB | [postgresql-16-pg-tokenizer_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.1.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-16-pg-tokenizer` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 13.6 MiB | [postgresql-16-pg-tokenizer_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.1.0-1PGSTY~resolute_arm64.deb) |
+| `pg_tokenizer_16` | `1.3.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 16.8 MiB | [pg_tokenizer_16-1.3.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_tokenizer_16-1.3.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_tokenizer_16` | `1.3.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 16.6 MiB | [pg_tokenizer_16-1.3.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_tokenizer_16-1.3.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_tokenizer_16` | `1.3.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 16.8 MiB | [pg_tokenizer_16-1.3.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_tokenizer_16-1.3.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_tokenizer_16` | `1.3.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 16.6 MiB | [pg_tokenizer_16-1.3.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_tokenizer_16-1.3.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_tokenizer_16` | `1.3.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 16.7 MiB | [pg_tokenizer_16-1.3.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_tokenizer_16-1.3.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_tokenizer_16` | `1.3.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 16.4 MiB | [pg_tokenizer_16-1.3.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_tokenizer_16-1.3.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-pg-tokenizer` | `1.3.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 12.1 MiB | [postgresql-16-pg-tokenizer_1.3.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.3.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-pg-tokenizer` | `1.3.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.7 MiB | [postgresql-16-pg-tokenizer_1.3.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.3.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-pg-tokenizer` | `1.3.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 12.1 MiB | [postgresql-16-pg-tokenizer_1.3.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.3.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-pg-tokenizer` | `1.3.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.7 MiB | [postgresql-16-pg-tokenizer_1.3.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.3.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-pg-tokenizer` | `1.3.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 13.1 MiB | [postgresql-16-pg-tokenizer_1.3.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.3.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-pg-tokenizer` | `1.3.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 12.9 MiB | [postgresql-16-pg-tokenizer_1.3.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.3.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-pg-tokenizer` | `1.3.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.1 MiB | [postgresql-16-pg-tokenizer_1.3.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.3.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-pg-tokenizer` | `1.3.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 12.8 MiB | [postgresql-16-pg-tokenizer_1.3.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.3.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-pg-tokenizer` | `1.3.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 13.1 MiB | [postgresql-16-pg-tokenizer_1.3.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.3.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-pg-tokenizer` | `1.3.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 12.8 MiB | [postgresql-16-pg-tokenizer_1.3.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-16-pg-tokenizer_1.3.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -140,45 +163,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_tokenizer_15` | `1.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 14.2 MiB | [pg_tokenizer_15-1.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_tokenizer_15-1.1.0-1PGSTY.el8.x86_64.rpm) |
-| `pg_tokenizer_15` | `1.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 14.5 MiB | [pg_tokenizer_15-1.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_tokenizer_15-1.1.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_tokenizer_15` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 13.3 MiB | [pg_tokenizer_15-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_tokenizer_15-1.1.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_tokenizer_15` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 13.9 MiB | [pg_tokenizer_15-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_tokenizer_15-1.1.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_tokenizer_15` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 13.2 MiB | [pg_tokenizer_15-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_tokenizer_15-1.1.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_tokenizer_15` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 13.8 MiB | [pg_tokenizer_15-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_tokenizer_15-1.1.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-15-pg-tokenizer` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 12.1 MiB | [postgresql-15-pg-tokenizer_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.1.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-15-pg-tokenizer` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 12.4 MiB | [postgresql-15-pg-tokenizer_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.1.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-15-pg-tokenizer` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 12.1 MiB | [postgresql-15-pg-tokenizer_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.1.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-15-pg-tokenizer` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 12.4 MiB | [postgresql-15-pg-tokenizer_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.1.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-15-pg-tokenizer` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 13.1 MiB | [postgresql-15-pg-tokenizer_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.1.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-15-pg-tokenizer` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 13.6 MiB | [postgresql-15-pg-tokenizer_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.1.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-15-pg-tokenizer` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.1 MiB | [postgresql-15-pg-tokenizer_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.1.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-15-pg-tokenizer` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 13.6 MiB | [postgresql-15-pg-tokenizer_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.1.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-15-pg-tokenizer` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 13.1 MiB | [postgresql-15-pg-tokenizer_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.1.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-15-pg-tokenizer` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 13.6 MiB | [postgresql-15-pg-tokenizer_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.1.0-1PGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_tokenizer_14` | `1.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 14.2 MiB | [pg_tokenizer_14-1.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_tokenizer_14-1.1.0-1PGSTY.el8.x86_64.rpm) |
-| `pg_tokenizer_14` | `1.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 14.5 MiB | [pg_tokenizer_14-1.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_tokenizer_14-1.1.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_tokenizer_14` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 13.3 MiB | [pg_tokenizer_14-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_tokenizer_14-1.1.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_tokenizer_14` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 13.9 MiB | [pg_tokenizer_14-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_tokenizer_14-1.1.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_tokenizer_14` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 13.2 MiB | [pg_tokenizer_14-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_tokenizer_14-1.1.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_tokenizer_14` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 13.8 MiB | [pg_tokenizer_14-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_tokenizer_14-1.1.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-14-pg-tokenizer` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 12.1 MiB | [postgresql-14-pg-tokenizer_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-14-pg-tokenizer_1.1.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-14-pg-tokenizer` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 12.4 MiB | [postgresql-14-pg-tokenizer_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-14-pg-tokenizer_1.1.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-14-pg-tokenizer` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 12.1 MiB | [postgresql-14-pg-tokenizer_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-14-pg-tokenizer_1.1.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-14-pg-tokenizer` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 12.4 MiB | [postgresql-14-pg-tokenizer_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-14-pg-tokenizer_1.1.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-14-pg-tokenizer` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 13.1 MiB | [postgresql-14-pg-tokenizer_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-14-pg-tokenizer_1.1.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-14-pg-tokenizer` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 13.6 MiB | [postgresql-14-pg-tokenizer_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-14-pg-tokenizer_1.1.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-14-pg-tokenizer` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.1 MiB | [postgresql-14-pg-tokenizer_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-14-pg-tokenizer_1.1.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-14-pg-tokenizer` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 13.7 MiB | [postgresql-14-pg-tokenizer_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-14-pg-tokenizer_1.1.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-14-pg-tokenizer` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 13.1 MiB | [postgresql-14-pg-tokenizer_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-14-pg-tokenizer_1.1.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-14-pg-tokenizer` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 13.6 MiB | [postgresql-14-pg-tokenizer_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-14-pg-tokenizer_1.1.0-1PGSTY~resolute_arm64.deb) |
+| `pg_tokenizer_15` | `1.3.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 16.8 MiB | [pg_tokenizer_15-1.3.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_tokenizer_15-1.3.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_tokenizer_15` | `1.3.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 16.6 MiB | [pg_tokenizer_15-1.3.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_tokenizer_15-1.3.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_tokenizer_15` | `1.3.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 16.8 MiB | [pg_tokenizer_15-1.3.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_tokenizer_15-1.3.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_tokenizer_15` | `1.3.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 16.6 MiB | [pg_tokenizer_15-1.3.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_tokenizer_15-1.3.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_tokenizer_15` | `1.3.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 16.7 MiB | [pg_tokenizer_15-1.3.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_tokenizer_15-1.3.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_tokenizer_15` | `1.3.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 16.4 MiB | [pg_tokenizer_15-1.3.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_tokenizer_15-1.3.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-pg-tokenizer` | `1.3.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 12.1 MiB | [postgresql-15-pg-tokenizer_1.3.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.3.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-pg-tokenizer` | `1.3.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.7 MiB | [postgresql-15-pg-tokenizer_1.3.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.3.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-pg-tokenizer` | `1.3.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 12.1 MiB | [postgresql-15-pg-tokenizer_1.3.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.3.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-pg-tokenizer` | `1.3.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.8 MiB | [postgresql-15-pg-tokenizer_1.3.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.3.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-pg-tokenizer` | `1.3.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 13.1 MiB | [postgresql-15-pg-tokenizer_1.3.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.3.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-pg-tokenizer` | `1.3.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 12.9 MiB | [postgresql-15-pg-tokenizer_1.3.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.3.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-pg-tokenizer` | `1.3.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.1 MiB | [postgresql-15-pg-tokenizer_1.3.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.3.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-pg-tokenizer` | `1.3.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 12.8 MiB | [postgresql-15-pg-tokenizer_1.3.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.3.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-pg-tokenizer` | `1.3.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 13.1 MiB | [postgresql-15-pg-tokenizer_1.3.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.3.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-pg-tokenizer` | `1.3.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 12.8 MiB | [postgresql-15-pg-tokenizer_1.3.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-tokenizer/postgresql-15-pg-tokenizer_1.3.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -187,7 +187,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://vchord.pgsty.com/docs/tokenizer" title="Repository" icon="link" subtitle="vchord.pgsty.com/docs/tokenizer" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pg_tokenizer-1.1.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_tokenizer-1.3.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_tokenizer-1.3.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -207,13 +207,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_tokenizer;		# install via package name, for the active PG version
+pig install pg_tokenizer;		# install by package name
 
+pig install pg_tokenizer -v 19;   # install for PG 19
 pig install pg_tokenizer -v 18;   # install for PG 18
 pig install pg_tokenizer -v 17;   # install for PG 17
 pig install pg_tokenizer -v 16;   # install for PG 16
 pig install pg_tokenizer -v 15;   # install for PG 15
-pig install pg_tokenizer -v 14;   # install for PG 14
 
 ```
 
@@ -235,6 +235,10 @@ CREATE EXTENSION pg_tokenizer;
 
 Sources:
 
+- [1.3.0 release notes](https://github.com/pgsty/pg_tokenizer/blob/v1.3.0/docs/release-notes/1.3.0.md)
+- [1.3.0 README](https://github.com/pgsty/pg_tokenizer/blob/v1.3.0/README.md)
+- [1.2.0 release notes](https://github.com/pgsty/pg_tokenizer/blob/v1.2.0/docs/release-notes/1.2.0.md)
+- [1.3.0 control](https://github.com/pgsty/pg_tokenizer/blob/v1.3.0/pg_tokenizer.control)
 - [Installation, upgrades, permissions, and backups](https://vchord.pgsty.com/docs/tokenizer/installation/)
 - [Tokenizer and native full-text workflows](https://vchord.pgsty.com/docs/tokenizer/overview/)
 - [Text analyzer pipelines](https://vchord.pgsty.com/docs/tokenizer/text-analyzer/)
@@ -243,7 +247,7 @@ Sources:
 - [SQL and TOML reference](https://vchord.pgsty.com/docs/tokenizer/reference/)
 - [1.0.0 control file](https://github.com/pgsty/pg_tokenizer/blob/v1.0.0/pg_tokenizer.control)
 
-`pg_tokenizer` 1.0.0 provides configurable text analysis and model tokenization on PostgreSQL 14–18. It returns string tokens, integer token IDs, or native `tsvector` values for GIN/GiST and compatible BM25 indexes. It has no required extension dependency, needs shared preloading, and installs into the fixed `tokenizer_catalog` schema.
+On PostgreSQL 15–19, `pg_tokenizer` 1.3.0 converts text into tokens, integer IDs or native `tsvector` values for GIN, GiST and BM25 indexes. Installation requires shared preloading. The SQL objects use the fixed `tokenizer_catalog` schema.
 
 ### Analyze and Index Text
 
@@ -338,3 +342,17 @@ Lindera 6 changes dictionary token IDs. Rebuild external dictionaries with Linde
 `pg_database_owner` receives access to database-local catalogs and functions; application roles need explicit grants. Object ownership still controls removal. Cluster preload changes are nontransactional and restricted separately. Vocabulary writers introducing new tokens serialize per model; retry SQLSTATE `40001` under repeatable-read or serializable isolation. Definition-changing APIs disallow two-phase prepare.
 
 An ordinary `pg_dump` now includes analyzer, tokenizer, model, stopword, and synonym definitions, together with custom vocabulary tables, sequences, and source triggers. The shipped `lucene_english`, `nltk_english`, and `iso_english` lists are reserved and recreated by extension installation; use another name for a custom list.
+
+### Version 1.2.0
+
+Version 1.2.0 supports PostgreSQL 15–19 and upgrades directly from 1.1.0 while preserving SQL APIs, catalog definitions and custom vocabulary IDs. Install matching files, replace external Lindera system dictionaries with Lindera 7 format v3 on every node while PostgreSQL is stopped, restart, then run `ALTER EXTENSION pg_tokenizer UPDATE;` in each database. PostgreSQL 14 must first move to a supported major.
+
+Lindera segmentation, token IDs, regex boundaries and Unicode tables can change output. Regenerate affected stored token arrays or vectors from source text and rebuild their indexes before switching queries. This release's GitHub binaries embed IPADIC; check the contents of separately supplied native packages.
+
+Preload names and the regular-file format remain compatible. Startup now skips symlinks, special files and invalid configurations. Move intended preload contents into real directories and regular files before restarting; keep their separate backup. Definition caches continue to follow the caller's SQL snapshot.
+
+### Caching and upgrading to 1.3.0
+
+Repeated tokenization on a primary can reuse validated definitions. Older snapshots, physical standbys and newly promoted primaries read the definition visible to their snapshot. Custom vocabularies allocate IDs only for new terms. `analyze_to_tsvector` and `tokenize_to_tsvector` build binary vectors directly and preserve lexeme ordering and position limits.
+
+To upgrade from 1.2.0, install matching packages on every node, restart PostgreSQL, then run `ALTER EXTENSION pg_tokenizer UPDATE;` in each target database on the primary. Existing definitions, custom vocabulary IDs, views and triggers survive the upgrade. Pigsty RPM and DEB packages use external Lindera 7 format v3 dictionaries.

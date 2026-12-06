@@ -1,6 +1,4 @@
 ---
 title: PGEXT.CLOUD
-description: >-
-  PostgreSQL 扩展宇宙 —— 收录 2733 个扩展，其中 625 个已在 16 个 Linux
-  平台、PostgreSQL 14 至 18 上打包为原生 RPM 与 DEB。
+description: 按名称、分类或平台查询 PostgreSQL 扩展的用法、上游来源和软件包。
 ---

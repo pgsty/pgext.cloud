@@ -8,9 +8,9 @@
 #---------------------------------------------------------------#
 # Basics
 #---------------------------------------------------------------#
-# The static catalog publishes at ext.pgsty.com; the dynamic `pgext serve`
+# The static catalog publishes at doc.pgext.cloud; the dynamic `pgext serve`
 # app keeps pgext.cloud. Both carry the PGEXT.CLOUD name.
-baseURL: 'https://ext.pgsty.com/'
+baseURL: 'https://doc.pgext.cloud/'
 title: 'PGEXT.CLOUD'
 
 defaultContentLanguage: en
@@ -20,6 +20,7 @@ enableGitInfo: true
 enableEmoji: true
 hasCJKLanguage: true
 capitalizeListTitles: false
+disableKinds: [rss]
 
 pagination:
   pagerSize: 100
@@ -39,9 +40,9 @@ security:
 #---------------------------------------------------------------#
 # OINK theme module
 #---------------------------------------------------------------#
-# Resolve the pinned module instead of the retained legacy vendor snapshot.
-ignoreVendorPaths: 'github.com/pgsty/oink'
 module:
+  hugoVersion:
+    min: '0.169.0'
   imports:
     - path: github.com/pgsty/oink
   mounts:
@@ -51,14 +52,9 @@ module:
       sites:
         matrix:
           languages: [en, zh]
-    # The catalog's own CSV exports, so the home page can build its search
-    # payload from the same rows `pgext gen` writes the pages from. Declaring
-    # an assets mount replaces the default, so the site's own assets/ is
-    # restated here.
+    # Includes the catalog CSVs written to assets/db by pgext gen site.
     - source: assets
       target: assets
-    - source: db
-      target: assets/db
     # The global matrix's own export, so its page can be rendered from the
     # same rows `pgext gen matrix` writes for the standalone viewer.
     - source: static/matrix
@@ -67,13 +63,16 @@ module:
 #---------------------------------------------------------------#
 # Outputs
 #---------------------------------------------------------------#
-# `markdown` / `print` stay off: 1,300+ generated catalog pages carry very
-# large availability matrices, and a second full render of each is not worth
-# the build cost. `LLMS` is a single cheap file that lists the site for agents.
+# `markdown`, `print`, and `RSS` stay off: 1,300+ generated catalog pages carry
+# very large availability matrices and no blog feed, so a second render per
+# page is pure build cost. `LLMS` is a single cheap file that lists the site
+# for agents.
 outputs:
-  home: [HTML, RSS, LLMS]
+  home: [HTML, LLMS]
   page: [HTML]
-  section: [HTML, RSS]
+  section: [HTML]
+  taxonomy: [HTML]
+  term: [HTML]
 
 #---------------------------------------------------------------#
 # Markdown
@@ -142,6 +141,12 @@ cascade:
   - target:
       path: '{/os/**,/list/**}'
     toc_taxonomies: false
+  # Extension guides are looked up by name. Keep the page outline and avoid
+  # shipping the entire Universe sidebar with each article.
+  - target:
+      path: '{/e,/e/**}'
+    sidebar_enabled: false
+    toc_taxonomies: false
   # Dimension pages are indexes, not documents. The extension tree in the
   # sidebar has nothing to say about them, and the right rail's term clouds
   # already carry the navigation, so they get the whole canvas for their wall.
@@ -161,8 +166,7 @@ languages:
     title: PGEXT.CLOUD
     params:
       description: >-
-        The PostgreSQL extension universe: 2,733 catalogued extensions, 625
-        packaged as native RPM/DEB across 16 Linux platforms.
+        PostgreSQL extension guides, upstream references, and RPM and DEB availability by platform.
       ui:
         alt_site: { label: 简体中文, url: /zh/ }
         command_palette:
@@ -170,13 +174,13 @@ languages:
             - id: galaxy
               title: Extension Galaxy
               description: Explore the whole extension universe as a star map
-              url: /galaxy/
+              url: https://doc.pgext.cloud/galaxy/
               icon: fa-solid fa-star
               keywords: [galaxy, universe, map, visual]
             - id: matrix
               title: Availability Matrix
               description: Every package against every OS and PG major
-              url: /matrix/
+              url: /os/matrix/
               icon: fa-solid fa-table-cells
               keywords: [matrix, availability, os, pg]
             - id: pig
@@ -208,7 +212,7 @@ languages:
           weight: 11
           params:
             icon: fa-solid fa-list
-            description: 'Every packaged extension, one page each'
+            description: 'Usage guides for the full extension catalog'
         - identifier: ext-table
           parent: extensions
           name: Extension table
@@ -278,7 +282,7 @@ languages:
           weight: 30
           params:
             icon: fa-solid fa-hard-drive
-            description: 'EL 8 · x86_64'
+            description: 'EL 8 · x86_64 (PG 15–18)'
         - identifier: platform-el8-aarch64
           parent: platforms
           name: el8.aarch64
@@ -286,7 +290,7 @@ languages:
           weight: 31
           params:
             icon: fa-solid fa-hard-drive
-            description: 'EL 8 · aarch64'
+            description: 'EL 8 · aarch64 (PG 15–18)'
         - identifier: platform-el9-x86_64
           parent: platforms
           name: el9.x86_64
@@ -481,8 +485,7 @@ languages:
     title: PGEXT.CLOUD
     params:
       description: >-
-        PostgreSQL 扩展宇宙：收录 2733 个扩展，其中 625 个已在 16 个 Linux
-        平台上打包为原生 RPM / DEB 软件包。
+        查阅 PostgreSQL 扩展用法、上游资料，以及各平台的 RPM 和 DEB 软件包。
       ui:
         alt_site: { label: English, url: / }
         command_palette:
@@ -490,13 +493,13 @@ languages:
             - id: galaxy
               title: 扩展宇宙
               description: 用一张星图浏览整个扩展生态
-              url: /galaxy/
+              url: https://doc.pgext.cloud/galaxy/
               icon: fa-solid fa-star
               keywords: [星图, 宇宙, 可视化]
             - id: matrix
               title: 可用性矩阵
               description: 所有扩展包在所有操作系统与大版本上的可用性
-              url: /matrix/
+              url: /os/matrix/
               icon: fa-solid fa-table-cells
               keywords: [矩阵, 可用性, 操作系统]
             - id: pig
@@ -528,7 +531,7 @@ languages:
           weight: 11
           params:
             icon: fa-solid fa-list
-            description: '每一个已打包扩展，一个扩展一页'
+            description: '全部扩展的双语用法和参考资料'
         - identifier: ext-table
           parent: extensions
           name: 扩展清单
@@ -598,7 +601,7 @@ languages:
           weight: 30
           params:
             icon: fa-solid fa-hard-drive
-            description: 'EL 8 · x86_64'
+            description: 'EL 8 · x86_64（PG 15–18）'
         - identifier: platform-el8-aarch64
           parent: platforms
           name: el8.aarch64
@@ -606,7 +609,7 @@ languages:
           weight: 31
           params:
             icon: fa-solid fa-hard-drive
-            description: 'EL 8 · aarch64'
+            description: 'EL 8 · aarch64（PG 15–18）'
         - identifier: platform-el9-x86_64
           parent: platforms
           name: el9.x86_64
@@ -802,12 +805,12 @@ params:
   images:
     - logo.png
 
-  version: v1.6.0
-  pig_version: 1.10.4
-  pigsty_version: 4.5.0
-  pig_catalog_count: 626     # Records in PIG's separate bundled catalog
-  productionURL: &productionURL https://ext.pgsty.com
-  github_repo: https://github.com/pgsty/pgext
+  version: v1.7.3
+  pig_version: 1.11.0
+  pigsty_version: 4.6.0
+  pig_catalog_count: 627     # Records in PIG's separate bundled catalog
+  productionURL: &productionURL https://doc.pgext.cloud
+  github_repo: https://github.com/pgsty/pgext.cloud
   github_project_repo: https://github.com/pgsty/pgext
   github_branch: main
   github_subdir: ''
@@ -827,8 +830,8 @@ params:
   time_format_blog: 2006-01-02
   time_format_default: 2006-01-02
 
-  # Local Lunr search over titles, headings and descriptions. Indexing the
-  # bodies would mean indexing several hundred megabytes of package tables.
+  # Local search over titles, headings and descriptions. Indexing the full
+  # bodies would mean indexing hundreds of megabytes of package tables.
   offline_search: true
   offline_search_on_serve: true
   offline_search_index: summary
@@ -843,6 +846,8 @@ params:
   ui:
     compare: true
     typography: technical
+    fonts:
+      code: 'ui-monospace, "SF Mono", "Cascadia Code", "JetBrains Mono", Menlo, Consolas, "Liberation Mono", "Sarasa Mono SC", monospace'
     preset: paper
     preset_menu: [paper, slate, github, ink, news, terminal]
     dark_mode: true
@@ -850,13 +855,12 @@ params:
     # Sidebar
     #
     # The tree roots at the current top-level section rather than the whole
-    # site: `/e` alone holds 625 sibling pages, and re-emitting that list on
-    # every page of every other section is pure weight.
+    # site. Extension guides use the catalog indexes and a page outline.
     sidebar_root_enabled: false
     sidebar_root_menu: true
     sidebar_menu_compact: true
     sidebar_menu_foldable: true
-    sidebar_menu_truncate: 2000
+    sidebar_menu_truncate: 5000
     sidebar_expand_levels: 2
     sidebar_width_min: 220
     sidebar_width_max: 460

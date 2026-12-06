@@ -3,14 +3,16 @@ title: "basic_archive"
 linkTitle: "basic_archive"
 description: "an example of an archive module"
 weight: 5940
+pgext_generated: true
 categories: ["ADMIN"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["CONTRIB"]
 page_width: full
 ---
 
-[**basic_archive**](https://www.postgresql.org/docs/current/basic-archive.html) : an example of an archive module
+[**basic_archive**](https://www.postgresql.org/docs/current/basic-archive.html) · an example of an archive module
 
 
 ## Overview
@@ -34,12 +36,12 @@ page_width: full
 
 ## Packages
 
-| **PG18** | **PG17** | **PG16** | **PG15** | **PG14** |
+| **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--------:|:--------:|:--------:|:--------:|:--------:|
-| {{< bg "-" "PostgreSQL 18: version -" "green" >}} | {{< bg "-" "PostgreSQL 17: version -" "green" >}} | {{< bg "-" "PostgreSQL 16: version -" "green" >}} | {{< bg "-" "PostgreSQL 15: version -" "green" >}} | {{< bg "N/A" "PostgreSQL 14: not available" "red" >}} |
+| {{< bg "-" "PostgreSQL 19: version -" "green" >}} | {{< bg "-" "PostgreSQL 18: version -" "green" >}} | {{< bg "-" "PostgreSQL 17: version -" "green" >}} | {{< bg "-" "PostgreSQL 16: version -" "green" >}} | {{< bg "-" "PostgreSQL 15: version -" "green" >}} |
 {.wide .expand}
 
-> [!Tip] This is a built-in contrib extension ship with the PostgreSQL kernel
+> [!Tip] This contrib extension ships with PostgreSQL.
 
 
 ## Install

@@ -3,14 +3,16 @@ title: "dblink"
 linkTitle: "dblink"
 description: "connect to other PostgreSQL databases from within a database"
 weight: 8970
+pgext_generated: true
 categories: ["FDW"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["CONTRIB"]
 page_width: full
 ---
 
-[**dblink**](https://www.postgresql.org/docs/current/dblink.html) : connect to other PostgreSQL databases from within a database
+[**dblink**](https://www.postgresql.org/docs/current/dblink.html) · connect to other PostgreSQL databases from within a database
 
 
 ## Overview
@@ -35,12 +37,12 @@ page_width: full
 
 ## Packages
 
-| **PG18** | **PG17** | **PG16** | **PG15** | **PG14** |
+| **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--------:|:--------:|:--------:|:--------:|:--------:|
-| {{< bg "1.2" "PostgreSQL 18: version 1.2" "green" >}} | {{< bg "1.2" "PostgreSQL 17: version 1.2" "green" >}} | {{< bg "1.2" "PostgreSQL 16: version 1.2" "green" >}} | {{< bg "1.2" "PostgreSQL 15: version 1.2" "green" >}} | {{< bg "1.2" "PostgreSQL 14: version 1.2" "green" >}} |
+| {{< bg "1.2" "PostgreSQL 19: version 1.2" "green" >}} | {{< bg "1.2" "PostgreSQL 18: version 1.2" "green" >}} | {{< bg "1.2" "PostgreSQL 17: version 1.2" "green" >}} | {{< bg "1.2" "PostgreSQL 16: version 1.2" "green" >}} | {{< bg "1.2" "PostgreSQL 15: version 1.2" "green" >}} |
 {.wide .expand}
 
-> [!Tip] This is a built-in contrib extension ship with the PostgreSQL kernel
+> [!Tip] This contrib extension ships with PostgreSQL.
 
 
 ## Install

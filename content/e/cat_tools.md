@@ -3,14 +3,16 @@ title: "cat_tools"
 linkTitle: "cat_tools"
 description: "Tools for interfacing with the PostgreSQL catalog"
 weight: 5290
+pgext_generated: true
 categories: ["ADMIN"]
+packaged: true
 languages: ["SQL"]
 licenses: ["MIT"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**cat_tools**](https://github.com/Postgres-Extensions/cat_tools) : Tools for interfacing with the PostgreSQL catalog
+[**cat_tools**](https://github.com/Postgres-Extensions/cat_tools) · Tools for interfacing with the PostgreSQL catalog
 
 
 ## Overview
@@ -40,42 +42,63 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.4.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `cat_tools` | `plpgsql` |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.4.0` | {{< bg "18" "cat_tools_18" "green" >}} {{< bg "17" "cat_tools_17" "green" >}} {{< bg "16" "cat_tools_16" "green" >}} {{< bg "15" "cat_tools_15" "green" >}} {{< bg "14" "cat_tools_14" "green" >}} | `cat_tools_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.4.0` | {{< bg "18" "postgresql-18-cat-tools" "green" >}} {{< bg "17" "postgresql-17-cat-tools" "green" >}} {{< bg "16" "postgresql-16-cat-tools" "green" >}} {{< bg "15" "postgresql-15-cat-tools" "green" >}} {{< bg "14" "postgresql-14-cat-tools" "green" >}} | `postgresql-$v-cat-tools` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.4.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `cat_tools` | `plpgsql` |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.4.0` | {{< bg "19" "cat_tools_19" "green" >}} {{< bg "18" "cat_tools_18" "green" >}} {{< bg "17" "cat_tools_17" "green" >}} {{< bg "16" "cat_tools_16" "green" >}} {{< bg "15" "cat_tools_15" "green" >}} | `cat_tools_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.4.0` | {{< bg "19" "postgresql-19-cat-tools" "green" >}} {{< bg "18" "postgresql-18-cat-tools" "green" >}} {{< bg "17" "postgresql-17-cat-tools" "green" >}} {{< bg "16" "postgresql-16-cat-tools" "green" >}} {{< bg "15" "postgresql-15-cat-tools" "green" >}} | `postgresql-$v-cat-tools` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-cat-tools : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-cat-tools : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-cat-tools : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-cat-tools : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-cat-tools : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-cat-tools : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-cat-tools : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-cat-tools : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-cat-tools : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-cat-tools : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "cat_tools_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "cat_tools_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "cat_tools_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-cat-tools : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-cat-tools : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `cat_tools_19` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 36.3 KiB | [cat_tools_19-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cat_tools_19-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `cat_tools_19` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 36.3 KiB | [cat_tools_19-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cat_tools_19-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `cat_tools_19` | `0.4.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 36.5 KiB | [cat_tools_19-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cat_tools_19-0.4.0-1PGSTY.el10.noarch.rpm) |
+| `cat_tools_19` | `0.4.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 36.5 KiB | [cat_tools_19-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cat_tools_19-0.4.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-19-cat-tools` | `0.4.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 29.6 KiB | [postgresql-19-cat-tools_0.4.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cat-tools/postgresql-19-cat-tools_0.4.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-cat-tools` | `0.4.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 29.6 KiB | [postgresql-19-cat-tools_0.4.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cat-tools/postgresql-19-cat-tools_0.4.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-cat-tools` | `0.4.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 29.6 KiB | [postgresql-19-cat-tools_0.4.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cat-tools/postgresql-19-cat-tools_0.4.0-1PGSTY~trixie_all.deb) |
+| `postgresql-19-cat-tools` | `0.4.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 29.6 KiB | [postgresql-19-cat-tools_0.4.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cat-tools/postgresql-19-cat-tools_0.4.0-1PGSTY~trixie_all.deb) |
+| `postgresql-19-cat-tools` | `0.4.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 30.2 KiB | [postgresql-19-cat-tools_0.4.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cat-tools/postgresql-19-cat-tools_0.4.0-1PGSTY~jammy_all.deb) |
+| `postgresql-19-cat-tools` | `0.4.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 30.2 KiB | [postgresql-19-cat-tools_0.4.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cat-tools/postgresql-19-cat-tools_0.4.0-1PGSTY~jammy_all.deb) |
+| `postgresql-19-cat-tools` | `0.4.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 30.1 KiB | [postgresql-19-cat-tools_0.4.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cat-tools/postgresql-19-cat-tools_0.4.0-1PGSTY~noble_all.deb) |
+| `postgresql-19-cat-tools` | `0.4.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 30.1 KiB | [postgresql-19-cat-tools_0.4.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cat-tools/postgresql-19-cat-tools_0.4.0-1PGSTY~noble_all.deb) |
+| `postgresql-19-cat-tools` | `0.4.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 30.1 KiB | [postgresql-19-cat-tools_0.4.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cat-tools/postgresql-19-cat-tools_0.4.0-1PGSTY~resolute_all.deb) |
+| `postgresql-19-cat-tools` | `0.4.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 30.1 KiB | [postgresql-19-cat-tools_0.4.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cat-tools/postgresql-19-cat-tools_0.4.0-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `cat_tools_18` | `0.4.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 37.8 KiB | [cat_tools_18-0.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cat_tools_18-0.4.0-1PGSTY.el8.noarch.rpm) |
 | `cat_tools_18` | `0.4.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 37.8 KiB | [cat_tools_18-0.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cat_tools_18-0.4.0-1PGSTY.el8.noarch.rpm) |
-| `cat_tools_18` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 36.4 KiB | [cat_tools_18-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cat_tools_18-0.4.0-1PGSTY.el9.noarch.rpm) |
-| `cat_tools_18` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 36.4 KiB | [cat_tools_18-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cat_tools_18-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `cat_tools_18` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 36.3 KiB | [cat_tools_18-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cat_tools_18-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `cat_tools_18` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 36.3 KiB | [cat_tools_18-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cat_tools_18-0.4.0-1PGSTY.el9.noarch.rpm) |
 | `cat_tools_18` | `0.4.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 36.5 KiB | [cat_tools_18-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cat_tools_18-0.4.0-1PGSTY.el10.noarch.rpm) |
 | `cat_tools_18` | `0.4.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 36.5 KiB | [cat_tools_18-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cat_tools_18-0.4.0-1PGSTY.el10.noarch.rpm) |
 | `postgresql-18-cat-tools` | `0.4.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 29.6 KiB | [postgresql-18-cat-tools_0.4.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cat-tools/postgresql-18-cat-tools_0.4.0-1PGSTY~bookworm_all.deb) |
@@ -97,8 +120,8 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `cat_tools_17` | `0.4.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 37.8 KiB | [cat_tools_17-0.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cat_tools_17-0.4.0-1PGSTY.el8.noarch.rpm) |
 | `cat_tools_17` | `0.4.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 37.8 KiB | [cat_tools_17-0.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cat_tools_17-0.4.0-1PGSTY.el8.noarch.rpm) |
-| `cat_tools_17` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 36.4 KiB | [cat_tools_17-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cat_tools_17-0.4.0-1PGSTY.el9.noarch.rpm) |
-| `cat_tools_17` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 36.4 KiB | [cat_tools_17-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cat_tools_17-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `cat_tools_17` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 36.3 KiB | [cat_tools_17-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cat_tools_17-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `cat_tools_17` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 36.3 KiB | [cat_tools_17-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cat_tools_17-0.4.0-1PGSTY.el9.noarch.rpm) |
 | `cat_tools_17` | `0.4.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 36.5 KiB | [cat_tools_17-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cat_tools_17-0.4.0-1PGSTY.el10.noarch.rpm) |
 | `cat_tools_17` | `0.4.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 36.5 KiB | [cat_tools_17-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cat_tools_17-0.4.0-1PGSTY.el10.noarch.rpm) |
 | `postgresql-17-cat-tools` | `0.4.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 29.6 KiB | [postgresql-17-cat-tools_0.4.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cat-tools/postgresql-17-cat-tools_0.4.0-1PGSTY~bookworm_all.deb) |
@@ -120,8 +143,8 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `cat_tools_16` | `0.4.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 37.8 KiB | [cat_tools_16-0.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cat_tools_16-0.4.0-1PGSTY.el8.noarch.rpm) |
 | `cat_tools_16` | `0.4.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 37.8 KiB | [cat_tools_16-0.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cat_tools_16-0.4.0-1PGSTY.el8.noarch.rpm) |
-| `cat_tools_16` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 36.4 KiB | [cat_tools_16-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cat_tools_16-0.4.0-1PGSTY.el9.noarch.rpm) |
-| `cat_tools_16` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 36.4 KiB | [cat_tools_16-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cat_tools_16-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `cat_tools_16` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 36.3 KiB | [cat_tools_16-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cat_tools_16-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `cat_tools_16` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 36.3 KiB | [cat_tools_16-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cat_tools_16-0.4.0-1PGSTY.el9.noarch.rpm) |
 | `cat_tools_16` | `0.4.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 36.5 KiB | [cat_tools_16-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cat_tools_16-0.4.0-1PGSTY.el10.noarch.rpm) |
 | `cat_tools_16` | `0.4.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 36.5 KiB | [cat_tools_16-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cat_tools_16-0.4.0-1PGSTY.el10.noarch.rpm) |
 | `postgresql-16-cat-tools` | `0.4.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 29.6 KiB | [postgresql-16-cat-tools_0.4.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cat-tools/postgresql-16-cat-tools_0.4.0-1PGSTY~bookworm_all.deb) |
@@ -143,8 +166,8 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `cat_tools_15` | `0.4.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 37.8 KiB | [cat_tools_15-0.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cat_tools_15-0.4.0-1PGSTY.el8.noarch.rpm) |
 | `cat_tools_15` | `0.4.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 37.8 KiB | [cat_tools_15-0.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cat_tools_15-0.4.0-1PGSTY.el8.noarch.rpm) |
-| `cat_tools_15` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 36.4 KiB | [cat_tools_15-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cat_tools_15-0.4.0-1PGSTY.el9.noarch.rpm) |
-| `cat_tools_15` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 36.4 KiB | [cat_tools_15-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cat_tools_15-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `cat_tools_15` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 36.3 KiB | [cat_tools_15-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cat_tools_15-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `cat_tools_15` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 36.3 KiB | [cat_tools_15-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cat_tools_15-0.4.0-1PGSTY.el9.noarch.rpm) |
 | `cat_tools_15` | `0.4.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 36.5 KiB | [cat_tools_15-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cat_tools_15-0.4.0-1PGSTY.el10.noarch.rpm) |
 | `cat_tools_15` | `0.4.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 36.5 KiB | [cat_tools_15-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cat_tools_15-0.4.0-1PGSTY.el10.noarch.rpm) |
 | `postgresql-15-cat-tools` | `0.4.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 29.6 KiB | [postgresql-15-cat-tools_0.4.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cat-tools/postgresql-15-cat-tools_0.4.0-1PGSTY~bookworm_all.deb) |
@@ -159,36 +182,13 @@ page_width: full
 | `postgresql-15-cat-tools` | `0.4.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 30.1 KiB | [postgresql-15-cat-tools_0.4.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cat-tools/postgresql-15-cat-tools_0.4.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `cat_tools_14` | `0.4.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 37.8 KiB | [cat_tools_14-0.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cat_tools_14-0.4.0-1PGSTY.el8.noarch.rpm) |
-| `cat_tools_14` | `0.4.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 37.8 KiB | [cat_tools_14-0.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cat_tools_14-0.4.0-1PGSTY.el8.noarch.rpm) |
-| `cat_tools_14` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 36.4 KiB | [cat_tools_14-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cat_tools_14-0.4.0-1PGSTY.el9.noarch.rpm) |
-| `cat_tools_14` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 36.4 KiB | [cat_tools_14-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cat_tools_14-0.4.0-1PGSTY.el9.noarch.rpm) |
-| `cat_tools_14` | `0.4.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 36.5 KiB | [cat_tools_14-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cat_tools_14-0.4.0-1PGSTY.el10.noarch.rpm) |
-| `cat_tools_14` | `0.4.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 36.5 KiB | [cat_tools_14-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cat_tools_14-0.4.0-1PGSTY.el10.noarch.rpm) |
-| `postgresql-14-cat-tools` | `0.4.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 29.6 KiB | [postgresql-14-cat-tools_0.4.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cat-tools/postgresql-14-cat-tools_0.4.0-1PGSTY~bookworm_all.deb) |
-| `postgresql-14-cat-tools` | `0.4.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 29.6 KiB | [postgresql-14-cat-tools_0.4.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cat-tools/postgresql-14-cat-tools_0.4.0-1PGSTY~bookworm_all.deb) |
-| `postgresql-14-cat-tools` | `0.4.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 29.6 KiB | [postgresql-14-cat-tools_0.4.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cat-tools/postgresql-14-cat-tools_0.4.0-1PGSTY~trixie_all.deb) |
-| `postgresql-14-cat-tools` | `0.4.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 29.6 KiB | [postgresql-14-cat-tools_0.4.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cat-tools/postgresql-14-cat-tools_0.4.0-1PGSTY~trixie_all.deb) |
-| `postgresql-14-cat-tools` | `0.4.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 30.2 KiB | [postgresql-14-cat-tools_0.4.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cat-tools/postgresql-14-cat-tools_0.4.0-1PGSTY~jammy_all.deb) |
-| `postgresql-14-cat-tools` | `0.4.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 30.2 KiB | [postgresql-14-cat-tools_0.4.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cat-tools/postgresql-14-cat-tools_0.4.0-1PGSTY~jammy_all.deb) |
-| `postgresql-14-cat-tools` | `0.4.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 30.1 KiB | [postgresql-14-cat-tools_0.4.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cat-tools/postgresql-14-cat-tools_0.4.0-1PGSTY~noble_all.deb) |
-| `postgresql-14-cat-tools` | `0.4.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 30.1 KiB | [postgresql-14-cat-tools_0.4.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cat-tools/postgresql-14-cat-tools_0.4.0-1PGSTY~noble_all.deb) |
-| `postgresql-14-cat-tools` | `0.4.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 30.1 KiB | [postgresql-14-cat-tools_0.4.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cat-tools/postgresql-14-cat-tools_0.4.0-1PGSTY~resolute_all.deb) |
-| `postgresql-14-cat-tools` | `0.4.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 30.1 KiB | [postgresql-14-cat-tools_0.4.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cat-tools/postgresql-14-cat-tools_0.4.0-1PGSTY~resolute_all.deb) |
-{.downloads .wide .expand}
-
 {{< /tab >}}{{< /tabs >}}
 
 ## Source
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/Postgres-Extensions/cat_tools" title="Repository" icon="github" subtitle="github.com/Postgres-Extensions/cat_tools" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="cat_tools-0.4.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/cat_tools-0.4.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="cat_tools-0.4.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -208,13 +208,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install cat_tools;		# install via package name, for the active PG version
+pig install cat_tools;		# install by package name
 
+pig install cat_tools -v 19;   # install for PG 19
 pig install cat_tools -v 18;   # install for PG 18
 pig install cat_tools -v 17;   # install for PG 17
 pig install cat_tools -v 16;   # install for PG 16
 pig install cat_tools -v 15;   # install for PG 15
-pig install cat_tools -v 14;   # install for PG 14
 
 ```
 
@@ -276,7 +276,7 @@ The routine surface includes `routine__parse_arg_types`, `routine__parse_arg_nam
 
 ### Version 0.3.0 and Caveats
 
-- Version 0.3.0 supports PostgreSQL 12-18+ upstream; current Pigsty packages cover PostgreSQL 14-18.
+- Version 0.3.0 supports PostgreSQL 12-18+ upstream; current Pigsty packages cover PostgreSQL 15–19.
 - The release corrects the `c`, `f`, and `m` mappings for composite types, foreign tables, and materialized views. Re-test any code that worked around the old mapping.
 - Internal `_cat_tools` helpers now revoke `EXECUTE` from `PUBLIC`; callers should inherit `cat_tools__usage` and use the supported surface.
 - The 0.2.3-to-0.3.0 update adds enum values and therefore cannot run on PostgreSQL 11 or earlier. Upgrade the database major version and extension in the order documented upstream.

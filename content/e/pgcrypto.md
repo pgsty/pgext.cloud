@@ -3,14 +3,16 @@ title: "pgcrypto"
 linkTitle: "pgcrypto"
 description: "cryptographic functions"
 weight: 7980
+pgext_generated: true
 categories: ["SEC"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["CONTRIB"]
 page_width: full
 ---
 
-[**pgcrypto**](https://www.postgresql.org/docs/current/pgcrypto.html) : cryptographic functions
+[**pgcrypto**](https://www.postgresql.org/docs/current/pgcrypto.html) · cryptographic functions
 
 
 ## Overview
@@ -37,12 +39,12 @@ page_width: full
 
 ## Packages
 
-| **PG18** | **PG17** | **PG16** | **PG15** | **PG14** |
+| **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--------:|:--------:|:--------:|:--------:|:--------:|
-| {{< bg "1.4" "PostgreSQL 18: version 1.4" "green" >}} | {{< bg "1.4" "PostgreSQL 17: version 1.4" "green" >}} | {{< bg "1.4" "PostgreSQL 16: version 1.4" "green" >}} | {{< bg "1.4" "PostgreSQL 15: version 1.4" "green" >}} | {{< bg "1.4" "PostgreSQL 14: version 1.4" "green" >}} |
+| {{< bg "1.4" "PostgreSQL 19: version 1.4" "green" >}} | {{< bg "1.4" "PostgreSQL 18: version 1.4" "green" >}} | {{< bg "1.4" "PostgreSQL 17: version 1.4" "green" >}} | {{< bg "1.4" "PostgreSQL 16: version 1.4" "green" >}} | {{< bg "1.4" "PostgreSQL 15: version 1.4" "green" >}} |
 {.wide .expand}
 
-> [!Tip] This is a built-in contrib extension ship with the PostgreSQL kernel
+> [!Tip] This contrib extension ships with PostgreSQL.
 
 
 ## Install

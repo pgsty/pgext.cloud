@@ -1,0 +1,52 @@
+---
+title: "antfly_postgres"
+linkTitle: "antfly_postgres"
+description: "提供连接 Antfly 的索引访问方法、搜索函数与行同步。"
+weight: 102313
+pgext_generated: true
+categories: ["FTS"]
+languages: ["Rust"]
+licenses: ["Apache-2.0"]
+page_width: full
+---
+
+[**antfly**](https://github.com/antflydb/antfly) · 提供连接 Antfly 的索引访问方法、搜索函数与行同步。
+
+
+## 概览
+
+| ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
+|:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
+| **102313** | {{< badge content="antfly_postgres" link="https://github.com/antflydb/antfly" >}} | {{< ext "antfly_postgres" "antfly" >}} | `0.1.0` | {{< category "FTS" >}} | {{< license "Apache-2.0" >}} | {{< language "Rust" >}} |
+{.wide .expand}
+
+PostgreSQL · 13, 14, 15, 16, 17, 18
+
+
+## 用法
+
+来源：
+
+- [上游来源 1](https://github.com/antflydb/antfly/blob/v0.3.1/rs/crates/postgres/README.md)
+- [上游来源 2](https://github.com/antflydb/antfly/blob/v0.3.1/rs/crates/postgres/antfly_postgres.control)
+
+`antfly_postgres` 0.1.0 将 PostgreSQL 搜索索引及 SQL 函数连接到外部 Antfly 服务。
+
+### 核心流程
+
+创建索引时会发送已有行，并同步后续插入。`antfly_search` 返回标识符、得分与 JSONB 数据；`antfly_sync_trigger` 提供独立的行变更同步方式。查询构造函数 `antfly_postgres.search`、`antfly_postgres.semantic` 和 `antfly_postgres.hybrid` 生成结构化搜索请求。
+
+```sql
+CREATE EXTENSION antfly_postgres;
+SELECT antfly_status('http://localhost:8080/db/v1/');
+CREATE TABLE antfly_docs (content text);
+CREATE INDEX ON antfly_docs USING antfly (content)
+  WITH (url = 'http://localhost:8080/db/v1/', collection = 'docs');
+SELECT * FROM antfly_docs WHERE content @@@ 'database search';
+```
+
+### 运行边界
+
+需要 PostgreSQL 13–18、超级用户安装权限及可访问的 Antfly API。配置 URL 时应包含 /db/v1/ 前缀，默认的裸地址无法访问该 API。搜索会将数据发送到 PostgreSQL 之外，因此需明确配置网络访问及服务凭据。不能假定 PostgreSQL 回滚会同时撤销远端写入。本扩展是 pgaf 迁入单体仓库并更名后的实现。
+
+Antfly 0.3.1 分发仍携带 0.1.0 扩展；分发标签并非 SQL 扩展版本。

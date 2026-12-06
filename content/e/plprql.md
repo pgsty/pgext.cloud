@@ -3,14 +3,16 @@ title: "plprql"
 linkTitle: "plprql"
 description: "Use PRQL in PostgreSQL - Pipelined Relational Query Language"
 weight: 3040
+pgext_generated: true
 categories: ["LANG"]
+packaged: true
 languages: ["Rust"]
 licenses: ["Apache-2.0"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**plprql**](https://github.com/kaspermarstal/plprql) : Use PRQL in PostgreSQL - Pipelined Relational Query Language
+[**plprql**](https://github.com/kaspermarstal/plprql) · Use PRQL in PostgreSQL - Pipelined Relational Query Language
 
 
 ## Overview
@@ -36,54 +38,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `18.0.2` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `plprql` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `18.0.2` | {{< bg "18" "plprql_18" "green" >}} {{< bg "17" "plprql_17" "green" >}} {{< bg "16" "plprql_16" "green" >}} {{< bg "15" "plprql_15" "green" >}} {{< bg "14" "plprql_14" "green" >}} | `plprql_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `18.0.2` | {{< bg "18" "postgresql-18-plprql" "green" >}} {{< bg "17" "postgresql-17-plprql" "green" >}} {{< bg "16" "postgresql-16-plprql" "green" >}} {{< bg "15" "postgresql-15-plprql" "green" >}} {{< bg "14" "postgresql-14-plprql" "green" >}} | `postgresql-$v-plprql` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `18.0.2` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `plprql` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `18.0.2` | {{< bg "19" "plprql_19" "green" >}} {{< bg "18" "plprql_18" "green" >}} {{< bg "17" "plprql_17" "green" >}} {{< bg "16" "plprql_16" "green" >}} {{< bg "15" "plprql_15" "green" >}} | `plprql_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `18.0.2` | {{< bg "19" "postgresql-19-plprql" "green" >}} {{< bg "18" "postgresql-18-plprql" "green" >}} {{< bg "17" "postgresql-17-plprql" "green" >}} {{< bg "16" "postgresql-16-plprql" "green" >}} {{< bg "15" "postgresql-15-plprql" "green" >}} | `postgresql-$v-plprql` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 18.0.2" "plprql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 18.0.2" "plprql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 18.0.2" "plprql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 18.0.2" "plprql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 18.0.2" "plprql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 18.0.2" "plprql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-14-plprql : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-14-plprql : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-14-plprql : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-14-plprql : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-14-plprql : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-14-plprql : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-14-plprql : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-14-plprql : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-14-plprql : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-14-plprql : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "plprql_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 18.0.2" "plprql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "plprql_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 18.0.2" "plprql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 18.0.2" "plprql_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 18.0.2" "plprql_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 18.0.2" "plprql_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 18.0.2" "plprql_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "plprql_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-19-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-19-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-19-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-19-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-19-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-19-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-19-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-19-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-19-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-19-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-18-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-17-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-16-plprql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.0.2" "postgresql-15-plprql : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `plprql_19` | `18.0.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.8 MiB | [plprql_19-18.0.2-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/plprql_19-18.0.2-2PGSTY.el9.x86_64.rpm) |
+| `plprql_19` | `18.0.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.5 MiB | [plprql_19-18.0.2-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/plprql_19-18.0.2-2PGSTY.el9.aarch64.rpm) |
+| `plprql_19` | `18.0.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.8 MiB | [plprql_19-18.0.2-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/plprql_19-18.0.2-2PGSTY.el10.x86_64.rpm) |
+| `plprql_19` | `18.0.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.5 MiB | [plprql_19-18.0.2-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/plprql_19-18.0.2-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-plprql` | `18.0.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.1 MiB | [postgresql-19-plprql_18.0.2-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-19-plprql_18.0.2-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-plprql` | `18.0.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.7 MiB | [postgresql-19-plprql_18.0.2-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-19-plprql_18.0.2-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-plprql` | `18.0.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.1 MiB | [postgresql-19-plprql_18.0.2-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-19-plprql_18.0.2-2PGSTY~trixie_amd64.deb) |
+| `postgresql-19-plprql` | `18.0.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.8 MiB | [postgresql-19-plprql_18.0.2-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-19-plprql_18.0.2-2PGSTY~trixie_arm64.deb) |
+| `postgresql-19-plprql` | `18.0.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.5 MiB | [postgresql-19-plprql_18.0.2-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-19-plprql_18.0.2-2PGSTY~jammy_amd64.deb) |
+| `postgresql-19-plprql` | `18.0.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.3 MiB | [postgresql-19-plprql_18.0.2-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-19-plprql_18.0.2-2PGSTY~jammy_arm64.deb) |
+| `postgresql-19-plprql` | `18.0.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.5 MiB | [postgresql-19-plprql_18.0.2-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-19-plprql_18.0.2-2PGSTY~noble_amd64.deb) |
+| `postgresql-19-plprql` | `18.0.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.3 MiB | [postgresql-19-plprql_18.0.2-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-19-plprql_18.0.2-2PGSTY~noble_arm64.deb) |
+| `postgresql-19-plprql` | `18.0.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.4 MiB | [postgresql-19-plprql_18.0.2-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-19-plprql_18.0.2-2PGSTY~resolute_amd64.deb) |
+| `postgresql-19-plprql` | `18.0.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.3 MiB | [postgresql-19-plprql_18.0.2-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-19-plprql_18.0.2-2PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `plprql_18` | `18.0.2` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.0 MiB | [plprql_18-18.0.2-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/plprql_18-18.0.2-1PGSTY.el8.x86_64.rpm) |
 | `plprql_18` | `18.0.2` | [el8.aarch64](/os/el8.aarch64) | pigsty | 3.5 MiB | [plprql_18-18.0.2-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/plprql_18-18.0.2-1PGSTY.el8.aarch64.rpm) |
-| `plprql_18` | `18.0.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 3.8 MiB | [plprql_18-18.0.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/plprql_18-18.0.2-1PGSTY.el9.x86_64.rpm) |
-| `plprql_18` | `18.0.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.7 MiB | [plprql_18-18.0.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/plprql_18-18.0.2-1PGSTY.el9.aarch64.rpm) |
-| `plprql_18` | `18.0.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 3.8 MiB | [plprql_18-18.0.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/plprql_18-18.0.2-1PGSTY.el10.x86_64.rpm) |
-| `plprql_18` | `18.0.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.6 MiB | [plprql_18-18.0.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/plprql_18-18.0.2-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-plprql` | `18.0.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.2 MiB | [postgresql-18-plprql_18.0.2-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-18-plprql_18.0.2-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-plprql` | `18.0.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.8 MiB | [postgresql-18-plprql_18.0.2-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-18-plprql_18.0.2-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-plprql` | `18.0.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.2 MiB | [postgresql-18-plprql_18.0.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-18-plprql_18.0.2-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-plprql` | `18.0.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.8 MiB | [postgresql-18-plprql_18.0.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-18-plprql_18.0.2-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-plprql` | `18.0.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.6 MiB | [postgresql-18-plprql_18.0.2-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-18-plprql_18.0.2-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-plprql` | `18.0.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.3 MiB | [postgresql-18-plprql_18.0.2-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-18-plprql_18.0.2-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-plprql` | `18.0.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.6 MiB | [postgresql-18-plprql_18.0.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-18-plprql_18.0.2-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-plprql` | `18.0.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.4 MiB | [postgresql-18-plprql_18.0.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-18-plprql_18.0.2-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-plprql` | `18.0.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.6 MiB | [postgresql-18-plprql_18.0.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-18-plprql_18.0.2-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-plprql` | `18.0.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.3 MiB | [postgresql-18-plprql_18.0.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-18-plprql_18.0.2-1PGSTY~resolute_arm64.deb) |
+| `plprql_18` | `18.0.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.8 MiB | [plprql_18-18.0.2-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/plprql_18-18.0.2-2PGSTY.el9.x86_64.rpm) |
+| `plprql_18` | `18.0.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.5 MiB | [plprql_18-18.0.2-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/plprql_18-18.0.2-2PGSTY.el9.aarch64.rpm) |
+| `plprql_18` | `18.0.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.8 MiB | [plprql_18-18.0.2-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/plprql_18-18.0.2-2PGSTY.el10.x86_64.rpm) |
+| `plprql_18` | `18.0.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.5 MiB | [plprql_18-18.0.2-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/plprql_18-18.0.2-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-plprql` | `18.0.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.1 MiB | [postgresql-18-plprql_18.0.2-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-18-plprql_18.0.2-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-plprql` | `18.0.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.7 MiB | [postgresql-18-plprql_18.0.2-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-18-plprql_18.0.2-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-plprql` | `18.0.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.1 MiB | [postgresql-18-plprql_18.0.2-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-18-plprql_18.0.2-2PGSTY~trixie_amd64.deb) |
+| `postgresql-18-plprql` | `18.0.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.7 MiB | [postgresql-18-plprql_18.0.2-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-18-plprql_18.0.2-2PGSTY~trixie_arm64.deb) |
+| `postgresql-18-plprql` | `18.0.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.5 MiB | [postgresql-18-plprql_18.0.2-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-18-plprql_18.0.2-2PGSTY~jammy_amd64.deb) |
+| `postgresql-18-plprql` | `18.0.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.3 MiB | [postgresql-18-plprql_18.0.2-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-18-plprql_18.0.2-2PGSTY~jammy_arm64.deb) |
+| `postgresql-18-plprql` | `18.0.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.5 MiB | [postgresql-18-plprql_18.0.2-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-18-plprql_18.0.2-2PGSTY~noble_amd64.deb) |
+| `postgresql-18-plprql` | `18.0.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.3 MiB | [postgresql-18-plprql_18.0.2-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-18-plprql_18.0.2-2PGSTY~noble_arm64.deb) |
+| `postgresql-18-plprql` | `18.0.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.4 MiB | [postgresql-18-plprql_18.0.2-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-18-plprql_18.0.2-2PGSTY~resolute_amd64.deb) |
+| `postgresql-18-plprql` | `18.0.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.3 MiB | [postgresql-18-plprql_18.0.2-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-18-plprql_18.0.2-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -93,20 +116,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `plprql_17` | `18.0.2` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.0 MiB | [plprql_17-18.0.2-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/plprql_17-18.0.2-1PGSTY.el8.x86_64.rpm) |
 | `plprql_17` | `18.0.2` | [el8.aarch64](/os/el8.aarch64) | pigsty | 3.5 MiB | [plprql_17-18.0.2-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/plprql_17-18.0.2-1PGSTY.el8.aarch64.rpm) |
-| `plprql_17` | `18.0.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 3.8 MiB | [plprql_17-18.0.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/plprql_17-18.0.2-1PGSTY.el9.x86_64.rpm) |
-| `plprql_17` | `18.0.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.7 MiB | [plprql_17-18.0.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/plprql_17-18.0.2-1PGSTY.el9.aarch64.rpm) |
-| `plprql_17` | `18.0.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 3.8 MiB | [plprql_17-18.0.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/plprql_17-18.0.2-1PGSTY.el10.x86_64.rpm) |
-| `plprql_17` | `18.0.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.6 MiB | [plprql_17-18.0.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/plprql_17-18.0.2-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-plprql` | `18.0.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.2 MiB | [postgresql-17-plprql_18.0.2-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-17-plprql_18.0.2-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-plprql` | `18.0.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.8 MiB | [postgresql-17-plprql_18.0.2-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-17-plprql_18.0.2-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-plprql` | `18.0.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.2 MiB | [postgresql-17-plprql_18.0.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-17-plprql_18.0.2-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-plprql` | `18.0.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.8 MiB | [postgresql-17-plprql_18.0.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-17-plprql_18.0.2-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-plprql` | `18.0.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.6 MiB | [postgresql-17-plprql_18.0.2-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-17-plprql_18.0.2-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-plprql` | `18.0.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.4 MiB | [postgresql-17-plprql_18.0.2-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-17-plprql_18.0.2-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-plprql` | `18.0.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.6 MiB | [postgresql-17-plprql_18.0.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-17-plprql_18.0.2-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-plprql` | `18.0.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.3 MiB | [postgresql-17-plprql_18.0.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-17-plprql_18.0.2-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-plprql` | `18.0.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.6 MiB | [postgresql-17-plprql_18.0.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-17-plprql_18.0.2-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-plprql` | `18.0.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.3 MiB | [postgresql-17-plprql_18.0.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-17-plprql_18.0.2-1PGSTY~resolute_arm64.deb) |
+| `plprql_17` | `18.0.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.8 MiB | [plprql_17-18.0.2-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/plprql_17-18.0.2-2PGSTY.el9.x86_64.rpm) |
+| `plprql_17` | `18.0.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.5 MiB | [plprql_17-18.0.2-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/plprql_17-18.0.2-2PGSTY.el9.aarch64.rpm) |
+| `plprql_17` | `18.0.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.8 MiB | [plprql_17-18.0.2-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/plprql_17-18.0.2-2PGSTY.el10.x86_64.rpm) |
+| `plprql_17` | `18.0.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.5 MiB | [plprql_17-18.0.2-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/plprql_17-18.0.2-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-plprql` | `18.0.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.1 MiB | [postgresql-17-plprql_18.0.2-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-17-plprql_18.0.2-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-plprql` | `18.0.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.7 MiB | [postgresql-17-plprql_18.0.2-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-17-plprql_18.0.2-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-plprql` | `18.0.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.1 MiB | [postgresql-17-plprql_18.0.2-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-17-plprql_18.0.2-2PGSTY~trixie_amd64.deb) |
+| `postgresql-17-plprql` | `18.0.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.7 MiB | [postgresql-17-plprql_18.0.2-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-17-plprql_18.0.2-2PGSTY~trixie_arm64.deb) |
+| `postgresql-17-plprql` | `18.0.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.5 MiB | [postgresql-17-plprql_18.0.2-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-17-plprql_18.0.2-2PGSTY~jammy_amd64.deb) |
+| `postgresql-17-plprql` | `18.0.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.3 MiB | [postgresql-17-plprql_18.0.2-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-17-plprql_18.0.2-2PGSTY~jammy_arm64.deb) |
+| `postgresql-17-plprql` | `18.0.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.5 MiB | [postgresql-17-plprql_18.0.2-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-17-plprql_18.0.2-2PGSTY~noble_amd64.deb) |
+| `postgresql-17-plprql` | `18.0.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.3 MiB | [postgresql-17-plprql_18.0.2-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-17-plprql_18.0.2-2PGSTY~noble_arm64.deb) |
+| `postgresql-17-plprql` | `18.0.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.4 MiB | [postgresql-17-plprql_18.0.2-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-17-plprql_18.0.2-2PGSTY~resolute_amd64.deb) |
+| `postgresql-17-plprql` | `18.0.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.2 MiB | [postgresql-17-plprql_18.0.2-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-17-plprql_18.0.2-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -116,20 +139,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `plprql_16` | `18.0.2` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.0 MiB | [plprql_16-18.0.2-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/plprql_16-18.0.2-1PGSTY.el8.x86_64.rpm) |
 | `plprql_16` | `18.0.2` | [el8.aarch64](/os/el8.aarch64) | pigsty | 3.5 MiB | [plprql_16-18.0.2-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/plprql_16-18.0.2-1PGSTY.el8.aarch64.rpm) |
-| `plprql_16` | `18.0.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 3.8 MiB | [plprql_16-18.0.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/plprql_16-18.0.2-1PGSTY.el9.x86_64.rpm) |
-| `plprql_16` | `18.0.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.7 MiB | [plprql_16-18.0.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/plprql_16-18.0.2-1PGSTY.el9.aarch64.rpm) |
-| `plprql_16` | `18.0.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 3.8 MiB | [plprql_16-18.0.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/plprql_16-18.0.2-1PGSTY.el10.x86_64.rpm) |
-| `plprql_16` | `18.0.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.6 MiB | [plprql_16-18.0.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/plprql_16-18.0.2-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-16-plprql` | `18.0.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.2 MiB | [postgresql-16-plprql_18.0.2-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-16-plprql_18.0.2-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-16-plprql` | `18.0.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.8 MiB | [postgresql-16-plprql_18.0.2-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-16-plprql_18.0.2-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-16-plprql` | `18.0.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.2 MiB | [postgresql-16-plprql_18.0.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-16-plprql_18.0.2-1PGSTY~trixie_amd64.deb) |
-| `postgresql-16-plprql` | `18.0.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.8 MiB | [postgresql-16-plprql_18.0.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-16-plprql_18.0.2-1PGSTY~trixie_arm64.deb) |
-| `postgresql-16-plprql` | `18.0.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.6 MiB | [postgresql-16-plprql_18.0.2-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-16-plprql_18.0.2-1PGSTY~jammy_amd64.deb) |
-| `postgresql-16-plprql` | `18.0.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.4 MiB | [postgresql-16-plprql_18.0.2-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-16-plprql_18.0.2-1PGSTY~jammy_arm64.deb) |
-| `postgresql-16-plprql` | `18.0.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.6 MiB | [postgresql-16-plprql_18.0.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-16-plprql_18.0.2-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-plprql` | `18.0.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.3 MiB | [postgresql-16-plprql_18.0.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-16-plprql_18.0.2-1PGSTY~noble_arm64.deb) |
-| `postgresql-16-plprql` | `18.0.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.6 MiB | [postgresql-16-plprql_18.0.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-16-plprql_18.0.2-1PGSTY~resolute_amd64.deb) |
-| `postgresql-16-plprql` | `18.0.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.3 MiB | [postgresql-16-plprql_18.0.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-16-plprql_18.0.2-1PGSTY~resolute_arm64.deb) |
+| `plprql_16` | `18.0.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.8 MiB | [plprql_16-18.0.2-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/plprql_16-18.0.2-2PGSTY.el9.x86_64.rpm) |
+| `plprql_16` | `18.0.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.5 MiB | [plprql_16-18.0.2-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/plprql_16-18.0.2-2PGSTY.el9.aarch64.rpm) |
+| `plprql_16` | `18.0.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.8 MiB | [plprql_16-18.0.2-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/plprql_16-18.0.2-2PGSTY.el10.x86_64.rpm) |
+| `plprql_16` | `18.0.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.5 MiB | [plprql_16-18.0.2-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/plprql_16-18.0.2-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-plprql` | `18.0.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.1 MiB | [postgresql-16-plprql_18.0.2-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-16-plprql_18.0.2-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-plprql` | `18.0.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.7 MiB | [postgresql-16-plprql_18.0.2-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-16-plprql_18.0.2-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-plprql` | `18.0.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.1 MiB | [postgresql-16-plprql_18.0.2-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-16-plprql_18.0.2-2PGSTY~trixie_amd64.deb) |
+| `postgresql-16-plprql` | `18.0.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.7 MiB | [postgresql-16-plprql_18.0.2-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-16-plprql_18.0.2-2PGSTY~trixie_arm64.deb) |
+| `postgresql-16-plprql` | `18.0.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.5 MiB | [postgresql-16-plprql_18.0.2-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-16-plprql_18.0.2-2PGSTY~jammy_amd64.deb) |
+| `postgresql-16-plprql` | `18.0.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.3 MiB | [postgresql-16-plprql_18.0.2-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-16-plprql_18.0.2-2PGSTY~jammy_arm64.deb) |
+| `postgresql-16-plprql` | `18.0.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.5 MiB | [postgresql-16-plprql_18.0.2-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-16-plprql_18.0.2-2PGSTY~noble_amd64.deb) |
+| `postgresql-16-plprql` | `18.0.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.3 MiB | [postgresql-16-plprql_18.0.2-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-16-plprql_18.0.2-2PGSTY~noble_arm64.deb) |
+| `postgresql-16-plprql` | `18.0.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.4 MiB | [postgresql-16-plprql_18.0.2-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-16-plprql_18.0.2-2PGSTY~resolute_amd64.deb) |
+| `postgresql-16-plprql` | `18.0.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.2 MiB | [postgresql-16-plprql_18.0.2-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-16-plprql_18.0.2-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -139,43 +162,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `plprql_15` | `18.0.2` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.0 MiB | [plprql_15-18.0.2-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/plprql_15-18.0.2-1PGSTY.el8.x86_64.rpm) |
 | `plprql_15` | `18.0.2` | [el8.aarch64](/os/el8.aarch64) | pigsty | 3.5 MiB | [plprql_15-18.0.2-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/plprql_15-18.0.2-1PGSTY.el8.aarch64.rpm) |
-| `plprql_15` | `18.0.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 3.8 MiB | [plprql_15-18.0.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/plprql_15-18.0.2-1PGSTY.el9.x86_64.rpm) |
-| `plprql_15` | `18.0.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.6 MiB | [plprql_15-18.0.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/plprql_15-18.0.2-1PGSTY.el9.aarch64.rpm) |
-| `plprql_15` | `18.0.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 3.8 MiB | [plprql_15-18.0.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/plprql_15-18.0.2-1PGSTY.el10.x86_64.rpm) |
-| `plprql_15` | `18.0.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.6 MiB | [plprql_15-18.0.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/plprql_15-18.0.2-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-15-plprql` | `18.0.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.2 MiB | [postgresql-15-plprql_18.0.2-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-15-plprql_18.0.2-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-15-plprql` | `18.0.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.8 MiB | [postgresql-15-plprql_18.0.2-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-15-plprql_18.0.2-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-15-plprql` | `18.0.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.2 MiB | [postgresql-15-plprql_18.0.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-15-plprql_18.0.2-1PGSTY~trixie_amd64.deb) |
-| `postgresql-15-plprql` | `18.0.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.8 MiB | [postgresql-15-plprql_18.0.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-15-plprql_18.0.2-1PGSTY~trixie_arm64.deb) |
-| `postgresql-15-plprql` | `18.0.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.6 MiB | [postgresql-15-plprql_18.0.2-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-15-plprql_18.0.2-1PGSTY~jammy_amd64.deb) |
-| `postgresql-15-plprql` | `18.0.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.3 MiB | [postgresql-15-plprql_18.0.2-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-15-plprql_18.0.2-1PGSTY~jammy_arm64.deb) |
-| `postgresql-15-plprql` | `18.0.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.6 MiB | [postgresql-15-plprql_18.0.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-15-plprql_18.0.2-1PGSTY~noble_amd64.deb) |
-| `postgresql-15-plprql` | `18.0.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.3 MiB | [postgresql-15-plprql_18.0.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-15-plprql_18.0.2-1PGSTY~noble_arm64.deb) |
-| `postgresql-15-plprql` | `18.0.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.5 MiB | [postgresql-15-plprql_18.0.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-15-plprql_18.0.2-1PGSTY~resolute_amd64.deb) |
-| `postgresql-15-plprql` | `18.0.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.3 MiB | [postgresql-15-plprql_18.0.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-15-plprql_18.0.2-1PGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `plprql_14` | `18.0.2` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.0 MiB | [plprql_14-18.0.2-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/plprql_14-18.0.2-1PGSTY.el8.x86_64.rpm) |
-| `plprql_14` | `18.0.2` | [el8.aarch64](/os/el8.aarch64) | pigsty | 3.5 MiB | [plprql_14-18.0.2-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/plprql_14-18.0.2-1PGSTY.el8.aarch64.rpm) |
-| `plprql_14` | `18.0.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 3.8 MiB | [plprql_14-18.0.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/plprql_14-18.0.2-1PGSTY.el9.x86_64.rpm) |
-| `plprql_14` | `18.0.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.6 MiB | [plprql_14-18.0.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/plprql_14-18.0.2-1PGSTY.el9.aarch64.rpm) |
-| `plprql_14` | `18.0.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 3.8 MiB | [plprql_14-18.0.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/plprql_14-18.0.2-1PGSTY.el10.x86_64.rpm) |
-| `plprql_14` | `18.0.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.6 MiB | [plprql_14-18.0.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/plprql_14-18.0.2-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-14-plprql` | `18.0.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.2 MiB | [postgresql-14-plprql_18.0.2-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-14-plprql_18.0.2-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-14-plprql` | `18.0.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.8 MiB | [postgresql-14-plprql_18.0.2-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-14-plprql_18.0.2-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-14-plprql` | `18.0.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.2 MiB | [postgresql-14-plprql_18.0.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-14-plprql_18.0.2-1PGSTY~trixie_amd64.deb) |
-| `postgresql-14-plprql` | `18.0.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.8 MiB | [postgresql-14-plprql_18.0.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-14-plprql_18.0.2-1PGSTY~trixie_arm64.deb) |
-| `postgresql-14-plprql` | `18.0.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.6 MiB | [postgresql-14-plprql_18.0.2-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-14-plprql_18.0.2-1PGSTY~jammy_amd64.deb) |
-| `postgresql-14-plprql` | `18.0.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.3 MiB | [postgresql-14-plprql_18.0.2-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-14-plprql_18.0.2-1PGSTY~jammy_arm64.deb) |
-| `postgresql-14-plprql` | `18.0.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.6 MiB | [postgresql-14-plprql_18.0.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-14-plprql_18.0.2-1PGSTY~noble_amd64.deb) |
-| `postgresql-14-plprql` | `18.0.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.3 MiB | [postgresql-14-plprql_18.0.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-14-plprql_18.0.2-1PGSTY~noble_arm64.deb) |
-| `postgresql-14-plprql` | `18.0.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.5 MiB | [postgresql-14-plprql_18.0.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-14-plprql_18.0.2-1PGSTY~resolute_amd64.deb) |
-| `postgresql-14-plprql` | `18.0.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.3 MiB | [postgresql-14-plprql_18.0.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-14-plprql_18.0.2-1PGSTY~resolute_arm64.deb) |
+| `plprql_15` | `18.0.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.8 MiB | [plprql_15-18.0.2-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/plprql_15-18.0.2-2PGSTY.el9.x86_64.rpm) |
+| `plprql_15` | `18.0.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.5 MiB | [plprql_15-18.0.2-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/plprql_15-18.0.2-2PGSTY.el9.aarch64.rpm) |
+| `plprql_15` | `18.0.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.8 MiB | [plprql_15-18.0.2-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/plprql_15-18.0.2-2PGSTY.el10.x86_64.rpm) |
+| `plprql_15` | `18.0.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.5 MiB | [plprql_15-18.0.2-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/plprql_15-18.0.2-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-plprql` | `18.0.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.1 MiB | [postgresql-15-plprql_18.0.2-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-15-plprql_18.0.2-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-plprql` | `18.0.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.7 MiB | [postgresql-15-plprql_18.0.2-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/plprql/postgresql-15-plprql_18.0.2-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-plprql` | `18.0.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.1 MiB | [postgresql-15-plprql_18.0.2-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-15-plprql_18.0.2-2PGSTY~trixie_amd64.deb) |
+| `postgresql-15-plprql` | `18.0.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.7 MiB | [postgresql-15-plprql_18.0.2-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/plprql/postgresql-15-plprql_18.0.2-2PGSTY~trixie_arm64.deb) |
+| `postgresql-15-plprql` | `18.0.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.5 MiB | [postgresql-15-plprql_18.0.2-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-15-plprql_18.0.2-2PGSTY~jammy_amd64.deb) |
+| `postgresql-15-plprql` | `18.0.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.3 MiB | [postgresql-15-plprql_18.0.2-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/plprql/postgresql-15-plprql_18.0.2-2PGSTY~jammy_arm64.deb) |
+| `postgresql-15-plprql` | `18.0.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.5 MiB | [postgresql-15-plprql_18.0.2-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-15-plprql_18.0.2-2PGSTY~noble_amd64.deb) |
+| `postgresql-15-plprql` | `18.0.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.3 MiB | [postgresql-15-plprql_18.0.2-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/plprql/postgresql-15-plprql_18.0.2-2PGSTY~noble_arm64.deb) |
+| `postgresql-15-plprql` | `18.0.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.4 MiB | [postgresql-15-plprql_18.0.2-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-15-plprql_18.0.2-2PGSTY~resolute_amd64.deb) |
+| `postgresql-15-plprql` | `18.0.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.2 MiB | [postgresql-15-plprql_18.0.2-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/plprql/postgresql-15-plprql_18.0.2-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -184,7 +184,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/kaspermarstal/plprql" title="Repository" icon="github" subtitle="github.com/kaspermarstal/plprql" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="plprql-18.0.2.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/plprql-18.0.2.tar.gz" title="Source file" icon="clipboard-list" subtitle="plprql-18.0.2.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -204,13 +204,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install plprql;		# install via package name, for the active PG version
+pig install plprql;		# install by package name
 
+pig install plprql -v 19;   # install for PG 19
 pig install plprql -v 18;   # install for PG 18
 pig install plprql -v 17;   # install for PG 17
 pig install plprql -v 16;   # install for PG 16
 pig install plprql -v 15;   # install for PG 15
-pig install plprql -v 14;   # install for PG 14
 
 ```
 

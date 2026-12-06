@@ -3,14 +3,16 @@ title: "pg_trgm"
 linkTitle: "pg_trgm"
 description: "text similarity measurement and index searching based on trigrams"
 weight: 2390
+pgext_generated: true
 categories: ["FTS"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["CONTRIB"]
 page_width: full
 ---
 
-[**pg_trgm**](https://www.postgresql.org/docs/current/pgtrgm.html) : text similarity measurement and index searching based on trigrams
+[**pg_trgm**](https://www.postgresql.org/docs/current/pgtrgm.html) · text similarity measurement and index searching based on trigrams
 
 
 ## Overview
@@ -34,12 +36,12 @@ page_width: full
 
 ## Packages
 
-| **PG18** | **PG17** | **PG16** | **PG15** | **PG14** |
+| **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--------:|:--------:|:--------:|:--------:|:--------:|
-| {{< bg "1.6" "PostgreSQL 18: version 1.6" "green" >}} | {{< bg "1.6" "PostgreSQL 17: version 1.6" "green" >}} | {{< bg "1.6" "PostgreSQL 16: version 1.6" "green" >}} | {{< bg "1.6" "PostgreSQL 15: version 1.6" "green" >}} | {{< bg "1.6" "PostgreSQL 14: version 1.6" "green" >}} |
+| {{< bg "1.6" "PostgreSQL 19: version 1.6" "green" >}} | {{< bg "1.6" "PostgreSQL 18: version 1.6" "green" >}} | {{< bg "1.6" "PostgreSQL 17: version 1.6" "green" >}} | {{< bg "1.6" "PostgreSQL 16: version 1.6" "green" >}} | {{< bg "1.6" "PostgreSQL 15: version 1.6" "green" >}} |
 {.wide .expand}
 
-> [!Tip] This is a built-in contrib extension ship with the PostgreSQL kernel
+> [!Tip] This contrib extension ships with PostgreSQL.
 
 
 ## Install

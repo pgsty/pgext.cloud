@@ -1,0 +1,340 @@
+---
+title: "plx"
+linkTitle: "plx"
+description: "将多种过程语言方言转译为 PL/pgSQL"
+weight: 3140
+pgext_generated: true
+categories: ["LANG"]
+packaged: true
+languages: ["C"]
+licenses: ["MIT"]
+repos: ["PIGSTY"]
+page_width: full
+---
+
+[**plx**](https://github.com/commandprompt/plx) · 将多种过程语言方言转译为 PL/pgSQL
+
+
+## 概览
+
+| ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
+|:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
+| **3140** | {{< badge content="plx" link="https://github.com/commandprompt/plx" >}} | {{< ext "plx" >}} | `3.1.0` | {{< category "LANG" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
+{.wide .expand}
+
+
+| 属性 | 可执行文件 | 动态库 | 需要预加载 | 需要建扩展 | 可迁移 | 可信 |
+|:----------:|:----------:|:-----------:|:---------:|:-------:|:-----------:|:-------:|
+| {{< badge content="--s-d--" color="blue" >}} | {{< badge content="否" color="blue" >}} | {{< badge content="是" color="green" >}} | {{< badge content="否" color="blue" >}} | {{< badge content="是" color="green" >}} | {{< badge content="否" color="orange" >}} | {{< badge content="否" color="orange" >}} |
+{.wide .expand}
+
+
+| **关联** |   |
+|:-----------------:|:----|
+| **相关扩展** | {{< ext "plpgsql" >}} {{< ext "plisql" >}} {{< ext "plpgsql_wrap" >}} {{< ext "orafce" >}} {{< ext "db2fce" >}} |
+
+> [!Note] 2.x NULL interpolation: redeploy function DDL.
+
+
+## 软件包
+
+| 类型 | 仓库 | 版本 | 兼容的 PostgreSQL 大版本 | 包名模式 | 依赖 |
+|:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `3.1.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `plx` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `3.1.0` | {{< bg "19" "plx_19" "green" >}} {{< bg "18" "plx_18" "green" >}} {{< bg "17" "plx_17" "green" >}} {{< bg "16" "plx_16" "green" >}} {{< bg "15" "plx_15" "green" >}} | `plx_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `3.1.0` | {{< bg "19" "postgresql-19-plx" "green" >}} {{< bg "18" "postgresql-18-plx" "green" >}} {{< bg "17" "postgresql-17-plx" "green" >}} {{< bg "16" "postgresql-16-plx" "green" >}} {{< bg "15" "postgresql-15-plx" "green" >}} | `postgresql-$v-plx` | - |
+{.packages .wide .expand}
+
+
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
+|:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "plx_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 3.1.0" "plx_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "plx_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 3.1.0" "plx_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 3.1.0" "plx_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 3.1.0" "plx_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 3.1.0" "plx_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 3.1.0" "plx_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "plx_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-19-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-18-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-17-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-16-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-15-plx : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-19-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-18-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-17-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-16-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-15-plx : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-19-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-18-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-17-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-16-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-15-plx : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-19-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-18-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-17-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-16-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-15-plx : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-19-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-18-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-17-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-16-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-15-plx : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-19-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-18-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-17-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-16-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-15-plx : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-19-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-18-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-17-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-16-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-15-plx : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-19-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-18-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-17-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-16-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-15-plx : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-19-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-18-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-17-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-16-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-15-plx : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-19-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-18-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-17-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-16-plx : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.1.0" "postgresql-15-plx : AVAIL 1" "green" >}} |
+{.matrix .wide .expand}
+
+
+{{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `plx_19` | `3.1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 888.3 KiB | [plx_19-3.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/plx_19-3.1.0-1PGSTY.el9.x86_64.rpm) |
+| `plx_19` | `3.1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 881.9 KiB | [plx_19-3.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/plx_19-3.1.0-1PGSTY.el9.aarch64.rpm) |
+| `plx_19` | `3.1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 903.1 KiB | [plx_19-3.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/plx_19-3.1.0-1PGSTY.el10.x86_64.rpm) |
+| `plx_19` | `3.1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 893.7 KiB | [plx_19-3.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/plx_19-3.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-plx` | `3.1.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 850.5 KiB | [postgresql-19-plx_3.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plx/postgresql-19-plx_3.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-plx` | `3.1.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 826.2 KiB | [postgresql-19-plx_3.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plx/postgresql-19-plx_3.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-plx` | `3.1.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 852.8 KiB | [postgresql-19-plx_3.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plx/postgresql-19-plx_3.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-plx` | `3.1.0` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 829.6 KiB | [postgresql-19-plx_3.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plx/postgresql-19-plx_3.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-plx` | `3.1.0` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 913.3 KiB | [postgresql-19-plx_3.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/plx/postgresql-19-plx_3.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-plx` | `3.1.0` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 905.5 KiB | [postgresql-19-plx_3.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/plx/postgresql-19-plx_3.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-plx` | `3.1.0` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 895.6 KiB | [postgresql-19-plx_3.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/plx/postgresql-19-plx_3.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-plx` | `3.1.0` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 888.2 KiB | [postgresql-19-plx_3.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/plx/postgresql-19-plx_3.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-plx` | `3.1.0` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 889.9 KiB | [postgresql-19-plx_3.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/plx/postgresql-19-plx_3.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-plx` | `3.1.0` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 879.5 KiB | [postgresql-19-plx_3.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/plx/postgresql-19-plx_3.1.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG18" value="pg18" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `plx_18` | `3.1.0` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 868.3 KiB | [plx_18-3.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/plx_18-3.1.0-1PGSTY.el8.x86_64.rpm) |
+| `plx_18` | `3.1.0` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 848.3 KiB | [plx_18-3.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/plx_18-3.1.0-1PGSTY.el8.aarch64.rpm) |
+| `plx_18` | `3.1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 888.2 KiB | [plx_18-3.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/plx_18-3.1.0-1PGSTY.el9.x86_64.rpm) |
+| `plx_18` | `3.1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 881.9 KiB | [plx_18-3.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/plx_18-3.1.0-1PGSTY.el9.aarch64.rpm) |
+| `plx_18` | `3.1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 902.9 KiB | [plx_18-3.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/plx_18-3.1.0-1PGSTY.el10.x86_64.rpm) |
+| `plx_18` | `3.1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 893.8 KiB | [plx_18-3.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/plx_18-3.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-plx` | `3.1.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 851.0 KiB | [postgresql-18-plx_3.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plx/postgresql-18-plx_3.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-plx` | `3.1.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 826.3 KiB | [postgresql-18-plx_3.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plx/postgresql-18-plx_3.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-plx` | `3.1.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 853.0 KiB | [postgresql-18-plx_3.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plx/postgresql-18-plx_3.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-plx` | `3.1.0` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 829.2 KiB | [postgresql-18-plx_3.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plx/postgresql-18-plx_3.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-plx` | `3.1.0` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 913.3 KiB | [postgresql-18-plx_3.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/plx/postgresql-18-plx_3.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-plx` | `3.1.0` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 905.5 KiB | [postgresql-18-plx_3.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/plx/postgresql-18-plx_3.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-plx` | `3.1.0` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 895.8 KiB | [postgresql-18-plx_3.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/plx/postgresql-18-plx_3.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-plx` | `3.1.0` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 888.4 KiB | [postgresql-18-plx_3.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/plx/postgresql-18-plx_3.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-plx` | `3.1.0` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 889.9 KiB | [postgresql-18-plx_3.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/plx/postgresql-18-plx_3.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-plx` | `3.1.0` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 879.2 KiB | [postgresql-18-plx_3.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/plx/postgresql-18-plx_3.1.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG17" value="pg17" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `plx_17` | `3.1.0` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 867.9 KiB | [plx_17-3.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/plx_17-3.1.0-1PGSTY.el8.x86_64.rpm) |
+| `plx_17` | `3.1.0` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 848.3 KiB | [plx_17-3.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/plx_17-3.1.0-1PGSTY.el8.aarch64.rpm) |
+| `plx_17` | `3.1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 888.0 KiB | [plx_17-3.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/plx_17-3.1.0-1PGSTY.el9.x86_64.rpm) |
+| `plx_17` | `3.1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 881.9 KiB | [plx_17-3.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/plx_17-3.1.0-1PGSTY.el9.aarch64.rpm) |
+| `plx_17` | `3.1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 902.6 KiB | [plx_17-3.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/plx_17-3.1.0-1PGSTY.el10.x86_64.rpm) |
+| `plx_17` | `3.1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 893.9 KiB | [plx_17-3.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/plx_17-3.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-plx` | `3.1.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 850.5 KiB | [postgresql-17-plx_3.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plx/postgresql-17-plx_3.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-plx` | `3.1.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 826.4 KiB | [postgresql-17-plx_3.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plx/postgresql-17-plx_3.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-plx` | `3.1.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 852.7 KiB | [postgresql-17-plx_3.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plx/postgresql-17-plx_3.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-plx` | `3.1.0` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 828.1 KiB | [postgresql-17-plx_3.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plx/postgresql-17-plx_3.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-plx` | `3.1.0` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 962.2 KiB | [postgresql-17-plx_3.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/plx/postgresql-17-plx_3.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-plx` | `3.1.0` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 954.8 KiB | [postgresql-17-plx_3.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/plx/postgresql-17-plx_3.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-plx` | `3.1.0` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 895.6 KiB | [postgresql-17-plx_3.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/plx/postgresql-17-plx_3.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-plx` | `3.1.0` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 888.1 KiB | [postgresql-17-plx_3.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/plx/postgresql-17-plx_3.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-plx` | `3.1.0` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 889.5 KiB | [postgresql-17-plx_3.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/plx/postgresql-17-plx_3.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-plx` | `3.1.0` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 879.1 KiB | [postgresql-17-plx_3.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/plx/postgresql-17-plx_3.1.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG16" value="pg16" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `plx_16` | `3.1.0` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 867.8 KiB | [plx_16-3.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/plx_16-3.1.0-1PGSTY.el8.x86_64.rpm) |
+| `plx_16` | `3.1.0` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 848.0 KiB | [plx_16-3.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/plx_16-3.1.0-1PGSTY.el8.aarch64.rpm) |
+| `plx_16` | `3.1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 887.8 KiB | [plx_16-3.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/plx_16-3.1.0-1PGSTY.el9.x86_64.rpm) |
+| `plx_16` | `3.1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 881.6 KiB | [plx_16-3.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/plx_16-3.1.0-1PGSTY.el9.aarch64.rpm) |
+| `plx_16` | `3.1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 902.5 KiB | [plx_16-3.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/plx_16-3.1.0-1PGSTY.el10.x86_64.rpm) |
+| `plx_16` | `3.1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 893.4 KiB | [plx_16-3.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/plx_16-3.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-plx` | `3.1.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 850.0 KiB | [postgresql-16-plx_3.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plx/postgresql-16-plx_3.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-plx` | `3.1.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 825.6 KiB | [postgresql-16-plx_3.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plx/postgresql-16-plx_3.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-plx` | `3.1.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 852.5 KiB | [postgresql-16-plx_3.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plx/postgresql-16-plx_3.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-plx` | `3.1.0` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 828.8 KiB | [postgresql-16-plx_3.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plx/postgresql-16-plx_3.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-plx` | `3.1.0` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 961.5 KiB | [postgresql-16-plx_3.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/plx/postgresql-16-plx_3.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-plx` | `3.1.0` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 953.9 KiB | [postgresql-16-plx_3.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/plx/postgresql-16-plx_3.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-plx` | `3.1.0` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 895.9 KiB | [postgresql-16-plx_3.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/plx/postgresql-16-plx_3.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-plx` | `3.1.0` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 887.9 KiB | [postgresql-16-plx_3.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/plx/postgresql-16-plx_3.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-plx` | `3.1.0` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 889.2 KiB | [postgresql-16-plx_3.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/plx/postgresql-16-plx_3.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-plx` | `3.1.0` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 879.0 KiB | [postgresql-16-plx_3.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/plx/postgresql-16-plx_3.1.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG15" value="pg15" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `plx_15` | `3.1.0` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 867.6 KiB | [plx_15-3.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/plx_15-3.1.0-1PGSTY.el8.x86_64.rpm) |
+| `plx_15` | `3.1.0` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 848.5 KiB | [plx_15-3.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/plx_15-3.1.0-1PGSTY.el8.aarch64.rpm) |
+| `plx_15` | `3.1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 882.3 KiB | [plx_15-3.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/plx_15-3.1.0-1PGSTY.el9.x86_64.rpm) |
+| `plx_15` | `3.1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 876.5 KiB | [plx_15-3.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/plx_15-3.1.0-1PGSTY.el9.aarch64.rpm) |
+| `plx_15` | `3.1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 896.2 KiB | [plx_15-3.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/plx_15-3.1.0-1PGSTY.el10.x86_64.rpm) |
+| `plx_15` | `3.1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 888.5 KiB | [plx_15-3.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/plx_15-3.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-plx` | `3.1.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 848.8 KiB | [postgresql-15-plx_3.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plx/postgresql-15-plx_3.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-plx` | `3.1.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 824.6 KiB | [postgresql-15-plx_3.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/plx/postgresql-15-plx_3.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-plx` | `3.1.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 852.2 KiB | [postgresql-15-plx_3.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plx/postgresql-15-plx_3.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-plx` | `3.1.0` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 827.3 KiB | [postgresql-15-plx_3.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/plx/postgresql-15-plx_3.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-plx` | `3.1.0` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 957.3 KiB | [postgresql-15-plx_3.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/plx/postgresql-15-plx_3.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-plx` | `3.1.0` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 949.8 KiB | [postgresql-15-plx_3.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/plx/postgresql-15-plx_3.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-plx` | `3.1.0` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 889.8 KiB | [postgresql-15-plx_3.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/plx/postgresql-15-plx_3.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-plx` | `3.1.0` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 882.4 KiB | [postgresql-15-plx_3.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/plx/postgresql-15-plx_3.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-plx` | `3.1.0` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 883.7 KiB | [postgresql-15-plx_3.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/plx/postgresql-15-plx_3.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-plx` | `3.1.0` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 872.4 KiB | [postgresql-15-plx_3.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/plx/postgresql-15-plx_3.1.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}{{< /tabs >}}
+
+## 源码
+
+{{< cards cols=3 >}}
+{{< card link="https://github.com/commandprompt/plx" title="上游仓库" icon="github" subtitle="github.com/commandprompt/plx" />}}
+{{< card link="https://repo.pigsty.cc/ext/src/plx-3.1.0.tar.gz" title="源文件" icon="clipboard-list" subtitle="plx-3.1.0.tar.gz" />}}
+{{< /cards >}}
+
+
+```bash
+pig build pkg plx;		# build rpm/deb
+```
+
+
+## 安装
+
+启用 [PGDG](/zh/repo/pgdg/) 和 [PIGSTY](/zh/repo/pgsql/) 仓库并更新缓存。
+
+```bash
+pig repo add pgsql -u   # add both repo and update cache
+```
+
+使用 [pig](https://pig.pgsty.com/zh/) [安装扩展](https://pigsty.cc/docs/pgsql/ext/install/)。
+
+```bash
+pig install plx;		# install by package name
+
+pig install plx -v 19;   # install for PG 19
+pig install plx -v 18;   # install for PG 18
+pig install plx -v 17;   # install for PG 17
+pig install plx -v 16;   # install for PG 16
+pig install plx -v 15;   # install for PG 15
+
+```
+
+
+在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
+
+```sql
+CREATE EXTENSION plx;
+```
+
+## 用法
+
+来源：
+
+- [v3.1.0](https://github.com/commandprompt/plx/releases/tag/v3.1.0)
+- [plxlua.md](https://github.com/commandprompt/plx/blob/v3.1.0/doc/plxlua.md)
+- [plxcsharp.md](https://github.com/commandprompt/plx/blob/v3.1.0/doc/plxcsharp.md)
+- [plx.control](https://github.com/commandprompt/plx/blob/v3.1.0/plx.control)
+
+- [PGXN plx 3.0.0 README](https://pgxn.org/dist/plx/3.0.0/README.html)
+- [plx 3.0.0 用户指南](https://api.pgxn.org/src/plx/plx-3.0.0/doc/USERGUIDE.md)
+- [plx 3.0.0 兼容性说明](https://api.pgxn.org/src/plx/plx-3.0.0/doc/COMPATIBILITY.md)
+- [plx 3.0.0 变更日志](https://api.pgxn.org/src/plx/plx-3.0.0/CHANGELOG.md)
+- [plx 控制文件](https://api.pgxn.org/src/plx/plx-3.0.0/plx.control)
+
+`plx` 提供了熟悉的程序语言方言，当 `CREATE FUNCTION` 执行时会编译为普通的 PL/pgSQL。PostgreSQL 存储并执行生成的 PL/pgSQL，使用其内置的信任处理程序；无需加载 Ruby、PHP、JavaScript、Python、Go、COBOL、Oracle 或 SQL Server 运行时到后端。
+
+```sql
+CREATE EXTENSION plx;
+```
+
+### 可用方言
+
+| 语言 | 表面语法 |
+|---|---|
+| `plxruby` | Ruby |
+| `plxphp` | PHP |
+| `plxjs` | JavaScript |
+| `plxts` | TypeScript 注解在 JavaScript 方言之上 |
+| `plxpython3` | Python 3 |
+| `plxgo` | Go |
+| `plxcobol` | ISO COBOL |
+| `plxplsql` | Oracle PL/SQL |
+| `plxtsql` | Transact-SQL |
+
+所有方言都针对相同的 PL/pgSQL 语句表面，包括赋值、条件判断、循环、查询迭代、动态 SQL、游标、异常处理、触发器和集合返回函数。
+
+### 创建一个函数
+
+在 `LANGUAGE` 子句中选择一种方言，并保持函数签名使用 PostgreSQL 类型：
+
+```sql
+CREATE FUNCTION grade(score integer)
+RETURNS text
+LANGUAGE plxruby
+AS $$
+  grade #:: text
+  if score >= 90
+    grade = "A"
+  elsif score >= 80
+    grade = "B"
+  else
+    grade = "F"
+  end
+  return grade
+$$;
+
+SELECT grade(85);
+```
+
+翻译只会在创建函数时发生一次。存储在 `pg_proc.prosrc` 中的可执行体是普通的 PL/pgSQL，因此可以导出、审查和运行而无需单独的解释器。
+
+### 检查和调试生成代码
+
+```sql
+SELECT pg_get_functiondef('grade(integer)'::regprocedure);
+SELECT prosrc
+FROM pg_proc
+WHERE oid = 'grade(integer)'::regprocedure;
+
+SELECT plx_source('grade(integer)'::regprocedure);
+```
+
+运行时错误行号指向生成的 PL/pgSQL。使用 `plx_source()` 获取原始嵌入方言体；在与源码相关联时，将其与 `pg_get_functiondef()` 一起使用。
+
+### SQL 和字符串构建
+
+表达式保留 PostgreSQL 的 SQL 语义，而不是模拟完整的源语言运行时环境。对于 SQL 使用每个方言的查询/执行形式，并且非字面量表达式使用显式的 PostgreSQL 类型。`plx_strbuild` 扩展对象辅助函数在 PostgreSQL 18 中加速了重复字符串追加：
+
+```sql
+CREATE FUNCTION labels(n integer)
+RETURNS text
+LANGUAGE plxjs
+AS $$
+  let out: text = "";
+  for (let i = 1; i <= n; i++) {
+    out += `item-${i},`;
+  }
+  return out;
+$$;
+```
+
+该构建器在 PostgreSQL 13-17 中仍然正确，但其就地优化需要 PostgreSQL 18。
+
+### 边界和注意事项
+
+- plx 实现的是语法表面，而不是源语言的运行时环境：没有 gems、Python 模块、JavaScript 导入、Go 协程、PHP 类或 SQL Server 事务命令。
+- 函数在 PL/pgSQL 的信任沙箱中运行，没有任何直接文件系统访问、网络访问、任意本地代码访问或事务控制权限。
+- 参数和返回类型必须是 PostgreSQL 类型。局部变量的类型推断有限；对于调用和复合表达式需要显式声明类型。
+- SQL 使用三值逻辑和 PostgreSQL 的数值/字符串语义。源语言中的真假性和使用 `+` 进行字符串连接没有被复制。
+- 局部变量被提升到一个 PL/pgSQL 的 `DECLARE` 块中，因此块局部作用域和具有不同类型的重新声明不可用。
+
+### 3.0.0 升级
+
+安装新库并运行 `ALTER EXTENSION plx UPDATE TO '3.0.0'` 后，用原始方言 DDL 重新创建受影响函数。扩展升级不会重写已有的生成 PL/pgSQL。迁移前保留原始源码，重点检查依赖插值、NULL 处理或异常退出结果的函数。
+
+扩展不再可重定位。安装时选定模式，并在恢复时保持相同模式，否则需重新生成嵌入辅助对象名称的函数。创建方言函数或 DO 块要求对 plpgsql 具有 USAGE 权限。启用函数体检查时，创建过程会验证生成的 PL/pgSQL，拒绝不支持的参数或结果类型以及格式错误的类型声明。
+
+SQL 插值中的值现在绑定为参数；名称使用 `ident()`，有意拼接的 `raw()` SQL 片段须限于可信输入。向字符串追加 NULL 现在传播 NULL；若要视为空字符串，应使用 `coalesce(x, '')`。多数方言现在会在 return、break、continue 时执行 finally/ensure，但查询取消和断言失败仍不在该处理范围内。重新部署函数前应阅读各方言的破坏性变更。
+
+### 3.1.0 的 Lua 与 C# 方言
+
+3.1.0 新增可信方言 `plxlua` 和 `plxcsharp`。Lua 支持块作用域局部变量、数值与查询循环、异常和部分标准库函数；C# 支持类型声明、插值字符串、带过滤条件的异常、switch 表达式以及查询和数组遍历。二者仍转译为 PL/pgSQL，应注意文档列出的语义差异，不会加载 Lua 或 .NET 运行时。已有方言的行为不变。
+
+安装新库并替换仍使用旧库的会话，或者重启服务器，然后由超级用户在各数据库中执行 `ALTER EXTENSION plx UPDATE TO '3.1.0';`。升级添加两种语言及其处理函数，保留已有对象。两种方言都要求对 plpgsql 拥有 USAGE 权限，并将插值值绑定为 SQL 参数。

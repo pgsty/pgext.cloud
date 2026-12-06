@@ -1,7 +1,7 @@
 brand:
   name: PGEXT.CLOUD
   tagline: '**P**ostgre**SQL** **Ext**ension **Cloud**'
-  slogan: Every PostgreSQL extension, catalogued — and the best of them, packaged.
+  slogan: Usage guides and Linux packages for PostgreSQL extensions.
 columns:
   - title: Catalog
     links:
@@ -10,7 +10,7 @@ columns:
       - { label: By category, url: list/cate/ }
       - { label: By language, url: list/lang/ }
       - { label: By licence, url: list/license/ }
-      - { label: "PGEXT.CLOUD", url: "https://pgext.cloud/", external: true }
+      - { label: "Live catalog and API", url: "https://pgext.cloud/", external: true }
   - title: Packages
     links:
       - { label: Platforms, url: os/ }

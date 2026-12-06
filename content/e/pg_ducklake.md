@@ -3,14 +3,16 @@ title: "pg_ducklake"
 linkTitle: "pg_ducklake"
 description: "DuckLake lakehouse extension for PostgreSQL, backed by DuckDB and Parquet"
 weight: 2490
+pgext_generated: true
 categories: ["OLAP"]
+packaged: true
 languages: ["C++"]
 licenses: ["MIT"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_ducklake**](https://github.com/relytcloud/pg_ducklake) : DuckLake lakehouse extension for PostgreSQL, backed by DuckDB and Parquet
+[**pg_ducklake**](https://github.com/relytcloud/pg_ducklake) · DuckLake lakehouse extension for PostgreSQL, backed by DuckDB and Parquet
 
 
 ## Overview
@@ -37,30 +39,30 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.3` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pg_ducklake` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.3` | {{< bg "18" "pg_ducklake_18" "green" >}} {{< bg "17" "pg_ducklake_17" "green" >}} {{< bg "16" "pg_ducklake_16" "green" >}} {{< bg "15" "pg_ducklake_15" "green" >}} {{< bg "14" "pg_ducklake_14" "green" >}} | `pg_ducklake_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.3` | {{< bg "18" "postgresql-18-pg-ducklake" "green" >}} {{< bg "17" "postgresql-17-pg-ducklake" "green" >}} {{< bg "16" "postgresql-16-pg-ducklake" "green" >}} {{< bg "15" "postgresql-15-pg-ducklake" "green" >}} {{< bg "14" "postgresql-14-pg-ducklake" "green" >}} | `postgresql-$v-pg-ducklake` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.3` | {{< bg "19" "" "red" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_ducklake` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.3` | {{< bg "19" "pg_ducklake_19" "red" >}} {{< bg "18" "pg_ducklake_18" "green" >}} {{< bg "17" "pg_ducklake_17" "green" >}} {{< bg "16" "pg_ducklake_16" "green" >}} {{< bg "15" "pg_ducklake_15" "green" >}} | `pg_ducklake_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.3` | {{< bg "19" "postgresql-19-pg-ducklake" "red" >}} {{< bg "18" "postgresql-18-pg-ducklake" "green" >}} {{< bg "17" "postgresql-17-pg-ducklake" "green" >}} {{< bg "16" "postgresql-16-pg-ducklake" "green" >}} {{< bg "15" "postgresql-15-pg-ducklake" "green" >}} | `postgresql-$v-pg-ducklake` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_ducklake_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_ducklake_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_ducklake_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_ducklake_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_ducklake_14 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_ducklake_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_ducklake_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_ducklake_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_ducklake_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_ducklake_14 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-14-pg-ducklake : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-14-pg-ducklake : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-14-pg-ducklake : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-14-pg-ducklake : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-14-pg-ducklake : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-14-pg-ducklake : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-14-pg-ducklake : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-14-pg-ducklake : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-14-pg-ducklake : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-14-pg-ducklake : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_ducklake_19 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_ducklake_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_ducklake_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_ducklake_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_ducklake_15 : N/A 0" "gray" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_ducklake_19 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_ducklake_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_ducklake_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_ducklake_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_ducklake_15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "N/A" "pg_ducklake_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "N/A" "pg_ducklake_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "N/A" "pg_ducklake_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "N/A" "pg_ducklake_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "pg_ducklake_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "N/A" "postgresql-19-pg-ducklake : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "N/A" "postgresql-19-pg-ducklake : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "N/A" "postgresql-19-pg-ducklake : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "N/A" "postgresql-19-pg-ducklake : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "N/A" "postgresql-19-pg-ducklake : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "N/A" "postgresql-19-pg-ducklake : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "N/A" "postgresql-19-pg-ducklake : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "N/A" "postgresql-19-pg-ducklake : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "N/A" "postgresql-19-pg-ducklake : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "N/A" "postgresql-19-pg-ducklake : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-18-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-17-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-16-pg-ducklake : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.3" "postgresql-15-pg-ducklake : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
@@ -69,20 +71,20 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_ducklake_18` | `1.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 25.0 MiB | [pg_ducklake_18-1.0.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_ducklake_18-1.0.3-1PGSTY.el9.x86_64.rpm) |
-| `pg_ducklake_18` | `1.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 23.8 MiB | [pg_ducklake_18-1.0.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_ducklake_18-1.0.3-1PGSTY.el9.aarch64.rpm) |
-| `pg_ducklake_18` | `1.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 26.4 MiB | [pg_ducklake_18-1.0.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_ducklake_18-1.0.3-1PGSTY.el10.x86_64.rpm) |
-| `pg_ducklake_18` | `1.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 24.6 MiB | [pg_ducklake_18-1.0.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_ducklake_18-1.0.3-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pg-ducklake` | `1.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 15.2 MiB | [postgresql-18-pg-ducklake_1.0.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pg-ducklake` | `1.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 13.2 MiB | [postgresql-18-pg-ducklake_1.0.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pg-ducklake` | `1.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 16.1 MiB | [postgresql-18-pg-ducklake_1.0.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-pg-ducklake` | `1.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 14.0 MiB | [postgresql-18-pg-ducklake_1.0.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-pg-ducklake` | `1.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 14.3 MiB | [postgresql-18-pg-ducklake_1.0.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-pg-ducklake` | `1.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 13.2 MiB | [postgresql-18-pg-ducklake_1.0.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-pg-ducklake` | `1.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 14.4 MiB | [postgresql-18-pg-ducklake_1.0.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-pg-ducklake` | `1.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 13.3 MiB | [postgresql-18-pg-ducklake_1.0.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-pg-ducklake` | `1.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 15.1 MiB | [postgresql-18-pg-ducklake_1.0.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-pg-ducklake` | `1.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.2 MiB | [postgresql-18-pg-ducklake_1.0.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-1PGSTY~resolute_arm64.deb) |
+| `pg_ducklake_18` | `1.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 14.3 MiB | [pg_ducklake_18-1.0.3-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_ducklake_18-1.0.3-2PGSTY.el9.x86_64.rpm) |
+| `pg_ducklake_18` | `1.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 13.1 MiB | [pg_ducklake_18-1.0.3-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_ducklake_18-1.0.3-2PGSTY.el9.aarch64.rpm) |
+| `pg_ducklake_18` | `1.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 15.4 MiB | [pg_ducklake_18-1.0.3-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_ducklake_18-1.0.3-2PGSTY.el10.x86_64.rpm) |
+| `pg_ducklake_18` | `1.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 13.8 MiB | [pg_ducklake_18-1.0.3-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_ducklake_18-1.0.3-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-pg-ducklake` | `1.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 14.6 MiB | [postgresql-18-pg-ducklake_1.0.3-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-pg-ducklake` | `1.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 12.7 MiB | [postgresql-18-pg-ducklake_1.0.3-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pg-ducklake` | `1.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 15.6 MiB | [postgresql-18-pg-ducklake_1.0.3-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-2PGSTY~trixie_amd64.deb) |
+| `postgresql-18-pg-ducklake` | `1.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 13.5 MiB | [postgresql-18-pg-ducklake_1.0.3-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-2PGSTY~trixie_arm64.deb) |
+| `postgresql-18-pg-ducklake` | `1.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 16.1 MiB | [postgresql-18-pg-ducklake_1.0.3-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-2PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pg-ducklake` | `1.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 14.8 MiB | [postgresql-18-pg-ducklake_1.0.3-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-2PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pg-ducklake` | `1.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 16.3 MiB | [postgresql-18-pg-ducklake_1.0.3-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-2PGSTY~noble_amd64.deb) |
+| `postgresql-18-pg-ducklake` | `1.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 15.2 MiB | [postgresql-18-pg-ducklake_1.0.3-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-2PGSTY~noble_arm64.deb) |
+| `postgresql-18-pg-ducklake` | `1.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 17.0 MiB | [postgresql-18-pg-ducklake_1.0.3-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-2PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pg-ducklake` | `1.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 16.0 MiB | [postgresql-18-pg-ducklake_1.0.3-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-ducklake/postgresql-18-pg-ducklake_1.0.3-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -90,20 +92,20 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_ducklake_17` | `1.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 25.1 MiB | [pg_ducklake_17-1.0.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_ducklake_17-1.0.3-1PGSTY.el9.x86_64.rpm) |
-| `pg_ducklake_17` | `1.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 23.7 MiB | [pg_ducklake_17-1.0.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_ducklake_17-1.0.3-1PGSTY.el9.aarch64.rpm) |
-| `pg_ducklake_17` | `1.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 26.3 MiB | [pg_ducklake_17-1.0.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_ducklake_17-1.0.3-1PGSTY.el10.x86_64.rpm) |
-| `pg_ducklake_17` | `1.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 24.5 MiB | [pg_ducklake_17-1.0.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_ducklake_17-1.0.3-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pg-ducklake` | `1.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 15.2 MiB | [postgresql-17-pg-ducklake_1.0.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pg-ducklake` | `1.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 13.2 MiB | [postgresql-17-pg-ducklake_1.0.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pg-ducklake` | `1.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 16.1 MiB | [postgresql-17-pg-ducklake_1.0.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-pg-ducklake` | `1.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 14.0 MiB | [postgresql-17-pg-ducklake_1.0.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-pg-ducklake` | `1.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 14.3 MiB | [postgresql-17-pg-ducklake_1.0.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-pg-ducklake` | `1.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 13.2 MiB | [postgresql-17-pg-ducklake_1.0.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-pg-ducklake` | `1.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 14.4 MiB | [postgresql-17-pg-ducklake_1.0.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-pg-ducklake` | `1.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 13.3 MiB | [postgresql-17-pg-ducklake_1.0.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-pg-ducklake` | `1.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 15.0 MiB | [postgresql-17-pg-ducklake_1.0.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-pg-ducklake` | `1.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.2 MiB | [postgresql-17-pg-ducklake_1.0.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-1PGSTY~resolute_arm64.deb) |
+| `pg_ducklake_17` | `1.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 14.3 MiB | [pg_ducklake_17-1.0.3-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_ducklake_17-1.0.3-2PGSTY.el9.x86_64.rpm) |
+| `pg_ducklake_17` | `1.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 13.1 MiB | [pg_ducklake_17-1.0.3-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_ducklake_17-1.0.3-2PGSTY.el9.aarch64.rpm) |
+| `pg_ducklake_17` | `1.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 15.4 MiB | [pg_ducklake_17-1.0.3-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_ducklake_17-1.0.3-2PGSTY.el10.x86_64.rpm) |
+| `pg_ducklake_17` | `1.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 13.8 MiB | [pg_ducklake_17-1.0.3-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_ducklake_17-1.0.3-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-pg-ducklake` | `1.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 14.6 MiB | [postgresql-17-pg-ducklake_1.0.3-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-pg-ducklake` | `1.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 12.7 MiB | [postgresql-17-pg-ducklake_1.0.3-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-pg-ducklake` | `1.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 15.6 MiB | [postgresql-17-pg-ducklake_1.0.3-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-2PGSTY~trixie_amd64.deb) |
+| `postgresql-17-pg-ducklake` | `1.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 13.5 MiB | [postgresql-17-pg-ducklake_1.0.3-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-2PGSTY~trixie_arm64.deb) |
+| `postgresql-17-pg-ducklake` | `1.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 16.5 MiB | [postgresql-17-pg-ducklake_1.0.3-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-2PGSTY~jammy_amd64.deb) |
+| `postgresql-17-pg-ducklake` | `1.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 15.2 MiB | [postgresql-17-pg-ducklake_1.0.3-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-2PGSTY~jammy_arm64.deb) |
+| `postgresql-17-pg-ducklake` | `1.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 16.3 MiB | [postgresql-17-pg-ducklake_1.0.3-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-2PGSTY~noble_amd64.deb) |
+| `postgresql-17-pg-ducklake` | `1.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 15.2 MiB | [postgresql-17-pg-ducklake_1.0.3-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-2PGSTY~noble_arm64.deb) |
+| `postgresql-17-pg-ducklake` | `1.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 16.9 MiB | [postgresql-17-pg-ducklake_1.0.3-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-2PGSTY~resolute_amd64.deb) |
+| `postgresql-17-pg-ducklake` | `1.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 16.0 MiB | [postgresql-17-pg-ducklake_1.0.3-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-ducklake/postgresql-17-pg-ducklake_1.0.3-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -111,20 +113,20 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_ducklake_16` | `1.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 25.1 MiB | [pg_ducklake_16-1.0.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_ducklake_16-1.0.3-1PGSTY.el9.x86_64.rpm) |
-| `pg_ducklake_16` | `1.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 23.7 MiB | [pg_ducklake_16-1.0.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_ducklake_16-1.0.3-1PGSTY.el9.aarch64.rpm) |
-| `pg_ducklake_16` | `1.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 26.2 MiB | [pg_ducklake_16-1.0.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_ducklake_16-1.0.3-1PGSTY.el10.x86_64.rpm) |
-| `pg_ducklake_16` | `1.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 24.4 MiB | [pg_ducklake_16-1.0.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_ducklake_16-1.0.3-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-16-pg-ducklake` | `1.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 15.2 MiB | [postgresql-16-pg-ducklake_1.0.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-16-pg-ducklake` | `1.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 13.2 MiB | [postgresql-16-pg-ducklake_1.0.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-16-pg-ducklake` | `1.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 16.1 MiB | [postgresql-16-pg-ducklake_1.0.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-1PGSTY~trixie_amd64.deb) |
-| `postgresql-16-pg-ducklake` | `1.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 14.0 MiB | [postgresql-16-pg-ducklake_1.0.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-1PGSTY~trixie_arm64.deb) |
-| `postgresql-16-pg-ducklake` | `1.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 14.3 MiB | [postgresql-16-pg-ducklake_1.0.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-1PGSTY~jammy_amd64.deb) |
-| `postgresql-16-pg-ducklake` | `1.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 13.2 MiB | [postgresql-16-pg-ducklake_1.0.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-1PGSTY~jammy_arm64.deb) |
-| `postgresql-16-pg-ducklake` | `1.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 14.4 MiB | [postgresql-16-pg-ducklake_1.0.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-pg-ducklake` | `1.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 13.3 MiB | [postgresql-16-pg-ducklake_1.0.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-1PGSTY~noble_arm64.deb) |
-| `postgresql-16-pg-ducklake` | `1.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 15.0 MiB | [postgresql-16-pg-ducklake_1.0.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-1PGSTY~resolute_amd64.deb) |
-| `postgresql-16-pg-ducklake` | `1.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.2 MiB | [postgresql-16-pg-ducklake_1.0.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-1PGSTY~resolute_arm64.deb) |
+| `pg_ducklake_16` | `1.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 14.3 MiB | [pg_ducklake_16-1.0.3-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_ducklake_16-1.0.3-2PGSTY.el9.x86_64.rpm) |
+| `pg_ducklake_16` | `1.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 13.0 MiB | [pg_ducklake_16-1.0.3-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_ducklake_16-1.0.3-2PGSTY.el9.aarch64.rpm) |
+| `pg_ducklake_16` | `1.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 15.4 MiB | [pg_ducklake_16-1.0.3-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_ducklake_16-1.0.3-2PGSTY.el10.x86_64.rpm) |
+| `pg_ducklake_16` | `1.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 13.8 MiB | [pg_ducklake_16-1.0.3-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_ducklake_16-1.0.3-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-pg-ducklake` | `1.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 14.6 MiB | [postgresql-16-pg-ducklake_1.0.3-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-pg-ducklake` | `1.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 12.7 MiB | [postgresql-16-pg-ducklake_1.0.3-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-pg-ducklake` | `1.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 15.6 MiB | [postgresql-16-pg-ducklake_1.0.3-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-2PGSTY~trixie_amd64.deb) |
+| `postgresql-16-pg-ducklake` | `1.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 13.5 MiB | [postgresql-16-pg-ducklake_1.0.3-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-2PGSTY~trixie_arm64.deb) |
+| `postgresql-16-pg-ducklake` | `1.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 16.5 MiB | [postgresql-16-pg-ducklake_1.0.3-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-2PGSTY~jammy_amd64.deb) |
+| `postgresql-16-pg-ducklake` | `1.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 15.2 MiB | [postgresql-16-pg-ducklake_1.0.3-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-2PGSTY~jammy_arm64.deb) |
+| `postgresql-16-pg-ducklake` | `1.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 16.3 MiB | [postgresql-16-pg-ducklake_1.0.3-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-2PGSTY~noble_amd64.deb) |
+| `postgresql-16-pg-ducklake` | `1.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 15.2 MiB | [postgresql-16-pg-ducklake_1.0.3-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-2PGSTY~noble_arm64.deb) |
+| `postgresql-16-pg-ducklake` | `1.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 16.9 MiB | [postgresql-16-pg-ducklake_1.0.3-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-2PGSTY~resolute_amd64.deb) |
+| `postgresql-16-pg-ducklake` | `1.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 16.0 MiB | [postgresql-16-pg-ducklake_1.0.3-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-ducklake/postgresql-16-pg-ducklake_1.0.3-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -132,41 +134,20 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_ducklake_15` | `1.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 25.0 MiB | [pg_ducklake_15-1.0.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_ducklake_15-1.0.3-1PGSTY.el9.x86_64.rpm) |
-| `pg_ducklake_15` | `1.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 23.6 MiB | [pg_ducklake_15-1.0.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_ducklake_15-1.0.3-1PGSTY.el9.aarch64.rpm) |
-| `pg_ducklake_15` | `1.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 26.3 MiB | [pg_ducklake_15-1.0.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_ducklake_15-1.0.3-1PGSTY.el10.x86_64.rpm) |
-| `pg_ducklake_15` | `1.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 24.5 MiB | [pg_ducklake_15-1.0.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_ducklake_15-1.0.3-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-15-pg-ducklake` | `1.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 15.2 MiB | [postgresql-15-pg-ducklake_1.0.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-15-pg-ducklake` | `1.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 13.8 MiB | [postgresql-15-pg-ducklake_1.0.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-15-pg-ducklake` | `1.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 16.1 MiB | [postgresql-15-pg-ducklake_1.0.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-1PGSTY~trixie_amd64.deb) |
-| `postgresql-15-pg-ducklake` | `1.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 14.0 MiB | [postgresql-15-pg-ducklake_1.0.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-1PGSTY~trixie_arm64.deb) |
-| `postgresql-15-pg-ducklake` | `1.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 14.3 MiB | [postgresql-15-pg-ducklake_1.0.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-1PGSTY~jammy_amd64.deb) |
-| `postgresql-15-pg-ducklake` | `1.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 13.2 MiB | [postgresql-15-pg-ducklake_1.0.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-1PGSTY~jammy_arm64.deb) |
-| `postgresql-15-pg-ducklake` | `1.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 14.4 MiB | [postgresql-15-pg-ducklake_1.0.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-1PGSTY~noble_amd64.deb) |
-| `postgresql-15-pg-ducklake` | `1.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 13.3 MiB | [postgresql-15-pg-ducklake_1.0.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-1PGSTY~noble_arm64.deb) |
-| `postgresql-15-pg-ducklake` | `1.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 15.1 MiB | [postgresql-15-pg-ducklake_1.0.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-1PGSTY~resolute_amd64.deb) |
-| `postgresql-15-pg-ducklake` | `1.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.2 MiB | [postgresql-15-pg-ducklake_1.0.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-1PGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_ducklake_14` | `1.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 24.9 MiB | [pg_ducklake_14-1.0.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_ducklake_14-1.0.3-1PGSTY.el9.x86_64.rpm) |
-| `pg_ducklake_14` | `1.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 23.6 MiB | [pg_ducklake_14-1.0.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_ducklake_14-1.0.3-1PGSTY.el9.aarch64.rpm) |
-| `pg_ducklake_14` | `1.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 26.2 MiB | [pg_ducklake_14-1.0.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_ducklake_14-1.0.3-1PGSTY.el10.x86_64.rpm) |
-| `pg_ducklake_14` | `1.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 24.5 MiB | [pg_ducklake_14-1.0.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_ducklake_14-1.0.3-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-14-pg-ducklake` | `1.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 15.2 MiB | [postgresql-14-pg-ducklake_1.0.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-ducklake/postgresql-14-pg-ducklake_1.0.3-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-14-pg-ducklake` | `1.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 13.2 MiB | [postgresql-14-pg-ducklake_1.0.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-ducklake/postgresql-14-pg-ducklake_1.0.3-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-14-pg-ducklake` | `1.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 16.1 MiB | [postgresql-14-pg-ducklake_1.0.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-ducklake/postgresql-14-pg-ducklake_1.0.3-1PGSTY~trixie_amd64.deb) |
-| `postgresql-14-pg-ducklake` | `1.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 14.0 MiB | [postgresql-14-pg-ducklake_1.0.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-ducklake/postgresql-14-pg-ducklake_1.0.3-1PGSTY~trixie_arm64.deb) |
-| `postgresql-14-pg-ducklake` | `1.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 14.3 MiB | [postgresql-14-pg-ducklake_1.0.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-ducklake/postgresql-14-pg-ducklake_1.0.3-1PGSTY~jammy_amd64.deb) |
-| `postgresql-14-pg-ducklake` | `1.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 13.8 MiB | [postgresql-14-pg-ducklake_1.0.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-ducklake/postgresql-14-pg-ducklake_1.0.3-1PGSTY~jammy_arm64.deb) |
-| `postgresql-14-pg-ducklake` | `1.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 14.4 MiB | [postgresql-14-pg-ducklake_1.0.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-ducklake/postgresql-14-pg-ducklake_1.0.3-1PGSTY~noble_amd64.deb) |
-| `postgresql-14-pg-ducklake` | `1.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 13.3 MiB | [postgresql-14-pg-ducklake_1.0.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-ducklake/postgresql-14-pg-ducklake_1.0.3-1PGSTY~noble_arm64.deb) |
-| `postgresql-14-pg-ducklake` | `1.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 15.1 MiB | [postgresql-14-pg-ducklake_1.0.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-ducklake/postgresql-14-pg-ducklake_1.0.3-1PGSTY~resolute_amd64.deb) |
-| `postgresql-14-pg-ducklake` | `1.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.2 MiB | [postgresql-14-pg-ducklake_1.0.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-ducklake/postgresql-14-pg-ducklake_1.0.3-1PGSTY~resolute_arm64.deb) |
+| `pg_ducklake_15` | `1.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 14.4 MiB | [pg_ducklake_15-1.0.3-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_ducklake_15-1.0.3-2PGSTY.el9.x86_64.rpm) |
+| `pg_ducklake_15` | `1.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 13.1 MiB | [pg_ducklake_15-1.0.3-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_ducklake_15-1.0.3-2PGSTY.el9.aarch64.rpm) |
+| `pg_ducklake_15` | `1.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 15.5 MiB | [pg_ducklake_15-1.0.3-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_ducklake_15-1.0.3-2PGSTY.el10.x86_64.rpm) |
+| `pg_ducklake_15` | `1.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 13.8 MiB | [pg_ducklake_15-1.0.3-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_ducklake_15-1.0.3-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-pg-ducklake` | `1.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 14.6 MiB | [postgresql-15-pg-ducklake_1.0.3-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-pg-ducklake` | `1.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 12.7 MiB | [postgresql-15-pg-ducklake_1.0.3-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-pg-ducklake` | `1.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 15.6 MiB | [postgresql-15-pg-ducklake_1.0.3-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-2PGSTY~trixie_amd64.deb) |
+| `postgresql-15-pg-ducklake` | `1.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 13.5 MiB | [postgresql-15-pg-ducklake_1.0.3-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-2PGSTY~trixie_arm64.deb) |
+| `postgresql-15-pg-ducklake` | `1.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 16.5 MiB | [postgresql-15-pg-ducklake_1.0.3-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-2PGSTY~jammy_amd64.deb) |
+| `postgresql-15-pg-ducklake` | `1.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 15.2 MiB | [postgresql-15-pg-ducklake_1.0.3-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-2PGSTY~jammy_arm64.deb) |
+| `postgresql-15-pg-ducklake` | `1.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 16.3 MiB | [postgresql-15-pg-ducklake_1.0.3-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-2PGSTY~noble_amd64.deb) |
+| `postgresql-15-pg-ducklake` | `1.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 15.2 MiB | [postgresql-15-pg-ducklake_1.0.3-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-2PGSTY~noble_arm64.deb) |
+| `postgresql-15-pg-ducklake` | `1.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 16.9 MiB | [postgresql-15-pg-ducklake_1.0.3-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-2PGSTY~resolute_amd64.deb) |
+| `postgresql-15-pg-ducklake` | `1.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 16.0 MiB | [postgresql-15-pg-ducklake_1.0.3-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-ducklake/postgresql-15-pg-ducklake_1.0.3-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -175,7 +156,8 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/relytcloud/pg_ducklake" title="Repository" icon="github" subtitle="github.com/relytcloud/pg_ducklake" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pg_ducklake-1.0.3.tar.gz CRoaring-4.7.1-amalgamation.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_ducklake-1.0.3.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_ducklake-1.0.3.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/CRoaring-4.7.1-amalgamation.tar.gz" title="Source file" icon="clipboard-list" subtitle="CRoaring-4.7.1-amalgamation.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -195,13 +177,12 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_ducklake;		# install via package name, for the active PG version
+pig install pg_ducklake;		# install by package name
 
 pig install pg_ducklake -v 18;   # install for PG 18
 pig install pg_ducklake -v 17;   # install for PG 17
 pig install pg_ducklake -v 16;   # install for PG 16
 pig install pg_ducklake -v 15;   # install for PG 15
-pig install pg_ducklake -v 14;   # install for PG 14
 
 ```
 

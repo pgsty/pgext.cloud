@@ -9,9 +9,9 @@ PostgreSQL extension categorized by license.
 
 
 
-| {{< license "MIT" >}}      | {{< license "ISC" >}}        | {{< license "PostgreSQL" >}} | {{< license "0BSD" >}} | {{< license "BSD 2-Clause" >}} | {{< license "BSD 3-Clause" >}} |
+| {{< license "MIT" >}}      | {{< license "ISC" >}}        | {{< license "PostgreSQL" >}} | {{< license "0BSD" >}} | {{< license "BSD-2-Clause" >}} | {{< license "BSD-3-Clause" >}} |
 |:---------------------------|:-----------------------------|:-----------------------------|:-------------------------------|:-------------------------------|:-------------------------------|
-| {{< license "Artistic-2.0" >}} | {{< license "Apache-2.0" >}} | {{< license "MPL-2.0" >}}    |                                |                                |                                |
+| {{< license "Artistic-1.0" >}} | {{< license "Artistic-2.0" >}} | {{< license "Apache-2.0" >}} | {{< license "MPL-2.0" >}} | | |
 | {{< license "GPL-2.0" >}}  | {{< license "GPL-3.0" >}}    | {{< license "LGPL-2.1" >}}   | {{< license "LGPL-3.0" >}}     | {{< license "AGPL-3.0" >}}     | {{< license "Timescale" >}}    |
 {.wide .expand}
 
@@ -19,32 +19,27 @@ PostgreSQL extension categorized by license.
 
 | License | Count | Reference | Description |
 |:--------|:-----:|:-------:|:-----------|
-| {{< license "PostgreSQL" >}} | 278 | [License Text](https://opensource.org/licenses/postgresql) | Very liberal license based on the BSD license, allowing almost unlimited freedom. |
-| {{< license "Apache-2.0" >}} | 114 | [License Text](https://opensource.org/licenses/Apache-2.0) | Permissive license with patent protection and attribution requirements. |
-| {{< license "MIT" >}} | 113 | [License Text](https://opensource.org/licenses/MIT) | A permissive license that allows commercial use, modification, and private use. |
-| {{< license "BSD-3-Clause" >}} | 28 | [License Text](#) | Unknown license |
+| {{< license "PostgreSQL" >}} | 282 | [License Text](https://opensource.org/licenses/postgresql) | Very liberal license based on the BSD license, allowing almost unlimited freedom. |
+| {{< license "Apache-2.0" >}} | 116 | [License Text](https://opensource.org/licenses/Apache-2.0) | Permissive license with patent protection and attribution requirements. |
+| {{< license "MIT" >}} | 116 | [License Text](https://opensource.org/licenses/MIT) | A permissive license that allows commercial use, modification, and private use. |
+| {{< license "BSD-3-Clause" >}} | 28 | [License Text](https://opensource.org/license/bsd-3-clause) | Permissive license with attribution and endorsement restriction clauses. |
 | {{< license "GPL-2.0" >}} | 19 | [License Text](https://opensource.org/licenses/GPL-2.0) | Strong copyleft license requiring derivative works to be open source. |
-| {{< license "BSD-2-Clause" >}} | 12 | [License Text](#) | Unknown license |
-| {{< license "GPL-3.0" >}} | 9 | [License Text](https://opensource.org/licenses/GPL-3.0) | Strong copyleft license with additional patent and hardware restrictions. |
-| {{< license "ISC" >}} | 9 | [License Text](https://opensource.org/licenses/ISC) | A permissive license similar to MIT, allowing commercial use and modification. |
+| {{< license "BSD-2-Clause" >}} | 13 | [License Text](https://opensource.org/license/bsd-2-clause) | Permissive license requiring attribution but allowing commercial use. |
+| {{< license "ISC" >}} | 10 | [License Text](https://opensource.org/licenses/ISC) | A permissive license similar to MIT, allowing commercial use and modification. |
+| {{< license "GPL-3.0" >}} | 8 | [License Text](https://opensource.org/licenses/GPL-3.0) | Strong copyleft license with additional patent and hardware restrictions. |
 | {{< license "AGPL-3.0" >}} | 7 | [License Text](https://opensource.org/licenses/AGPL-3.0) | Network copyleft license extending GPL to cover network-distributed software. |
+| {{< license "GPL-3.0-or-later" >}} | 6 | [License Text](https://spdx.org/licenses/GPL-3.0-or-later.html) | Strong copyleft license with additional patent and hardware restrictions. |
+| {{< license "AGPL-3.0-only" >}} | 5 | [License Text](https://spdx.org/licenses/AGPL-3.0-only.html) | Network copyleft license extending GPL to cover network-distributed software. |
 | {{< license "Unknown" >}} | 5 | [License Text](#) | Unknown license |
 | {{< license "LGPL-3.0" >}} | 4 | [License Text](https://opensource.org/licenses/LGPL-3.0) | Weak copyleft license with additional patent and hardware provisions. |
-| {{< license "AGPL-3.0-only" >}} | 4 | [License Text](#) | Unknown license |
-| {{< license "GPL-3.0-or-later" >}} | 4 | [License Text](#) | Unknown license |
+| {{< license "AGPL-3.0-or-later" >}} | 2 | [License Text](https://spdx.org/licenses/AGPL-3.0-or-later.html) | Network copyleft license extending GPL to cover network-distributed software. |
+| {{< license "Artistic-2.0" >}} | 2 | [License Text](https://opensource.org/license/artistic-2-0) | Artistic License 2.0 for distributing original or modified packages. |
 | {{< license "Timescale" >}} | 2 | [License Text](https://www.timescale.com/legal/licenses) | Proprietary license with restrictions on commercial use and distribution. |
 | {{< license "MPL-2.0" >}} | 2 | [License Text](https://opensource.org/licenses/MPL-2.0) | Weak copyleft license allowing proprietary combinations with file-level copyleft. |
-| {{< license "AGPL-3.0-or-later" >}} | 2 | [License Text](#) | Unknown license |
-| {{< license "MIT AND BSD-2-Clause" >}} | 2 | [License Text](#) | Unknown license |
-| {{< license "Artistic-2.0" >}} | 2 | [License Text](#) | Unknown license |
-| {{< license "Elastic-2.0" >}} | 2 | [License Text](#) | Unknown license |
+| {{< license "Elastic-2.0" >}} | 2 | [License Text](https://www.elastic.co/licensing/elastic-license) | Elastic License 2.0 restricts provision of a managed service. |
+| {{< license "Artistic-1.0" >}} | 1 | [License Text](https://spdx.org/licenses/Artistic-1.0.html) | Artistic License 1.0 for distributing original or modified packages. |
+| {{< license "0BSD" >}} | 1 | [License Text](https://opensource.org/license/0bsd) | Public domain equivalent license with no restrictions on use. |
 | {{< license "LGPL-2.1" >}} | 1 | [License Text](https://opensource.org/licenses/LGPL-2.1) | Weak copyleft license allowing proprietary applications to link dynamically. |
-| {{< license "MIT OR Apache-2.0" >}} | 1 | [License Text](#) | Unknown license |
-| {{< license "Apache-2.0 OR MIT" >}} | 1 | [License Text](#) | Unknown license |
-| {{< license "Apache-2.0 OR PostgreSQL" >}} | 1 | [License Text](#) | Unknown license |
-| {{< license "Artistic-1.0" >}} | 1 | [License Text](#) | Unknown license |
-| {{< license "Apache-2.0 AND BSD-2-Clause AND MIT" >}} | 1 | [License Text](#) | Unknown license |
-| {{< license "0BSD" >}} | 1 | [License Text](#) | Unknown license |
 {.wide .expand}
 
 ---------
@@ -53,7 +48,7 @@ PostgreSQL extension categorized by license.
 
 
 
-| {{< license "PostgreSQL" >}} | {{< badge content="278 Extensions" color="gray" icon="cube" >}}  |
+| {{< license "PostgreSQL" >}} | {{< badge content="282 Extensions" color="gray" icon="cube" >}}  |
 |:----|:---|
 | {{< badge content="License Text" color="gray" link="https://opensource.org/licenses/postgresql" icon="scale" >}} | Very liberal license based on the BSD license, allowing almost unlimited freedom. |
 
@@ -118,6 +113,9 @@ PostgreSQL extension categorized by license.
 | 2870 | {{< alias "pg_durable" >}} | SQL-native durable orchestrations for PostgreSQL |
 | 2880 | {{< alias "pg_disorder" >}} | Perturb unordered SELECT row order to expose order-dependent tests |
 | 2895 | {{< alias "pg_kv" >}} | Shared-memory key/value cache, token-bucket rate limits and sorted sets. |
+| 2910 | {{< alias "orioledb" >}} | OrioleDB, the next generation transactional engine |
+| 2988 | {{< alias "pg_plan_advice" >}} | Describe, reproduce, and constrain query plans with plan advice |
+| 2989 | {{< alias "pg_stash_advice" >}} | Store and automatically apply plan advice by query ID |
 | 2990 | {{< alias "bloom" >}} | bloom access method - signature file based index |
 | 3010 | {{< alias "plv8" >}} | PL/JavaScript (v8) trusted procedural language |
 | 3011 | {{< alias "pljs" >}} | PL/JS trusted procedural language |
@@ -223,6 +221,7 @@ PostgreSQL extension categorized by license.
 | 5080 | {{< alias "ddlx" "pg_ddlx" >}} | DDL eXtractor functions |
 | 5100 | {{< alias "prioritize" "pg_prioritize" >}} | get and set the priority of PostgreSQL backends |
 | 5110 | {{< alias "pg_checksums" >}} | Enable/disable checksums offline and verify them online or offline |
+| 5115 | {{< alias "pg_integrity_checksums" >}} | Physical and logical checksums for PostgreSQL pages, rows, tables, indexes and databases. |
 | 5120 | {{< alias "pg_readonly" >}} | cluster database read only |
 | 5140 | {{< alias "pg_permissions" >}} | view object permissions and compare them with the desired state |
 | 5150 | {{< alias "pgautofailover" >}} | pg_auto_failover |
@@ -343,7 +342,7 @@ PostgreSQL extension categorized by license.
 
 
 
-| {{< license "Apache-2.0" >}} | {{< badge content="114 Extensions" color="gray" icon="cube" >}}  |
+| {{< license "Apache-2.0" >}} | {{< badge content="116 Extensions" color="gray" icon="cube" >}}  |
 |:----|:---|
 | {{< badge content="License Text" color="gray" link="https://opensource.org/licenses/Apache-2.0" icon="scale" >}} | Permissive license with patent protection and attribution requirements. |
 
@@ -378,12 +377,11 @@ PostgreSQL extension categorized by license.
 | 2630 | {{< alias "graph" "pggraph" >}} | Graph database capabilities for PostgreSQL |
 | 2645 | {{< alias "pg_warren" >}} | Versioned graph traversal and computation over PostgreSQL tables |
 | 2680 | {{< alias "ulak" >}} | Transactional Outbox extension for PostgreSQL with reliable asynchronous delivery |
-| 2690 | {{< alias "fsm_core" >}} | Finite state machine toolkit for PostgreSQL |
 | 2700 | {{< alias "hll" >}} | type for storing hyperloglog data |
 | 2720 | {{< alias "pg_ai_query" >}} | AI-powered SQL query generation for PostgreSQL |
 | 2740 | {{< alias "pg_graphql" >}} | Add in-database GraphQL support |
 | 2750 | {{< alias "pg_jsonschema" >}} | PostgreSQL extension providing JSON Schema validation |
-| 2860 | {{< alias "pg_trickle" >}} | Streaming tables and differential view maintenance for PostgreSQL 18 |
+| 2860 | {{< alias "pg_trickle" >}} | Streaming tables and differential view maintenance for PostgreSQL |
 | 2940 | {{< alias "omni" "omnigres" >}} | Advanced adapter for Postgres extensions |
 | 2941 | {{< alias "omni_auth" "omnigres" >}} | Basic session management |
 | 2942 | {{< alias "omni_aws" "omnigres" >}} | Amazon Web Services APIs (S3) |
@@ -430,16 +428,19 @@ PostgreSQL extension categorized by license.
 | 3630 | {{< alias "roaringbitmap" "pg_roaringbitmap" >}} | support for Roaring Bitmaps |
 | 3700 | {{< alias "collection" "pgcollection" >}} | Associative-array data types for high-performance PL/pgSQL workflows |
 | 4080 | {{< alias "pg_net" >}} | Async HTTP Requests |
+| 4480 | {{< alias "opencc" "pg_opencc" >}} | OpenCC conversion between Simplified Chinese, Traditional Chinese, regional variants and Japanese Shinjitai |
 | 4500 | {{< alias "pg_idkit" >}} | multi-tool for generating new/niche universally unique identifiers (ex. UUIDv6, ULID, KSUID) |
 | 4700 | {{< alias "datasketches" >}} | Approximate analytics sketches and aggregates for PostgreSQL |
 | 5070 | {{< alias "pg_cooldown" >}} | remove buffered pages for specific relations |
 | 5090 | {{< alias "pglinter" >}} | PostgreSQL Linting and Analysis Extension |
 | 5300 | {{< alias "pg_living_assertions" >}} | Executable SQL checks with verdict dates and assertion history |
+| 5310 | {{< alias "pg_promise_guard" >}} | Detect unenforced constraints, invalid indexes and disabled triggers in the PostgreSQL catalogs |
 | 5815 | {{< alias "pg_circuit" >}} | Runtime observation, warnings and blocking for dangerous SQL statements |
 | 6020 | {{< alias "pg_stat_ch" >}} | Export PostgreSQL query telemetry to ClickHouse |
 | 6060 | {{< alias "pgfr_record" "pg_flight_recorder" >}} | Server-side PostgreSQL performance flight recorder |
 | 6061 | {{< alias "pgfr_analyze" "pg_flight_recorder" >}} | Reporting and analysis functions for pgfr_record |
 | 6070 | {{< alias "pgmonitor" >}} | Collector-friendly metric views and background refresh worker |
+| 6100 | {{< alias "pg_plan_guard" >}} | Detect drift from captured PostgreSQL query plan baselines |
 | 6450 | {{< alias "pgnodemx" >}} | Capture node OS metrics via SQL queries |
 | 6460 | {{< alias "pg_proctab" "pgnodemx" >}} | PostgreSQL extension to access the OS process table |
 | 7010 | {{< alias "supautils" >}} | Extension that secures a cluster on a cloud environment |
@@ -469,7 +470,7 @@ PostgreSQL extension categorized by license.
 
 
 
-| {{< license "MIT" >}} | {{< badge content="113 Extensions" color="gray" icon="cube" >}}  |
+| {{< license "MIT" >}} | {{< badge content="116 Extensions" color="gray" icon="cube" >}}  |
 |:----|:---|
 | {{< badge content="License Text" color="gray" link="https://opensource.org/licenses/MIT" icon="scale" >}} | A permissive license that allows commercial use, modification, and private use. |
 
@@ -477,6 +478,7 @@ PostgreSQL extension categorized by license.
 |:---:|:---|:---|
 | 1080 | {{< alias "pg_task" >}} | execute any sql command at any specific time at background |
 | 1120 | {{< alias "pg_when" >}} | Natural language time parsing for PostgreSQL |
+| 1130 | {{< alias "edtf_postgres" >}} | EDTF validation, normalization, date bounds, and temporal relations |
 | 1150 | {{< alias "cron_utils" >}} | Parse cron expressions and compute previous or next trigger times |
 | 1505 | {{< alias "address_standardizer" >}} | Used to parse an address into constituent elements. Generally used to support geocoding address normalization step. |
 | 1506 | {{< alias "address_standardizer_data_us" "address_standardizer" >}} | Address Standardizer US dataset example |
@@ -490,11 +492,13 @@ PostgreSQL extension categorized by license.
 | 2180 | {{< alias "biscuit" "pg_biscuit" >}} | IAM-LIKE pattern matching with bitmap indexing |
 | 2200 | {{< alias "pg_pinyin" >}} | Pinyin romanization and search helpers for PostgreSQL |
 | 2270 | {{< alias "addressing_dictionary" >}} | Address-aware text search dictionaries and configurations |
+| 2330 | {{< alias "pg_tre" >}} | Native PostgreSQL index access method for approximate regular-expression matching |
 | 2430 | {{< alias "pg_duckdb" >}} | DuckDB Embedded in Postgres |
 | 2440 | {{< alias "pg_mooncake" >}} | Columnstore Table in Postgres |
 | 2470 | {{< alias "duckdb_fdw" >}} | DuckDB Foreign Data Wrapper |
 | 2490 | {{< alias "pg_ducklake" >}} | DuckLake lakehouse extension for PostgreSQL, backed by DuckDB and Parquet |
 | 2570 | {{< alias "pg_table_range" >}} | Planning-time partition pruning by per-partition data ranges, including non-key columns. |
+| 2580 | {{< alias "pg_improv" >}} | Incremental multidimensional models and formula functions over PostgreSQL tables. |
 | 2610 | {{< alias "pg_liquid" >}} | Liquid-inspired Datalog graph query extension for PostgreSQL |
 | 2640 | {{< alias "pgrdf" >}} | RDF, SPARQL, SHACL, and OWL reasoning for PostgreSQL |
 | 2695 | {{< alias "pg_statecharts" >}} | Hierarchical state machines and transactional event handling |
@@ -538,6 +542,7 @@ PostgreSQL extension categorized by license.
 | 4280 | {{< alias "floatfile" >}} | Simple file storage for arrays of floats |
 | 4290 | {{< alias "pg_render" >}} | Render HTML in SQL |
 | 4350 | {{< alias "pg_describe" >}} | Report a query's parameters and result columns without executing it |
+| 4430 | {{< alias "xxhash" "pg_xxhash" >}} | xxhash functions for PostgreSQL |
 | 4510 | {{< alias "pgx_ulid" >}} | ulid type and methods |
 | 4550 | {{< alias "pg_hashids" >}} | Short unique id generator for PostgreSQL, using hashids |
 | 4560 | {{< alias "pg_slug_gen" >}} | Generate cryptographically secure timestamp-based slugs |
@@ -556,7 +561,6 @@ PostgreSQL extension categorized by license.
 | 4820 | {{< alias "base62" "pg_base62" >}} | Base62 extension for PostgreSQL |
 | 4830 | {{< alias "pg_base58" >}} | Base58 Encoder/Decoder Extension for PostgreSQL |
 | 4850 | {{< alias "convert" "pg_convert" >}} | conversion functions for spatial, routing and other specialized uses |
-| 5115 | {{< alias "pg_integrity_checksums" >}} | Physical and logical checksums for PostgreSQL pages, rows, tables, indexes and databases. |
 | 5130 | {{< alias "pgdd" >}} | Introspect pg data dictionary via standard SQL |
 | 5215 | {{< alias "macavity" >}} | Deterministic session-local fault injection for PostgreSQL test clusters |
 | 5250 | {{< alias "pg_pathcheck" >}} | Validate planner Path trees for freed or corrupt memory |
@@ -596,7 +600,7 @@ PostgreSQL extension categorized by license.
 
 | {{< license "BSD-3-Clause" >}} | {{< badge content="28 Extensions" color="gray" icon="cube" >}}  |
 |:----|:---|
-| {{< badge content="License Text" color="gray" link="#" icon="scale" >}} | Unknown license |
+| {{< badge content="License Text" color="gray" link="https://opensource.org/license/bsd-3-clause" icon="scale" >}} | Permissive license with attribution and endorsement restriction clauses. |
 
 | ID | Extension | Description |
 |:---:|:---|:---|
@@ -665,9 +669,9 @@ PostgreSQL extension categorized by license.
 
 
 
-| {{< license "BSD-2-Clause" >}} | {{< badge content="12 Extensions" color="gray" icon="cube" >}}  |
+| {{< license "BSD-2-Clause" >}} | {{< badge content="13 Extensions" color="gray" icon="cube" >}}  |
 |:----|:---|
-| {{< badge content="License Text" color="gray" link="#" icon="scale" >}} | Unknown license |
+| {{< badge content="License Text" color="gray" link="https://opensource.org/license/bsd-2-clause" icon="scale" >}} | Permissive license requiring attribution but allowing commercial use. |
 
 | ID | Extension | Description |
 |:---:|:---|:---|
@@ -676,6 +680,7 @@ PostgreSQL extension categorized by license.
 | 3230 | {{< alias "pg_regresql" >}} | Trust pg_class statistics for planning instead of physical relation size |
 | 3540 | {{< alias "codesystem" >}} | Hierarchical classification code types with validation and revision tracking |
 | 3610 | {{< alias "md5hash" >}} | type for storing 128-bit binary data inline |
+| 3815 | {{< alias "postcode" >}} | UK and international postal code types with validation and indexed prefix search |
 | 3820 | {{< alias "acl" "pg_acl" >}} | ACL Data type |
 | 4275 | {{< alias "byteamagic" "pg_byteamagic" >}} | Detect MIME types and file formats from PostgreSQL bytea values |
 | 4460 | {{< alias "pguecc" "pg_ecdsa" >}} | uECC bindings for Postgres |
@@ -685,11 +690,33 @@ PostgreSQL extension categorized by license.
 | 6440 | {{< alias "meta" "pg_meta" >}} | Normalized, friendlier system catalog for PostgreSQL |
 {.wide .expand}
 
+## ISC
+
+
+
+| {{< license "ISC" >}} | {{< badge content="10 Extensions" color="gray" icon="cube" >}}  |
+|:----|:---|
+| {{< badge content="License Text" color="gray" link="https://opensource.org/licenses/ISC" icon="scale" >}} | A permissive license similar to MIT, allowing commercial use and modification. |
+
+| ID | Extension | Description |
+|:---:|:---|:---|
+| 2520 | {{< alias "plproxy" >}} | Database partitioning implemented as procedural language |
+| 2650 | {{< alias "pgq" >}} | Generic queue for PostgreSQL |
+| 2655 | {{< alias "pgq_node" >}} | Node registration and watermark tracking for cascaded PgQ queues |
+| 4030 | {{< alias "zstd" "pg_zstd" >}} | Zstandard compression algorithm implementation in PostgreSQL |
+| 5820 | {{< alias "safeupdate" >}} | Require criteria for UPDATE and DELETE |
+| 7460 | {{< alias "pg_kpart" >}} | Reject full partition scans that omit the partition key |
+| 9110 | {{< alias "pgtt" >}} | Extension to add Global Temporary Tables feature to PostgreSQL |
+| 9130 | {{< alias "pg_statement_rollback" >}} | Server side rollback at statement level for PostgreSQL like Oracle or DB2 |
+| 9210 | {{< alias "plpgsql_wrap" >}} | Oracle WRAP-equivalent PL/pgSQL language handler storing AES-256-GCM encrypted procedure source. |
+| 9270 | {{< alias "pg_dbms_errlog" >}} | Emulate DBMS_ERRLOG Oracle module to log DML errors in a dedicated table. |
+{.wide .expand}
+
 ## GPL-3.0
 
 
 
-| {{< license "GPL-3.0" >}} | {{< badge content="9 Extensions" color="gray" icon="cube" >}}  |
+| {{< license "GPL-3.0" >}} | {{< badge content="8 Extensions" color="gray" icon="cube" >}}  |
 |:----|:---|
 | {{< badge content="License Text" color="gray" link="https://opensource.org/licenses/GPL-3.0" icon="scale" >}} | Strong copyleft license with additional patent and hardware restrictions. |
 
@@ -702,29 +729,7 @@ PostgreSQL extension categorized by license.
 | 4670 | {{< alias "xicor" "pgxicor" >}} | XI Correlation Coefficient in Postgres |
 | 7360 | {{< alias "login_hook" >}} | login_hook - hook to execute login_hook.login() at login time |
 | 9120 | {{< alias "session_variable" >}} | Registration and manipulation of session variables and constants |
-| 9420 | {{< alias "aux_mysql" "openhalo" >}} | MySQL Supplementary Extension |
 | 9710 | {{< alias "repmgr" >}} | Replication manager for PostgreSQL |
-{.wide .expand}
-
-## ISC
-
-
-
-| {{< license "ISC" >}} | {{< badge content="9 Extensions" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="License Text" color="gray" link="https://opensource.org/licenses/ISC" icon="scale" >}} | A permissive license similar to MIT, allowing commercial use and modification. |
-
-| ID | Extension | Description |
-|:---:|:---|:---|
-| 2520 | {{< alias "plproxy" >}} | Database partitioning implemented as procedural language |
-| 2650 | {{< alias "pgq" >}} | Generic queue for PostgreSQL |
-| 4030 | {{< alias "zstd" "pg_zstd" >}} | Zstandard compression algorithm implementation in PostgreSQL |
-| 5820 | {{< alias "safeupdate" >}} | Require criteria for UPDATE and DELETE |
-| 7460 | {{< alias "pg_kpart" >}} | Reject full partition scans that omit the partition key |
-| 9110 | {{< alias "pgtt" >}} | Extension to add Global Temporary Tables feature to PostgreSQL |
-| 9130 | {{< alias "pg_statement_rollback" >}} | Server side rollback at statement level for PostgreSQL like Oracle or DB2 |
-| 9210 | {{< alias "plpgsql_wrap" >}} | Oracle WRAP-equivalent PL/pgSQL language handler storing AES-256-GCM encrypted procedure source. |
-| 9270 | {{< alias "pg_dbms_errlog" >}} | Emulate DBMS_ERRLOG Oracle module to log DML errors in a dedicated table. |
 {.wide .expand}
 
 ## AGPL-3.0
@@ -746,6 +751,40 @@ PostgreSQL extension categorized by license.
 | 7430 | {{< alias "noset" "pg_noset" >}} | Module for blocking SET variables for non-super users. |
 {.wide .expand}
 
+## GPL-3.0-or-later
+
+
+
+| {{< license "GPL-3.0-or-later" >}} | {{< badge content="6 Extensions" color="gray" icon="cube" >}}  |
+|:----|:---|
+| {{< badge content="License Text" color="gray" link="https://spdx.org/licenses/GPL-3.0-or-later.html" icon="scale" >}} | Strong copyleft license with additional patent and hardware restrictions. |
+
+| ID | Extension | Description |
+|:---:|:---|:---|
+| 3550 | {{< alias "unit" "pgunit" >}} | SI units extension |
+| 3685 | {{< alias "iban" >}} | International Bank Account Number type with format and checksum validation |
+| 3830 | {{< alias "debversion" >}} | Debian version number data type |
+| 5240 | {{< alias "qos" "pg_qos" >}} | QoS resource governor extension for PostgreSQL sessions and queries |
+| 7420 | {{< alias "libx509pq" >}} | X.509 certificate parsing and inspection through OpenSSL |
+| 9420 | {{< alias "aux_mysql" "openhalo" >}} | MySQL Supplementary Extension |
+{.wide .expand}
+
+## AGPL-3.0-only
+
+
+
+| {{< license "AGPL-3.0-only" >}} | {{< badge content="5 Extensions" color="gray" icon="cube" >}}  |
+|:----|:---|
+| {{< badge content="License Text" color="gray" link="https://spdx.org/licenses/AGPL-3.0-only.html" icon="scale" >}} | Network copyleft license extending GPL to cover network-distributed software. |
+
+| ID | Extension | Description |
+|:---:|:---|:---|
+| 1810 | {{< alias "vchord" >}} | Vector database plugin for Postgres, written in Rust |
+| 2160 | {{< alias "vchord_bm25" >}} | A postgresql extension for bm25 ranking algorithm |
+| 2400 | {{< alias "citus" >}} | Distributed PostgreSQL as an extension |
+| 2401 | {{< alias "citus_columnar" "citus" >}} | Citus columnar storage engine |
+| 2690 | {{< alias "fsm_core" >}} | Finite state machine toolkit for PostgreSQL |
+
 ## Unknown
 
 
@@ -760,7 +799,7 @@ PostgreSQL extension categorized by license.
 | 1860 | {{< alias "pg_summarize" >}} | Text Summarization using LLMs. Built using pgrx |
 | 3810 | {{< alias "emailaddr" "pg_emailaddr" >}} | Email address type for PostgreSQL |
 | 6540 | {{< alias "explain_ui" "pg_explain_ui" >}} | easily jump into a visual plan UI for any SQL query |
-| 7180 | {{< alias "oidc_validator" "pg_oidc_validator_rust" >}} | PostgreSQL 18 OIDC bearer-token validator plugin written in Rust |
+| 7180 | {{< alias "oidc_validator" "pg_oidc_validator_rust" >}} | OIDC bearer-token validator for PostgreSQL OAuth authentication |
 
 ## LGPL-3.0
 
@@ -777,35 +816,31 @@ PostgreSQL extension categorized by license.
 | 7190 | {{< alias "pgmemento" >}} | Transaction-based audit trail with schema versioning |
 | 8700 | {{< alias "mongo_fdw" >}} | foreign data wrapper for MongoDB access |
 
-## AGPL-3.0-only
+## AGPL-3.0-or-later
 
 
 
-| {{< license "AGPL-3.0-only" >}} | {{< badge content="4 Extensions" color="gray" icon="cube" >}}  |
+| {{< license "AGPL-3.0-or-later" >}} | {{< badge content="2 Extensions" color="gray" icon="cube" >}}  |
 |:----|:---|
-| {{< badge content="License Text" color="gray" link="#" icon="scale" >}} | Unknown license |
+| {{< badge content="License Text" color="gray" link="https://spdx.org/licenses/AGPL-3.0-or-later.html" icon="scale" >}} | Network copyleft license extending GPL to cover network-distributed software. |
 
 | ID | Extension | Description |
 |:---:|:---|:---|
-| 1810 | {{< alias "vchord" >}} | Vector database plugin for Postgres, written in Rust |
-| 2160 | {{< alias "vchord_bm25" >}} | A postgresql extension for bm25 ranking algorithm |
-| 2400 | {{< alias "citus" >}} | Distributed PostgreSQL as an extension |
-| 2401 | {{< alias "citus_columnar" "citus" >}} | Citus columnar storage engine |
+| 2310 | {{< alias "tin" "lead" >}} | TIN-compatible text search for development and testing |
+| 2320 | {{< alias "stannum" >}} | Experimental TINQL text search with BM25 and segmented indexes |
 
-## GPL-3.0-or-later
+## Artistic-2.0
 
 
 
-| {{< license "GPL-3.0-or-later" >}} | {{< badge content="4 Extensions" color="gray" icon="cube" >}}  |
+| {{< license "Artistic-2.0" >}} | {{< badge content="2 Extensions" color="gray" icon="cube" >}}  |
 |:----|:---|
-| {{< badge content="License Text" color="gray" link="#" icon="scale" >}} | Unknown license |
+| {{< badge content="License Text" color="gray" link="https://opensource.org/license/artistic-2-0" icon="scale" >}} | Artistic License 2.0 for distributing original or modified packages. |
 
 | ID | Extension | Description |
 |:---:|:---|:---|
-| 3550 | {{< alias "unit" "pgunit" >}} | SI units extension |
-| 3830 | {{< alias "debversion" >}} | Debian version number data type |
-| 5240 | {{< alias "qos" "pg_qos" >}} | QoS resource governor extension for PostgreSQL sessions and queries |
-| 7420 | {{< alias "libx509pq" >}} | X.509 certificate parsing and inspection through OpenSSL |
+| 3050 | {{< alias "pldbgapi" "pldebugger" >}} | server-side support for debugging PL/pgSQL functions |
+| 3220 | {{< alias "dbt2" >}} | OSDL-DBT-2 test kit |
 
 ## Timescale
 
@@ -834,58 +869,43 @@ PostgreSQL extension categorized by license.
 | 2300 | {{< alias "pg_icu_parser" >}} | Full text search parser using ICU boundary analysis |
 | 4520 | {{< alias "pg_uuidv7" >}} | Create UUIDv7 values in postgres |
 
-## AGPL-3.0-or-later
-
-
-
-| {{< license "AGPL-3.0-or-later" >}} | {{< badge content="2 Extensions" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="License Text" color="gray" link="#" icon="scale" >}} | Unknown license |
-
-| ID | Extension | Description |
-|:---:|:---|:---|
-| 2310 | {{< alias "tin" "lead" >}} | TIN-compatible text search for development and testing |
-| 2320 | {{< alias "stannum" >}} | Experimental TINQL text search with BM25 and segmented indexes |
-
-## MIT AND BSD-2-Clause
-
-
-
-| {{< license "MIT AND BSD-2-Clause" >}} | {{< badge content="2 Extensions" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="License Text" color="gray" link="#" icon="scale" >}} | Unknown license |
-
-| ID | Extension | Description |
-|:---:|:---|:---|
-| 2330 | {{< alias "pg_tre" >}} | Native PostgreSQL index access method for approximate regular-expression matching |
-| 4430 | {{< alias "xxhash" "pg_xxhash" >}} | xxhash functions for PostgreSQL |
-{.wide .expand}
-
-## Artistic-2.0
-
-
-
-| {{< license "Artistic-2.0" >}} | {{< badge content="2 Extensions" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="License Text" color="gray" link="#" icon="scale" >}} | Unknown license |
-
-| ID | Extension | Description |
-|:---:|:---|:---|
-| 3050 | {{< alias "pldbgapi" "pldebugger" >}} | server-side support for debugging PL/pgSQL functions |
-| 3220 | {{< alias "dbt2" >}} | OSDL-DBT-2 test kit |
-
 ## Elastic-2.0
 
 
 
 | {{< license "Elastic-2.0" >}} | {{< badge content="2 Extensions" color="gray" icon="cube" >}}  |
 |:----|:---|
-| {{< badge content="License Text" color="gray" link="#" icon="scale" >}} | Unknown license |
+| {{< badge content="License Text" color="gray" link="https://www.elastic.co/licensing/elastic-license" icon="scale" >}} | Elastic License 2.0 restricts provision of a managed service. |
 
 | ID | Extension | Description |
 |:---:|:---|:---|
 | 9440 | {{< alias "kafgres" >}} | Kafka protocol broker embedded in PostgreSQL |
 | 9620 | {{< alias "pgmqtt" >}} | CDC-to-MQTT broker for PostgreSQL |
+
+## Artistic-1.0
+
+
+
+| {{< license "Artistic-1.0" >}} | {{< badge content="1 Extensions" color="gray" icon="cube" >}}  |
+|:----|:---|
+| {{< badge content="License Text" color="gray" link="https://spdx.org/licenses/Artistic-1.0.html" icon="scale" >}} | Artistic License 1.0 for distributing original or modified packages. |
+
+| ID | Extension | Description |
+|:---:|:---|:---|
+| 3070 | {{< alias "plprofiler" >}} | server-side support for profiling PL/pgSQL functions |
+
+## 0BSD
+
+
+
+| {{< license "0BSD" >}} | {{< badge content="1 Extensions" color="gray" icon="cube" >}}  |
+|:----|:---|
+| {{< badge content="License Text" color="gray" link="https://opensource.org/license/0bsd" icon="scale" >}} | Public domain equivalent license with no restrictions on use. |
+
+| ID | Extension | Description |
+|:---:|:---|:---|
+| 9100 | {{< alias "orafce" >}} | Functions and operators that emulate a subset of functions and packages from the Oracle RDBMS |
+{.wide .expand}
 
 ## LGPL-2.1
 
@@ -898,78 +918,3 @@ PostgreSQL extension categorized by license.
 | ID | Extension | Description |
 |:---:|:---|:---|
 | 7000 | {{< alias "passwordcheck_cracklib" >}} | Strengthen PostgreSQL user password checks with cracklib |
-
-## MIT OR Apache-2.0
-
-
-
-| {{< license "MIT OR Apache-2.0" >}} | {{< badge content="1 Extensions" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="License Text" color="gray" link="#" icon="scale" >}} | Unknown license |
-
-| ID | Extension | Description |
-|:---:|:---|:---|
-| 1130 | {{< alias "edtf_postgres" >}} | EDTF validation, normalization, date bounds, and temporal relations |
-
-## Apache-2.0 OR MIT
-
-
-
-| {{< license "Apache-2.0 OR MIT" >}} | {{< badge content="1 Extensions" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="License Text" color="gray" link="#" icon="scale" >}} | Unknown license |
-
-| ID | Extension | Description |
-|:---:|:---|:---|
-| 2580 | {{< alias "pg_improv" >}} | Incremental multidimensional models and formula functions over PostgreSQL tables. |
-{.wide .expand}
-
-## Apache-2.0 OR PostgreSQL
-
-
-
-| {{< license "Apache-2.0 OR PostgreSQL" >}} | {{< badge content="1 Extensions" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="License Text" color="gray" link="#" icon="scale" >}} | Unknown license |
-
-| ID | Extension | Description |
-|:---:|:---|:---|
-| 2910 | {{< alias "orioledb" >}} | OrioleDB, the next generation transactional engine |
-
-## Artistic-1.0
-
-
-
-| {{< license "Artistic-1.0" >}} | {{< badge content="1 Extensions" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="License Text" color="gray" link="#" icon="scale" >}} | Unknown license |
-
-| ID | Extension | Description |
-|:---:|:---|:---|
-| 3070 | {{< alias "plprofiler" >}} | server-side support for profiling PL/pgSQL functions |
-
-## Apache-2.0 AND BSD-2-Clause AND MIT
-
-
-
-| {{< license "Apache-2.0 AND BSD-2-Clause AND MIT" >}} | {{< badge content="1 Extensions" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="License Text" color="gray" link="#" icon="scale" >}} | Unknown license |
-
-| ID | Extension | Description |
-|:---:|:---|:---|
-| 4480 | {{< alias "opencc" "pg_opencc" >}} | OpenCC conversion between Simplified Chinese, Traditional Chinese, regional variants and Japanese Shinjitai |
-{.wide .expand}
-
-## 0BSD
-
-
-
-| {{< license "0BSD" >}} | {{< badge content="1 Extensions" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="License Text" color="gray" link="#" icon="scale" >}} | Unknown license |
-
-| ID | Extension | Description |
-|:---:|:---|:---|
-| 9100 | {{< alias "orafce" >}} | Functions and operators that emulate a subset of functions and packages from the Oracle RDBMS |
-{.wide .expand}

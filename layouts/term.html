@@ -2,23 +2,36 @@
 {{- /*
 Site override of OINK's term page.
 
-The theme's term page is a blog index — a dated row per post with an excerpt.
-An extension is neither dated nor prose, and its auto-generated excerpt is the
-first few hundred words of a specification table, which reads as noise. So a
-term lists its members as the same card the home console renders: name,
-description, and the dimension chips that place it in the catalog.
+Uses OINK's unified taxonomy header structure while listing matching extensions
+as catalog cards: name, description, and the dimension chips that place each
+extension in the catalog.
 */ -}}
+{{- $plural := .Data.Plural -}}
 {{- $cats := partialCached "pgext/categories.html" "categories" -}}
 {{- $dims := slice "categories" "languages" "licenses" "repos" -}}
 {{- $zh := eq .Site.Language.Lang "zh" -}}
+{{- $label := partial "taxonomy-label.html" (dict "page" . "key" $plural) -}}
+{{- $icon := partial "taxonomy-icon.html" (dict "page" . "plural" $plural "kind" "taxonomy") -}}
+{{- $headSeg := partial "pgext/term-seg.html" (dict "plural" $plural "term" .LinkTitle) -}}
+{{- $catMeta := cond (eq $plural "categories") (index $cats (upper .LinkTitle)) nil -}}
 
-<div class="td-content">
-  <h1>{{ partial "taxonomy-label.html" (dict "page" . "key" .Data.Singular) }}: {{ .Title }}</h1>
+<div class="td-content td-shell-blog-index">
+  <header class="td-taxonomy-head td-taxonomy-head--term">
+    {{- if not (partial "shell/breadcrumb-enabled.html" .) }}
+    {{- with .Site.GetPage (printf "/%s" $plural) }}
+    <a class="td-taxonomy-head__kicker" href="{{ .RelPermalink }}"><i class="{{ $icon }}" aria-hidden="true"></i>{{ $label }}</a>
+    {{- else }}
+    <span class="td-taxonomy-head__kicker"><i class="{{ $icon }}" aria-hidden="true"></i>{{ $label }}</span>
+    {{- end }}
+    {{- end }}
+    <div class="td-taxonomy-head__row">
+      <span class="td-taxonomy-head__icon{{ if $headSeg }} td-taxonomy-head__icon--pgx{{ end }}"{{ with $headSeg }} style="{{ . | safeCSS }}"{{ end }} aria-hidden="true"><i class="{{ $icon }}"></i></span>
+      <h1 class="td-taxonomy-head__title">{{ .Title }}</h1>
+      <span class="td-taxonomy-head__count">{{ len .Pages }} {{ cond $zh "个扩展" "extensions" }}</span>
+    </div>
+    {{- with $catMeta }}<p class="td-shell-term-summary">{{ .name }}</p>{{ end }}
+  </header>
   {{ with partial "content/render.html" . }}<div class="td-shell-term-summary">{{ . }}</div>{{ end }}
-  <p class="pgx-term-count">
-    <strong>{{ len .Pages }}</strong>
-    <span>{{ cond $zh "个扩展" "extensions" }}</span>
-  </p>
 </div>
 
 <ul class="pgx-wall pgx-wall--term">
@@ -26,14 +39,14 @@ description, and the dimension chips that place it in the catalog.
   {{- $page := . -}}
   {{- $cat := "" -}}
   {{- with .GetTerms "categories" }}{{ $cat = upper (index . 0).LinkTitle }}{{ end -}}
-  <li class="pgx-card is-packaged"{{ if and $cat (index $cats $cat) }} style="--pgx-seg: var(--c-{{ $cat }})"{{ end }}>
+  <li class="pgx-card{{ if .Params.packaged }} is-packaged{{ end }}"{{ if and $cat (index $cats $cat) }} style="--pgx-seg: var(--c-{{ $cat }})"{{ end }}>
     <a class="pgx-card-cover" href="{{ .RelPermalink }}" aria-label="{{ .LinkTitle }}"></a>
     <div class="pgx-card-head"><span class="pgx-card-name">{{ .LinkTitle }}</span></div>
     <p class="pgx-card-desc">{{ .Description }}</p>
     <div class="pgx-card-tags">
-      {{- range $plural := $dims }}
-      {{- range $page.GetTerms $plural }}
-      {{- $seg := partial "pgext/term-seg.html" (dict "plural" $plural "term" .LinkTitle) }}
+      {{- range $dimPlural := $dims }}
+      {{- range $page.GetTerms $dimPlural }}
+      {{- $seg := partial "pgext/term-seg.html" (dict "plural" $dimPlural "term" .LinkTitle) }}
       <a class="pgx-tg{{ if $seg }} pgx-tg--hued{{ end }}"{{ with $seg }} style="{{ . | safeCSS }}"{{ end }} href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
       {{- end }}
       {{- end }}

@@ -1,0 +1,7 @@
+{{- $zh := eq .Page.Language.Lang "zh" -}}
+<p>{{ if $zh }}按分类查阅全部 {{ lang.FormatNumberCustom 0 (len .Page.RegularPages) }} 个扩展的用法。{{ else }}Browse all {{ lang.FormatNumberCustom 0 (len .Page.RegularPages) }} extension guides by category.{{ end }}</p>
+<ul class="pgx-guide-categories">
+  {{ range .Page.Site.Taxonomies.categories.Alphabetical -}}
+    <li><a href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}</a> <small>({{ .Count }})</small></li>
+  {{ end -}}
+</ul>

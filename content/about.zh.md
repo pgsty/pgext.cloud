@@ -15,8 +15,8 @@ breadcrumb: false
 ## 它提供什么
 
 {{< cards cols=3 >}}
-{{< card link="/list" title="扩展目录" icon="clipboard-list" subtitle="收录 2733 个扩展，按分类、语言与许可证建立索引" />}}
-{{< card link="/repo" title="软件仓库" icon="warehouse" subtitle="625 个已打包扩展，构建为签名 RPM / DEB，覆盖 16 个 Linux 目标" />}}
+{{< card link="/list" title="扩展目录" icon="clipboard-list" subtitle="按分类、编程语言和许可证查找扩展用法" />}}
+{{< card link="/repo" title="软件仓库" icon="warehouse" subtitle="按发行版和架构查询已签名的 RPM 与 DEB 包" />}}
 {{< card link="/pig" title="包管理器" icon="cash" subtitle="一个命令行工具，用扩展本名安装内核与扩展" />}}
 {{< /cards >}}
 
@@ -44,7 +44,8 @@ PGEXT.CLOUD 由 [**PGSTY**](https://github.com/pgsty) / [**Vonng**](https://vonn
 | GitHub 仓库 | 内容 |
 |:------------|:-----|
 | [github.com/pgsty](https://github.com/pgsty) | **PGSTY** 组织主页 |
-| [github.com/pgsty/pgext](https://github.com/pgsty/pgext) | 本网站、扩展元数据，以及生成两者的工具 |
+| [github.com/pgsty/pgext](https://github.com/pgsty/pgext) | 扩展元数据、用法源稿与目录命令行工具 |
+| [github.com/pgsty/pgext.cloud](https://github.com/pgsty/pgext.cloud) | 本静态网站的 Hugo 源码 |
 | [github.com/pgsty/pigsty](https://github.com/pgsty/pigsty) | 构建于其上的 PostgreSQL 发行版 |
 | [github.com/pgsty/pig](https://github.com/pgsty/pig) | `pig` 包管理器 |
 | [github.com/pgsty/rpm](https://github.com/pgsty/rpm) | RPM 构建规范 |
@@ -53,6 +54,6 @@ PGEXT.CLOUD 由 [**PGSTY**](https://github.com/pgsty) / [**Vonng**](https://vonn
 
 ## 参与贡献
 
-最有用的贡献是一处订正。如果发现扩展缺失、版本过期、许可证标错，或者某个软件包装不上，请到 [pgsty/pgext](https://github.com/pgsty/pgext/issues) 提一个 issue —— 那 625 个已打包扩展里，有相当一部分正是这么来的。
+最有用的贡献是一处订正。如果发现扩展缺失、版本过期、许可证标错，或者某个软件包装不上，请到 [pgsty/pgext](https://github.com/pgsty/pgext/issues) 提一个 issue。
 
 延伸阅读：[***PostgreSQL 正在吞噬数据库世界***](https://pigsty.cc/blog/db/pg-is-eating-db-world/)。

@@ -3,14 +3,16 @@ title: "floatfile"
 linkTitle: "floatfile"
 description: "Simple file storage for arrays of floats"
 weight: 4280
+pgext_generated: true
 categories: ["UTIL"]
+packaged: true
 languages: ["C"]
 licenses: ["MIT"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**floatfile**](https://github.com/pjungwir/floatfile) : Simple file storage for arrays of floats
+[**floatfile**](https://github.com/pjungwir/floatfile) · Simple file storage for arrays of floats
 
 
 ## Overview
@@ -36,54 +38,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.3.1` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `floatfile` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.3.1` | {{< bg "18" "floatfile_18" "green" >}} {{< bg "17" "floatfile_17" "green" >}} {{< bg "16" "floatfile_16" "green" >}} {{< bg "15" "floatfile_15" "green" >}} {{< bg "14" "floatfile_14" "green" >}} | `floatfile_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.3.1` | {{< bg "18" "postgresql-18-floatfile" "green" >}} {{< bg "17" "postgresql-17-floatfile" "green" >}} {{< bg "16" "postgresql-16-floatfile" "green" >}} {{< bg "15" "postgresql-15-floatfile" "green" >}} {{< bg "14" "postgresql-14-floatfile" "green" >}} | `postgresql-$v-floatfile` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.3.1` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `floatfile` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.3.1` | {{< bg "19" "floatfile_19" "green" >}} {{< bg "18" "floatfile_18" "green" >}} {{< bg "17" "floatfile_17" "green" >}} {{< bg "16" "floatfile_16" "green" >}} {{< bg "15" "floatfile_15" "green" >}} | `floatfile_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.3.1` | {{< bg "19" "postgresql-19-floatfile" "green" >}} {{< bg "18" "postgresql-18-floatfile" "green" >}} {{< bg "17" "postgresql-17-floatfile" "green" >}} {{< bg "16" "postgresql-16-floatfile" "green" >}} {{< bg "15" "postgresql-15-floatfile" "green" >}} | `postgresql-$v-floatfile` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-14-floatfile : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-14-floatfile : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-14-floatfile : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-14-floatfile : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-14-floatfile : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-14-floatfile : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-14-floatfile : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-14-floatfile : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-14-floatfile : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-14-floatfile : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "floatfile_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "floatfile_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "floatfile_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-19-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-19-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-19-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-19-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-19-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-19-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-19-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-19-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-19-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-19-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-18-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-17-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-16-floatfile : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.1" "postgresql-15-floatfile : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `floatfile_19` | `1.3.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 54.5 KiB | [floatfile_19-1.3.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/floatfile_19-1.3.1-1PGSTY.el9.x86_64.rpm) |
+| `floatfile_19` | `1.3.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 53.4 KiB | [floatfile_19-1.3.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/floatfile_19-1.3.1-1PGSTY.el9.aarch64.rpm) |
+| `floatfile_19` | `1.3.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 55.5 KiB | [floatfile_19-1.3.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/floatfile_19-1.3.1-1PGSTY.el10.x86_64.rpm) |
+| `floatfile_19` | `1.3.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 54.3 KiB | [floatfile_19-1.3.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/floatfile_19-1.3.1-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-floatfile` | `1.3.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 44.5 KiB | [postgresql-19-floatfile_1.3.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-19-floatfile_1.3.1-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-floatfile` | `1.3.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 43.1 KiB | [postgresql-19-floatfile_1.3.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-19-floatfile_1.3.1-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-floatfile` | `1.3.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 45.0 KiB | [postgresql-19-floatfile_1.3.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-19-floatfile_1.3.1-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-floatfile` | `1.3.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 43.6 KiB | [postgresql-19-floatfile_1.3.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-19-floatfile_1.3.1-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-floatfile` | `1.3.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 46.8 KiB | [postgresql-19-floatfile_1.3.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-19-floatfile_1.3.1-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-floatfile` | `1.3.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 46.0 KiB | [postgresql-19-floatfile_1.3.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-19-floatfile_1.3.1-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-floatfile` | `1.3.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 46.9 KiB | [postgresql-19-floatfile_1.3.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-19-floatfile_1.3.1-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-floatfile` | `1.3.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 45.7 KiB | [postgresql-19-floatfile_1.3.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-19-floatfile_1.3.1-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-floatfile` | `1.3.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 46.9 KiB | [postgresql-19-floatfile_1.3.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-19-floatfile_1.3.1-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-floatfile` | `1.3.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 46.4 KiB | [postgresql-19-floatfile_1.3.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-19-floatfile_1.3.1-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `floatfile_18` | `1.3.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 27.4 KiB | [floatfile_18-1.3.1-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/floatfile_18-1.3.1-1PIGSTY.el8.x86_64.rpm) |
-| `floatfile_18` | `1.3.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 27.0 KiB | [floatfile_18-1.3.1-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/floatfile_18-1.3.1-1PIGSTY.el8.aarch64.rpm) |
-| `floatfile_18` | `1.3.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 27.9 KiB | [floatfile_18-1.3.1-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/floatfile_18-1.3.1-1PIGSTY.el9.x86_64.rpm) |
-| `floatfile_18` | `1.3.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 26.8 KiB | [floatfile_18-1.3.1-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/floatfile_18-1.3.1-1PIGSTY.el9.aarch64.rpm) |
-| `floatfile_18` | `1.3.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.6 KiB | [floatfile_18-1.3.1-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/floatfile_18-1.3.1-1PIGSTY.el10.x86_64.rpm) |
-| `floatfile_18` | `1.3.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 27.0 KiB | [floatfile_18-1.3.1-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/floatfile_18-1.3.1-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-floatfile` | `1.3.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 44.4 KiB | [postgresql-18-floatfile_1.3.1-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-floatfile` | `1.3.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 43.0 KiB | [postgresql-18-floatfile_1.3.1-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-floatfile` | `1.3.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 44.8 KiB | [postgresql-18-floatfile_1.3.1-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-floatfile` | `1.3.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 43.5 KiB | [postgresql-18-floatfile_1.3.1-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-floatfile` | `1.3.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 46.7 KiB | [postgresql-18-floatfile_1.3.1-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-floatfile` | `1.3.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 45.9 KiB | [postgresql-18-floatfile_1.3.1-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-floatfile` | `1.3.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 46.9 KiB | [postgresql-18-floatfile_1.3.1-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PIGSTY~noble_amd64.deb) |
-| `postgresql-18-floatfile` | `1.3.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 45.6 KiB | [postgresql-18-floatfile_1.3.1-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PIGSTY~noble_arm64.deb) |
-| `postgresql-18-floatfile` | `1.3.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 46.8 KiB | [postgresql-18-floatfile_1.3.1-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-floatfile` | `1.3.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 46.3 KiB | [postgresql-18-floatfile_1.3.1-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PIGSTY~resolute_arm64.deb) |
+| `floatfile_18` | `1.3.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 53.0 KiB | [floatfile_18-1.3.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/floatfile_18-1.3.1-1PGSTY.el8.x86_64.rpm) |
+| `floatfile_18` | `1.3.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 52.0 KiB | [floatfile_18-1.3.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/floatfile_18-1.3.1-1PGSTY.el8.aarch64.rpm) |
+| `floatfile_18` | `1.3.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 54.5 KiB | [floatfile_18-1.3.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/floatfile_18-1.3.1-1PGSTY.el9.x86_64.rpm) |
+| `floatfile_18` | `1.3.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 53.4 KiB | [floatfile_18-1.3.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/floatfile_18-1.3.1-1PGSTY.el9.aarch64.rpm) |
+| `floatfile_18` | `1.3.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 55.5 KiB | [floatfile_18-1.3.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/floatfile_18-1.3.1-1PGSTY.el10.x86_64.rpm) |
+| `floatfile_18` | `1.3.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 54.3 KiB | [floatfile_18-1.3.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/floatfile_18-1.3.1-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-floatfile` | `1.3.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 44.5 KiB | [postgresql-18-floatfile_1.3.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-floatfile` | `1.3.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 43.1 KiB | [postgresql-18-floatfile_1.3.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-floatfile` | `1.3.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 45.0 KiB | [postgresql-18-floatfile_1.3.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-floatfile` | `1.3.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 43.6 KiB | [postgresql-18-floatfile_1.3.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-floatfile` | `1.3.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 46.8 KiB | [postgresql-18-floatfile_1.3.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-floatfile` | `1.3.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 46.0 KiB | [postgresql-18-floatfile_1.3.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-floatfile` | `1.3.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 46.9 KiB | [postgresql-18-floatfile_1.3.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-floatfile` | `1.3.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 45.7 KiB | [postgresql-18-floatfile_1.3.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-floatfile` | `1.3.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 46.9 KiB | [postgresql-18-floatfile_1.3.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-floatfile` | `1.3.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 46.4 KiB | [postgresql-18-floatfile_1.3.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-18-floatfile_1.3.1-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -91,22 +114,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `floatfile_17` | `1.3.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 27.4 KiB | [floatfile_17-1.3.1-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/floatfile_17-1.3.1-1PIGSTY.el8.x86_64.rpm) |
-| `floatfile_17` | `1.3.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 27.0 KiB | [floatfile_17-1.3.1-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/floatfile_17-1.3.1-1PIGSTY.el8.aarch64.rpm) |
-| `floatfile_17` | `1.3.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 27.9 KiB | [floatfile_17-1.3.1-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/floatfile_17-1.3.1-1PIGSTY.el9.x86_64.rpm) |
-| `floatfile_17` | `1.3.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 26.8 KiB | [floatfile_17-1.3.1-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/floatfile_17-1.3.1-1PIGSTY.el9.aarch64.rpm) |
-| `floatfile_17` | `1.3.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.6 KiB | [floatfile_17-1.3.1-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/floatfile_17-1.3.1-1PIGSTY.el10.x86_64.rpm) |
-| `floatfile_17` | `1.3.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 27.0 KiB | [floatfile_17-1.3.1-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/floatfile_17-1.3.1-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-floatfile` | `1.3.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 44.5 KiB | [postgresql-17-floatfile_1.3.1-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-floatfile` | `1.3.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 43.0 KiB | [postgresql-17-floatfile_1.3.1-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-floatfile` | `1.3.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 44.9 KiB | [postgresql-17-floatfile_1.3.1-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-17-floatfile` | `1.3.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 43.5 KiB | [postgresql-17-floatfile_1.3.1-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-17-floatfile` | `1.3.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 47.9 KiB | [postgresql-17-floatfile_1.3.1-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-floatfile` | `1.3.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 47.2 KiB | [postgresql-17-floatfile_1.3.1-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-floatfile` | `1.3.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 46.8 KiB | [postgresql-17-floatfile_1.3.1-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PIGSTY~noble_amd64.deb) |
-| `postgresql-17-floatfile` | `1.3.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 45.6 KiB | [postgresql-17-floatfile_1.3.1-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PIGSTY~noble_arm64.deb) |
-| `postgresql-17-floatfile` | `1.3.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 46.8 KiB | [postgresql-17-floatfile_1.3.1-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-17-floatfile` | `1.3.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 46.3 KiB | [postgresql-17-floatfile_1.3.1-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PIGSTY~resolute_arm64.deb) |
+| `floatfile_17` | `1.3.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 52.9 KiB | [floatfile_17-1.3.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/floatfile_17-1.3.1-1PGSTY.el8.x86_64.rpm) |
+| `floatfile_17` | `1.3.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 52.0 KiB | [floatfile_17-1.3.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/floatfile_17-1.3.1-1PGSTY.el8.aarch64.rpm) |
+| `floatfile_17` | `1.3.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 54.5 KiB | [floatfile_17-1.3.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/floatfile_17-1.3.1-1PGSTY.el9.x86_64.rpm) |
+| `floatfile_17` | `1.3.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 53.4 KiB | [floatfile_17-1.3.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/floatfile_17-1.3.1-1PGSTY.el9.aarch64.rpm) |
+| `floatfile_17` | `1.3.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 55.4 KiB | [floatfile_17-1.3.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/floatfile_17-1.3.1-1PGSTY.el10.x86_64.rpm) |
+| `floatfile_17` | `1.3.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 54.2 KiB | [floatfile_17-1.3.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/floatfile_17-1.3.1-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-floatfile` | `1.3.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 44.6 KiB | [postgresql-17-floatfile_1.3.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-floatfile` | `1.3.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 43.1 KiB | [postgresql-17-floatfile_1.3.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-floatfile` | `1.3.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 45.0 KiB | [postgresql-17-floatfile_1.3.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-floatfile` | `1.3.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 43.6 KiB | [postgresql-17-floatfile_1.3.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-floatfile` | `1.3.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 48.0 KiB | [postgresql-17-floatfile_1.3.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-floatfile` | `1.3.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 47.3 KiB | [postgresql-17-floatfile_1.3.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-floatfile` | `1.3.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 47.0 KiB | [postgresql-17-floatfile_1.3.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-floatfile` | `1.3.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 45.7 KiB | [postgresql-17-floatfile_1.3.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-floatfile` | `1.3.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 46.9 KiB | [postgresql-17-floatfile_1.3.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-floatfile` | `1.3.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 46.4 KiB | [postgresql-17-floatfile_1.3.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-17-floatfile_1.3.1-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -114,22 +137,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `floatfile_16` | `1.3.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 27.4 KiB | [floatfile_16-1.3.1-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/floatfile_16-1.3.1-1PIGSTY.el8.x86_64.rpm) |
-| `floatfile_16` | `1.3.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 27.0 KiB | [floatfile_16-1.3.1-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/floatfile_16-1.3.1-1PIGSTY.el8.aarch64.rpm) |
-| `floatfile_16` | `1.3.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 27.9 KiB | [floatfile_16-1.3.1-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/floatfile_16-1.3.1-1PIGSTY.el9.x86_64.rpm) |
-| `floatfile_16` | `1.3.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 26.8 KiB | [floatfile_16-1.3.1-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/floatfile_16-1.3.1-1PIGSTY.el9.aarch64.rpm) |
-| `floatfile_16` | `1.3.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.6 KiB | [floatfile_16-1.3.1-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/floatfile_16-1.3.1-1PIGSTY.el10.x86_64.rpm) |
-| `floatfile_16` | `1.3.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 27.0 KiB | [floatfile_16-1.3.1-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/floatfile_16-1.3.1-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-16-floatfile` | `1.3.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 44.5 KiB | [postgresql-16-floatfile_1.3.1-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-16-floatfile` | `1.3.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 42.9 KiB | [postgresql-16-floatfile_1.3.1-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-16-floatfile` | `1.3.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 44.9 KiB | [postgresql-16-floatfile_1.3.1-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-16-floatfile` | `1.3.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 43.5 KiB | [postgresql-16-floatfile_1.3.1-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-16-floatfile` | `1.3.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 47.9 KiB | [postgresql-16-floatfile_1.3.1-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-16-floatfile` | `1.3.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 47.2 KiB | [postgresql-16-floatfile_1.3.1-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-16-floatfile` | `1.3.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 46.8 KiB | [postgresql-16-floatfile_1.3.1-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PIGSTY~noble_amd64.deb) |
-| `postgresql-16-floatfile` | `1.3.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 45.6 KiB | [postgresql-16-floatfile_1.3.1-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PIGSTY~noble_arm64.deb) |
-| `postgresql-16-floatfile` | `1.3.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 46.8 KiB | [postgresql-16-floatfile_1.3.1-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-16-floatfile` | `1.3.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 46.3 KiB | [postgresql-16-floatfile_1.3.1-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PIGSTY~resolute_arm64.deb) |
+| `floatfile_16` | `1.3.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 52.9 KiB | [floatfile_16-1.3.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/floatfile_16-1.3.1-1PGSTY.el8.x86_64.rpm) |
+| `floatfile_16` | `1.3.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 52.0 KiB | [floatfile_16-1.3.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/floatfile_16-1.3.1-1PGSTY.el8.aarch64.rpm) |
+| `floatfile_16` | `1.3.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 54.4 KiB | [floatfile_16-1.3.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/floatfile_16-1.3.1-1PGSTY.el9.x86_64.rpm) |
+| `floatfile_16` | `1.3.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 53.4 KiB | [floatfile_16-1.3.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/floatfile_16-1.3.1-1PGSTY.el9.aarch64.rpm) |
+| `floatfile_16` | `1.3.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 55.4 KiB | [floatfile_16-1.3.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/floatfile_16-1.3.1-1PGSTY.el10.x86_64.rpm) |
+| `floatfile_16` | `1.3.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 54.2 KiB | [floatfile_16-1.3.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/floatfile_16-1.3.1-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-floatfile` | `1.3.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 44.6 KiB | [postgresql-16-floatfile_1.3.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-floatfile` | `1.3.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 43.1 KiB | [postgresql-16-floatfile_1.3.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-floatfile` | `1.3.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 45.0 KiB | [postgresql-16-floatfile_1.3.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-floatfile` | `1.3.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 43.5 KiB | [postgresql-16-floatfile_1.3.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-floatfile` | `1.3.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 48.1 KiB | [postgresql-16-floatfile_1.3.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-floatfile` | `1.3.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 47.3 KiB | [postgresql-16-floatfile_1.3.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-floatfile` | `1.3.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 46.9 KiB | [postgresql-16-floatfile_1.3.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-floatfile` | `1.3.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 45.7 KiB | [postgresql-16-floatfile_1.3.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-floatfile` | `1.3.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 46.9 KiB | [postgresql-16-floatfile_1.3.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-floatfile` | `1.3.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 46.4 KiB | [postgresql-16-floatfile_1.3.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-16-floatfile_1.3.1-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -137,45 +160,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `floatfile_15` | `1.3.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 27.5 KiB | [floatfile_15-1.3.1-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/floatfile_15-1.3.1-1PIGSTY.el8.x86_64.rpm) |
-| `floatfile_15` | `1.3.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 27.0 KiB | [floatfile_15-1.3.1-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/floatfile_15-1.3.1-1PIGSTY.el8.aarch64.rpm) |
-| `floatfile_15` | `1.3.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 28.1 KiB | [floatfile_15-1.3.1-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/floatfile_15-1.3.1-1PIGSTY.el9.x86_64.rpm) |
-| `floatfile_15` | `1.3.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 27.0 KiB | [floatfile_15-1.3.1-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/floatfile_15-1.3.1-1PIGSTY.el9.aarch64.rpm) |
-| `floatfile_15` | `1.3.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.4 KiB | [floatfile_15-1.3.1-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/floatfile_15-1.3.1-1PIGSTY.el10.x86_64.rpm) |
-| `floatfile_15` | `1.3.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 26.9 KiB | [floatfile_15-1.3.1-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/floatfile_15-1.3.1-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-15-floatfile` | `1.3.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 44.6 KiB | [postgresql-15-floatfile_1.3.1-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-15-floatfile` | `1.3.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 43.1 KiB | [postgresql-15-floatfile_1.3.1-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-15-floatfile` | `1.3.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 45.0 KiB | [postgresql-15-floatfile_1.3.1-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-15-floatfile` | `1.3.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 43.7 KiB | [postgresql-15-floatfile_1.3.1-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-15-floatfile` | `1.3.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 48.1 KiB | [postgresql-15-floatfile_1.3.1-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-15-floatfile` | `1.3.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 47.4 KiB | [postgresql-15-floatfile_1.3.1-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-15-floatfile` | `1.3.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 46.6 KiB | [postgresql-15-floatfile_1.3.1-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PIGSTY~noble_amd64.deb) |
-| `postgresql-15-floatfile` | `1.3.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 45.6 KiB | [postgresql-15-floatfile_1.3.1-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PIGSTY~noble_arm64.deb) |
-| `postgresql-15-floatfile` | `1.3.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 46.6 KiB | [postgresql-15-floatfile_1.3.1-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-15-floatfile` | `1.3.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 46.2 KiB | [postgresql-15-floatfile_1.3.1-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PIGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `floatfile_14` | `1.3.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 27.5 KiB | [floatfile_14-1.3.1-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/floatfile_14-1.3.1-1PIGSTY.el8.x86_64.rpm) |
-| `floatfile_14` | `1.3.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 27.1 KiB | [floatfile_14-1.3.1-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/floatfile_14-1.3.1-1PIGSTY.el8.aarch64.rpm) |
-| `floatfile_14` | `1.3.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 28.0 KiB | [floatfile_14-1.3.1-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/floatfile_14-1.3.1-1PIGSTY.el9.x86_64.rpm) |
-| `floatfile_14` | `1.3.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 26.9 KiB | [floatfile_14-1.3.1-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/floatfile_14-1.3.1-1PIGSTY.el9.aarch64.rpm) |
-| `floatfile_14` | `1.3.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.4 KiB | [floatfile_14-1.3.1-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/floatfile_14-1.3.1-1PIGSTY.el10.x86_64.rpm) |
-| `floatfile_14` | `1.3.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 26.9 KiB | [floatfile_14-1.3.1-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/floatfile_14-1.3.1-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-14-floatfile` | `1.3.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 44.5 KiB | [postgresql-14-floatfile_1.3.1-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-14-floatfile_1.3.1-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-14-floatfile` | `1.3.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 43.1 KiB | [postgresql-14-floatfile_1.3.1-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-14-floatfile_1.3.1-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-14-floatfile` | `1.3.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 44.9 KiB | [postgresql-14-floatfile_1.3.1-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-14-floatfile_1.3.1-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-14-floatfile` | `1.3.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 43.6 KiB | [postgresql-14-floatfile_1.3.1-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-14-floatfile_1.3.1-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-14-floatfile` | `1.3.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 48.1 KiB | [postgresql-14-floatfile_1.3.1-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-14-floatfile_1.3.1-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-14-floatfile` | `1.3.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 47.4 KiB | [postgresql-14-floatfile_1.3.1-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-14-floatfile_1.3.1-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-14-floatfile` | `1.3.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 46.6 KiB | [postgresql-14-floatfile_1.3.1-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-14-floatfile_1.3.1-1PIGSTY~noble_amd64.deb) |
-| `postgresql-14-floatfile` | `1.3.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 45.5 KiB | [postgresql-14-floatfile_1.3.1-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-14-floatfile_1.3.1-1PIGSTY~noble_arm64.deb) |
-| `postgresql-14-floatfile` | `1.3.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 46.5 KiB | [postgresql-14-floatfile_1.3.1-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-14-floatfile_1.3.1-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-14-floatfile` | `1.3.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 46.2 KiB | [postgresql-14-floatfile_1.3.1-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-14-floatfile_1.3.1-1PIGSTY~resolute_arm64.deb) |
+| `floatfile_15` | `1.3.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 53.0 KiB | [floatfile_15-1.3.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/floatfile_15-1.3.1-1PGSTY.el8.x86_64.rpm) |
+| `floatfile_15` | `1.3.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 52.0 KiB | [floatfile_15-1.3.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/floatfile_15-1.3.1-1PGSTY.el8.aarch64.rpm) |
+| `floatfile_15` | `1.3.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 54.6 KiB | [floatfile_15-1.3.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/floatfile_15-1.3.1-1PGSTY.el9.x86_64.rpm) |
+| `floatfile_15` | `1.3.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 53.5 KiB | [floatfile_15-1.3.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/floatfile_15-1.3.1-1PGSTY.el9.aarch64.rpm) |
+| `floatfile_15` | `1.3.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 55.2 KiB | [floatfile_15-1.3.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/floatfile_15-1.3.1-1PGSTY.el10.x86_64.rpm) |
+| `floatfile_15` | `1.3.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 54.1 KiB | [floatfile_15-1.3.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/floatfile_15-1.3.1-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-floatfile` | `1.3.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 44.7 KiB | [postgresql-15-floatfile_1.3.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-floatfile` | `1.3.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 43.2 KiB | [postgresql-15-floatfile_1.3.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-floatfile` | `1.3.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 45.1 KiB | [postgresql-15-floatfile_1.3.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-floatfile` | `1.3.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 43.8 KiB | [postgresql-15-floatfile_1.3.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-floatfile` | `1.3.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 48.2 KiB | [postgresql-15-floatfile_1.3.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-floatfile` | `1.3.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 47.5 KiB | [postgresql-15-floatfile_1.3.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-floatfile` | `1.3.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 46.7 KiB | [postgresql-15-floatfile_1.3.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-floatfile` | `1.3.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 45.7 KiB | [postgresql-15-floatfile_1.3.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-floatfile` | `1.3.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 46.6 KiB | [postgresql-15-floatfile_1.3.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-floatfile` | `1.3.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 46.3 KiB | [postgresql-15-floatfile_1.3.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/floatfile/postgresql-15-floatfile_1.3.1-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -184,7 +184,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/pjungwir/floatfile" title="Repository" icon="github" subtitle="github.com/pjungwir/floatfile" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="floatfile-1.3.1.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/floatfile-1.3.1.tar.gz" title="Source file" icon="clipboard-list" subtitle="floatfile-1.3.1.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -204,13 +204,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install floatfile;		# install via package name, for the active PG version
+pig install floatfile;		# install by package name
 
+pig install floatfile -v 19;   # install for PG 19
 pig install floatfile -v 18;   # install for PG 18
 pig install floatfile -v 17;   # install for PG 17
 pig install floatfile -v 16;   # install for PG 16
 pig install floatfile -v 15;   # install for PG 15
-pig install floatfile -v 14;   # install for PG 14
 
 ```
 

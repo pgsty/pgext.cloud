@@ -3,21 +3,23 @@ title: "citus_columnar"
 linkTitle: "citus_columnar"
 description: "Citus columnar storage engine"
 weight: 2401
+pgext_generated: true
 categories: ["OLAP"]
+packaged: true
 languages: ["C"]
 licenses: ["AGPL-3.0-only"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**citus**](https://github.com/citusdata/citus) : Citus columnar storage engine
+[**citus**](https://github.com/citusdata/citus) · Citus columnar storage engine
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **2401** | {{< badge content="citus_columnar" link="https://github.com/citusdata/citus" >}} | {{< ext "citus_columnar" "citus" >}} | `14.3.0` | {{< category "OLAP" >}} | {{< license "AGPL-3.0-only" >}} | {{< language "C" >}} |
+| **2401** | {{< badge content="citus_columnar" link="https://github.com/citusdata/citus" >}} | {{< ext "citus_columnar" "citus" >}} | `15.0.0` | {{< category "OLAP" >}} | {{< license "AGPL-3.0-only" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 
@@ -33,37 +35,37 @@ page_width: full
 |   **See Also**    | {{< ext "pg_mooncake" >}} {{< ext "columnar" >}} {{< ext "storage_engine" >}} {{< ext "orioledb" >}} {{< ext "pg_sorted_heap" >}} |
 |    **Siblings**   | {{< ext "citus" >}} |
 
-> [!Note] SQL 14.3-1; no preload; conflicts with Hydra Columnar.
+> [!Note] SQL 15.0-1 on PG17–19. Conflicts with Hydra Columnar.
 
 
 ## Packages
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `14.3.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "red" >}} {{< bg "14" "" "red" >}} | `citus` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `14.3.0` | {{< bg "18" "citus_18" "green" >}} {{< bg "17" "citus_17" "green" >}} {{< bg "16" "citus_16" "green" >}} {{< bg "15" "citus_15" "red" >}} {{< bg "14" "citus_14" "red" >}} | `citus_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `14.3.0` | {{< bg "18" "postgresql-18-citus" "green" >}} {{< bg "17" "postgresql-17-citus" "green" >}} {{< bg "16" "postgresql-16-citus" "green" >}} {{< bg "15" "postgresql-15-citus" "red" >}} {{< bg "14" "postgresql-14-citus" "red" >}} | `postgresql-$v-citus` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `15.0.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} | `citus` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `15.0.0` | {{< bg "19" "citus_19" "green" >}} {{< bg "18" "citus_18" "green" >}} {{< bg "17" "citus_17" "green" >}} {{< bg "16" "citus_16" "green" >}} {{< bg "15" "citus_15" "green" >}} | `citus_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `15.0.0` | {{< bg "19" "postgresql-19-citus" "green" >}} {{< bg "18" "postgresql-18-citus" "green" >}} {{< bg "17" "postgresql-17-citus" "green" >}} {{< bg "16" "postgresql-16-citus" "green" >}} {{< bg "15" "postgresql-15-citus" "green" >}} | `postgresql-$v-citus` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 14.3.0" "citus_18 : AVAIL 5" "green" >}} | {{< bg "PIGSTY 14.3.0" "citus_17 : AVAIL 11" "green" >}} | {{< bg "PIGSTY 14.3.0" "citus_16 : AVAIL 18" "green" >}} | {{< bg "PIGSTY 13.5.0" "citus_15 : AVAIL 22" "green" >}} | {{< bg "PGDG 13.0.0" "citus_14 : AVAIL 28" "blue" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 14.3.0" "citus_18 : AVAIL 5" "green" >}} | {{< bg "PIGSTY 14.3.0" "citus_17 : AVAIL 11" "green" >}} | {{< bg "PIGSTY 14.3.0" "citus_16 : AVAIL 18" "green" >}} | {{< bg "PIGSTY 13.5.0" "citus_15 : AVAIL 21" "green" >}} | {{< bg "PGDG 13.0.0" "citus_14 : AVAIL 15" "blue" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 14.3.0" "citus_18 : AVAIL 7" "green" >}} | {{< bg "PIGSTY 14.3.0" "citus_17 : AVAIL 13" "green" >}} | {{< bg "PIGSTY 14.3.0" "citus_16 : AVAIL 20" "green" >}} | {{< bg "PIGSTY 13.5.0" "citus_15 : AVAIL 22" "green" >}} | {{< bg "PGDG 13.0.0" "citus_14 : AVAIL 25" "blue" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 14.3.0" "citus_18 : AVAIL 7" "green" >}} | {{< bg "PIGSTY 14.3.0" "citus_17 : AVAIL 13" "green" >}} | {{< bg "PIGSTY 14.3.0" "citus_16 : AVAIL 20" "green" >}} | {{< bg "PIGSTY 13.5.0" "citus_15 : AVAIL 22" "green" >}} | {{< bg "PGDG 13.0.0" "citus_14 : AVAIL 15" "blue" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 14.3.0" "citus_18 : AVAIL 7" "green" >}} | {{< bg "PIGSTY 14.3.0" "citus_17 : AVAIL 11" "green" >}} | {{< bg "PIGSTY 14.3.0" "citus_16 : AVAIL 11" "green" >}} | {{< bg "PIGSTY 13.5.0" "citus_15 : AVAIL 5" "green" >}} | {{< bg "PIGSTY 13.0.0" "citus_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 14.3.0" "citus_18 : AVAIL 7" "green" >}} | {{< bg "PIGSTY 14.3.0" "citus_17 : AVAIL 11" "green" >}} | {{< bg "PIGSTY 14.3.0" "citus_16 : AVAIL 11" "green" >}} | {{< bg "PIGSTY 13.5.0" "citus_15 : AVAIL 5" "green" >}} | {{< bg "PIGSTY 13.0.0" "citus_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.5.0" "postgresql-15-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.0.0" "postgresql-14-citus : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.5.0" "postgresql-15-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.0.0" "postgresql-14-citus : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.5.0" "postgresql-15-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.0.0" "postgresql-14-citus : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.5.0" "postgresql-15-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.0.0" "postgresql-14-citus : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.5.0" "postgresql-15-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.0.0" "postgresql-14-citus : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.5.0" "postgresql-15-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.0.0" "postgresql-14-citus : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.5.0" "postgresql-15-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.0.0" "postgresql-14-citus : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.5.0" "postgresql-15-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.0.0" "postgresql-14-citus : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.5.0" "postgresql-15-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.0.0" "postgresql-14-citus : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.3.0" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.5.0" "postgresql-15-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.0.0" "postgresql-14-citus : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "citus_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 15.0.0" "citus_18 : AVAIL 7" "green" >}} | {{< bg "PIGSTY 15.0.0" "citus_17 : AVAIL 13" "green" >}} | {{< bg "PIGSTY 14.4.1" "citus_16 : AVAIL 20" "green" >}} | {{< bg "PIGSTY 13.6.0" "citus_15 : AVAIL 22" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "citus_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 15.0.0" "citus_18 : AVAIL 7" "green" >}} | {{< bg "PIGSTY 15.0.0" "citus_17 : AVAIL 13" "green" >}} | {{< bg "PIGSTY 14.4.1" "citus_16 : AVAIL 20" "green" >}} | {{< bg "PIGSTY 13.6.0" "citus_15 : AVAIL 21" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 15.0.0" "citus_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "citus_18 : AVAIL 16" "green" >}} | {{< bg "PIGSTY 15.0.0" "citus_17 : AVAIL 22" "green" >}} | {{< bg "PIGSTY 14.4.1" "citus_16 : AVAIL 29" "green" >}} | {{< bg "PIGSTY 13.6.0" "citus_15 : AVAIL 22" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 15.0.0" "citus_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "citus_18 : AVAIL 16" "green" >}} | {{< bg "PIGSTY 15.0.0" "citus_17 : AVAIL 22" "green" >}} | {{< bg "PIGSTY 14.4.1" "citus_16 : AVAIL 29" "green" >}} | {{< bg "PIGSTY 13.6.0" "citus_15 : AVAIL 22" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 15.0.0" "citus_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "citus_18 : AVAIL 16" "green" >}} | {{< bg "PIGSTY 15.0.0" "citus_17 : AVAIL 20" "green" >}} | {{< bg "PIGSTY 14.4.1" "citus_16 : AVAIL 20" "green" >}} | {{< bg "PIGSTY 13.6.0" "citus_15 : AVAIL 5" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 15.0.0" "citus_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "citus_18 : AVAIL 16" "green" >}} | {{< bg "PIGSTY 15.0.0" "citus_17 : AVAIL 20" "green" >}} | {{< bg "PIGSTY 14.4.1" "citus_16 : AVAIL 20" "green" >}} | {{< bg "PIGSTY 13.6.0" "citus_15 : AVAIL 5" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-19-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.4.1" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.6.0" "postgresql-15-citus : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-19-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.4.1" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.6.0" "postgresql-15-citus : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-19-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.4.1" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.6.0" "postgresql-15-citus : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-19-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.4.1" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.6.0" "postgresql-15-citus : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-19-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.4.1" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.6.0" "postgresql-15-citus : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-19-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.4.1" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.6.0" "postgresql-15-citus : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-19-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.4.1" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.6.0" "postgresql-15-citus : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-19-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.4.1" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.6.0" "postgresql-15-citus : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-19-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.4.1" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.6.0" "postgresql-15-citus : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-19-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-18-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 15.0.0" "postgresql-17-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 14.4.1" "postgresql-16-citus : AVAIL 1" "green" >}} | {{< bg "PIGSTY 13.6.0" "postgresql-15-citus : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
@@ -71,7 +73,10 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/citusdata/citus" title="Repository" icon="github" subtitle="github.com/citusdata/citus" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="citus-14.3.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/citus-15.0.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="citus-15.0.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/citus-14.4.1.tar.gz" title="Source file" icon="clipboard-list" subtitle="citus-14.4.1.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/citus-13.6.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="citus-13.6.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/citus-12.1.18.tar.gz" title="Source file" icon="clipboard-list" subtitle="citus-12.1.18.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -91,12 +96,12 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install citus;		# install via package name, for the active PG version
-pig install citus_columnar;		# install by extension name, for the current active PG version
+pig install citus;		# install by package name
+pig install citus_columnar;		# install by extension name
 
+pig install citus_columnar -v 19;   # install for PG 19
 pig install citus_columnar -v 18;   # install for PG 18
 pig install citus_columnar -v 17;   # install for PG 17
-pig install citus_columnar -v 16;   # install for PG 16
 
 ```
 
@@ -111,12 +116,25 @@ CREATE EXTENSION citus_columnar;
 
 Sources:
 
+- [Citus 15.0.0](https://github.com/citusdata/citus/blob/v15.0.0/CHANGELOG.md)
+- [15.0.0 citus_columnar.control](https://github.com/citusdata/citus/blob/v15.0.0/src/backend/columnar/citus_columnar.control)
+- [13.6.0 citus_columnar.control](https://github.com/citusdata/citus/blob/v13.6.0/src/backend/columnar/citus_columnar.control)
+- [v14.4.1](https://github.com/citusdata/citus/releases/tag/v14.4.1)
+- [citus_columnar.control](https://github.com/citusdata/citus/blob/v14.4.1/src/backend/columnar/citus_columnar.control)
+- [citus_columnar--14.3-1--14.4-1.sql](https://github.com/citusdata/citus/blob/v14.4.1/src/backend/columnar/sql/citus_columnar--14.3-1--14.4-1.sql)
+
 - [Citus v14.3.0 columnar control file](https://github.com/citusdata/citus/blob/v14.3.0/src/backend/columnar/citus_columnar.control)
 - [Citus v14.3.0 columnar option helper](https://github.com/citusdata/citus/blob/v14.3.0/src/backend/columnar/sql/udfs/alter_columnar_table_set/latest.sql)
 - [Citus columnar-storage documentation](https://docs.citusdata.com/en/stable/admin_guide/table_management.html#columnar-storage)
 - [Citus v14.3.0 release](https://github.com/citusdata/citus/releases/tag/v14.3.0)
 
-`citus_columnar` provides an append-oriented columnar table access method for PostgreSQL. It is shipped by the Citus 14.3 package but is a separate extension: the package release is `14.3.0`, while the extension control version is `14.3-1`. Use it for scan-heavy archival or analytical tables whose workload fits its write and feature restrictions.
+`citus_columnar` ships in the Citus package and provides a columnar table access method for scan-heavy, append-oriented archival or analytical tables. On PG17–19, package 15.0.0 uses SQL `15.0-1`.
+
+| PostgreSQL | Package | `citus` SQL | `citus_columnar` SQL |
+| --- | --- | --- | --- |
+| 15 | 13.6.0 | 13.6-1 | 13.5-1 |
+| 16 | 14.4.1 | 14.4-1 | 14.4-1 |
+| 17–19 | 15.0.0 | 15.0-1 | 15.0-1 |
 
 ### Create a Columnar Table
 
@@ -183,8 +201,23 @@ New settings affect newly written stripes. Rewrite existing data when old stripe
 - TOAST is not available; large values remain inline and can hit PostgreSQL's row-size limits.
 - Row locks, `AFTER ... FOR EACH ROW` triggers, serializable isolation, logical decoding, foreign keys, unlogged tables, and several scan types are unsupported. Check the current upstream limitation list before adopting the access method.
 - Ordinary heap assumptions about indexes, vacuum, replication, triggers, and constraints do not automatically apply. Validate every required database feature against a representative columnar table.
-- The extension installs in `pg_catalog`, is not relocatable, and has SQL version `14.3-1`; use that version when checking or updating `pg_extension`, not the package version `14.3.0`.
+- The extension is installed in `pg_catalog`. Read its SQL revision from `pg_extension` in the target database.
 
 ### 14.3 Visibility Fix
 
 Release 14.3.0 corrects columnar stripe xmin visibility. Apply matching library and SQL updates throughout the deployment using extension version `14.3-1`; this does not remove the access-method restrictions above.
+
+### PG16 Maintenance Release 14.4.1
+
+Citus 14.4.1 aligns the independent `citus_columnar` SQL version to `14.4-1`. The 14.3-to-14.4 transition has no catalog definition changes. Install matching files and use `ALTER EXTENSION citus_columnar UPDATE TO '14.4-1'`; the storage restrictions above remain. Use the exact SQL revision in the upgrade command; the upstream release number is 14.4.1.
+
+### 15.0.0 and Existing Databases
+
+15.0.0 uses a buffer access strategy for large columnar scans to reduce pressure on shared buffers.
+
+On PG18, the packaged SQL files provide no in-place path from `14.3-1` to `15.0-1` for either extension. Check the installed revision and the available scripts in each existing database. A null `path` means the scripts cannot perform this transition.
+
+```sql
+SELECT path FROM pg_extension_update_paths('citus_columnar')
+WHERE source = '14.3-1' AND target = '15.0-1';
+```

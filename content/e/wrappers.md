@@ -3,14 +3,16 @@ title: "wrappers"
 linkTitle: "wrappers"
 description: "Foreign data wrappers developed by Supabase"
 weight: 8500
+pgext_generated: true
 categories: ["FDW"]
+packaged: true
 languages: ["Rust"]
 licenses: ["Apache-2.0"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**wrappers**](https://github.com/supabase/wrappers) : Foreign data wrappers developed by Supabase
+[**wrappers**](https://github.com/supabase/wrappers) · Foreign data wrappers developed by Supabase
 
 
 ## Overview
@@ -31,61 +33,82 @@ page_width: full
 |:-----------------:|:----|
 |   **See Also**    | {{< ext "odbc_fdw" >}} {{< ext "multicorn" >}} {{< ext "jdbc_fdw" >}} |
 
-> [!Note] Package and SQL version 0.6.4; installed wrapper set depends on build features. Upstream uses pgrx 0.19.2; Pigsty builds use the locked pgrx 0.19.3 dependency patch.
+> [!Note] Installed wrappers depend on build features.
 
 
 ## Packages
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.6.4` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `wrappers` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.6.4` | {{< bg "18" "wrappers_18" "green" >}} {{< bg "17" "wrappers_17" "green" >}} {{< bg "16" "wrappers_16" "green" >}} {{< bg "15" "wrappers_15" "green" >}} {{< bg "14" "wrappers_14" "green" >}} | `wrappers_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.6.4` | {{< bg "18" "postgresql-18-wrappers" "green" >}} {{< bg "17" "postgresql-17-wrappers" "green" >}} {{< bg "16" "postgresql-16-wrappers" "green" >}} {{< bg "15" "postgresql-15-wrappers" "green" >}} {{< bg "14" "postgresql-14-wrappers" "green" >}} | `postgresql-$v-wrappers` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.6.4` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `wrappers` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.6.4` | {{< bg "19" "wrappers_19" "green" >}} {{< bg "18" "wrappers_18" "green" >}} {{< bg "17" "wrappers_17" "green" >}} {{< bg "16" "wrappers_16" "green" >}} {{< bg "15" "wrappers_15" "green" >}} | `wrappers_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.6.4` | {{< bg "19" "postgresql-19-wrappers" "green" >}} {{< bg "18" "postgresql-18-wrappers" "green" >}} {{< bg "17" "postgresql-17-wrappers" "green" >}} {{< bg "16" "postgresql-16-wrappers" "green" >}} {{< bg "15" "postgresql-15-wrappers" "green" >}} | `postgresql-$v-wrappers` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-14-wrappers : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-14-wrappers : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-14-wrappers : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-14-wrappers : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-14-wrappers : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-14-wrappers : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-14-wrappers : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-14-wrappers : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-14-wrappers : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-14-wrappers : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "wrappers_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "wrappers_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "wrappers_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-19-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-19-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-19-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-19-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-19-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-19-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-19-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-19-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-19-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-19-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-18-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-17-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-16-wrappers : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.4" "postgresql-15-wrappers : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `wrappers_19` | `0.6.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 44.3 MiB | [wrappers_19-0.6.4-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/wrappers_19-0.6.4-2PGSTY.el9.x86_64.rpm) |
+| `wrappers_19` | `0.6.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 40.0 MiB | [wrappers_19-0.6.4-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/wrappers_19-0.6.4-2PGSTY.el9.aarch64.rpm) |
+| `wrappers_19` | `0.6.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 45.4 MiB | [wrappers_19-0.6.4-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/wrappers_19-0.6.4-2PGSTY.el10.x86_64.rpm) |
+| `wrappers_19` | `0.6.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 40.8 MiB | [wrappers_19-0.6.4-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/wrappers_19-0.6.4-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-wrappers` | `0.6.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 29.5 MiB | [postgresql-19-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-wrappers` | `0.6.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 25.6 MiB | [postgresql-19-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-wrappers` | `0.6.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.2 MiB | [postgresql-19-wrappers_0.6.4-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~trixie_amd64.deb) |
+| `postgresql-19-wrappers` | `0.6.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 26.3 MiB | [postgresql-19-wrappers_0.6.4-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~trixie_arm64.deb) |
+| `postgresql-19-wrappers` | `0.6.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 31.9 MiB | [postgresql-19-wrappers_0.6.4-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~jammy_amd64.deb) |
+| `postgresql-19-wrappers` | `0.6.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 28.2 MiB | [postgresql-19-wrappers_0.6.4-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~jammy_arm64.deb) |
+| `postgresql-19-wrappers` | `0.6.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 32.3 MiB | [postgresql-19-wrappers_0.6.4-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~noble_amd64.deb) |
+| `postgresql-19-wrappers` | `0.6.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 28.4 MiB | [postgresql-19-wrappers_0.6.4-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~noble_arm64.deb) |
+| `postgresql-19-wrappers` | `0.6.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 32.7 MiB | [postgresql-19-wrappers_0.6.4-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~resolute_amd64.deb) |
+| `postgresql-19-wrappers` | `0.6.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 28.5 MiB | [postgresql-19-wrappers_0.6.4-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-19-wrappers_0.6.4-2PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `wrappers_18` | `0.6.4` | [el8.x86_64](/os/el8.x86_64) | pigsty | 36.1 MiB | [wrappers_18-0.6.4-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/wrappers_18-0.6.4-1PGSTY.el8.x86_64.rpm) |
 | `wrappers_18` | `0.6.4` | [el8.aarch64](/os/el8.aarch64) | pigsty | 32.7 MiB | [wrappers_18-0.6.4-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/wrappers_18-0.6.4-1PGSTY.el8.aarch64.rpm) |
-| `wrappers_18` | `0.6.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 35.3 MiB | [wrappers_18-0.6.4-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/wrappers_18-0.6.4-1PGSTY.el9.x86_64.rpm) |
-| `wrappers_18` | `0.6.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 32.0 MiB | [wrappers_18-0.6.4-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/wrappers_18-0.6.4-1PGSTY.el9.aarch64.rpm) |
-| `wrappers_18` | `0.6.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 36.2 MiB | [wrappers_18-0.6.4-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/wrappers_18-0.6.4-1PGSTY.el10.x86_64.rpm) |
-| `wrappers_18` | `0.6.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 32.6 MiB | [wrappers_18-0.6.4-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/wrappers_18-0.6.4-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-wrappers` | `0.6.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 29.8 MiB | [postgresql-18-wrappers_0.6.4-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-wrappers` | `0.6.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 26.1 MiB | [postgresql-18-wrappers_0.6.4-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-wrappers` | `0.6.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.5 MiB | [postgresql-18-wrappers_0.6.4-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-wrappers` | `0.6.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 26.6 MiB | [postgresql-18-wrappers_0.6.4-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-wrappers` | `0.6.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 32.3 MiB | [postgresql-18-wrappers_0.6.4-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-wrappers` | `0.6.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 28.6 MiB | [postgresql-18-wrappers_0.6.4-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-wrappers` | `0.6.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 32.7 MiB | [postgresql-18-wrappers_0.6.4-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-wrappers` | `0.6.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 28.7 MiB | [postgresql-18-wrappers_0.6.4-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-wrappers` | `0.6.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 33.1 MiB | [postgresql-18-wrappers_0.6.4-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-wrappers` | `0.6.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 28.9 MiB | [postgresql-18-wrappers_0.6.4-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-1PGSTY~resolute_arm64.deb) |
+| `wrappers_18` | `0.6.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 44.3 MiB | [wrappers_18-0.6.4-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/wrappers_18-0.6.4-2PGSTY.el9.x86_64.rpm) |
+| `wrappers_18` | `0.6.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 40.2 MiB | [wrappers_18-0.6.4-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/wrappers_18-0.6.4-2PGSTY.el9.aarch64.rpm) |
+| `wrappers_18` | `0.6.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 45.4 MiB | [wrappers_18-0.6.4-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/wrappers_18-0.6.4-2PGSTY.el10.x86_64.rpm) |
+| `wrappers_18` | `0.6.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 40.9 MiB | [wrappers_18-0.6.4-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/wrappers_18-0.6.4-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-wrappers` | `0.6.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 29.5 MiB | [postgresql-18-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-wrappers` | `0.6.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 25.6 MiB | [postgresql-18-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-wrappers` | `0.6.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.3 MiB | [postgresql-18-wrappers_0.6.4-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~trixie_amd64.deb) |
+| `postgresql-18-wrappers` | `0.6.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 26.3 MiB | [postgresql-18-wrappers_0.6.4-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~trixie_arm64.deb) |
+| `postgresql-18-wrappers` | `0.6.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 31.9 MiB | [postgresql-18-wrappers_0.6.4-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~jammy_amd64.deb) |
+| `postgresql-18-wrappers` | `0.6.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 28.2 MiB | [postgresql-18-wrappers_0.6.4-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~jammy_arm64.deb) |
+| `postgresql-18-wrappers` | `0.6.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 32.3 MiB | [postgresql-18-wrappers_0.6.4-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~noble_amd64.deb) |
+| `postgresql-18-wrappers` | `0.6.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 28.4 MiB | [postgresql-18-wrappers_0.6.4-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~noble_arm64.deb) |
+| `postgresql-18-wrappers` | `0.6.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 32.7 MiB | [postgresql-18-wrappers_0.6.4-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~resolute_amd64.deb) |
+| `postgresql-18-wrappers` | `0.6.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 28.5 MiB | [postgresql-18-wrappers_0.6.4-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-18-wrappers_0.6.4-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -95,20 +118,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `wrappers_17` | `0.6.4` | [el8.x86_64](/os/el8.x86_64) | pigsty | 36.1 MiB | [wrappers_17-0.6.4-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/wrappers_17-0.6.4-1PGSTY.el8.x86_64.rpm) |
 | `wrappers_17` | `0.6.4` | [el8.aarch64](/os/el8.aarch64) | pigsty | 32.7 MiB | [wrappers_17-0.6.4-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/wrappers_17-0.6.4-1PGSTY.el8.aarch64.rpm) |
-| `wrappers_17` | `0.6.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 35.2 MiB | [wrappers_17-0.6.4-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/wrappers_17-0.6.4-1PGSTY.el9.x86_64.rpm) |
-| `wrappers_17` | `0.6.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 32.0 MiB | [wrappers_17-0.6.4-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/wrappers_17-0.6.4-1PGSTY.el9.aarch64.rpm) |
-| `wrappers_17` | `0.6.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 36.2 MiB | [wrappers_17-0.6.4-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/wrappers_17-0.6.4-1PGSTY.el10.x86_64.rpm) |
-| `wrappers_17` | `0.6.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 32.6 MiB | [wrappers_17-0.6.4-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/wrappers_17-0.6.4-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-wrappers` | `0.6.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 29.8 MiB | [postgresql-17-wrappers_0.6.4-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-wrappers` | `0.6.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 26.1 MiB | [postgresql-17-wrappers_0.6.4-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-wrappers` | `0.6.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.5 MiB | [postgresql-17-wrappers_0.6.4-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-wrappers` | `0.6.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 26.6 MiB | [postgresql-17-wrappers_0.6.4-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-wrappers` | `0.6.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 32.3 MiB | [postgresql-17-wrappers_0.6.4-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-wrappers` | `0.6.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 28.5 MiB | [postgresql-17-wrappers_0.6.4-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-wrappers` | `0.6.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 32.7 MiB | [postgresql-17-wrappers_0.6.4-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-wrappers` | `0.6.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 28.7 MiB | [postgresql-17-wrappers_0.6.4-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-wrappers` | `0.6.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 33.1 MiB | [postgresql-17-wrappers_0.6.4-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-wrappers` | `0.6.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 28.9 MiB | [postgresql-17-wrappers_0.6.4-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-1PGSTY~resolute_arm64.deb) |
+| `wrappers_17` | `0.6.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 44.3 MiB | [wrappers_17-0.6.4-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/wrappers_17-0.6.4-2PGSTY.el9.x86_64.rpm) |
+| `wrappers_17` | `0.6.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 40.2 MiB | [wrappers_17-0.6.4-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/wrappers_17-0.6.4-2PGSTY.el9.aarch64.rpm) |
+| `wrappers_17` | `0.6.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 45.4 MiB | [wrappers_17-0.6.4-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/wrappers_17-0.6.4-2PGSTY.el10.x86_64.rpm) |
+| `wrappers_17` | `0.6.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 41.0 MiB | [wrappers_17-0.6.4-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/wrappers_17-0.6.4-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-wrappers` | `0.6.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 29.5 MiB | [postgresql-17-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-wrappers` | `0.6.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 25.6 MiB | [postgresql-17-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-wrappers` | `0.6.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.3 MiB | [postgresql-17-wrappers_0.6.4-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~trixie_amd64.deb) |
+| `postgresql-17-wrappers` | `0.6.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 26.3 MiB | [postgresql-17-wrappers_0.6.4-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~trixie_arm64.deb) |
+| `postgresql-17-wrappers` | `0.6.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 32.0 MiB | [postgresql-17-wrappers_0.6.4-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~jammy_amd64.deb) |
+| `postgresql-17-wrappers` | `0.6.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 28.2 MiB | [postgresql-17-wrappers_0.6.4-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~jammy_arm64.deb) |
+| `postgresql-17-wrappers` | `0.6.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 32.4 MiB | [postgresql-17-wrappers_0.6.4-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~noble_amd64.deb) |
+| `postgresql-17-wrappers` | `0.6.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 28.4 MiB | [postgresql-17-wrappers_0.6.4-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~noble_arm64.deb) |
+| `postgresql-17-wrappers` | `0.6.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 32.7 MiB | [postgresql-17-wrappers_0.6.4-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~resolute_amd64.deb) |
+| `postgresql-17-wrappers` | `0.6.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 28.5 MiB | [postgresql-17-wrappers_0.6.4-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-17-wrappers_0.6.4-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -118,20 +141,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `wrappers_16` | `0.6.4` | [el8.x86_64](/os/el8.x86_64) | pigsty | 36.1 MiB | [wrappers_16-0.6.4-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/wrappers_16-0.6.4-1PGSTY.el8.x86_64.rpm) |
 | `wrappers_16` | `0.6.4` | [el8.aarch64](/os/el8.aarch64) | pigsty | 32.7 MiB | [wrappers_16-0.6.4-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/wrappers_16-0.6.4-1PGSTY.el8.aarch64.rpm) |
-| `wrappers_16` | `0.6.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 35.3 MiB | [wrappers_16-0.6.4-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/wrappers_16-0.6.4-1PGSTY.el9.x86_64.rpm) |
-| `wrappers_16` | `0.6.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 32.0 MiB | [wrappers_16-0.6.4-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/wrappers_16-0.6.4-1PGSTY.el9.aarch64.rpm) |
-| `wrappers_16` | `0.6.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 36.2 MiB | [wrappers_16-0.6.4-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/wrappers_16-0.6.4-1PGSTY.el10.x86_64.rpm) |
-| `wrappers_16` | `0.6.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 32.7 MiB | [wrappers_16-0.6.4-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/wrappers_16-0.6.4-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-16-wrappers` | `0.6.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 29.8 MiB | [postgresql-16-wrappers_0.6.4-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-16-wrappers` | `0.6.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 26.0 MiB | [postgresql-16-wrappers_0.6.4-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-16-wrappers` | `0.6.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.5 MiB | [postgresql-16-wrappers_0.6.4-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~trixie_amd64.deb) |
-| `postgresql-16-wrappers` | `0.6.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 26.6 MiB | [postgresql-16-wrappers_0.6.4-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~trixie_arm64.deb) |
-| `postgresql-16-wrappers` | `0.6.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 32.3 MiB | [postgresql-16-wrappers_0.6.4-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~jammy_amd64.deb) |
-| `postgresql-16-wrappers` | `0.6.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 28.6 MiB | [postgresql-16-wrappers_0.6.4-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~jammy_arm64.deb) |
-| `postgresql-16-wrappers` | `0.6.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 32.7 MiB | [postgresql-16-wrappers_0.6.4-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-wrappers` | `0.6.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 28.7 MiB | [postgresql-16-wrappers_0.6.4-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~noble_arm64.deb) |
-| `postgresql-16-wrappers` | `0.6.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 33.1 MiB | [postgresql-16-wrappers_0.6.4-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~resolute_amd64.deb) |
-| `postgresql-16-wrappers` | `0.6.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 28.8 MiB | [postgresql-16-wrappers_0.6.4-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-1PGSTY~resolute_arm64.deb) |
+| `wrappers_16` | `0.6.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 44.3 MiB | [wrappers_16-0.6.4-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/wrappers_16-0.6.4-2PGSTY.el9.x86_64.rpm) |
+| `wrappers_16` | `0.6.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 40.2 MiB | [wrappers_16-0.6.4-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/wrappers_16-0.6.4-2PGSTY.el9.aarch64.rpm) |
+| `wrappers_16` | `0.6.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 45.4 MiB | [wrappers_16-0.6.4-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/wrappers_16-0.6.4-2PGSTY.el10.x86_64.rpm) |
+| `wrappers_16` | `0.6.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 41.0 MiB | [wrappers_16-0.6.4-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/wrappers_16-0.6.4-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-wrappers` | `0.6.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 29.5 MiB | [postgresql-16-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-wrappers` | `0.6.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 25.6 MiB | [postgresql-16-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-wrappers` | `0.6.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.3 MiB | [postgresql-16-wrappers_0.6.4-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~trixie_amd64.deb) |
+| `postgresql-16-wrappers` | `0.6.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 26.3 MiB | [postgresql-16-wrappers_0.6.4-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~trixie_arm64.deb) |
+| `postgresql-16-wrappers` | `0.6.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 32.0 MiB | [postgresql-16-wrappers_0.6.4-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~jammy_amd64.deb) |
+| `postgresql-16-wrappers` | `0.6.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 28.2 MiB | [postgresql-16-wrappers_0.6.4-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~jammy_arm64.deb) |
+| `postgresql-16-wrappers` | `0.6.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 32.4 MiB | [postgresql-16-wrappers_0.6.4-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~noble_amd64.deb) |
+| `postgresql-16-wrappers` | `0.6.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 28.4 MiB | [postgresql-16-wrappers_0.6.4-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~noble_arm64.deb) |
+| `postgresql-16-wrappers` | `0.6.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 32.7 MiB | [postgresql-16-wrappers_0.6.4-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~resolute_amd64.deb) |
+| `postgresql-16-wrappers` | `0.6.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 28.5 MiB | [postgresql-16-wrappers_0.6.4-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-16-wrappers_0.6.4-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -141,43 +164,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `wrappers_15` | `0.6.4` | [el8.x86_64](/os/el8.x86_64) | pigsty | 36.1 MiB | [wrappers_15-0.6.4-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/wrappers_15-0.6.4-1PGSTY.el8.x86_64.rpm) |
 | `wrappers_15` | `0.6.4` | [el8.aarch64](/os/el8.aarch64) | pigsty | 32.7 MiB | [wrappers_15-0.6.4-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/wrappers_15-0.6.4-1PGSTY.el8.aarch64.rpm) |
-| `wrappers_15` | `0.6.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 35.2 MiB | [wrappers_15-0.6.4-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/wrappers_15-0.6.4-1PGSTY.el9.x86_64.rpm) |
-| `wrappers_15` | `0.6.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 32.0 MiB | [wrappers_15-0.6.4-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/wrappers_15-0.6.4-1PGSTY.el9.aarch64.rpm) |
-| `wrappers_15` | `0.6.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 36.2 MiB | [wrappers_15-0.6.4-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/wrappers_15-0.6.4-1PGSTY.el10.x86_64.rpm) |
-| `wrappers_15` | `0.6.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 32.7 MiB | [wrappers_15-0.6.4-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/wrappers_15-0.6.4-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-15-wrappers` | `0.6.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 29.8 MiB | [postgresql-15-wrappers_0.6.4-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-15-wrappers` | `0.6.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 26.1 MiB | [postgresql-15-wrappers_0.6.4-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-15-wrappers` | `0.6.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.5 MiB | [postgresql-15-wrappers_0.6.4-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~trixie_amd64.deb) |
-| `postgresql-15-wrappers` | `0.6.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 26.6 MiB | [postgresql-15-wrappers_0.6.4-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~trixie_arm64.deb) |
-| `postgresql-15-wrappers` | `0.6.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 32.4 MiB | [postgresql-15-wrappers_0.6.4-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~jammy_amd64.deb) |
-| `postgresql-15-wrappers` | `0.6.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 28.5 MiB | [postgresql-15-wrappers_0.6.4-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~jammy_arm64.deb) |
-| `postgresql-15-wrappers` | `0.6.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 32.7 MiB | [postgresql-15-wrappers_0.6.4-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~noble_amd64.deb) |
-| `postgresql-15-wrappers` | `0.6.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 28.7 MiB | [postgresql-15-wrappers_0.6.4-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~noble_arm64.deb) |
-| `postgresql-15-wrappers` | `0.6.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 33.1 MiB | [postgresql-15-wrappers_0.6.4-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~resolute_amd64.deb) |
-| `postgresql-15-wrappers` | `0.6.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 28.9 MiB | [postgresql-15-wrappers_0.6.4-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-1PGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `wrappers_14` | `0.6.4` | [el8.x86_64](/os/el8.x86_64) | pigsty | 36.1 MiB | [wrappers_14-0.6.4-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/wrappers_14-0.6.4-1PGSTY.el8.x86_64.rpm) |
-| `wrappers_14` | `0.6.4` | [el8.aarch64](/os/el8.aarch64) | pigsty | 32.7 MiB | [wrappers_14-0.6.4-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/wrappers_14-0.6.4-1PGSTY.el8.aarch64.rpm) |
-| `wrappers_14` | `0.6.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 35.3 MiB | [wrappers_14-0.6.4-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/wrappers_14-0.6.4-1PGSTY.el9.x86_64.rpm) |
-| `wrappers_14` | `0.6.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 32.0 MiB | [wrappers_14-0.6.4-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/wrappers_14-0.6.4-1PGSTY.el9.aarch64.rpm) |
-| `wrappers_14` | `0.6.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 36.2 MiB | [wrappers_14-0.6.4-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/wrappers_14-0.6.4-1PGSTY.el10.x86_64.rpm) |
-| `wrappers_14` | `0.6.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 32.7 MiB | [wrappers_14-0.6.4-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/wrappers_14-0.6.4-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-14-wrappers` | `0.6.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 29.9 MiB | [postgresql-14-wrappers_0.6.4-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-14-wrappers_0.6.4-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-14-wrappers` | `0.6.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 26.0 MiB | [postgresql-14-wrappers_0.6.4-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-14-wrappers_0.6.4-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-14-wrappers` | `0.6.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.5 MiB | [postgresql-14-wrappers_0.6.4-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-14-wrappers_0.6.4-1PGSTY~trixie_amd64.deb) |
-| `postgresql-14-wrappers` | `0.6.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 26.6 MiB | [postgresql-14-wrappers_0.6.4-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-14-wrappers_0.6.4-1PGSTY~trixie_arm64.deb) |
-| `postgresql-14-wrappers` | `0.6.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 32.3 MiB | [postgresql-14-wrappers_0.6.4-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-14-wrappers_0.6.4-1PGSTY~jammy_amd64.deb) |
-| `postgresql-14-wrappers` | `0.6.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 28.5 MiB | [postgresql-14-wrappers_0.6.4-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-14-wrappers_0.6.4-1PGSTY~jammy_arm64.deb) |
-| `postgresql-14-wrappers` | `0.6.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 32.7 MiB | [postgresql-14-wrappers_0.6.4-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-14-wrappers_0.6.4-1PGSTY~noble_amd64.deb) |
-| `postgresql-14-wrappers` | `0.6.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 28.7 MiB | [postgresql-14-wrappers_0.6.4-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-14-wrappers_0.6.4-1PGSTY~noble_arm64.deb) |
-| `postgresql-14-wrappers` | `0.6.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 33.1 MiB | [postgresql-14-wrappers_0.6.4-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-14-wrappers_0.6.4-1PGSTY~resolute_amd64.deb) |
-| `postgresql-14-wrappers` | `0.6.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 28.8 MiB | [postgresql-14-wrappers_0.6.4-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-14-wrappers_0.6.4-1PGSTY~resolute_arm64.deb) |
+| `wrappers_15` | `0.6.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 44.4 MiB | [wrappers_15-0.6.4-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/wrappers_15-0.6.4-2PGSTY.el9.x86_64.rpm) |
+| `wrappers_15` | `0.6.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 40.1 MiB | [wrappers_15-0.6.4-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/wrappers_15-0.6.4-2PGSTY.el9.aarch64.rpm) |
+| `wrappers_15` | `0.6.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 45.5 MiB | [wrappers_15-0.6.4-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/wrappers_15-0.6.4-2PGSTY.el10.x86_64.rpm) |
+| `wrappers_15` | `0.6.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 40.9 MiB | [wrappers_15-0.6.4-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/wrappers_15-0.6.4-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-wrappers` | `0.6.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 29.5 MiB | [postgresql-15-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-wrappers` | `0.6.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 25.7 MiB | [postgresql-15-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-wrappers` | `0.6.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.3 MiB | [postgresql-15-wrappers_0.6.4-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~trixie_amd64.deb) |
+| `postgresql-15-wrappers` | `0.6.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 26.4 MiB | [postgresql-15-wrappers_0.6.4-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~trixie_arm64.deb) |
+| `postgresql-15-wrappers` | `0.6.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 32.0 MiB | [postgresql-15-wrappers_0.6.4-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~jammy_amd64.deb) |
+| `postgresql-15-wrappers` | `0.6.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 28.2 MiB | [postgresql-15-wrappers_0.6.4-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~jammy_arm64.deb) |
+| `postgresql-15-wrappers` | `0.6.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 32.3 MiB | [postgresql-15-wrappers_0.6.4-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~noble_amd64.deb) |
+| `postgresql-15-wrappers` | `0.6.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 28.4 MiB | [postgresql-15-wrappers_0.6.4-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~noble_arm64.deb) |
+| `postgresql-15-wrappers` | `0.6.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 32.7 MiB | [postgresql-15-wrappers_0.6.4-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~resolute_amd64.deb) |
+| `postgresql-15-wrappers` | `0.6.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 28.5 MiB | [postgresql-15-wrappers_0.6.4-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/w/wrappers/postgresql-15-wrappers_0.6.4-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -186,7 +186,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/supabase/wrappers" title="Repository" icon="github" subtitle="github.com/supabase/wrappers" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="wrappers-0.6.4.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/wrappers-0.6.4.tar.gz" title="Source file" icon="clipboard-list" subtitle="wrappers-0.6.4.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -206,13 +206,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install wrappers;		# install via package name, for the active PG version
+pig install wrappers;		# install by package name
 
+pig install wrappers -v 19;   # install for PG 19
 pig install wrappers -v 18;   # install for PG 18
 pig install wrappers -v 17;   # install for PG 17
 pig install wrappers -v 16;   # install for PG 16
 pig install wrappers -v 15;   # install for PG 15
-pig install wrappers -v 14;   # install for PG 14
 
 ```
 

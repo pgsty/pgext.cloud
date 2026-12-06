@@ -3,14 +3,16 @@ title: "pgsmcrypto"
 linkTitle: "pgsmcrypto"
 description: "PostgreSQL SM Algorithm Extension"
 weight: 7080
+pgext_generated: true
 categories: ["SEC"]
+packaged: true
 languages: ["Rust"]
 licenses: ["MIT"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pgsmcrypto**](https://github.com/zhuobie/pgsmcrypto) : PostgreSQL SM Algorithm Extension
+[**pgsmcrypto**](https://github.com/zhuobie/pgsmcrypto) · PostgreSQL SM Algorithm Extension
 
 
 ## Overview
@@ -36,54 +38,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.1` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pgsmcrypto` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.1` | {{< bg "18" "pgsmcrypto_18" "green" >}} {{< bg "17" "pgsmcrypto_17" "green" >}} {{< bg "16" "pgsmcrypto_16" "green" >}} {{< bg "15" "pgsmcrypto_15" "green" >}} {{< bg "14" "pgsmcrypto_14" "green" >}} | `pgsmcrypto_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.1` | {{< bg "18" "postgresql-18-pgsmcrypto" "green" >}} {{< bg "17" "postgresql-17-pgsmcrypto" "green" >}} {{< bg "16" "postgresql-16-pgsmcrypto" "green" >}} {{< bg "15" "postgresql-15-pgsmcrypto" "green" >}} {{< bg "14" "postgresql-14-pgsmcrypto" "green" >}} | `postgresql-$v-pgsmcrypto` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.1` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pgsmcrypto` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.1` | {{< bg "19" "pgsmcrypto_19" "green" >}} {{< bg "18" "pgsmcrypto_18" "green" >}} {{< bg "17" "pgsmcrypto_17" "green" >}} {{< bg "16" "pgsmcrypto_16" "green" >}} {{< bg "15" "pgsmcrypto_15" "green" >}} | `pgsmcrypto_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.1` | {{< bg "19" "postgresql-19-pgsmcrypto" "green" >}} {{< bg "18" "postgresql-18-pgsmcrypto" "green" >}} {{< bg "17" "postgresql-17-pgsmcrypto" "green" >}} {{< bg "16" "postgresql-16-pgsmcrypto" "green" >}} {{< bg "15" "postgresql-15-pgsmcrypto" "green" >}} | `postgresql-$v-pgsmcrypto` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-14-pgsmcrypto : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-14-pgsmcrypto : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-14-pgsmcrypto : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-14-pgsmcrypto : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-14-pgsmcrypto : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-14-pgsmcrypto : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-14-pgsmcrypto : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-14-pgsmcrypto : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-14-pgsmcrypto : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-14-pgsmcrypto : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pgsmcrypto_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pgsmcrypto_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgsmcrypto_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-19-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-19-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-19-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-19-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-19-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-19-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-19-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-19-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-19-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-19-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-16-pgsmcrypto : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-15-pgsmcrypto : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pgsmcrypto_19` | `0.1.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1.7 MiB | [pgsmcrypto_19-0.1.1-4PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgsmcrypto_19-0.1.1-4PGSTY.el9.x86_64.rpm) |
+| `pgsmcrypto_19` | `0.1.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_19-0.1.1-4PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgsmcrypto_19-0.1.1-4PGSTY.el9.aarch64.rpm) |
+| `pgsmcrypto_19` | `0.1.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1.7 MiB | [pgsmcrypto_19-0.1.1-4PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgsmcrypto_19-0.1.1-4PGSTY.el10.x86_64.rpm) |
+| `pgsmcrypto_19` | `0.1.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_19-0.1.1-4PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgsmcrypto_19-0.1.1-4PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-pgsmcrypto` | `0.1.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.2 MiB | [postgresql-19-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-pgsmcrypto` | `0.1.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 986.3 KiB | [postgresql-19-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-pgsmcrypto` | `0.1.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.2 MiB | [postgresql-19-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb) |
+| `postgresql-19-pgsmcrypto` | `0.1.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 988.7 KiB | [postgresql-19-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb) |
+| `postgresql-19-pgsmcrypto` | `0.1.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.3 MiB | [postgresql-19-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb) |
+| `postgresql-19-pgsmcrypto` | `0.1.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.2 MiB | [postgresql-19-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb) |
+| `postgresql-19-pgsmcrypto` | `0.1.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.3 MiB | [postgresql-19-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb) |
+| `postgresql-19-pgsmcrypto` | `0.1.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.1 MiB | [postgresql-19-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb) |
+| `postgresql-19-pgsmcrypto` | `0.1.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.3 MiB | [postgresql-19-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb) |
+| `postgresql-19-pgsmcrypto` | `0.1.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.1 MiB | [postgresql-19-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-19-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgsmcrypto_18` | `0.1.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 1.5 MiB | [pgsmcrypto_18-0.1.1-3PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgsmcrypto_18-0.1.1-3PIGSTY.el8.x86_64.rpm) |
 | `pgsmcrypto_18` | `0.1.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 1.4 MiB | [pgsmcrypto_18-0.1.1-3PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgsmcrypto_18-0.1.1-3PIGSTY.el8.aarch64.rpm) |
-| `pgsmcrypto_18` | `0.1.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1.5 MiB | [pgsmcrypto_18-0.1.1-3PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgsmcrypto_18-0.1.1-3PIGSTY.el9.x86_64.rpm) |
-| `pgsmcrypto_18` | `0.1.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_18-0.1.1-3PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgsmcrypto_18-0.1.1-3PIGSTY.el9.aarch64.rpm) |
-| `pgsmcrypto_18` | `0.1.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1.5 MiB | [pgsmcrypto_18-0.1.1-3PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgsmcrypto_18-0.1.1-3PIGSTY.el10.x86_64.rpm) |
-| `pgsmcrypto_18` | `0.1.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_18-0.1.1-3PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgsmcrypto_18-0.1.1-3PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pgsmcrypto` | `0.1.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.2 MiB | [postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pgsmcrypto` | `0.1.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.1 MiB | [postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pgsmcrypto` | `0.1.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.2 MiB | [postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-pgsmcrypto` | `0.1.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.1 MiB | [postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-pgsmcrypto` | `0.1.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.3 MiB | [postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-pgsmcrypto` | `0.1.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.3 MiB | [postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-pgsmcrypto` | `0.1.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.3 MiB | [postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~noble_amd64.deb) |
-| `postgresql-18-pgsmcrypto` | `0.1.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.3 MiB | [postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~noble_arm64.deb) |
-| `postgresql-18-pgsmcrypto` | `0.1.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.3 MiB | [postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-pgsmcrypto` | `0.1.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.3 MiB | [postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-3PIGSTY~resolute_arm64.deb) |
+| `pgsmcrypto_18` | `0.1.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1.7 MiB | [pgsmcrypto_18-0.1.1-4PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgsmcrypto_18-0.1.1-4PGSTY.el9.x86_64.rpm) |
+| `pgsmcrypto_18` | `0.1.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_18-0.1.1-4PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgsmcrypto_18-0.1.1-4PGSTY.el9.aarch64.rpm) |
+| `pgsmcrypto_18` | `0.1.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1.7 MiB | [pgsmcrypto_18-0.1.1-4PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgsmcrypto_18-0.1.1-4PGSTY.el10.x86_64.rpm) |
+| `pgsmcrypto_18` | `0.1.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_18-0.1.1-4PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgsmcrypto_18-0.1.1-4PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-pgsmcrypto` | `0.1.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.2 MiB | [postgresql-18-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-pgsmcrypto` | `0.1.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 984.4 KiB | [postgresql-18-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pgsmcrypto` | `0.1.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.2 MiB | [postgresql-18-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb) |
+| `postgresql-18-pgsmcrypto` | `0.1.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 986.2 KiB | [postgresql-18-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb) |
+| `postgresql-18-pgsmcrypto` | `0.1.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.3 MiB | [postgresql-18-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pgsmcrypto` | `0.1.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.1 MiB | [postgresql-18-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pgsmcrypto` | `0.1.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.3 MiB | [postgresql-18-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb) |
+| `postgresql-18-pgsmcrypto` | `0.1.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.1 MiB | [postgresql-18-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb) |
+| `postgresql-18-pgsmcrypto` | `0.1.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.3 MiB | [postgresql-18-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pgsmcrypto` | `0.1.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.1 MiB | [postgresql-18-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-18-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -93,20 +116,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgsmcrypto_17` | `0.1.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 1.5 MiB | [pgsmcrypto_17-0.1.1-3PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgsmcrypto_17-0.1.1-3PIGSTY.el8.x86_64.rpm) |
 | `pgsmcrypto_17` | `0.1.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 1.4 MiB | [pgsmcrypto_17-0.1.1-3PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgsmcrypto_17-0.1.1-3PIGSTY.el8.aarch64.rpm) |
-| `pgsmcrypto_17` | `0.1.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1.5 MiB | [pgsmcrypto_17-0.1.1-3PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgsmcrypto_17-0.1.1-3PIGSTY.el9.x86_64.rpm) |
-| `pgsmcrypto_17` | `0.1.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_17-0.1.1-3PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgsmcrypto_17-0.1.1-3PIGSTY.el9.aarch64.rpm) |
-| `pgsmcrypto_17` | `0.1.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1.5 MiB | [pgsmcrypto_17-0.1.1-3PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgsmcrypto_17-0.1.1-3PIGSTY.el10.x86_64.rpm) |
-| `pgsmcrypto_17` | `0.1.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_17-0.1.1-3PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgsmcrypto_17-0.1.1-3PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pgsmcrypto` | `0.1.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.2 MiB | [postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pgsmcrypto` | `0.1.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.1 MiB | [postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pgsmcrypto` | `0.1.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.2 MiB | [postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~trixie_amd64.deb) |
-| `postgresql-17-pgsmcrypto` | `0.1.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.1 MiB | [postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~trixie_arm64.deb) |
-| `postgresql-17-pgsmcrypto` | `0.1.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.3 MiB | [postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-pgsmcrypto` | `0.1.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.3 MiB | [postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-pgsmcrypto` | `0.1.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.3 MiB | [postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~noble_amd64.deb) |
-| `postgresql-17-pgsmcrypto` | `0.1.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.3 MiB | [postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~noble_arm64.deb) |
-| `postgresql-17-pgsmcrypto` | `0.1.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.3 MiB | [postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~resolute_amd64.deb) |
-| `postgresql-17-pgsmcrypto` | `0.1.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.3 MiB | [postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-3PIGSTY~resolute_arm64.deb) |
+| `pgsmcrypto_17` | `0.1.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1.7 MiB | [pgsmcrypto_17-0.1.1-4PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgsmcrypto_17-0.1.1-4PGSTY.el9.x86_64.rpm) |
+| `pgsmcrypto_17` | `0.1.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_17-0.1.1-4PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgsmcrypto_17-0.1.1-4PGSTY.el9.aarch64.rpm) |
+| `pgsmcrypto_17` | `0.1.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1.7 MiB | [pgsmcrypto_17-0.1.1-4PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgsmcrypto_17-0.1.1-4PGSTY.el10.x86_64.rpm) |
+| `pgsmcrypto_17` | `0.1.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_17-0.1.1-4PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgsmcrypto_17-0.1.1-4PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-pgsmcrypto` | `0.1.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.2 MiB | [postgresql-17-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-pgsmcrypto` | `0.1.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 982.3 KiB | [postgresql-17-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-pgsmcrypto` | `0.1.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.2 MiB | [postgresql-17-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb) |
+| `postgresql-17-pgsmcrypto` | `0.1.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 984.2 KiB | [postgresql-17-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb) |
+| `postgresql-17-pgsmcrypto` | `0.1.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.3 MiB | [postgresql-17-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb) |
+| `postgresql-17-pgsmcrypto` | `0.1.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.1 MiB | [postgresql-17-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb) |
+| `postgresql-17-pgsmcrypto` | `0.1.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.3 MiB | [postgresql-17-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb) |
+| `postgresql-17-pgsmcrypto` | `0.1.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.1 MiB | [postgresql-17-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb) |
+| `postgresql-17-pgsmcrypto` | `0.1.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.3 MiB | [postgresql-17-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb) |
+| `postgresql-17-pgsmcrypto` | `0.1.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.1 MiB | [postgresql-17-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-17-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -116,20 +139,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgsmcrypto_16` | `0.1.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 1.5 MiB | [pgsmcrypto_16-0.1.1-3PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgsmcrypto_16-0.1.1-3PIGSTY.el8.x86_64.rpm) |
 | `pgsmcrypto_16` | `0.1.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 1.4 MiB | [pgsmcrypto_16-0.1.1-3PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgsmcrypto_16-0.1.1-3PIGSTY.el8.aarch64.rpm) |
-| `pgsmcrypto_16` | `0.1.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1.5 MiB | [pgsmcrypto_16-0.1.1-3PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgsmcrypto_16-0.1.1-3PIGSTY.el9.x86_64.rpm) |
-| `pgsmcrypto_16` | `0.1.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_16-0.1.1-3PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgsmcrypto_16-0.1.1-3PIGSTY.el9.aarch64.rpm) |
-| `pgsmcrypto_16` | `0.1.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1.5 MiB | [pgsmcrypto_16-0.1.1-3PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgsmcrypto_16-0.1.1-3PIGSTY.el10.x86_64.rpm) |
-| `pgsmcrypto_16` | `0.1.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_16-0.1.1-3PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgsmcrypto_16-0.1.1-3PIGSTY.el10.aarch64.rpm) |
-| `postgresql-16-pgsmcrypto` | `0.1.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.2 MiB | [postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~bookworm_amd64.deb) |
-| `postgresql-16-pgsmcrypto` | `0.1.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.1 MiB | [postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~bookworm_arm64.deb) |
-| `postgresql-16-pgsmcrypto` | `0.1.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.2 MiB | [postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~trixie_amd64.deb) |
-| `postgresql-16-pgsmcrypto` | `0.1.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.1 MiB | [postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~trixie_arm64.deb) |
-| `postgresql-16-pgsmcrypto` | `0.1.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.3 MiB | [postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~jammy_amd64.deb) |
-| `postgresql-16-pgsmcrypto` | `0.1.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.3 MiB | [postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~jammy_arm64.deb) |
-| `postgresql-16-pgsmcrypto` | `0.1.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.3 MiB | [postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~noble_amd64.deb) |
-| `postgresql-16-pgsmcrypto` | `0.1.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.3 MiB | [postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~noble_arm64.deb) |
-| `postgresql-16-pgsmcrypto` | `0.1.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.3 MiB | [postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~resolute_amd64.deb) |
-| `postgresql-16-pgsmcrypto` | `0.1.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.3 MiB | [postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-3PIGSTY~resolute_arm64.deb) |
+| `pgsmcrypto_16` | `0.1.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1.7 MiB | [pgsmcrypto_16-0.1.1-4PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgsmcrypto_16-0.1.1-4PGSTY.el9.x86_64.rpm) |
+| `pgsmcrypto_16` | `0.1.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_16-0.1.1-4PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgsmcrypto_16-0.1.1-4PGSTY.el9.aarch64.rpm) |
+| `pgsmcrypto_16` | `0.1.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1.7 MiB | [pgsmcrypto_16-0.1.1-4PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgsmcrypto_16-0.1.1-4PGSTY.el10.x86_64.rpm) |
+| `pgsmcrypto_16` | `0.1.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_16-0.1.1-4PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgsmcrypto_16-0.1.1-4PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-pgsmcrypto` | `0.1.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.2 MiB | [postgresql-16-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-pgsmcrypto` | `0.1.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 983.7 KiB | [postgresql-16-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-pgsmcrypto` | `0.1.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.2 MiB | [postgresql-16-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb) |
+| `postgresql-16-pgsmcrypto` | `0.1.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 982.4 KiB | [postgresql-16-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb) |
+| `postgresql-16-pgsmcrypto` | `0.1.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.3 MiB | [postgresql-16-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb) |
+| `postgresql-16-pgsmcrypto` | `0.1.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.1 MiB | [postgresql-16-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb) |
+| `postgresql-16-pgsmcrypto` | `0.1.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.3 MiB | [postgresql-16-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb) |
+| `postgresql-16-pgsmcrypto` | `0.1.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.1 MiB | [postgresql-16-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb) |
+| `postgresql-16-pgsmcrypto` | `0.1.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.3 MiB | [postgresql-16-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb) |
+| `postgresql-16-pgsmcrypto` | `0.1.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.1 MiB | [postgresql-16-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-16-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -139,43 +162,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgsmcrypto_15` | `0.1.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 1.4 MiB | [pgsmcrypto_15-0.1.1-3PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgsmcrypto_15-0.1.1-3PIGSTY.el8.x86_64.rpm) |
 | `pgsmcrypto_15` | `0.1.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 1.4 MiB | [pgsmcrypto_15-0.1.1-3PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgsmcrypto_15-0.1.1-3PIGSTY.el8.aarch64.rpm) |
-| `pgsmcrypto_15` | `0.1.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1.5 MiB | [pgsmcrypto_15-0.1.1-3PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgsmcrypto_15-0.1.1-3PIGSTY.el9.x86_64.rpm) |
-| `pgsmcrypto_15` | `0.1.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_15-0.1.1-3PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgsmcrypto_15-0.1.1-3PIGSTY.el9.aarch64.rpm) |
-| `pgsmcrypto_15` | `0.1.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1.5 MiB | [pgsmcrypto_15-0.1.1-3PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgsmcrypto_15-0.1.1-3PIGSTY.el10.x86_64.rpm) |
-| `pgsmcrypto_15` | `0.1.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_15-0.1.1-3PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgsmcrypto_15-0.1.1-3PIGSTY.el10.aarch64.rpm) |
-| `postgresql-15-pgsmcrypto` | `0.1.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.2 MiB | [postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~bookworm_amd64.deb) |
-| `postgresql-15-pgsmcrypto` | `0.1.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.1 MiB | [postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~bookworm_arm64.deb) |
-| `postgresql-15-pgsmcrypto` | `0.1.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.2 MiB | [postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~trixie_amd64.deb) |
-| `postgresql-15-pgsmcrypto` | `0.1.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.1 MiB | [postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~trixie_arm64.deb) |
-| `postgresql-15-pgsmcrypto` | `0.1.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.3 MiB | [postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~jammy_amd64.deb) |
-| `postgresql-15-pgsmcrypto` | `0.1.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.3 MiB | [postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~jammy_arm64.deb) |
-| `postgresql-15-pgsmcrypto` | `0.1.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.3 MiB | [postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~noble_amd64.deb) |
-| `postgresql-15-pgsmcrypto` | `0.1.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.3 MiB | [postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~noble_arm64.deb) |
-| `postgresql-15-pgsmcrypto` | `0.1.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.3 MiB | [postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~resolute_amd64.deb) |
-| `postgresql-15-pgsmcrypto` | `0.1.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.3 MiB | [postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-3PIGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pgsmcrypto_14` | `0.1.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 1.4 MiB | [pgsmcrypto_14-0.1.1-3PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgsmcrypto_14-0.1.1-3PIGSTY.el8.x86_64.rpm) |
-| `pgsmcrypto_14` | `0.1.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 1.4 MiB | [pgsmcrypto_14-0.1.1-3PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgsmcrypto_14-0.1.1-3PIGSTY.el8.aarch64.rpm) |
-| `pgsmcrypto_14` | `0.1.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1.5 MiB | [pgsmcrypto_14-0.1.1-3PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgsmcrypto_14-0.1.1-3PIGSTY.el9.x86_64.rpm) |
-| `pgsmcrypto_14` | `0.1.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_14-0.1.1-3PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgsmcrypto_14-0.1.1-3PIGSTY.el9.aarch64.rpm) |
-| `pgsmcrypto_14` | `0.1.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1.5 MiB | [pgsmcrypto_14-0.1.1-3PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgsmcrypto_14-0.1.1-3PIGSTY.el10.x86_64.rpm) |
-| `pgsmcrypto_14` | `0.1.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_14-0.1.1-3PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgsmcrypto_14-0.1.1-3PIGSTY.el10.aarch64.rpm) |
-| `postgresql-14-pgsmcrypto` | `0.1.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.2 MiB | [postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~bookworm_amd64.deb) |
-| `postgresql-14-pgsmcrypto` | `0.1.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.1 MiB | [postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~bookworm_arm64.deb) |
-| `postgresql-14-pgsmcrypto` | `0.1.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.2 MiB | [postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~trixie_amd64.deb) |
-| `postgresql-14-pgsmcrypto` | `0.1.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.1 MiB | [postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~trixie_arm64.deb) |
-| `postgresql-14-pgsmcrypto` | `0.1.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.3 MiB | [postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~jammy_amd64.deb) |
-| `postgresql-14-pgsmcrypto` | `0.1.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.3 MiB | [postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~jammy_arm64.deb) |
-| `postgresql-14-pgsmcrypto` | `0.1.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.3 MiB | [postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~noble_amd64.deb) |
-| `postgresql-14-pgsmcrypto` | `0.1.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.3 MiB | [postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~noble_arm64.deb) |
-| `postgresql-14-pgsmcrypto` | `0.1.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.3 MiB | [postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~resolute_amd64.deb) |
-| `postgresql-14-pgsmcrypto` | `0.1.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.2 MiB | [postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-14-pgsmcrypto_0.1.1-3PIGSTY~resolute_arm64.deb) |
+| `pgsmcrypto_15` | `0.1.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1.7 MiB | [pgsmcrypto_15-0.1.1-4PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgsmcrypto_15-0.1.1-4PGSTY.el9.x86_64.rpm) |
+| `pgsmcrypto_15` | `0.1.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_15-0.1.1-4PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgsmcrypto_15-0.1.1-4PGSTY.el9.aarch64.rpm) |
+| `pgsmcrypto_15` | `0.1.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1.7 MiB | [pgsmcrypto_15-0.1.1-4PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgsmcrypto_15-0.1.1-4PGSTY.el10.x86_64.rpm) |
+| `pgsmcrypto_15` | `0.1.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.5 MiB | [pgsmcrypto_15-0.1.1-4PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgsmcrypto_15-0.1.1-4PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-pgsmcrypto` | `0.1.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.2 MiB | [postgresql-15-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-pgsmcrypto` | `0.1.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 979.3 KiB | [postgresql-15-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-pgsmcrypto` | `0.1.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.2 MiB | [postgresql-15-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~trixie_amd64.deb) |
+| `postgresql-15-pgsmcrypto` | `0.1.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 979.7 KiB | [postgresql-15-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~trixie_arm64.deb) |
+| `postgresql-15-pgsmcrypto` | `0.1.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.3 MiB | [postgresql-15-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~jammy_amd64.deb) |
+| `postgresql-15-pgsmcrypto` | `0.1.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.1 MiB | [postgresql-15-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~jammy_arm64.deb) |
+| `postgresql-15-pgsmcrypto` | `0.1.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.3 MiB | [postgresql-15-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~noble_amd64.deb) |
+| `postgresql-15-pgsmcrypto` | `0.1.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.1 MiB | [postgresql-15-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~noble_arm64.deb) |
+| `postgresql-15-pgsmcrypto` | `0.1.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.3 MiB | [postgresql-15-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~resolute_amd64.deb) |
+| `postgresql-15-pgsmcrypto` | `0.1.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.1 MiB | [postgresql-15-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgsmcrypto/postgresql-15-pgsmcrypto_0.1.1-4PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -184,7 +184,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/zhuobie/pgsmcrypto" title="Repository" icon="github" subtitle="github.com/zhuobie/pgsmcrypto" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pgsmcrypto-0.1.1.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pgsmcrypto-0.1.1.tar.gz" title="Source file" icon="clipboard-list" subtitle="pgsmcrypto-0.1.1.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -204,13 +204,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pgsmcrypto;		# install via package name, for the active PG version
+pig install pgsmcrypto;		# install by package name
 
+pig install pgsmcrypto -v 19;   # install for PG 19
 pig install pgsmcrypto -v 18;   # install for PG 18
 pig install pgsmcrypto -v 17;   # install for PG 17
 pig install pgsmcrypto -v 16;   # install for PG 16
 pig install pgsmcrypto -v 15;   # install for PG 15
-pig install pgsmcrypto -v 14;   # install for PG 14
 
 ```
 

@@ -3,14 +3,16 @@ title: "pg_table_range"
 linkTitle: "pg_table_range"
 description: "Planning-time partition pruning by per-partition data ranges, including non-key columns."
 weight: 2570
+pgext_generated: true
 categories: ["OLAP"]
+packaged: true
 languages: ["Rust"]
 licenses: ["MIT"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_table_range**](https://github.com/bitner/pg_table_range) : Planning-time partition pruning by per-partition data ranges, including non-key columns.
+[**pg_table_range**](https://github.com/bitner/pg_table_range) · Planning-time partition pruning by per-partition data ranges, including non-key columns.
 
 
 ## Overview
@@ -38,19 +40,19 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.2` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "red" >}} {{< bg "14" "" "red" >}} | `pg_table_range` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.2` | {{< bg "18" "pg_table_range_18" "green" >}} {{< bg "17" "pg_table_range_17" "green" >}} {{< bg "16" "pg_table_range_16" "green" >}} {{< bg "15" "pg_table_range_15" "red" >}} {{< bg "14" "pg_table_range_14" "red" >}} | `pg_table_range_$v` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.2` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "red" >}} | `pg_table_range` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.2` | {{< bg "19" "pg_table_range_19" "green" >}} {{< bg "18" "pg_table_range_18" "green" >}} {{< bg "17" "pg_table_range_17" "green" >}} {{< bg "16" "pg_table_range_16" "green" >}} {{< bg "15" "pg_table_range_15" "red" >}} | `pg_table_range_$v` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_table_range_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_table_range_14 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_table_range_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_table_range_14 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_table_range_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_table_range_14 : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_table_range_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_table_range_14 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_table_range_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_table_range_14 : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_table_range_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_table_range_14 : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_table_range_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_table_range_15 : N/A 0" "gray" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_table_range_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_table_range_15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_table_range_15 : N/A 0" "gray" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_table_range_15 : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_table_range_15 : N/A 0" "gray" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pg_table_range_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_table_range_15 : N/A 0" "gray" >}} |
 | {{< os "d12.x86_64" >}} | {{< bg "N/A" "pg_table_range : N/A 0" "gray" >}} | {{< bg "N/A" "pg_table_range : N/A 0" "gray" >}} | {{< bg "N/A" "pg_table_range : N/A 0" "gray" >}} | {{< bg "N/A" "pg_table_range : N/A 0" "gray" >}} | {{< bg "N/A" "pg_table_range : N/A 0" "gray" >}} |
 | {{< os "d12.aarch64" >}} | {{< bg "N/A" "pg_table_range : N/A 0" "gray" >}} | {{< bg "N/A" "pg_table_range : N/A 0" "gray" >}} | {{< bg "N/A" "pg_table_range : N/A 0" "gray" >}} | {{< bg "N/A" "pg_table_range : N/A 0" "gray" >}} | {{< bg "N/A" "pg_table_range : N/A 0" "gray" >}} |
 | {{< os "d13.x86_64" >}} | {{< bg "N/A" "pg_table_range : N/A 0" "gray" >}} | {{< bg "N/A" "pg_table_range : N/A 0" "gray" >}} | {{< bg "N/A" "pg_table_range : N/A 0" "gray" >}} | {{< bg "N/A" "pg_table_range : N/A 0" "gray" >}} | {{< bg "N/A" "pg_table_range : N/A 0" "gray" >}} |
@@ -65,16 +67,27 @@ page_width: full
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_table_range_19` | `0.1.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 961.7 KiB | [pg_table_range_19-0.1.2-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_table_range_19-0.1.2-2PGSTY.el9.x86_64.rpm) |
+| `pg_table_range_19` | `0.1.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 929.8 KiB | [pg_table_range_19-0.1.2-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_table_range_19-0.1.2-2PGSTY.el9.aarch64.rpm) |
+| `pg_table_range_19` | `0.1.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 962.7 KiB | [pg_table_range_19-0.1.2-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_table_range_19-0.1.2-2PGSTY.el10.x86_64.rpm) |
+| `pg_table_range_19` | `0.1.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 934.2 KiB | [pg_table_range_19-0.1.2-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_table_range_19-0.1.2-2PGSTY.el10.aarch64.rpm) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_table_range_18` | `0.1.2` | [el8.x86_64](/os/el8.x86_64) | pigsty | 984.1 KiB | [pg_table_range_18-0.1.2-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_table_range_18-0.1.2-1PGSTY.el8.x86_64.rpm) |
 | `pg_table_range_18` | `0.1.2` | [el8.aarch64](/os/el8.aarch64) | pigsty | 851.0 KiB | [pg_table_range_18-0.1.2-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_table_range_18-0.1.2-1PGSTY.el8.aarch64.rpm) |
-| `pg_table_range_18` | `0.1.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1010.2 KiB | [pg_table_range_18-0.1.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_table_range_18-0.1.2-1PGSTY.el9.x86_64.rpm) |
-| `pg_table_range_18` | `0.1.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 909.1 KiB | [pg_table_range_18-0.1.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_table_range_18-0.1.2-1PGSTY.el9.aarch64.rpm) |
-| `pg_table_range_18` | `0.1.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1009.9 KiB | [pg_table_range_18-0.1.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_table_range_18-0.1.2-1PGSTY.el10.x86_64.rpm) |
-| `pg_table_range_18` | `0.1.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 889.5 KiB | [pg_table_range_18-0.1.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_table_range_18-0.1.2-1PGSTY.el10.aarch64.rpm) |
+| `pg_table_range_18` | `0.1.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 957.7 KiB | [pg_table_range_18-0.1.2-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_table_range_18-0.1.2-2PGSTY.el9.x86_64.rpm) |
+| `pg_table_range_18` | `0.1.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 927.8 KiB | [pg_table_range_18-0.1.2-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_table_range_18-0.1.2-2PGSTY.el9.aarch64.rpm) |
+| `pg_table_range_18` | `0.1.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 958.7 KiB | [pg_table_range_18-0.1.2-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_table_range_18-0.1.2-2PGSTY.el10.x86_64.rpm) |
+| `pg_table_range_18` | `0.1.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 927.5 KiB | [pg_table_range_18-0.1.2-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_table_range_18-0.1.2-2PGSTY.el10.aarch64.rpm) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -84,10 +97,10 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_table_range_17` | `0.1.2` | [el8.x86_64](/os/el8.x86_64) | pigsty | 983.2 KiB | [pg_table_range_17-0.1.2-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_table_range_17-0.1.2-1PGSTY.el8.x86_64.rpm) |
 | `pg_table_range_17` | `0.1.2` | [el8.aarch64](/os/el8.aarch64) | pigsty | 848.2 KiB | [pg_table_range_17-0.1.2-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_table_range_17-0.1.2-1PGSTY.el8.aarch64.rpm) |
-| `pg_table_range_17` | `0.1.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1000.6 KiB | [pg_table_range_17-0.1.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_table_range_17-0.1.2-1PGSTY.el9.x86_64.rpm) |
-| `pg_table_range_17` | `0.1.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 906.2 KiB | [pg_table_range_17-0.1.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_table_range_17-0.1.2-1PGSTY.el9.aarch64.rpm) |
-| `pg_table_range_17` | `0.1.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1000.2 KiB | [pg_table_range_17-0.1.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_table_range_17-0.1.2-1PGSTY.el10.x86_64.rpm) |
-| `pg_table_range_17` | `0.1.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 887.9 KiB | [pg_table_range_17-0.1.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_table_range_17-0.1.2-1PGSTY.el10.aarch64.rpm) |
+| `pg_table_range_17` | `0.1.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 952.9 KiB | [pg_table_range_17-0.1.2-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_table_range_17-0.1.2-2PGSTY.el9.x86_64.rpm) |
+| `pg_table_range_17` | `0.1.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 921.4 KiB | [pg_table_range_17-0.1.2-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_table_range_17-0.1.2-2PGSTY.el9.aarch64.rpm) |
+| `pg_table_range_17` | `0.1.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 953.1 KiB | [pg_table_range_17-0.1.2-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_table_range_17-0.1.2-2PGSTY.el10.x86_64.rpm) |
+| `pg_table_range_17` | `0.1.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 921.0 KiB | [pg_table_range_17-0.1.2-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_table_range_17-0.1.2-2PGSTY.el10.aarch64.rpm) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -97,10 +110,10 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_table_range_16` | `0.1.2` | [el8.x86_64](/os/el8.x86_64) | pigsty | 980.6 KiB | [pg_table_range_16-0.1.2-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_table_range_16-0.1.2-1PGSTY.el8.x86_64.rpm) |
 | `pg_table_range_16` | `0.1.2` | [el8.aarch64](/os/el8.aarch64) | pigsty | 846.0 KiB | [pg_table_range_16-0.1.2-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_table_range_16-0.1.2-1PGSTY.el8.aarch64.rpm) |
-| `pg_table_range_16` | `0.1.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1004.9 KiB | [pg_table_range_16-0.1.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_table_range_16-0.1.2-1PGSTY.el9.x86_64.rpm) |
-| `pg_table_range_16` | `0.1.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 904.7 KiB | [pg_table_range_16-0.1.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_table_range_16-0.1.2-1PGSTY.el9.aarch64.rpm) |
-| `pg_table_range_16` | `0.1.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1004.8 KiB | [pg_table_range_16-0.1.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_table_range_16-0.1.2-1PGSTY.el10.x86_64.rpm) |
-| `pg_table_range_16` | `0.1.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 887.9 KiB | [pg_table_range_16-0.1.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_table_range_16-0.1.2-1PGSTY.el10.aarch64.rpm) |
+| `pg_table_range_16` | `0.1.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 950.8 KiB | [pg_table_range_16-0.1.2-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_table_range_16-0.1.2-2PGSTY.el9.x86_64.rpm) |
+| `pg_table_range_16` | `0.1.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 918.4 KiB | [pg_table_range_16-0.1.2-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_table_range_16-0.1.2-2PGSTY.el9.aarch64.rpm) |
+| `pg_table_range_16` | `0.1.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 951.4 KiB | [pg_table_range_16-0.1.2-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_table_range_16-0.1.2-2PGSTY.el10.x86_64.rpm) |
+| `pg_table_range_16` | `0.1.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 918.3 KiB | [pg_table_range_16-0.1.2-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_table_range_16-0.1.2-2PGSTY.el10.aarch64.rpm) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -109,7 +122,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/bitner/pg_table_range" title="Repository" icon="github" subtitle="github.com/bitner/pg_table_range" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pg_table_range-0.1.2.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_table_range-0.1.2.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_table_range-0.1.2.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -129,8 +142,9 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_table_range;		# install via package name, for the active PG version
+pig install pg_table_range;		# install by package name
 
+pig install pg_table_range -v 19;   # install for PG 19
 pig install pg_table_range -v 18;   # install for PG 18
 pig install pg_table_range -v 17;   # install for PG 17
 pig install pg_table_range -v 16;   # install for PG 16

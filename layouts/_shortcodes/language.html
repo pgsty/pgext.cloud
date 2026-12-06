@@ -15,7 +15,7 @@ dimension hue scale.
     "color" (partial "pgext/hue.html" (dict "dim" "lang" "value" $name))
     "hued" true
     "icon" "code"
-    "link" (printf "/languages/%s/" (urlize $name))
+    "link" (printf "/languages/%s/" (cond (eq $name "C#") "csharp" (urlize $name)))
     "title" (printf "Implemented in %s" $name)
   ) -}}
 {{- end -}}

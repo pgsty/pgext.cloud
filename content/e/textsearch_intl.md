@@ -3,14 +3,16 @@ title: "textsearch_intl"
 linkTitle: "textsearch_intl"
 description: "Multilingual full text search with ICU segmentation, normalization and n-gram matching"
 weight: 2290
+pgext_generated: true
 categories: ["FTS"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**textsearch_intl**](https://github.com/benjaminsanborn/textsearch_intl) : Multilingual full text search with ICU segmentation, normalization and n-gram matching
+[**textsearch_intl**](https://github.com/benjaminsanborn/textsearch_intl) · Multilingual full text search with ICU segmentation, normalization and n-gram matching
 
 
 ## Overview
@@ -38,51 +40,72 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `textsearch_intl` | `unaccent` |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.1` | {{< bg "18" "textsearch_intl_18" "green" >}} {{< bg "17" "textsearch_intl_17" "green" >}} {{< bg "16" "textsearch_intl_16" "green" >}} {{< bg "15" "textsearch_intl_15" "green" >}} {{< bg "14" "textsearch_intl_14" "green" >}} | `textsearch_intl_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.1` | {{< bg "18" "postgresql-18-textsearch-intl" "green" >}} {{< bg "17" "postgresql-17-textsearch-intl" "green" >}} {{< bg "16" "postgresql-16-textsearch-intl" "green" >}} {{< bg "15" "postgresql-15-textsearch-intl" "green" >}} {{< bg "14" "postgresql-14-textsearch-intl" "green" >}} | `postgresql-$v-textsearch-intl` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `textsearch_intl` | `unaccent` |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.1` | {{< bg "19" "textsearch_intl_19" "green" >}} {{< bg "18" "textsearch_intl_18" "green" >}} {{< bg "17" "textsearch_intl_17" "green" >}} {{< bg "16" "textsearch_intl_16" "green" >}} {{< bg "15" "textsearch_intl_15" "green" >}} | `textsearch_intl_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.1` | {{< bg "19" "postgresql-19-textsearch-intl" "green" >}} {{< bg "18" "postgresql-18-textsearch-intl" "green" >}} {{< bg "17" "postgresql-17-textsearch-intl" "green" >}} {{< bg "16" "postgresql-16-textsearch-intl" "green" >}} {{< bg "15" "postgresql-15-textsearch-intl" "green" >}} | `postgresql-$v-textsearch-intl` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-14-textsearch-intl : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-14-textsearch-intl : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-14-textsearch-intl : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-14-textsearch-intl : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-14-textsearch-intl : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-14-textsearch-intl : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-14-textsearch-intl : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-14-textsearch-intl : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-14-textsearch-intl : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-14-textsearch-intl : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "textsearch_intl_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "textsearch_intl_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "textsearch_intl_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-19-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-19-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-19-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-19-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-19-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-19-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-19-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-19-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-19-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-19-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-18-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-17-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-16-textsearch-intl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.1" "postgresql-15-textsearch-intl : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `textsearch_intl_19` | `1.0.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 55.0 KiB | [textsearch_intl_19-1.0.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/textsearch_intl_19-1.0.1-1PGSTY.el9.x86_64.rpm) |
+| `textsearch_intl_19` | `1.0.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 54.0 KiB | [textsearch_intl_19-1.0.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/textsearch_intl_19-1.0.1-1PGSTY.el9.aarch64.rpm) |
+| `textsearch_intl_19` | `1.0.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 55.6 KiB | [textsearch_intl_19-1.0.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/textsearch_intl_19-1.0.1-1PGSTY.el10.x86_64.rpm) |
+| `textsearch_intl_19` | `1.0.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 54.4 KiB | [textsearch_intl_19-1.0.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/textsearch_intl_19-1.0.1-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-textsearch-intl` | `1.0.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 45.4 KiB | [postgresql-19-textsearch-intl_1.0.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/t/textsearch-intl/postgresql-19-textsearch-intl_1.0.1-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-textsearch-intl` | `1.0.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 44.4 KiB | [postgresql-19-textsearch-intl_1.0.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/t/textsearch-intl/postgresql-19-textsearch-intl_1.0.1-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-textsearch-intl` | `1.0.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 45.5 KiB | [postgresql-19-textsearch-intl_1.0.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/t/textsearch-intl/postgresql-19-textsearch-intl_1.0.1-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-textsearch-intl` | `1.0.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 44.6 KiB | [postgresql-19-textsearch-intl_1.0.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/t/textsearch-intl/postgresql-19-textsearch-intl_1.0.1-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-textsearch-intl` | `1.0.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 47.7 KiB | [postgresql-19-textsearch-intl_1.0.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/t/textsearch-intl/postgresql-19-textsearch-intl_1.0.1-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-textsearch-intl` | `1.0.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 46.9 KiB | [postgresql-19-textsearch-intl_1.0.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/t/textsearch-intl/postgresql-19-textsearch-intl_1.0.1-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-textsearch-intl` | `1.0.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 47.1 KiB | [postgresql-19-textsearch-intl_1.0.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/t/textsearch-intl/postgresql-19-textsearch-intl_1.0.1-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-textsearch-intl` | `1.0.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 46.5 KiB | [postgresql-19-textsearch-intl_1.0.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/t/textsearch-intl/postgresql-19-textsearch-intl_1.0.1-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-textsearch-intl` | `1.0.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 46.9 KiB | [postgresql-19-textsearch-intl_1.0.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/t/textsearch-intl/postgresql-19-textsearch-intl_1.0.1-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-textsearch-intl` | `1.0.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 46.1 KiB | [postgresql-19-textsearch-intl_1.0.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/t/textsearch-intl/postgresql-19-textsearch-intl_1.0.1-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `textsearch_intl_18` | `1.0.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 53.8 KiB | [textsearch_intl_18-1.0.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/textsearch_intl_18-1.0.1-1PGSTY.el8.x86_64.rpm) |
 | `textsearch_intl_18` | `1.0.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 52.3 KiB | [textsearch_intl_18-1.0.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/textsearch_intl_18-1.0.1-1PGSTY.el8.aarch64.rpm) |
-| `textsearch_intl_18` | `1.0.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 55.4 KiB | [textsearch_intl_18-1.0.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/textsearch_intl_18-1.0.1-1PGSTY.el9.x86_64.rpm) |
-| `textsearch_intl_18` | `1.0.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 53.8 KiB | [textsearch_intl_18-1.0.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/textsearch_intl_18-1.0.1-1PGSTY.el9.aarch64.rpm) |
-| `textsearch_intl_18` | `1.0.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 55.6 KiB | [textsearch_intl_18-1.0.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/textsearch_intl_18-1.0.1-1PGSTY.el10.x86_64.rpm) |
+| `textsearch_intl_18` | `1.0.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 55.2 KiB | [textsearch_intl_18-1.0.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/textsearch_intl_18-1.0.1-1PGSTY.el9.x86_64.rpm) |
+| `textsearch_intl_18` | `1.0.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 54.0 KiB | [textsearch_intl_18-1.0.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/textsearch_intl_18-1.0.1-1PGSTY.el9.aarch64.rpm) |
+| `textsearch_intl_18` | `1.0.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 55.7 KiB | [textsearch_intl_18-1.0.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/textsearch_intl_18-1.0.1-1PGSTY.el10.x86_64.rpm) |
 | `textsearch_intl_18` | `1.0.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 54.4 KiB | [textsearch_intl_18-1.0.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/textsearch_intl_18-1.0.1-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-18-textsearch-intl` | `1.0.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 45.5 KiB | [postgresql-18-textsearch-intl_1.0.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/t/textsearch-intl/postgresql-18-textsearch-intl_1.0.1-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-18-textsearch-intl` | `1.0.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 44.5 KiB | [postgresql-18-textsearch-intl_1.0.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/t/textsearch-intl/postgresql-18-textsearch-intl_1.0.1-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-18-textsearch-intl` | `1.0.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 45.5 KiB | [postgresql-18-textsearch-intl_1.0.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/t/textsearch-intl/postgresql-18-textsearch-intl_1.0.1-1PGSTY~trixie_amd64.deb) |
 | `postgresql-18-textsearch-intl` | `1.0.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 44.5 KiB | [postgresql-18-textsearch-intl_1.0.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/t/textsearch-intl/postgresql-18-textsearch-intl_1.0.1-1PGSTY~trixie_arm64.deb) |
 | `postgresql-18-textsearch-intl` | `1.0.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 47.9 KiB | [postgresql-18-textsearch-intl_1.0.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/t/textsearch-intl/postgresql-18-textsearch-intl_1.0.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-textsearch-intl` | `1.0.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 46.9 KiB | [postgresql-18-textsearch-intl_1.0.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/t/textsearch-intl/postgresql-18-textsearch-intl_1.0.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-textsearch-intl` | `1.0.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 47.1 KiB | [postgresql-18-textsearch-intl_1.0.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/t/textsearch-intl/postgresql-18-textsearch-intl_1.0.1-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-textsearch-intl` | `1.0.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 47.0 KiB | [postgresql-18-textsearch-intl_1.0.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/t/textsearch-intl/postgresql-18-textsearch-intl_1.0.1-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-textsearch-intl` | `1.0.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 47.2 KiB | [postgresql-18-textsearch-intl_1.0.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/t/textsearch-intl/postgresql-18-textsearch-intl_1.0.1-1PGSTY~noble_amd64.deb) |
 | `postgresql-18-textsearch-intl` | `1.0.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 46.5 KiB | [postgresql-18-textsearch-intl_1.0.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/t/textsearch-intl/postgresql-18-textsearch-intl_1.0.1-1PGSTY~noble_arm64.deb) |
 | `postgresql-18-textsearch-intl` | `1.0.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 47.0 KiB | [postgresql-18-textsearch-intl_1.0.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/t/textsearch-intl/postgresql-18-textsearch-intl_1.0.1-1PGSTY~resolute_amd64.deb) |
 | `postgresql-18-textsearch-intl` | `1.0.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 46.0 KiB | [postgresql-18-textsearch-intl_1.0.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/t/textsearch-intl/postgresql-18-textsearch-intl_1.0.1-1PGSTY~resolute_arm64.deb) |
@@ -95,8 +118,8 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `textsearch_intl_17` | `1.0.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 53.7 KiB | [textsearch_intl_17-1.0.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/textsearch_intl_17-1.0.1-1PGSTY.el8.x86_64.rpm) |
 | `textsearch_intl_17` | `1.0.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 52.2 KiB | [textsearch_intl_17-1.0.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/textsearch_intl_17-1.0.1-1PGSTY.el8.aarch64.rpm) |
-| `textsearch_intl_17` | `1.0.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 55.3 KiB | [textsearch_intl_17-1.0.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/textsearch_intl_17-1.0.1-1PGSTY.el9.x86_64.rpm) |
-| `textsearch_intl_17` | `1.0.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 53.8 KiB | [textsearch_intl_17-1.0.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/textsearch_intl_17-1.0.1-1PGSTY.el9.aarch64.rpm) |
+| `textsearch_intl_17` | `1.0.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 55.2 KiB | [textsearch_intl_17-1.0.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/textsearch_intl_17-1.0.1-1PGSTY.el9.x86_64.rpm) |
+| `textsearch_intl_17` | `1.0.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 54.0 KiB | [textsearch_intl_17-1.0.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/textsearch_intl_17-1.0.1-1PGSTY.el9.aarch64.rpm) |
 | `textsearch_intl_17` | `1.0.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 55.6 KiB | [textsearch_intl_17-1.0.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/textsearch_intl_17-1.0.1-1PGSTY.el10.x86_64.rpm) |
 | `textsearch_intl_17` | `1.0.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 54.3 KiB | [textsearch_intl_17-1.0.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/textsearch_intl_17-1.0.1-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-17-textsearch-intl` | `1.0.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 45.4 KiB | [postgresql-17-textsearch-intl_1.0.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/t/textsearch-intl/postgresql-17-textsearch-intl_1.0.1-1PGSTY~bookworm_amd64.deb) |
@@ -119,13 +142,13 @@ page_width: full
 | `textsearch_intl_16` | `1.0.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 53.7 KiB | [textsearch_intl_16-1.0.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/textsearch_intl_16-1.0.1-1PGSTY.el8.x86_64.rpm) |
 | `textsearch_intl_16` | `1.0.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 52.2 KiB | [textsearch_intl_16-1.0.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/textsearch_intl_16-1.0.1-1PGSTY.el8.aarch64.rpm) |
 | `textsearch_intl_16` | `1.0.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 55.2 KiB | [textsearch_intl_16-1.0.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/textsearch_intl_16-1.0.1-1PGSTY.el9.x86_64.rpm) |
-| `textsearch_intl_16` | `1.0.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 53.8 KiB | [textsearch_intl_16-1.0.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/textsearch_intl_16-1.0.1-1PGSTY.el9.aarch64.rpm) |
+| `textsearch_intl_16` | `1.0.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 54.0 KiB | [textsearch_intl_16-1.0.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/textsearch_intl_16-1.0.1-1PGSTY.el9.aarch64.rpm) |
 | `textsearch_intl_16` | `1.0.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 55.6 KiB | [textsearch_intl_16-1.0.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/textsearch_intl_16-1.0.1-1PGSTY.el10.x86_64.rpm) |
 | `textsearch_intl_16` | `1.0.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 54.3 KiB | [textsearch_intl_16-1.0.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/textsearch_intl_16-1.0.1-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-16-textsearch-intl` | `1.0.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 45.4 KiB | [postgresql-16-textsearch-intl_1.0.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/t/textsearch-intl/postgresql-16-textsearch-intl_1.0.1-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-16-textsearch-intl` | `1.0.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 44.4 KiB | [postgresql-16-textsearch-intl_1.0.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/t/textsearch-intl/postgresql-16-textsearch-intl_1.0.1-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-16-textsearch-intl` | `1.0.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 45.5 KiB | [postgresql-16-textsearch-intl_1.0.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/t/textsearch-intl/postgresql-16-textsearch-intl_1.0.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-16-textsearch-intl` | `1.0.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 44.4 KiB | [postgresql-16-textsearch-intl_1.0.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/t/textsearch-intl/postgresql-16-textsearch-intl_1.0.1-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-textsearch-intl` | `1.0.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 44.5 KiB | [postgresql-16-textsearch-intl_1.0.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/t/textsearch-intl/postgresql-16-textsearch-intl_1.0.1-1PGSTY~trixie_arm64.deb) |
 | `postgresql-16-textsearch-intl` | `1.0.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 49.5 KiB | [postgresql-16-textsearch-intl_1.0.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/t/textsearch-intl/postgresql-16-textsearch-intl_1.0.1-1PGSTY~jammy_amd64.deb) |
 | `postgresql-16-textsearch-intl` | `1.0.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 48.6 KiB | [postgresql-16-textsearch-intl_1.0.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/t/textsearch-intl/postgresql-16-textsearch-intl_1.0.1-1PGSTY~jammy_arm64.deb) |
 | `postgresql-16-textsearch-intl` | `1.0.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 47.1 KiB | [postgresql-16-textsearch-intl_1.0.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/t/textsearch-intl/postgresql-16-textsearch-intl_1.0.1-1PGSTY~noble_amd64.deb) |
@@ -141,12 +164,12 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `textsearch_intl_15` | `1.0.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 53.7 KiB | [textsearch_intl_15-1.0.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/textsearch_intl_15-1.0.1-1PGSTY.el8.x86_64.rpm) |
 | `textsearch_intl_15` | `1.0.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 52.2 KiB | [textsearch_intl_15-1.0.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/textsearch_intl_15-1.0.1-1PGSTY.el8.aarch64.rpm) |
-| `textsearch_intl_15` | `1.0.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 55.3 KiB | [textsearch_intl_15-1.0.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/textsearch_intl_15-1.0.1-1PGSTY.el9.x86_64.rpm) |
-| `textsearch_intl_15` | `1.0.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 53.8 KiB | [textsearch_intl_15-1.0.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/textsearch_intl_15-1.0.1-1PGSTY.el9.aarch64.rpm) |
+| `textsearch_intl_15` | `1.0.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 55.2 KiB | [textsearch_intl_15-1.0.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/textsearch_intl_15-1.0.1-1PGSTY.el9.x86_64.rpm) |
+| `textsearch_intl_15` | `1.0.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 54.0 KiB | [textsearch_intl_15-1.0.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/textsearch_intl_15-1.0.1-1PGSTY.el9.aarch64.rpm) |
 | `textsearch_intl_15` | `1.0.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 55.6 KiB | [textsearch_intl_15-1.0.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/textsearch_intl_15-1.0.1-1PGSTY.el10.x86_64.rpm) |
-| `textsearch_intl_15` | `1.0.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 54.3 KiB | [textsearch_intl_15-1.0.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/textsearch_intl_15-1.0.1-1PGSTY.el10.aarch64.rpm) |
+| `textsearch_intl_15` | `1.0.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 54.4 KiB | [textsearch_intl_15-1.0.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/textsearch_intl_15-1.0.1-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-15-textsearch-intl` | `1.0.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 45.4 KiB | [postgresql-15-textsearch-intl_1.0.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/t/textsearch-intl/postgresql-15-textsearch-intl_1.0.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-15-textsearch-intl` | `1.0.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 45.9 KiB | [postgresql-15-textsearch-intl_1.0.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/t/textsearch-intl/postgresql-15-textsearch-intl_1.0.1-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-textsearch-intl` | `1.0.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 44.4 KiB | [postgresql-15-textsearch-intl_1.0.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/t/textsearch-intl/postgresql-15-textsearch-intl_1.0.1-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-15-textsearch-intl` | `1.0.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 45.4 KiB | [postgresql-15-textsearch-intl_1.0.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/t/textsearch-intl/postgresql-15-textsearch-intl_1.0.1-1PGSTY~trixie_amd64.deb) |
 | `postgresql-15-textsearch-intl` | `1.0.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 44.4 KiB | [postgresql-15-textsearch-intl_1.0.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/t/textsearch-intl/postgresql-15-textsearch-intl_1.0.1-1PGSTY~trixie_arm64.deb) |
 | `postgresql-15-textsearch-intl` | `1.0.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 49.6 KiB | [postgresql-15-textsearch-intl_1.0.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/t/textsearch-intl/postgresql-15-textsearch-intl_1.0.1-1PGSTY~jammy_amd64.deb) |
@@ -157,36 +180,13 @@ page_width: full
 | `postgresql-15-textsearch-intl` | `1.0.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 46.0 KiB | [postgresql-15-textsearch-intl_1.0.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/t/textsearch-intl/postgresql-15-textsearch-intl_1.0.1-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `textsearch_intl_14` | `1.0.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 53.7 KiB | [textsearch_intl_14-1.0.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/textsearch_intl_14-1.0.1-1PGSTY.el8.x86_64.rpm) |
-| `textsearch_intl_14` | `1.0.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 52.2 KiB | [textsearch_intl_14-1.0.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/textsearch_intl_14-1.0.1-1PGSTY.el8.aarch64.rpm) |
-| `textsearch_intl_14` | `1.0.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 55.2 KiB | [textsearch_intl_14-1.0.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/textsearch_intl_14-1.0.1-1PGSTY.el9.x86_64.rpm) |
-| `textsearch_intl_14` | `1.0.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 53.8 KiB | [textsearch_intl_14-1.0.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/textsearch_intl_14-1.0.1-1PGSTY.el9.aarch64.rpm) |
-| `textsearch_intl_14` | `1.0.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 55.6 KiB | [textsearch_intl_14-1.0.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/textsearch_intl_14-1.0.1-1PGSTY.el10.x86_64.rpm) |
-| `textsearch_intl_14` | `1.0.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 54.3 KiB | [textsearch_intl_14-1.0.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/textsearch_intl_14-1.0.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-14-textsearch-intl` | `1.0.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 45.4 KiB | [postgresql-14-textsearch-intl_1.0.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/t/textsearch-intl/postgresql-14-textsearch-intl_1.0.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-14-textsearch-intl` | `1.0.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 44.4 KiB | [postgresql-14-textsearch-intl_1.0.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/t/textsearch-intl/postgresql-14-textsearch-intl_1.0.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-14-textsearch-intl` | `1.0.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 45.5 KiB | [postgresql-14-textsearch-intl_1.0.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/t/textsearch-intl/postgresql-14-textsearch-intl_1.0.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-14-textsearch-intl` | `1.0.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 44.4 KiB | [postgresql-14-textsearch-intl_1.0.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/t/textsearch-intl/postgresql-14-textsearch-intl_1.0.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-14-textsearch-intl` | `1.0.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 49.5 KiB | [postgresql-14-textsearch-intl_1.0.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/t/textsearch-intl/postgresql-14-textsearch-intl_1.0.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-14-textsearch-intl` | `1.0.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 48.5 KiB | [postgresql-14-textsearch-intl_1.0.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/t/textsearch-intl/postgresql-14-textsearch-intl_1.0.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-14-textsearch-intl` | `1.0.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 47.1 KiB | [postgresql-14-textsearch-intl_1.0.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/t/textsearch-intl/postgresql-14-textsearch-intl_1.0.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-14-textsearch-intl` | `1.0.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 46.5 KiB | [postgresql-14-textsearch-intl_1.0.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/t/textsearch-intl/postgresql-14-textsearch-intl_1.0.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-14-textsearch-intl` | `1.0.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 46.9 KiB | [postgresql-14-textsearch-intl_1.0.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/t/textsearch-intl/postgresql-14-textsearch-intl_1.0.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-14-textsearch-intl` | `1.0.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 45.9 KiB | [postgresql-14-textsearch-intl_1.0.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/t/textsearch-intl/postgresql-14-textsearch-intl_1.0.1-1PGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
 {{< /tab >}}{{< /tabs >}}
 
 ## Source
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/benjaminsanborn/textsearch_intl" title="Repository" icon="github" subtitle="github.com/benjaminsanborn/textsearch_intl" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="textsearch_intl-1.0.1.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/textsearch_intl-1.0.1.tar.gz" title="Source file" icon="clipboard-list" subtitle="textsearch_intl-1.0.1.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -206,13 +206,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install textsearch_intl;		# install via package name, for the active PG version
+pig install textsearch_intl;		# install by package name
 
+pig install textsearch_intl -v 19;   # install for PG 19
 pig install textsearch_intl -v 18;   # install for PG 18
 pig install textsearch_intl -v 17;   # install for PG 17
 pig install textsearch_intl -v 16;   # install for PG 16
 pig install textsearch_intl -v 15;   # install for PG 15
-pig install textsearch_intl -v 14;   # install for PG 14
 
 ```
 

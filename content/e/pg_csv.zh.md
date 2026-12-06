@@ -1,0 +1,491 @@
+---
+title: "pg_csv"
+linkTitle: "pg_csv"
+description: "灵活的CSV聚合处理函数"
+weight: 4770
+pgext_generated: true
+categories: ["FUNC"]
+packaged: true
+languages: ["C"]
+licenses: ["MIT"]
+repos: ["PGDG"]
+page_width: full
+---
+
+[**pg_csv**](https://github.com/PostgREST/pg_csv) · 灵活的CSV聚合处理函数
+
+
+## 概览
+
+| ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
+|:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
+| **4770** | {{< badge content="pg_csv" link="https://github.com/PostgREST/pg_csv" >}} | {{< ext "pg_csv" >}} | `1.0.2` | {{< category "FUNC" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
+{.wide .expand}
+
+
+| 属性 | 可执行文件 | 动态库 | 需要预加载 | 需要建扩展 | 可迁移 | 可信 |
+|:----------:|:----------:|:-----------:|:---------:|:-------:|:-----------:|:-------:|
+| {{< badge content="--s-d-r" color="blue" >}} | {{< badge content="否" color="blue" >}} | {{< badge content="是" color="green" >}} | {{< badge content="否" color="blue" >}} | {{< badge content="是" color="green" >}} | {{< badge content="是" color="green" >}} | {{< badge content="否" color="orange" >}} |
+{.wide .expand}
+
+
+| **关联** |   |
+|:-----------------:|:----|
+| **相关扩展** | {{< ext "file_fdw" >}} {{< ext "pg_bulkload" >}} {{< ext "omni_csv" >}} {{< ext "aws_s3" >}} {{< ext "pg_parquet" >}} {{< ext "log_fdw" >}} {{< ext "pg_lake" >}} {{< ext "pg_sqlog" >}} {{< ext "pg_fact_loader" >}} {{< ext "pg_ducklake" >}} |
+
+> [!Note] PGDG RPM and DEB package version 1.0.2 cover PostgreSQL 14-18; SQL/control version is 1.0.1 and the extension is not trusted.
+
+
+## 软件包
+
+| 类型 | 仓库 | 版本 | 兼容的 PostgreSQL 大版本 | 包名模式 | 依赖 |
+|:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
+| **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `1.0.2` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_csv` | - |
+| **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `1.0.2` | {{< bg "19" "pg_csv_19" "green" >}} {{< bg "18" "pg_csv_18" "green" >}} {{< bg "17" "pg_csv_17" "green" >}} {{< bg "16" "pg_csv_16" "green" >}} {{< bg "15" "pg_csv_15" "green" >}} | `pg_csv_$v` | - |
+| **DEB** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `1.0.2` | {{< bg "19" "postgresql-19-pg-csv" "green" >}} {{< bg "18" "postgresql-18-pg-csv" "green" >}} {{< bg "17" "postgresql-17-pg-csv" "green" >}} {{< bg "16" "postgresql-16-pg-csv" "green" >}} {{< bg "15" "postgresql-15-pg-csv" "green" >}} | `postgresql-$v-pg-csv` | - |
+{.packages .wide .expand}
+
+
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
+|:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_csv_19 : N/A 0" "gray" >}} | {{< bg "PGDG 1.0.2" "pg_csv_18 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_17 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_16 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_15 : AVAIL 3" "blue" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_csv_19 : N/A 0" "gray" >}} | {{< bg "PGDG 1.0.2" "pg_csv_18 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_17 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_16 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_15 : AVAIL 3" "blue" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PGDG 1.0.2" "pg_csv_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_18 : AVAIL 7" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_17 : AVAIL 7" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_16 : AVAIL 7" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_15 : AVAIL 7" "blue" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PGDG 1.0.2" "pg_csv_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_18 : AVAIL 7" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_17 : AVAIL 7" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_16 : AVAIL 7" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_15 : AVAIL 7" "blue" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PGDG 1.0.2" "pg_csv_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_18 : AVAIL 7" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_17 : AVAIL 7" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_16 : AVAIL 7" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_15 : AVAIL 7" "blue" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PGDG 1.0.2" "pg_csv_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_18 : AVAIL 7" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_17 : AVAIL 7" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_16 : AVAIL 7" "blue" >}} | {{< bg "PGDG 1.0.2" "pg_csv_15 : AVAIL 7" "blue" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PGDG 1.0.2" "postgresql-19-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-18-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-17-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-16-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-15-pg-csv : AVAIL 3" "blue" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PGDG 1.0.2" "postgresql-19-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-18-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-17-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-16-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-15-pg-csv : AVAIL 3" "blue" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PGDG 1.0.2" "postgresql-19-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-18-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-17-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-16-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-15-pg-csv : AVAIL 3" "blue" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PGDG 1.0.2" "postgresql-19-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-18-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-17-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-16-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-15-pg-csv : AVAIL 3" "blue" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PGDG 1.0.2" "postgresql-19-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-18-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-17-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-16-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-15-pg-csv : AVAIL 3" "blue" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PGDG 1.0.2" "postgresql-19-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-18-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-17-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-16-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-15-pg-csv : AVAIL 3" "blue" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PGDG 1.0.2" "postgresql-19-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-18-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-17-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-16-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-15-pg-csv : AVAIL 3" "blue" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PGDG 1.0.2" "postgresql-19-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-18-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-17-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-16-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-15-pg-csv : AVAIL 3" "blue" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PGDG 1.0.2" "postgresql-19-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-18-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-17-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-16-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-15-pg-csv : AVAIL 3" "blue" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PGDG 1.0.2" "postgresql-19-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-18-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-17-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-16-pg-csv : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.2" "postgresql-15-pg-csv : AVAIL 3" "blue" >}} |
+{.matrix .wide .expand}
+
+
+{{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_csv_19` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 15.4 KiB | [pg_csv_19-1.0.2-3PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_csv_19-1.0.2-3PGDG.rhel9.9.x86_64.rpm) |
+| `pg_csv_19` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 15.4 KiB | [pg_csv_19-1.0.2-3PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_csv_19-1.0.2-3PGDG.rhel9.8.x86_64.rpm) |
+| `pg_csv_19` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 15.4 KiB | [pg_csv_19-1.0.2-3PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pg_csv_19-1.0.2-3PGDG.rhel9.7.x86_64.rpm) |
+| `pg_csv_19` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 15.3 KiB | [pg_csv_19-1.0.2-3PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_csv_19-1.0.2-3PGDG.rhel9.9.aarch64.rpm) |
+| `pg_csv_19` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 15.3 KiB | [pg_csv_19-1.0.2-3PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_csv_19-1.0.2-3PGDG.rhel9.8.aarch64.rpm) |
+| `pg_csv_19` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 15.3 KiB | [pg_csv_19-1.0.2-3PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pg_csv_19-1.0.2-3PGDG.rhel9.7.aarch64.rpm) |
+| `pg_csv_19` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.6 KiB | [pg_csv_19-1.0.2-3PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_csv_19-1.0.2-3PGDG.rhel10.3.x86_64.rpm) |
+| `pg_csv_19` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.6 KiB | [pg_csv_19-1.0.2-3PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_csv_19-1.0.2-3PGDG.rhel10.2.x86_64.rpm) |
+| `pg_csv_19` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.6 KiB | [pg_csv_19-1.0.2-3PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pg_csv_19-1.0.2-3PGDG.rhel10.1.x86_64.rpm) |
+| `pg_csv_19` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.6 KiB | [pg_csv_19-1.0.2-3PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_csv_19-1.0.2-3PGDG.rhel10.3.aarch64.rpm) |
+| `pg_csv_19` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.6 KiB | [pg_csv_19-1.0.2-3PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_csv_19-1.0.2-3PGDG.rhel10.2.aarch64.rpm) |
+| `pg_csv_19` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.6 KiB | [pg_csv_19-1.0.2-3PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pg_csv_19-1.0.2-3PGDG.rhel10.1.aarch64.rpm) |
+| `postgresql-19-pg-csv` | `1.0.2` | [d12.x86_64](/zh/os/d12.x86_64) | pgdg | 17.6 KiB | [postgresql-19-pg-csv_1.0.2-2.pgdg12+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-2.pgdg12+1_amd64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [d12.x86_64](/zh/os/d12.x86_64) | pgdg | 17.5 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg12+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg12+2_amd64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [d12.x86_64](/zh/os/d12.x86_64) | pgdg | 17.4 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg12+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg12+1_amd64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [d12.aarch64](/zh/os/d12.aarch64) | pgdg | 17.2 KiB | [postgresql-19-pg-csv_1.0.2-2.pgdg12+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-2.pgdg12+1_arm64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [d12.aarch64](/zh/os/d12.aarch64) | pgdg | 17.2 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg12+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg12+2_arm64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [d12.aarch64](/zh/os/d12.aarch64) | pgdg | 17.1 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg12+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg12+1_arm64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [d13.x86_64](/zh/os/d13.x86_64) | pgdg | 17.6 KiB | [postgresql-19-pg-csv_1.0.2-2.pgdg13+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-2.pgdg13+1_amd64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [d13.x86_64](/zh/os/d13.x86_64) | pgdg | 17.5 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg13+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg13+2_amd64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [d13.x86_64](/zh/os/d13.x86_64) | pgdg | 17.4 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg13+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg13+1_amd64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [d13.aarch64](/zh/os/d13.aarch64) | pgdg | 17.3 KiB | [postgresql-19-pg-csv_1.0.2-2.pgdg13+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-2.pgdg13+1_arm64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [d13.aarch64](/zh/os/d13.aarch64) | pgdg | 17.3 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg13+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg13+2_arm64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [d13.aarch64](/zh/os/d13.aarch64) | pgdg | 17.1 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg13+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg13+1_arm64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [u22.x86_64](/zh/os/u22.x86_64) | pgdg | 17.5 KiB | [postgresql-19-pg-csv_1.0.2-2.pgdg22.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-2.pgdg22.04+1_amd64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [u22.x86_64](/zh/os/u22.x86_64) | pgdg | 17.5 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg22.04+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg22.04+2_amd64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [u22.x86_64](/zh/os/u22.x86_64) | pgdg | 17.3 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg22.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg22.04+1_amd64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [u22.aarch64](/zh/os/u22.aarch64) | pgdg | 17.1 KiB | [postgresql-19-pg-csv_1.0.2-2.pgdg22.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-2.pgdg22.04+1_arm64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [u22.aarch64](/zh/os/u22.aarch64) | pgdg | 17.0 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg22.04+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg22.04+2_arm64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [u22.aarch64](/zh/os/u22.aarch64) | pgdg | 16.9 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg22.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg22.04+1_arm64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [u24.x86_64](/zh/os/u24.x86_64) | pgdg | 17.5 KiB | [postgresql-19-pg-csv_1.0.2-2.pgdg24.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-2.pgdg24.04+1_amd64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [u24.x86_64](/zh/os/u24.x86_64) | pgdg | 17.5 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg24.04+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg24.04+2_amd64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [u24.x86_64](/zh/os/u24.x86_64) | pgdg | 17.4 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg24.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg24.04+1_amd64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [u24.aarch64](/zh/os/u24.aarch64) | pgdg | 17.1 KiB | [postgresql-19-pg-csv_1.0.2-2.pgdg24.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-2.pgdg24.04+1_arm64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [u24.aarch64](/zh/os/u24.aarch64) | pgdg | 17.0 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg24.04+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg24.04+2_arm64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [u24.aarch64](/zh/os/u24.aarch64) | pgdg | 16.9 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg24.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg24.04+1_arm64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [u26.x86_64](/zh/os/u26.x86_64) | pgdg | 17.1 KiB | [postgresql-19-pg-csv_1.0.2-2.pgdg26.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-2.pgdg26.04+1_amd64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [u26.x86_64](/zh/os/u26.x86_64) | pgdg | 17.1 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg26.04+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg26.04+2_amd64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [u26.x86_64](/zh/os/u26.x86_64) | pgdg | 16.9 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg26.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg26.04+1_amd64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [u26.aarch64](/zh/os/u26.aarch64) | pgdg | 17.1 KiB | [postgresql-19-pg-csv_1.0.2-2.pgdg26.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-2.pgdg26.04+1_arm64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [u26.aarch64](/zh/os/u26.aarch64) | pgdg | 17.0 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg26.04+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg26.04+2_arm64.deb) |
+| `postgresql-19-pg-csv` | `1.0.2` | [u26.aarch64](/zh/os/u26.aarch64) | pgdg | 16.9 KiB | [postgresql-19-pg-csv_1.0.2-1.pgdg26.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-19-pg-csv_1.0.2-1.pgdg26.04+1_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG18" value="pg18" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_csv_18` | `1.0.2` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 15.5 KiB | [pg_csv_18-1.0.2-3PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pg_csv_18-1.0.2-3PGDG.rhel8.10.x86_64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 15.2 KiB | [pg_csv_18-1.0.2-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pg_csv_18-1.0.2-1PGDG.rhel8.10.x86_64.rpm) |
+| `pg_csv_18` | `1.0.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 14.3 KiB | [pg_csv_18-1.0.1-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pg_csv_18-1.0.1-1PGDG.rhel8.x86_64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 15.4 KiB | [pg_csv_18-1.0.2-3PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_csv_18-1.0.2-3PGDG.rhel8.10.aarch64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 15.1 KiB | [pg_csv_18-1.0.2-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_csv_18-1.0.2-1PGDG.rhel8.10.aarch64.rpm) |
+| `pg_csv_18` | `1.0.1` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 14.2 KiB | [pg_csv_18-1.0.1-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pg_csv_18-1.0.1-1PGDG.rhel8.aarch64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 15.4 KiB | [pg_csv_18-1.0.2-3PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_csv_18-1.0.2-3PGDG.rhel9.9.x86_64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 15.4 KiB | [pg_csv_18-1.0.2-3PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_csv_18-1.0.2-3PGDG.rhel9.8.x86_64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 15.4 KiB | [pg_csv_18-1.0.2-3PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_csv_18-1.0.2-3PGDG.rhel9.7.x86_64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 14.9 KiB | [pg_csv_18-1.0.2-1PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_csv_18-1.0.2-1PGDG.rhel9.8.x86_64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 14.9 KiB | [pg_csv_18-1.0.2-1PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_csv_18-1.0.2-1PGDG.rhel9.7.x86_64.rpm) |
+| `pg_csv_18` | `1.0.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 14.3 KiB | [pg_csv_18-1.0.1-3PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_csv_18-1.0.1-3PGDG.rhel9.8.x86_64.rpm) |
+| `pg_csv_18` | `1.0.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 14.2 KiB | [pg_csv_18-1.0.1-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pg_csv_18-1.0.1-1PGDG.rhel9.x86_64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 15.3 KiB | [pg_csv_18-1.0.2-3PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_csv_18-1.0.2-3PGDG.rhel9.9.aarch64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 15.3 KiB | [pg_csv_18-1.0.2-3PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_csv_18-1.0.2-3PGDG.rhel9.8.aarch64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 15.3 KiB | [pg_csv_18-1.0.2-3PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_csv_18-1.0.2-3PGDG.rhel9.7.aarch64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 14.8 KiB | [pg_csv_18-1.0.2-1PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_csv_18-1.0.2-1PGDG.rhel9.8.aarch64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 14.7 KiB | [pg_csv_18-1.0.2-1PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_csv_18-1.0.2-1PGDG.rhel9.7.aarch64.rpm) |
+| `pg_csv_18` | `1.0.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 14.2 KiB | [pg_csv_18-1.0.1-3PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_csv_18-1.0.1-3PGDG.rhel9.8.aarch64.rpm) |
+| `pg_csv_18` | `1.0.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 13.9 KiB | [pg_csv_18-1.0.1-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pg_csv_18-1.0.1-1PGDG.rhel9.aarch64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.6 KiB | [pg_csv_18-1.0.2-3PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_csv_18-1.0.2-3PGDG.rhel10.3.x86_64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.6 KiB | [pg_csv_18-1.0.2-3PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_csv_18-1.0.2-3PGDG.rhel10.2.x86_64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.6 KiB | [pg_csv_18-1.0.2-3PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_csv_18-1.0.2-3PGDG.rhel10.1.x86_64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.0 KiB | [pg_csv_18-1.0.2-1PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_csv_18-1.0.2-1PGDG.rhel10.2.x86_64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.1 KiB | [pg_csv_18-1.0.2-1PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_csv_18-1.0.2-1PGDG.rhel10.1.x86_64.rpm) |
+| `pg_csv_18` | `1.0.1` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 14.5 KiB | [pg_csv_18-1.0.1-3PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_csv_18-1.0.1-3PGDG.rhel10.2.x86_64.rpm) |
+| `pg_csv_18` | `1.0.1` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 14.6 KiB | [pg_csv_18-1.0.1-1PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pg_csv_18-1.0.1-1PGDG.rhel10.x86_64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.6 KiB | [pg_csv_18-1.0.2-3PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_csv_18-1.0.2-3PGDG.rhel10.3.aarch64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.6 KiB | [pg_csv_18-1.0.2-3PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_csv_18-1.0.2-3PGDG.rhel10.2.aarch64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.6 KiB | [pg_csv_18-1.0.2-3PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_csv_18-1.0.2-3PGDG.rhel10.1.aarch64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.0 KiB | [pg_csv_18-1.0.2-1PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_csv_18-1.0.2-1PGDG.rhel10.2.aarch64.rpm) |
+| `pg_csv_18` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.0 KiB | [pg_csv_18-1.0.2-1PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_csv_18-1.0.2-1PGDG.rhel10.1.aarch64.rpm) |
+| `pg_csv_18` | `1.0.1` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 14.5 KiB | [pg_csv_18-1.0.1-3PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_csv_18-1.0.1-3PGDG.rhel10.2.aarch64.rpm) |
+| `pg_csv_18` | `1.0.1` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 14.6 KiB | [pg_csv_18-1.0.1-1PGDG.rhel10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pg_csv_18-1.0.1-1PGDG.rhel10.aarch64.rpm) |
+| `postgresql-18-pg-csv` | `1.0.2` | [d12.x86_64](/zh/os/d12.x86_64) | pgdg | 17.5 KiB | [postgresql-18-pg-csv_1.0.2-2.pgdg12+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-2.pgdg12+1_amd64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [d12.x86_64](/zh/os/d12.x86_64) | pgdg | 17.5 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg12+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg12+2_amd64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [d12.x86_64](/zh/os/d12.x86_64) | pgdg | 17.4 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg12+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg12+1_amd64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [d12.aarch64](/zh/os/d12.aarch64) | pgdg | 17.2 KiB | [postgresql-18-pg-csv_1.0.2-2.pgdg12+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-2.pgdg12+1_arm64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [d12.aarch64](/zh/os/d12.aarch64) | pgdg | 17.2 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg12+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg12+2_arm64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [d12.aarch64](/zh/os/d12.aarch64) | pgdg | 17.1 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg12+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg12+1_arm64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [d13.x86_64](/zh/os/d13.x86_64) | pgdg | 17.5 KiB | [postgresql-18-pg-csv_1.0.2-2.pgdg13+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-2.pgdg13+1_amd64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [d13.x86_64](/zh/os/d13.x86_64) | pgdg | 17.5 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg13+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg13+2_amd64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [d13.x86_64](/zh/os/d13.x86_64) | pgdg | 17.4 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg13+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg13+1_amd64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [d13.aarch64](/zh/os/d13.aarch64) | pgdg | 17.3 KiB | [postgresql-18-pg-csv_1.0.2-2.pgdg13+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-2.pgdg13+1_arm64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [d13.aarch64](/zh/os/d13.aarch64) | pgdg | 17.2 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg13+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg13+2_arm64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [d13.aarch64](/zh/os/d13.aarch64) | pgdg | 17.2 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg13+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg13+1_arm64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [u22.x86_64](/zh/os/u22.x86_64) | pgdg | 17.5 KiB | [postgresql-18-pg-csv_1.0.2-2.pgdg22.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-2.pgdg22.04+1_amd64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [u22.x86_64](/zh/os/u22.x86_64) | pgdg | 17.4 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg22.04+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg22.04+2_amd64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [u22.x86_64](/zh/os/u22.x86_64) | pgdg | 17.3 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg22.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg22.04+1_amd64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [u22.aarch64](/zh/os/u22.aarch64) | pgdg | 17.1 KiB | [postgresql-18-pg-csv_1.0.2-2.pgdg22.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-2.pgdg22.04+1_arm64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [u22.aarch64](/zh/os/u22.aarch64) | pgdg | 17.0 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg22.04+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg22.04+2_arm64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [u22.aarch64](/zh/os/u22.aarch64) | pgdg | 16.9 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg22.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg22.04+1_arm64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [u24.x86_64](/zh/os/u24.x86_64) | pgdg | 17.5 KiB | [postgresql-18-pg-csv_1.0.2-2.pgdg24.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-2.pgdg24.04+1_amd64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [u24.x86_64](/zh/os/u24.x86_64) | pgdg | 17.4 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg24.04+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg24.04+2_amd64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [u24.x86_64](/zh/os/u24.x86_64) | pgdg | 17.4 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg24.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg24.04+1_amd64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [u24.aarch64](/zh/os/u24.aarch64) | pgdg | 17.1 KiB | [postgresql-18-pg-csv_1.0.2-2.pgdg24.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-2.pgdg24.04+1_arm64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [u24.aarch64](/zh/os/u24.aarch64) | pgdg | 17.0 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg24.04+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg24.04+2_arm64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [u24.aarch64](/zh/os/u24.aarch64) | pgdg | 16.9 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg24.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg24.04+1_arm64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [u26.x86_64](/zh/os/u26.x86_64) | pgdg | 17.1 KiB | [postgresql-18-pg-csv_1.0.2-2.pgdg26.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-2.pgdg26.04+1_amd64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [u26.x86_64](/zh/os/u26.x86_64) | pgdg | 17.0 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg26.04+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg26.04+2_amd64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [u26.x86_64](/zh/os/u26.x86_64) | pgdg | 17.0 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg26.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg26.04+1_amd64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [u26.aarch64](/zh/os/u26.aarch64) | pgdg | 17.0 KiB | [postgresql-18-pg-csv_1.0.2-2.pgdg26.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-2.pgdg26.04+1_arm64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [u26.aarch64](/zh/os/u26.aarch64) | pgdg | 17.0 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg26.04+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg26.04+2_arm64.deb) |
+| `postgresql-18-pg-csv` | `1.0.2` | [u26.aarch64](/zh/os/u26.aarch64) | pgdg | 16.9 KiB | [postgresql-18-pg-csv_1.0.2-1.pgdg26.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-18-pg-csv_1.0.2-1.pgdg26.04+1_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG17" value="pg17" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_csv_17` | `1.0.2` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 15.5 KiB | [pg_csv_17-1.0.2-3PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pg_csv_17-1.0.2-3PGDG.rhel8.10.x86_64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 15.2 KiB | [pg_csv_17-1.0.2-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pg_csv_17-1.0.2-1PGDG.rhel8.10.x86_64.rpm) |
+| `pg_csv_17` | `1.0.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 14.3 KiB | [pg_csv_17-1.0.1-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pg_csv_17-1.0.1-1PGDG.rhel8.x86_64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 15.4 KiB | [pg_csv_17-1.0.2-3PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_csv_17-1.0.2-3PGDG.rhel8.10.aarch64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 15.1 KiB | [pg_csv_17-1.0.2-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_csv_17-1.0.2-1PGDG.rhel8.10.aarch64.rpm) |
+| `pg_csv_17` | `1.0.1` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 14.2 KiB | [pg_csv_17-1.0.1-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pg_csv_17-1.0.1-1PGDG.rhel8.aarch64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 15.5 KiB | [pg_csv_17-1.0.2-3PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_csv_17-1.0.2-3PGDG.rhel9.9.x86_64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 15.5 KiB | [pg_csv_17-1.0.2-3PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_csv_17-1.0.2-3PGDG.rhel9.8.x86_64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 15.5 KiB | [pg_csv_17-1.0.2-3PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_csv_17-1.0.2-3PGDG.rhel9.7.x86_64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 14.9 KiB | [pg_csv_17-1.0.2-1PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_csv_17-1.0.2-1PGDG.rhel9.8.x86_64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 14.9 KiB | [pg_csv_17-1.0.2-1PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_csv_17-1.0.2-1PGDG.rhel9.7.x86_64.rpm) |
+| `pg_csv_17` | `1.0.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 14.4 KiB | [pg_csv_17-1.0.1-3PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_csv_17-1.0.1-3PGDG.rhel9.8.x86_64.rpm) |
+| `pg_csv_17` | `1.0.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 14.2 KiB | [pg_csv_17-1.0.1-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pg_csv_17-1.0.1-1PGDG.rhel9.x86_64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 15.3 KiB | [pg_csv_17-1.0.2-3PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_csv_17-1.0.2-3PGDG.rhel9.9.aarch64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 15.3 KiB | [pg_csv_17-1.0.2-3PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_csv_17-1.0.2-3PGDG.rhel9.8.aarch64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 15.3 KiB | [pg_csv_17-1.0.2-3PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_csv_17-1.0.2-3PGDG.rhel9.7.aarch64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 14.8 KiB | [pg_csv_17-1.0.2-1PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_csv_17-1.0.2-1PGDG.rhel9.8.aarch64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 14.8 KiB | [pg_csv_17-1.0.2-1PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_csv_17-1.0.2-1PGDG.rhel9.7.aarch64.rpm) |
+| `pg_csv_17` | `1.0.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 14.2 KiB | [pg_csv_17-1.0.1-3PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_csv_17-1.0.1-3PGDG.rhel9.8.aarch64.rpm) |
+| `pg_csv_17` | `1.0.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 13.9 KiB | [pg_csv_17-1.0.1-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pg_csv_17-1.0.1-1PGDG.rhel9.aarch64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.6 KiB | [pg_csv_17-1.0.2-3PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_csv_17-1.0.2-3PGDG.rhel10.3.x86_64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.6 KiB | [pg_csv_17-1.0.2-3PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_csv_17-1.0.2-3PGDG.rhel10.2.x86_64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.6 KiB | [pg_csv_17-1.0.2-3PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_csv_17-1.0.2-3PGDG.rhel10.1.x86_64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.0 KiB | [pg_csv_17-1.0.2-1PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_csv_17-1.0.2-1PGDG.rhel10.2.x86_64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.0 KiB | [pg_csv_17-1.0.2-1PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_csv_17-1.0.2-1PGDG.rhel10.1.x86_64.rpm) |
+| `pg_csv_17` | `1.0.1` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 14.5 KiB | [pg_csv_17-1.0.1-3PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_csv_17-1.0.1-3PGDG.rhel10.2.x86_64.rpm) |
+| `pg_csv_17` | `1.0.1` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 14.6 KiB | [pg_csv_17-1.0.1-1PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pg_csv_17-1.0.1-1PGDG.rhel10.x86_64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.6 KiB | [pg_csv_17-1.0.2-3PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_csv_17-1.0.2-3PGDG.rhel10.3.aarch64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.6 KiB | [pg_csv_17-1.0.2-3PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_csv_17-1.0.2-3PGDG.rhel10.2.aarch64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.6 KiB | [pg_csv_17-1.0.2-3PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_csv_17-1.0.2-3PGDG.rhel10.1.aarch64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.0 KiB | [pg_csv_17-1.0.2-1PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_csv_17-1.0.2-1PGDG.rhel10.2.aarch64.rpm) |
+| `pg_csv_17` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.1 KiB | [pg_csv_17-1.0.2-1PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_csv_17-1.0.2-1PGDG.rhel10.1.aarch64.rpm) |
+| `pg_csv_17` | `1.0.1` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 14.5 KiB | [pg_csv_17-1.0.1-3PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_csv_17-1.0.1-3PGDG.rhel10.2.aarch64.rpm) |
+| `pg_csv_17` | `1.0.1` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 14.6 KiB | [pg_csv_17-1.0.1-1PGDG.rhel10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pg_csv_17-1.0.1-1PGDG.rhel10.aarch64.rpm) |
+| `postgresql-17-pg-csv` | `1.0.2` | [d12.x86_64](/zh/os/d12.x86_64) | pgdg | 17.5 KiB | [postgresql-17-pg-csv_1.0.2-2.pgdg12+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-2.pgdg12+1_amd64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [d12.x86_64](/zh/os/d12.x86_64) | pgdg | 17.4 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg12+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg12+2_amd64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [d12.x86_64](/zh/os/d12.x86_64) | pgdg | 17.3 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg12+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg12+1_amd64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [d12.aarch64](/zh/os/d12.aarch64) | pgdg | 17.2 KiB | [postgresql-17-pg-csv_1.0.2-2.pgdg12+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-2.pgdg12+1_arm64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [d12.aarch64](/zh/os/d12.aarch64) | pgdg | 17.1 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg12+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg12+2_arm64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [d12.aarch64](/zh/os/d12.aarch64) | pgdg | 17.0 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg12+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg12+1_arm64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [d13.x86_64](/zh/os/d13.x86_64) | pgdg | 17.5 KiB | [postgresql-17-pg-csv_1.0.2-2.pgdg13+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-2.pgdg13+1_amd64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [d13.x86_64](/zh/os/d13.x86_64) | pgdg | 17.4 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg13+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg13+2_amd64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [d13.x86_64](/zh/os/d13.x86_64) | pgdg | 17.3 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg13+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg13+1_amd64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [d13.aarch64](/zh/os/d13.aarch64) | pgdg | 17.2 KiB | [postgresql-17-pg-csv_1.0.2-2.pgdg13+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-2.pgdg13+1_arm64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [d13.aarch64](/zh/os/d13.aarch64) | pgdg | 17.2 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg13+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg13+2_arm64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [d13.aarch64](/zh/os/d13.aarch64) | pgdg | 17.1 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg13+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg13+1_arm64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [u22.x86_64](/zh/os/u22.x86_64) | pgdg | 18.4 KiB | [postgresql-17-pg-csv_1.0.2-2.pgdg22.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-2.pgdg22.04+1_amd64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [u22.x86_64](/zh/os/u22.x86_64) | pgdg | 18.4 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg22.04+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg22.04+2_amd64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [u22.x86_64](/zh/os/u22.x86_64) | pgdg | 18.3 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg22.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg22.04+1_amd64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [u22.aarch64](/zh/os/u22.aarch64) | pgdg | 18.0 KiB | [postgresql-17-pg-csv_1.0.2-2.pgdg22.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-2.pgdg22.04+1_arm64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [u22.aarch64](/zh/os/u22.aarch64) | pgdg | 17.9 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg22.04+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg22.04+2_arm64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [u22.aarch64](/zh/os/u22.aarch64) | pgdg | 17.9 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg22.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg22.04+1_arm64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [u24.x86_64](/zh/os/u24.x86_64) | pgdg | 17.4 KiB | [postgresql-17-pg-csv_1.0.2-2.pgdg24.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-2.pgdg24.04+1_amd64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [u24.x86_64](/zh/os/u24.x86_64) | pgdg | 17.4 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg24.04+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg24.04+2_amd64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [u24.x86_64](/zh/os/u24.x86_64) | pgdg | 17.3 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg24.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg24.04+1_amd64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [u24.aarch64](/zh/os/u24.aarch64) | pgdg | 17.0 KiB | [postgresql-17-pg-csv_1.0.2-2.pgdg24.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-2.pgdg24.04+1_arm64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [u24.aarch64](/zh/os/u24.aarch64) | pgdg | 17.0 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg24.04+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg24.04+2_arm64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [u24.aarch64](/zh/os/u24.aarch64) | pgdg | 16.9 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg24.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg24.04+1_arm64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [u26.x86_64](/zh/os/u26.x86_64) | pgdg | 17.0 KiB | [postgresql-17-pg-csv_1.0.2-2.pgdg26.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-2.pgdg26.04+1_amd64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [u26.x86_64](/zh/os/u26.x86_64) | pgdg | 16.9 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg26.04+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg26.04+2_amd64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [u26.x86_64](/zh/os/u26.x86_64) | pgdg | 16.8 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg26.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg26.04+1_amd64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [u26.aarch64](/zh/os/u26.aarch64) | pgdg | 17.0 KiB | [postgresql-17-pg-csv_1.0.2-2.pgdg26.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-2.pgdg26.04+1_arm64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [u26.aarch64](/zh/os/u26.aarch64) | pgdg | 16.9 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg26.04+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg26.04+2_arm64.deb) |
+| `postgresql-17-pg-csv` | `1.0.2` | [u26.aarch64](/zh/os/u26.aarch64) | pgdg | 16.8 KiB | [postgresql-17-pg-csv_1.0.2-1.pgdg26.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-17-pg-csv_1.0.2-1.pgdg26.04+1_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG16" value="pg16" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_csv_16` | `1.0.2` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 15.5 KiB | [pg_csv_16-1.0.2-3PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pg_csv_16-1.0.2-3PGDG.rhel8.10.x86_64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 15.2 KiB | [pg_csv_16-1.0.2-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pg_csv_16-1.0.2-1PGDG.rhel8.10.x86_64.rpm) |
+| `pg_csv_16` | `1.0.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 14.3 KiB | [pg_csv_16-1.0.1-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pg_csv_16-1.0.1-1PGDG.rhel8.x86_64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 15.5 KiB | [pg_csv_16-1.0.2-3PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_csv_16-1.0.2-3PGDG.rhel8.10.aarch64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 15.1 KiB | [pg_csv_16-1.0.2-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_csv_16-1.0.2-1PGDG.rhel8.10.aarch64.rpm) |
+| `pg_csv_16` | `1.0.1` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 14.2 KiB | [pg_csv_16-1.0.1-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pg_csv_16-1.0.1-1PGDG.rhel8.aarch64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 15.5 KiB | [pg_csv_16-1.0.2-3PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_csv_16-1.0.2-3PGDG.rhel9.9.x86_64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 15.5 KiB | [pg_csv_16-1.0.2-3PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_csv_16-1.0.2-3PGDG.rhel9.8.x86_64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 15.5 KiB | [pg_csv_16-1.0.2-3PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_csv_16-1.0.2-3PGDG.rhel9.7.x86_64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 14.9 KiB | [pg_csv_16-1.0.2-1PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_csv_16-1.0.2-1PGDG.rhel9.8.x86_64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 14.9 KiB | [pg_csv_16-1.0.2-1PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_csv_16-1.0.2-1PGDG.rhel9.7.x86_64.rpm) |
+| `pg_csv_16` | `1.0.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 14.4 KiB | [pg_csv_16-1.0.1-3PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_csv_16-1.0.1-3PGDG.rhel9.8.x86_64.rpm) |
+| `pg_csv_16` | `1.0.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 14.2 KiB | [pg_csv_16-1.0.1-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pg_csv_16-1.0.1-1PGDG.rhel9.x86_64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 15.3 KiB | [pg_csv_16-1.0.2-3PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_csv_16-1.0.2-3PGDG.rhel9.9.aarch64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 15.3 KiB | [pg_csv_16-1.0.2-3PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_csv_16-1.0.2-3PGDG.rhel9.8.aarch64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 15.3 KiB | [pg_csv_16-1.0.2-3PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_csv_16-1.0.2-3PGDG.rhel9.7.aarch64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 14.8 KiB | [pg_csv_16-1.0.2-1PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_csv_16-1.0.2-1PGDG.rhel9.8.aarch64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 14.8 KiB | [pg_csv_16-1.0.2-1PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_csv_16-1.0.2-1PGDG.rhel9.7.aarch64.rpm) |
+| `pg_csv_16` | `1.0.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 14.2 KiB | [pg_csv_16-1.0.1-3PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_csv_16-1.0.1-3PGDG.rhel9.8.aarch64.rpm) |
+| `pg_csv_16` | `1.0.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 13.9 KiB | [pg_csv_16-1.0.1-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pg_csv_16-1.0.1-1PGDG.rhel9.aarch64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.5 KiB | [pg_csv_16-1.0.2-3PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_csv_16-1.0.2-3PGDG.rhel10.3.x86_64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.5 KiB | [pg_csv_16-1.0.2-3PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_csv_16-1.0.2-3PGDG.rhel10.2.x86_64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.5 KiB | [pg_csv_16-1.0.2-3PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_csv_16-1.0.2-3PGDG.rhel10.1.x86_64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.0 KiB | [pg_csv_16-1.0.2-1PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_csv_16-1.0.2-1PGDG.rhel10.2.x86_64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.0 KiB | [pg_csv_16-1.0.2-1PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_csv_16-1.0.2-1PGDG.rhel10.1.x86_64.rpm) |
+| `pg_csv_16` | `1.0.1` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 14.4 KiB | [pg_csv_16-1.0.1-3PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_csv_16-1.0.1-3PGDG.rhel10.2.x86_64.rpm) |
+| `pg_csv_16` | `1.0.1` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 14.5 KiB | [pg_csv_16-1.0.1-1PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pg_csv_16-1.0.1-1PGDG.rhel10.x86_64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.6 KiB | [pg_csv_16-1.0.2-3PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_csv_16-1.0.2-3PGDG.rhel10.3.aarch64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.6 KiB | [pg_csv_16-1.0.2-3PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_csv_16-1.0.2-3PGDG.rhel10.2.aarch64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.6 KiB | [pg_csv_16-1.0.2-3PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_csv_16-1.0.2-3PGDG.rhel10.1.aarch64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.0 KiB | [pg_csv_16-1.0.2-1PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_csv_16-1.0.2-1PGDG.rhel10.2.aarch64.rpm) |
+| `pg_csv_16` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.0 KiB | [pg_csv_16-1.0.2-1PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_csv_16-1.0.2-1PGDG.rhel10.1.aarch64.rpm) |
+| `pg_csv_16` | `1.0.1` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 14.5 KiB | [pg_csv_16-1.0.1-3PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_csv_16-1.0.1-3PGDG.rhel10.2.aarch64.rpm) |
+| `pg_csv_16` | `1.0.1` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 14.6 KiB | [pg_csv_16-1.0.1-1PGDG.rhel10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pg_csv_16-1.0.1-1PGDG.rhel10.aarch64.rpm) |
+| `postgresql-16-pg-csv` | `1.0.2` | [d12.x86_64](/zh/os/d12.x86_64) | pgdg | 17.4 KiB | [postgresql-16-pg-csv_1.0.2-2.pgdg12+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-2.pgdg12+1_amd64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [d12.x86_64](/zh/os/d12.x86_64) | pgdg | 17.4 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg12+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg12+2_amd64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [d12.x86_64](/zh/os/d12.x86_64) | pgdg | 17.3 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg12+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg12+1_amd64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [d12.aarch64](/zh/os/d12.aarch64) | pgdg | 17.2 KiB | [postgresql-16-pg-csv_1.0.2-2.pgdg12+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-2.pgdg12+1_arm64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [d12.aarch64](/zh/os/d12.aarch64) | pgdg | 17.1 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg12+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg12+2_arm64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [d12.aarch64](/zh/os/d12.aarch64) | pgdg | 17.0 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg12+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg12+1_arm64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [d13.x86_64](/zh/os/d13.x86_64) | pgdg | 17.5 KiB | [postgresql-16-pg-csv_1.0.2-2.pgdg13+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-2.pgdg13+1_amd64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [d13.x86_64](/zh/os/d13.x86_64) | pgdg | 17.4 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg13+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg13+2_amd64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [d13.x86_64](/zh/os/d13.x86_64) | pgdg | 17.3 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg13+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg13+1_amd64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [d13.aarch64](/zh/os/d13.aarch64) | pgdg | 17.2 KiB | [postgresql-16-pg-csv_1.0.2-2.pgdg13+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-2.pgdg13+1_arm64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [d13.aarch64](/zh/os/d13.aarch64) | pgdg | 17.2 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg13+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg13+2_arm64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [d13.aarch64](/zh/os/d13.aarch64) | pgdg | 17.1 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg13+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg13+1_arm64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [u22.x86_64](/zh/os/u22.x86_64) | pgdg | 18.4 KiB | [postgresql-16-pg-csv_1.0.2-2.pgdg22.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-2.pgdg22.04+1_amd64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [u22.x86_64](/zh/os/u22.x86_64) | pgdg | 18.3 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg22.04+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg22.04+2_amd64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [u22.x86_64](/zh/os/u22.x86_64) | pgdg | 18.3 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg22.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg22.04+1_amd64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [u22.aarch64](/zh/os/u22.aarch64) | pgdg | 18.0 KiB | [postgresql-16-pg-csv_1.0.2-2.pgdg22.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-2.pgdg22.04+1_arm64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [u22.aarch64](/zh/os/u22.aarch64) | pgdg | 17.9 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg22.04+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg22.04+2_arm64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [u22.aarch64](/zh/os/u22.aarch64) | pgdg | 17.8 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg22.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg22.04+1_arm64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [u24.x86_64](/zh/os/u24.x86_64) | pgdg | 17.4 KiB | [postgresql-16-pg-csv_1.0.2-2.pgdg24.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-2.pgdg24.04+1_amd64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [u24.x86_64](/zh/os/u24.x86_64) | pgdg | 17.3 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg24.04+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg24.04+2_amd64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [u24.x86_64](/zh/os/u24.x86_64) | pgdg | 17.3 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg24.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg24.04+1_amd64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [u24.aarch64](/zh/os/u24.aarch64) | pgdg | 17.0 KiB | [postgresql-16-pg-csv_1.0.2-2.pgdg24.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-2.pgdg24.04+1_arm64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [u24.aarch64](/zh/os/u24.aarch64) | pgdg | 17.0 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg24.04+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg24.04+2_arm64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [u24.aarch64](/zh/os/u24.aarch64) | pgdg | 16.9 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg24.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg24.04+1_arm64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [u26.x86_64](/zh/os/u26.x86_64) | pgdg | 17.0 KiB | [postgresql-16-pg-csv_1.0.2-2.pgdg26.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-2.pgdg26.04+1_amd64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [u26.x86_64](/zh/os/u26.x86_64) | pgdg | 16.9 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg26.04+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg26.04+2_amd64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [u26.x86_64](/zh/os/u26.x86_64) | pgdg | 16.8 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg26.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg26.04+1_amd64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [u26.aarch64](/zh/os/u26.aarch64) | pgdg | 17.0 KiB | [postgresql-16-pg-csv_1.0.2-2.pgdg26.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-2.pgdg26.04+1_arm64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [u26.aarch64](/zh/os/u26.aarch64) | pgdg | 16.9 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg26.04+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg26.04+2_arm64.deb) |
+| `postgresql-16-pg-csv` | `1.0.2` | [u26.aarch64](/zh/os/u26.aarch64) | pgdg | 16.8 KiB | [postgresql-16-pg-csv_1.0.2-1.pgdg26.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-16-pg-csv_1.0.2-1.pgdg26.04+1_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG15" value="pg15" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_csv_15` | `1.0.2` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 15.7 KiB | [pg_csv_15-1.0.2-3PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pg_csv_15-1.0.2-3PGDG.rhel8.10.x86_64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 15.3 KiB | [pg_csv_15-1.0.2-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pg_csv_15-1.0.2-1PGDG.rhel8.10.x86_64.rpm) |
+| `pg_csv_15` | `1.0.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 14.5 KiB | [pg_csv_15-1.0.1-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pg_csv_15-1.0.1-1PGDG.rhel8.x86_64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 15.6 KiB | [pg_csv_15-1.0.2-3PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_csv_15-1.0.2-3PGDG.rhel8.10.aarch64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 15.3 KiB | [pg_csv_15-1.0.2-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_csv_15-1.0.2-1PGDG.rhel8.10.aarch64.rpm) |
+| `pg_csv_15` | `1.0.1` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 14.4 KiB | [pg_csv_15-1.0.1-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pg_csv_15-1.0.1-1PGDG.rhel8.aarch64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 15.8 KiB | [pg_csv_15-1.0.2-3PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_csv_15-1.0.2-3PGDG.rhel9.9.x86_64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 15.8 KiB | [pg_csv_15-1.0.2-3PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_csv_15-1.0.2-3PGDG.rhel9.8.x86_64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 15.9 KiB | [pg_csv_15-1.0.2-3PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_csv_15-1.0.2-3PGDG.rhel9.7.x86_64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 15.3 KiB | [pg_csv_15-1.0.2-1PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_csv_15-1.0.2-1PGDG.rhel9.8.x86_64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 15.3 KiB | [pg_csv_15-1.0.2-1PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_csv_15-1.0.2-1PGDG.rhel9.7.x86_64.rpm) |
+| `pg_csv_15` | `1.0.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 14.7 KiB | [pg_csv_15-1.0.1-3PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_csv_15-1.0.1-3PGDG.rhel9.8.x86_64.rpm) |
+| `pg_csv_15` | `1.0.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 14.6 KiB | [pg_csv_15-1.0.1-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pg_csv_15-1.0.1-1PGDG.rhel9.x86_64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 15.7 KiB | [pg_csv_15-1.0.2-3PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_csv_15-1.0.2-3PGDG.rhel9.9.aarch64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 15.7 KiB | [pg_csv_15-1.0.2-3PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_csv_15-1.0.2-3PGDG.rhel9.8.aarch64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 15.7 KiB | [pg_csv_15-1.0.2-3PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_csv_15-1.0.2-3PGDG.rhel9.7.aarch64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 15.1 KiB | [pg_csv_15-1.0.2-1PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_csv_15-1.0.2-1PGDG.rhel9.8.aarch64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 15.2 KiB | [pg_csv_15-1.0.2-1PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_csv_15-1.0.2-1PGDG.rhel9.7.aarch64.rpm) |
+| `pg_csv_15` | `1.0.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 14.6 KiB | [pg_csv_15-1.0.1-3PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_csv_15-1.0.1-3PGDG.rhel9.8.aarch64.rpm) |
+| `pg_csv_15` | `1.0.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 14.3 KiB | [pg_csv_15-1.0.1-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pg_csv_15-1.0.1-1PGDG.rhel9.aarch64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.9 KiB | [pg_csv_15-1.0.2-3PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_csv_15-1.0.2-3PGDG.rhel10.3.x86_64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.9 KiB | [pg_csv_15-1.0.2-3PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_csv_15-1.0.2-3PGDG.rhel10.2.x86_64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.9 KiB | [pg_csv_15-1.0.2-3PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_csv_15-1.0.2-3PGDG.rhel10.1.x86_64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.4 KiB | [pg_csv_15-1.0.2-1PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_csv_15-1.0.2-1PGDG.rhel10.2.x86_64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 15.4 KiB | [pg_csv_15-1.0.2-1PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_csv_15-1.0.2-1PGDG.rhel10.1.x86_64.rpm) |
+| `pg_csv_15` | `1.0.1` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 14.8 KiB | [pg_csv_15-1.0.1-3PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_csv_15-1.0.1-3PGDG.rhel10.2.x86_64.rpm) |
+| `pg_csv_15` | `1.0.1` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 14.9 KiB | [pg_csv_15-1.0.1-1PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pg_csv_15-1.0.1-1PGDG.rhel10.x86_64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 16.0 KiB | [pg_csv_15-1.0.2-3PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_csv_15-1.0.2-3PGDG.rhel10.3.aarch64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 16.0 KiB | [pg_csv_15-1.0.2-3PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_csv_15-1.0.2-3PGDG.rhel10.2.aarch64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 16.0 KiB | [pg_csv_15-1.0.2-3PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_csv_15-1.0.2-3PGDG.rhel10.1.aarch64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.4 KiB | [pg_csv_15-1.0.2-1PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_csv_15-1.0.2-1PGDG.rhel10.2.aarch64.rpm) |
+| `pg_csv_15` | `1.0.2` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.5 KiB | [pg_csv_15-1.0.2-1PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_csv_15-1.0.2-1PGDG.rhel10.1.aarch64.rpm) |
+| `pg_csv_15` | `1.0.1` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 14.9 KiB | [pg_csv_15-1.0.1-3PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_csv_15-1.0.1-3PGDG.rhel10.2.aarch64.rpm) |
+| `pg_csv_15` | `1.0.1` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 15.0 KiB | [pg_csv_15-1.0.1-1PGDG.rhel10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pg_csv_15-1.0.1-1PGDG.rhel10.aarch64.rpm) |
+| `postgresql-15-pg-csv` | `1.0.2` | [d12.x86_64](/zh/os/d12.x86_64) | pgdg | 17.6 KiB | [postgresql-15-pg-csv_1.0.2-2.pgdg12+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-2.pgdg12+1_amd64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [d12.x86_64](/zh/os/d12.x86_64) | pgdg | 17.6 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg12+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg12+2_amd64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [d12.x86_64](/zh/os/d12.x86_64) | pgdg | 17.4 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg12+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg12+1_amd64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [d12.aarch64](/zh/os/d12.aarch64) | pgdg | 17.3 KiB | [postgresql-15-pg-csv_1.0.2-2.pgdg12+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-2.pgdg12+1_arm64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [d12.aarch64](/zh/os/d12.aarch64) | pgdg | 17.2 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg12+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg12+2_arm64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [d12.aarch64](/zh/os/d12.aarch64) | pgdg | 17.1 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg12+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg12+1_arm64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [d13.x86_64](/zh/os/d13.x86_64) | pgdg | 17.6 KiB | [postgresql-15-pg-csv_1.0.2-2.pgdg13+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-2.pgdg13+1_amd64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [d13.x86_64](/zh/os/d13.x86_64) | pgdg | 17.5 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg13+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg13+2_amd64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [d13.x86_64](/zh/os/d13.x86_64) | pgdg | 17.5 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg13+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg13+1_amd64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [d13.aarch64](/zh/os/d13.aarch64) | pgdg | 17.3 KiB | [postgresql-15-pg-csv_1.0.2-2.pgdg13+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-2.pgdg13+1_arm64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [d13.aarch64](/zh/os/d13.aarch64) | pgdg | 17.3 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg13+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg13+2_arm64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [d13.aarch64](/zh/os/d13.aarch64) | pgdg | 17.2 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg13+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg13+1_arm64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [u22.x86_64](/zh/os/u22.x86_64) | pgdg | 18.7 KiB | [postgresql-15-pg-csv_1.0.2-2.pgdg22.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-2.pgdg22.04+1_amd64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [u22.x86_64](/zh/os/u22.x86_64) | pgdg | 18.6 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg22.04+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg22.04+2_amd64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [u22.x86_64](/zh/os/u22.x86_64) | pgdg | 18.5 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg22.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg22.04+1_amd64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [u22.aarch64](/zh/os/u22.aarch64) | pgdg | 18.3 KiB | [postgresql-15-pg-csv_1.0.2-2.pgdg22.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-2.pgdg22.04+1_arm64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [u22.aarch64](/zh/os/u22.aarch64) | pgdg | 18.2 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg22.04+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg22.04+2_arm64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [u22.aarch64](/zh/os/u22.aarch64) | pgdg | 18.1 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg22.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg22.04+1_arm64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [u24.x86_64](/zh/os/u24.x86_64) | pgdg | 17.6 KiB | [postgresql-15-pg-csv_1.0.2-2.pgdg24.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-2.pgdg24.04+1_amd64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [u24.x86_64](/zh/os/u24.x86_64) | pgdg | 17.6 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg24.04+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg24.04+2_amd64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [u24.x86_64](/zh/os/u24.x86_64) | pgdg | 17.5 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg24.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg24.04+1_amd64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [u24.aarch64](/zh/os/u24.aarch64) | pgdg | 17.3 KiB | [postgresql-15-pg-csv_1.0.2-2.pgdg24.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-2.pgdg24.04+1_arm64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [u24.aarch64](/zh/os/u24.aarch64) | pgdg | 17.2 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg24.04+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg24.04+2_arm64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [u24.aarch64](/zh/os/u24.aarch64) | pgdg | 17.1 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg24.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg24.04+1_arm64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [u26.x86_64](/zh/os/u26.x86_64) | pgdg | 17.2 KiB | [postgresql-15-pg-csv_1.0.2-2.pgdg26.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-2.pgdg26.04+1_amd64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [u26.x86_64](/zh/os/u26.x86_64) | pgdg | 17.1 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg26.04+2_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg26.04+2_amd64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [u26.x86_64](/zh/os/u26.x86_64) | pgdg | 17.0 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg26.04+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg26.04+1_amd64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [u26.aarch64](/zh/os/u26.aarch64) | pgdg | 17.2 KiB | [postgresql-15-pg-csv_1.0.2-2.pgdg26.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-2.pgdg26.04+1_arm64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [u26.aarch64](/zh/os/u26.aarch64) | pgdg | 17.2 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg26.04+2_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg26.04+2_arm64.deb) |
+| `postgresql-15-pg-csv` | `1.0.2` | [u26.aarch64](/zh/os/u26.aarch64) | pgdg | 17.0 KiB | [postgresql-15-pg-csv_1.0.2-1.pgdg26.04+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/p/pg-csv/postgresql-15-pg-csv_1.0.2-1.pgdg26.04+1_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}{{< /tabs >}}
+
+## 源码
+
+{{< cards cols=3 >}}
+{{< card link="https://github.com/PostgREST/pg_csv" title="上游仓库" icon="github" subtitle="github.com/PostgREST/pg_csv" />}}
+{{< card link="https://repo.pigsty.cc/ext/src/pg_csv-1.0.2.tar.gz" title="源文件" icon="clipboard-list" subtitle="pg_csv-1.0.2.tar.gz" />}}
+{{< /cards >}}
+
+
+```bash
+pig build pkg pg_csv;		# build rpm/deb
+```
+
+
+## 安装
+
+启用 [PGDG 仓库](/zh/repo/pgdg/) 并更新缓存。
+
+```bash
+pig repo add pgdg -u    # add pgdg repo and update cache
+```
+
+使用 [pig](https://pig.pgsty.com/zh/) [安装扩展](https://pigsty.cc/docs/pgsql/ext/install/)。
+
+```bash
+pig install pg_csv;		# install by package name
+
+pig install pg_csv -v 19;   # install for PG 19
+pig install pg_csv -v 18;   # install for PG 18
+pig install pg_csv -v 17;   # install for PG 17
+pig install pg_csv -v 16;   # install for PG 16
+pig install pg_csv -v 15;   # install for PG 15
+
+```
+
+
+在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
+
+```sql
+CREATE EXTENSION pg_csv;
+```
+
+
+
+
+## 用法
+
+> [pg_csv: 灵活的 CSV 处理聚合函数](https://github.com/PostgREST/pg_csv)
+
+提供 CSV 聚合函数，可与 SQL 表达式组合使用，不同于需要特殊协议的 COPY 命令。符合 RFC 4180 标准，正确处理引号。
+
+```sql
+CREATE EXTENSION pg_csv;
+```
+
+### 函数
+
+| 函数 | 说明 |
+|---|---|
+| `csv_agg(record)` | 将行聚合为带表头的 CSV 文本 |
+| `csv_agg(record, csv_options(...))` | 使用自定义选项进行聚合 |
+| `csv_options(delimiter, bom, header, nullstr)` | 配置 CSV 输出选项 |
+
+### 示例
+
+```sql
+CREATE TABLE projects AS SELECT * FROM (VALUES
+  (1, 'Death Star OS', 1),
+  (2, 'Windows 95 Rebooted', 1),
+  (3, 'Project "Comma,Please"', 2)
+) AS _(id, name, client_id);
+
+-- 基本 CSV 输出
+SELECT csv_agg(x) FROM projects x;
+-- id,name,client_id
+-- 1,Death Star OS,1
+-- 2,Windows 95 Rebooted,1
+-- 3,"Project ""Comma,Please""",2
+
+-- 管道符分隔
+SELECT csv_agg(x, csv_options(delimiter := '|')) FROM projects x;
+
+-- 制表符分隔
+SELECT csv_agg(x, csv_options(delimiter := E'\t')) FROM projects x;
+
+-- 添加 BOM 以兼容 Excel
+SELECT csv_agg(x, csv_options(bom := true)) FROM projects x;
+```

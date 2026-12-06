@@ -3,14 +3,16 @@ title: "pg_icu_parser"
 linkTitle: "pg_icu_parser"
 description: "Full text search parser using ICU boundary analysis"
 weight: 2300
+pgext_generated: true
 categories: ["FTS"]
+packaged: true
 languages: ["C"]
 licenses: ["MPL-2.0"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_icu_parser**](https://github.com/IgKh/pg_icu_parser) : Full text search parser using ICU boundary analysis
+[**pg_icu_parser**](https://github.com/IgKh/pg_icu_parser) · Full text search parser using ICU boundary analysis
 
 
 ## Overview
@@ -38,46 +40,67 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pg_icu_parser` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "18" "pg_icu_parser_18" "green" >}} {{< bg "17" "pg_icu_parser_17" "green" >}} {{< bg "16" "pg_icu_parser_16" "green" >}} {{< bg "15" "pg_icu_parser_15" "green" >}} {{< bg "14" "pg_icu_parser_14" "green" >}} | `pg_icu_parser_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "18" "postgresql-18-pg-icu-parser" "green" >}} {{< bg "17" "postgresql-17-pg-icu-parser" "green" >}} {{< bg "16" "postgresql-16-pg-icu-parser" "green" >}} {{< bg "15" "postgresql-15-pg-icu-parser" "green" >}} {{< bg "14" "postgresql-14-pg-icu-parser" "green" >}} | `postgresql-$v-pg-icu-parser` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_icu_parser` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "19" "pg_icu_parser_19" "green" >}} {{< bg "18" "pg_icu_parser_18" "green" >}} {{< bg "17" "pg_icu_parser_17" "green" >}} {{< bg "16" "pg_icu_parser_16" "green" >}} {{< bg "15" "pg_icu_parser_15" "green" >}} | `pg_icu_parser_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "19" "postgresql-19-pg-icu-parser" "green" >}} {{< bg "18" "postgresql-18-pg-icu-parser" "green" >}} {{< bg "17" "postgresql-17-pg-icu-parser" "green" >}} {{< bg "16" "postgresql-16-pg-icu-parser" "green" >}} {{< bg "15" "postgresql-15-pg-icu-parser" "green" >}} | `postgresql-$v-pg-icu-parser` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pg-icu-parser : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pg-icu-parser : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pg-icu-parser : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pg-icu-parser : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pg-icu-parser : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pg-icu-parser : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pg-icu-parser : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pg-icu-parser : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pg-icu-parser : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pg-icu-parser : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_icu_parser_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_icu_parser_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_icu_parser_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pg-icu-parser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pg-icu-parser : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_icu_parser_19` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 29.0 KiB | [pg_icu_parser_19-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_icu_parser_19-1.0.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_icu_parser_19` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 28.8 KiB | [pg_icu_parser_19-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_icu_parser_19-1.0.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_icu_parser_19` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.6 KiB | [pg_icu_parser_19-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_icu_parser_19-1.0.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_icu_parser_19` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 28.9 KiB | [pg_icu_parser_19-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_icu_parser_19-1.0.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-pg-icu-parser` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.0 KiB | [postgresql-19-pg-icu-parser_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-icu-parser/postgresql-19-pg-icu-parser_1.0.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-pg-icu-parser` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 19.8 KiB | [postgresql-19-pg-icu-parser_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-icu-parser/postgresql-19-pg-icu-parser_1.0.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-pg-icu-parser` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.0 KiB | [postgresql-19-pg-icu-parser_1.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-icu-parser/postgresql-19-pg-icu-parser_1.0.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-pg-icu-parser` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 19.9 KiB | [postgresql-19-pg-icu-parser_1.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-icu-parser/postgresql-19-pg-icu-parser_1.0.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-pg-icu-parser` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 20.8 KiB | [postgresql-19-pg-icu-parser_1.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-icu-parser/postgresql-19-pg-icu-parser_1.0.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-pg-icu-parser` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 20.9 KiB | [postgresql-19-pg-icu-parser_1.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-icu-parser/postgresql-19-pg-icu-parser_1.0.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-pg-icu-parser` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.0 KiB | [postgresql-19-pg-icu-parser_1.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-icu-parser/postgresql-19-pg-icu-parser_1.0.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-pg-icu-parser` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.5 KiB | [postgresql-19-pg-icu-parser_1.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-icu-parser/postgresql-19-pg-icu-parser_1.0.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-pg-icu-parser` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 20.7 KiB | [postgresql-19-pg-icu-parser_1.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-icu-parser/postgresql-19-pg-icu-parser_1.0.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-pg-icu-parser` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 20.9 KiB | [postgresql-19-pg-icu-parser_1.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-icu-parser/postgresql-19-pg-icu-parser_1.0.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_icu_parser_18` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 28.2 KiB | [pg_icu_parser_18-1.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_icu_parser_18-1.0.0-1PGSTY.el8.x86_64.rpm) |
-| `pg_icu_parser_18` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 28.4 KiB | [pg_icu_parser_18-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_icu_parser_18-1.0.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_icu_parser_18` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 28.6 KiB | [pg_icu_parser_18-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_icu_parser_18-1.0.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_icu_parser_18` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 28.6 KiB | [pg_icu_parser_18-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_icu_parser_18-1.0.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_icu_parser_18` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 28.6 KiB | [pg_icu_parser_18-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_icu_parser_18-1.0.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_icu_parser_18` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 29.0 KiB | [pg_icu_parser_18-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_icu_parser_18-1.0.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_icu_parser_18` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 28.8 KiB | [pg_icu_parser_18-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_icu_parser_18-1.0.0-1PGSTY.el9.aarch64.rpm) |
 | `pg_icu_parser_18` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.6 KiB | [pg_icu_parser_18-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_icu_parser_18-1.0.0-1PGSTY.el10.x86_64.rpm) |
 | `pg_icu_parser_18` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 28.9 KiB | [pg_icu_parser_18-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_icu_parser_18-1.0.0-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-18-pg-icu-parser` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.0 KiB | [postgresql-18-pg-icu-parser_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-icu-parser/postgresql-18-pg-icu-parser_1.0.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pg-icu-parser` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 19.8 KiB | [postgresql-18-pg-icu-parser_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-icu-parser/postgresql-18-pg-icu-parser_1.0.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pg-icu-parser` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 19.9 KiB | [postgresql-18-pg-icu-parser_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-icu-parser/postgresql-18-pg-icu-parser_1.0.0-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-18-pg-icu-parser` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.0 KiB | [postgresql-18-pg-icu-parser_1.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-icu-parser/postgresql-18-pg-icu-parser_1.0.0-1PGSTY~trixie_amd64.deb) |
 | `postgresql-18-pg-icu-parser` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 19.9 KiB | [postgresql-18-pg-icu-parser_1.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-icu-parser/postgresql-18-pg-icu-parser_1.0.0-1PGSTY~trixie_arm64.deb) |
 | `postgresql-18-pg-icu-parser` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 20.8 KiB | [postgresql-18-pg-icu-parser_1.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-icu-parser/postgresql-18-pg-icu-parser_1.0.0-1PGSTY~jammy_amd64.deb) |
@@ -93,10 +116,10 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_icu_parser_17` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 28.1 KiB | [pg_icu_parser_17-1.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_icu_parser_17-1.0.0-1PGSTY.el8.x86_64.rpm) |
-| `pg_icu_parser_17` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 28.4 KiB | [pg_icu_parser_17-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_icu_parser_17-1.0.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_icu_parser_17` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 28.6 KiB | [pg_icu_parser_17-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_icu_parser_17-1.0.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_icu_parser_17` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 28.6 KiB | [pg_icu_parser_17-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_icu_parser_17-1.0.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_icu_parser_17` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 28.2 KiB | [pg_icu_parser_17-1.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_icu_parser_17-1.0.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_icu_parser_17` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 28.5 KiB | [pg_icu_parser_17-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_icu_parser_17-1.0.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_icu_parser_17` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 29.0 KiB | [pg_icu_parser_17-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_icu_parser_17-1.0.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_icu_parser_17` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 28.8 KiB | [pg_icu_parser_17-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_icu_parser_17-1.0.0-1PGSTY.el9.aarch64.rpm) |
 | `pg_icu_parser_17` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.6 KiB | [pg_icu_parser_17-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_icu_parser_17-1.0.0-1PGSTY.el10.x86_64.rpm) |
 | `pg_icu_parser_17` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 28.8 KiB | [pg_icu_parser_17-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_icu_parser_17-1.0.0-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-17-pg-icu-parser` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 19.9 KiB | [postgresql-17-pg-icu-parser_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-icu-parser/postgresql-17-pg-icu-parser_1.0.0-1PGSTY~bookworm_amd64.deb) |
@@ -116,20 +139,20 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_icu_parser_16` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 28.2 KiB | [pg_icu_parser_16-1.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_icu_parser_16-1.0.0-1PGSTY.el8.x86_64.rpm) |
-| `pg_icu_parser_16` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 28.4 KiB | [pg_icu_parser_16-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_icu_parser_16-1.0.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_icu_parser_16` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 28.6 KiB | [pg_icu_parser_16-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_icu_parser_16-1.0.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_icu_parser_16` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 28.6 KiB | [pg_icu_parser_16-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_icu_parser_16-1.0.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_icu_parser_16` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 28.1 KiB | [pg_icu_parser_16-1.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_icu_parser_16-1.0.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_icu_parser_16` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 28.5 KiB | [pg_icu_parser_16-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_icu_parser_16-1.0.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_icu_parser_16` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 29.0 KiB | [pg_icu_parser_16-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_icu_parser_16-1.0.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_icu_parser_16` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 28.8 KiB | [pg_icu_parser_16-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_icu_parser_16-1.0.0-1PGSTY.el9.aarch64.rpm) |
 | `pg_icu_parser_16` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.6 KiB | [pg_icu_parser_16-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_icu_parser_16-1.0.0-1PGSTY.el10.x86_64.rpm) |
 | `pg_icu_parser_16` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 28.8 KiB | [pg_icu_parser_16-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_icu_parser_16-1.0.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-16-pg-icu-parser` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 19.9 KiB | [postgresql-16-pg-icu-parser_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-icu-parser/postgresql-16-pg-icu-parser_1.0.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-pg-icu-parser` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.0 KiB | [postgresql-16-pg-icu-parser_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-icu-parser/postgresql-16-pg-icu-parser_1.0.0-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-16-pg-icu-parser` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 19.8 KiB | [postgresql-16-pg-icu-parser_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-icu-parser/postgresql-16-pg-icu-parser_1.0.0-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-16-pg-icu-parser` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 19.9 KiB | [postgresql-16-pg-icu-parser_1.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-icu-parser/postgresql-16-pg-icu-parser_1.0.0-1PGSTY~trixie_amd64.deb) |
 | `postgresql-16-pg-icu-parser` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 19.9 KiB | [postgresql-16-pg-icu-parser_1.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-icu-parser/postgresql-16-pg-icu-parser_1.0.0-1PGSTY~trixie_arm64.deb) |
 | `postgresql-16-pg-icu-parser` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.5 KiB | [postgresql-16-pg-icu-parser_1.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-icu-parser/postgresql-16-pg-icu-parser_1.0.0-1PGSTY~jammy_amd64.deb) |
 | `postgresql-16-pg-icu-parser` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.6 KiB | [postgresql-16-pg-icu-parser_1.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-icu-parser/postgresql-16-pg-icu-parser_1.0.0-1PGSTY~jammy_arm64.deb) |
 | `postgresql-16-pg-icu-parser` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.0 KiB | [postgresql-16-pg-icu-parser_1.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-icu-parser/postgresql-16-pg-icu-parser_1.0.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-pg-icu-parser` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.7 KiB | [postgresql-16-pg-icu-parser_1.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-icu-parser/postgresql-16-pg-icu-parser_1.0.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-pg-icu-parser` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.4 KiB | [postgresql-16-pg-icu-parser_1.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-icu-parser/postgresql-16-pg-icu-parser_1.0.0-1PGSTY~noble_arm64.deb) |
 | `postgresql-16-pg-icu-parser` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 20.7 KiB | [postgresql-16-pg-icu-parser_1.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-icu-parser/postgresql-16-pg-icu-parser_1.0.0-1PGSTY~resolute_amd64.deb) |
 | `postgresql-16-pg-icu-parser` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 20.9 KiB | [postgresql-16-pg-icu-parser_1.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-icu-parser/postgresql-16-pg-icu-parser_1.0.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
@@ -139,14 +162,14 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_icu_parser_15` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 28.1 KiB | [pg_icu_parser_15-1.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_icu_parser_15-1.0.0-1PGSTY.el8.x86_64.rpm) |
-| `pg_icu_parser_15` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 28.4 KiB | [pg_icu_parser_15-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_icu_parser_15-1.0.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_icu_parser_15` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 28.5 KiB | [pg_icu_parser_15-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_icu_parser_15-1.0.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_icu_parser_15` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 28.6 KiB | [pg_icu_parser_15-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_icu_parser_15-1.0.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_icu_parser_15` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 28.2 KiB | [pg_icu_parser_15-1.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_icu_parser_15-1.0.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_icu_parser_15` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 28.5 KiB | [pg_icu_parser_15-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_icu_parser_15-1.0.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_icu_parser_15` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 29.0 KiB | [pg_icu_parser_15-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_icu_parser_15-1.0.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_icu_parser_15` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 28.8 KiB | [pg_icu_parser_15-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_icu_parser_15-1.0.0-1PGSTY.el9.aarch64.rpm) |
 | `pg_icu_parser_15` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.6 KiB | [pg_icu_parser_15-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_icu_parser_15-1.0.0-1PGSTY.el10.x86_64.rpm) |
 | `pg_icu_parser_15` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 28.8 KiB | [pg_icu_parser_15-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_icu_parser_15-1.0.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-15-pg-icu-parser` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.0 KiB | [postgresql-15-pg-icu-parser_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-icu-parser/postgresql-15-pg-icu-parser_1.0.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-15-pg-icu-parser` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 20.7 KiB | [postgresql-15-pg-icu-parser_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-icu-parser/postgresql-15-pg-icu-parser_1.0.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-pg-icu-parser` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.1 KiB | [postgresql-15-pg-icu-parser_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-icu-parser/postgresql-15-pg-icu-parser_1.0.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-pg-icu-parser` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 19.8 KiB | [postgresql-15-pg-icu-parser_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-icu-parser/postgresql-15-pg-icu-parser_1.0.0-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-15-pg-icu-parser` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.0 KiB | [postgresql-15-pg-icu-parser_1.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-icu-parser/postgresql-15-pg-icu-parser_1.0.0-1PGSTY~trixie_amd64.deb) |
 | `postgresql-15-pg-icu-parser` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 19.9 KiB | [postgresql-15-pg-icu-parser_1.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-icu-parser/postgresql-15-pg-icu-parser_1.0.0-1PGSTY~trixie_arm64.deb) |
 | `postgresql-15-pg-icu-parser` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.5 KiB | [postgresql-15-pg-icu-parser_1.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-icu-parser/postgresql-15-pg-icu-parser_1.0.0-1PGSTY~jammy_amd64.deb) |
@@ -157,36 +180,13 @@ page_width: full
 | `postgresql-15-pg-icu-parser` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 20.9 KiB | [postgresql-15-pg-icu-parser_1.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-icu-parser/postgresql-15-pg-icu-parser_1.0.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_icu_parser_14` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 28.1 KiB | [pg_icu_parser_14-1.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_icu_parser_14-1.0.0-1PGSTY.el8.x86_64.rpm) |
-| `pg_icu_parser_14` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 28.4 KiB | [pg_icu_parser_14-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_icu_parser_14-1.0.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_icu_parser_14` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 28.5 KiB | [pg_icu_parser_14-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_icu_parser_14-1.0.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_icu_parser_14` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 28.6 KiB | [pg_icu_parser_14-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_icu_parser_14-1.0.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_icu_parser_14` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.5 KiB | [pg_icu_parser_14-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_icu_parser_14-1.0.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_icu_parser_14` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 28.8 KiB | [pg_icu_parser_14-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_icu_parser_14-1.0.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-14-pg-icu-parser` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.0 KiB | [postgresql-14-pg-icu-parser_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-icu-parser/postgresql-14-pg-icu-parser_1.0.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-14-pg-icu-parser` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 19.8 KiB | [postgresql-14-pg-icu-parser_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-icu-parser/postgresql-14-pg-icu-parser_1.0.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-14-pg-icu-parser` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.0 KiB | [postgresql-14-pg-icu-parser_1.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-icu-parser/postgresql-14-pg-icu-parser_1.0.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-14-pg-icu-parser` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 19.8 KiB | [postgresql-14-pg-icu-parser_1.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-icu-parser/postgresql-14-pg-icu-parser_1.0.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-14-pg-icu-parser` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.5 KiB | [postgresql-14-pg-icu-parser_1.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-icu-parser/postgresql-14-pg-icu-parser_1.0.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-14-pg-icu-parser` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.6 KiB | [postgresql-14-pg-icu-parser_1.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-icu-parser/postgresql-14-pg-icu-parser_1.0.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-14-pg-icu-parser` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.1 KiB | [postgresql-14-pg-icu-parser_1.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-icu-parser/postgresql-14-pg-icu-parser_1.0.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-14-pg-icu-parser` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.4 KiB | [postgresql-14-pg-icu-parser_1.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-icu-parser/postgresql-14-pg-icu-parser_1.0.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-14-pg-icu-parser` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 20.6 KiB | [postgresql-14-pg-icu-parser_1.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-icu-parser/postgresql-14-pg-icu-parser_1.0.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-14-pg-icu-parser` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 20.8 KiB | [postgresql-14-pg-icu-parser_1.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-icu-parser/postgresql-14-pg-icu-parser_1.0.0-1PGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
 {{< /tab >}}{{< /tabs >}}
 
 ## Source
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/IgKh/pg_icu_parser" title="Repository" icon="github" subtitle="github.com/IgKh/pg_icu_parser" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pg_icu_parser-1.0.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_icu_parser-1.0.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_icu_parser-1.0.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -206,13 +206,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_icu_parser;		# install via package name, for the active PG version
+pig install pg_icu_parser;		# install by package name
 
+pig install pg_icu_parser -v 19;   # install for PG 19
 pig install pg_icu_parser -v 18;   # install for PG 18
 pig install pg_icu_parser -v 17;   # install for PG 17
 pig install pg_icu_parser -v 16;   # install for PG 16
 pig install pg_icu_parser -v 15;   # install for PG 15
-pig install pg_icu_parser -v 14;   # install for PG 14
 
 ```
 

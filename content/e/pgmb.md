@@ -3,14 +3,16 @@ title: "pgmb"
 linkTitle: "pgmb"
 description: "A simple PostgreSQL Message Broker system"
 weight: 2670
+pgext_generated: true
 categories: ["FEAT"]
+packaged: true
 languages: ["SQL"]
 licenses: ["PostgreSQL"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pgmb**](https://github.com/fraruiz/pgmb) : A simple PostgreSQL Message Broker system
+[**pgmb**](https://github.com/fraruiz/pgmb) · A simple PostgreSQL Message Broker system
 
 
 ## Overview
@@ -40,60 +42,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pgmb` | `pg_cron`, `http` |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "18" "pgmb_18" "green" >}} {{< bg "17" "pgmb_17" "green" >}} {{< bg "16" "pgmb_16" "green" >}} {{< bg "15" "pgmb_15" "green" >}} {{< bg "14" "pgmb_14" "green" >}} | `pgmb_$v` | `pg_cron_$v`, `pgsql_http_$v` |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "18" "postgresql-18-pgmb" "green" >}} {{< bg "17" "postgresql-17-pgmb" "green" >}} {{< bg "16" "postgresql-16-pgmb" "green" >}} {{< bg "15" "postgresql-15-pgmb" "green" >}} {{< bg "14" "postgresql-14-pgmb" "green" >}} | `postgresql-$v-pgmb` | `postgresql-$v-cron`, `postgresql-$v-http` |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pgmb` | `pg_cron`, `http` |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "19" "pgmb_19" "green" >}} {{< bg "18" "pgmb_18" "green" >}} {{< bg "17" "pgmb_17" "green" >}} {{< bg "16" "pgmb_16" "green" >}} {{< bg "15" "pgmb_15" "green" >}} | `pgmb_$v` | `pg_cron_$v`, `pgsql_http_$v` |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "19" "postgresql-19-pgmb" "green" >}} {{< bg "18" "postgresql-18-pgmb" "green" >}} {{< bg "17" "postgresql-17-pgmb" "green" >}} {{< bg "16" "postgresql-16-pgmb" "green" >}} {{< bg "15" "postgresql-15-pgmb" "green" >}} | `postgresql-$v-pgmb` | `postgresql-$v-cron`, `postgresql-$v-http` |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_18 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_17 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_16 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_15 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_14 : AVAIL 2" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_18 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_17 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_16 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_15 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_14 : AVAIL 2" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_18 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_17 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_16 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_15 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_14 : AVAIL 2" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_18 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_17 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_16 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_15 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_14 : AVAIL 2" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_18 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_17 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_16 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_15 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_14 : AVAIL 2" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_18 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_17 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_16 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_15 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_14 : AVAIL 2" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pgmb : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pgmb : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pgmb : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pgmb : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pgmb : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pgmb : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pgmb : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pgmb : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pgmb : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-pgmb : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pgmb_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pgmb_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pgmb_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-pgmb : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-pgmb : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pgmb_19` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 12.4 KiB | [pgmb_19-1.0.0-2PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmb_19-1.0.0-2PGSTY.el9.noarch.rpm) |
+| `pgmb_19` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 12.4 KiB | [pgmb_19-1.0.0-2PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmb_19-1.0.0-2PGSTY.el9.noarch.rpm) |
+| `pgmb_19` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 12.5 KiB | [pgmb_19-1.0.0-2PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmb_19-1.0.0-2PGSTY.el10.noarch.rpm) |
+| `pgmb_19` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 12.5 KiB | [pgmb_19-1.0.0-2PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmb_19-1.0.0-2PGSTY.el10.noarch.rpm) |
+| `postgresql-19-pgmb` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 8.8 KiB | [postgresql-19-pgmb_1.0.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-19-pgmb_1.0.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-pgmb` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 8.8 KiB | [postgresql-19-pgmb_1.0.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-19-pgmb_1.0.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-pgmb` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 8.8 KiB | [postgresql-19-pgmb_1.0.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-19-pgmb_1.0.0-1PGSTY~trixie_all.deb) |
+| `postgresql-19-pgmb` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 8.8 KiB | [postgresql-19-pgmb_1.0.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-19-pgmb_1.0.0-1PGSTY~trixie_all.deb) |
+| `postgresql-19-pgmb` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 7.4 KiB | [postgresql-19-pgmb_1.0.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-19-pgmb_1.0.0-1PGSTY~jammy_all.deb) |
+| `postgresql-19-pgmb` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 7.4 KiB | [postgresql-19-pgmb_1.0.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-19-pgmb_1.0.0-1PGSTY~jammy_all.deb) |
+| `postgresql-19-pgmb` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.4 KiB | [postgresql-19-pgmb_1.0.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-19-pgmb_1.0.0-1PGSTY~noble_all.deb) |
+| `postgresql-19-pgmb` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.4 KiB | [postgresql-19-pgmb_1.0.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-19-pgmb_1.0.0-1PGSTY~noble_all.deb) |
+| `postgresql-19-pgmb` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.4 KiB | [postgresql-19-pgmb_1.0.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-19-pgmb_1.0.0-1PGSTY~resolute_all.deb) |
+| `postgresql-19-pgmb` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 7.4 KiB | [postgresql-19-pgmb_1.0.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-19-pgmb_1.0.0-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgmb_18` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 12.4 KiB | [pgmb_18-1.0.0-2PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmb_18-1.0.0-2PGSTY.el8.noarch.rpm) |
-| `pgmb_18` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 12.3 KiB | [pgmb_18-1.0.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmb_18-1.0.0-1PIGSTY.el8.x86_64.rpm) |
 | `pgmb_18` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 12.4 KiB | [pgmb_18-1.0.0-2PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmb_18-1.0.0-2PGSTY.el8.noarch.rpm) |
-| `pgmb_18` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 12.3 KiB | [pgmb_18-1.0.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmb_18-1.0.0-1PIGSTY.el8.aarch64.rpm) |
 | `pgmb_18` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 12.4 KiB | [pgmb_18-1.0.0-2PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmb_18-1.0.0-2PGSTY.el9.noarch.rpm) |
-| `pgmb_18` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 12.3 KiB | [pgmb_18-1.0.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmb_18-1.0.0-1PIGSTY.el9.x86_64.rpm) |
 | `pgmb_18` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 12.4 KiB | [pgmb_18-1.0.0-2PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmb_18-1.0.0-2PGSTY.el9.noarch.rpm) |
-| `pgmb_18` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 12.2 KiB | [pgmb_18-1.0.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmb_18-1.0.0-1PIGSTY.el9.aarch64.rpm) |
 | `pgmb_18` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 12.5 KiB | [pgmb_18-1.0.0-2PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmb_18-1.0.0-2PGSTY.el10.noarch.rpm) |
-| `pgmb_18` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 12.4 KiB | [pgmb_18-1.0.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmb_18-1.0.0-1PIGSTY.el10.x86_64.rpm) |
 | `pgmb_18` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 12.5 KiB | [pgmb_18-1.0.0-2PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmb_18-1.0.0-2PGSTY.el10.noarch.rpm) |
-| `pgmb_18` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 12.4 KiB | [pgmb_18-1.0.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmb_18-1.0.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pgmb` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 8.7 KiB | [postgresql-18-pgmb_1.0.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pgmb` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 8.7 KiB | [postgresql-18-pgmb_1.0.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pgmb` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 8.7 KiB | [postgresql-18-pgmb_1.0.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-pgmb` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 8.7 KiB | [postgresql-18-pgmb_1.0.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-pgmb` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 7.4 KiB | [postgresql-18-pgmb_1.0.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-pgmb` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 7.4 KiB | [postgresql-18-pgmb_1.0.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-pgmb` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.4 KiB | [postgresql-18-pgmb_1.0.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-18-pgmb` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.4 KiB | [postgresql-18-pgmb_1.0.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-18-pgmb` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.4 KiB | [postgresql-18-pgmb_1.0.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-pgmb` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 7.4 KiB | [postgresql-18-pgmb_1.0.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PIGSTY~resolute_arm64.deb) |
+| `postgresql-18-pgmb` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 8.8 KiB | [postgresql-18-pgmb_1.0.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-pgmb` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 8.8 KiB | [postgresql-18-pgmb_1.0.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-pgmb` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 8.8 KiB | [postgresql-18-pgmb_1.0.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PGSTY~trixie_all.deb) |
+| `postgresql-18-pgmb` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 8.8 KiB | [postgresql-18-pgmb_1.0.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PGSTY~trixie_all.deb) |
+| `postgresql-18-pgmb` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 7.4 KiB | [postgresql-18-pgmb_1.0.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PGSTY~jammy_all.deb) |
+| `postgresql-18-pgmb` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 7.4 KiB | [postgresql-18-pgmb_1.0.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PGSTY~jammy_all.deb) |
+| `postgresql-18-pgmb` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.4 KiB | [postgresql-18-pgmb_1.0.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PGSTY~noble_all.deb) |
+| `postgresql-18-pgmb` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.4 KiB | [postgresql-18-pgmb_1.0.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PGSTY~noble_all.deb) |
+| `postgresql-18-pgmb` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.4 KiB | [postgresql-18-pgmb_1.0.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PGSTY~resolute_all.deb) |
+| `postgresql-18-pgmb` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 7.4 KiB | [postgresql-18-pgmb_1.0.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-18-pgmb_1.0.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -102,27 +119,21 @@ page_width: full
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgmb_17` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 12.4 KiB | [pgmb_17-1.0.0-2PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmb_17-1.0.0-2PGSTY.el8.noarch.rpm) |
-| `pgmb_17` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 12.3 KiB | [pgmb_17-1.0.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmb_17-1.0.0-1PIGSTY.el8.x86_64.rpm) |
 | `pgmb_17` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 12.4 KiB | [pgmb_17-1.0.0-2PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmb_17-1.0.0-2PGSTY.el8.noarch.rpm) |
-| `pgmb_17` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 12.3 KiB | [pgmb_17-1.0.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmb_17-1.0.0-1PIGSTY.el8.aarch64.rpm) |
 | `pgmb_17` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 12.4 KiB | [pgmb_17-1.0.0-2PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmb_17-1.0.0-2PGSTY.el9.noarch.rpm) |
-| `pgmb_17` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 12.3 KiB | [pgmb_17-1.0.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmb_17-1.0.0-1PIGSTY.el9.x86_64.rpm) |
 | `pgmb_17` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 12.4 KiB | [pgmb_17-1.0.0-2PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmb_17-1.0.0-2PGSTY.el9.noarch.rpm) |
-| `pgmb_17` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 12.2 KiB | [pgmb_17-1.0.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmb_17-1.0.0-1PIGSTY.el9.aarch64.rpm) |
 | `pgmb_17` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 12.5 KiB | [pgmb_17-1.0.0-2PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmb_17-1.0.0-2PGSTY.el10.noarch.rpm) |
-| `pgmb_17` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 12.4 KiB | [pgmb_17-1.0.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmb_17-1.0.0-1PIGSTY.el10.x86_64.rpm) |
 | `pgmb_17` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 12.5 KiB | [pgmb_17-1.0.0-2PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmb_17-1.0.0-2PGSTY.el10.noarch.rpm) |
-| `pgmb_17` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 12.4 KiB | [pgmb_17-1.0.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmb_17-1.0.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pgmb` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 8.7 KiB | [postgresql-17-pgmb_1.0.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pgmb` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 8.7 KiB | [postgresql-17-pgmb_1.0.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pgmb` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 8.8 KiB | [postgresql-17-pgmb_1.0.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-17-pgmb` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 8.7 KiB | [postgresql-17-pgmb_1.0.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-17-pgmb` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 7.4 KiB | [postgresql-17-pgmb_1.0.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-pgmb` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 7.4 KiB | [postgresql-17-pgmb_1.0.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-pgmb` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.4 KiB | [postgresql-17-pgmb_1.0.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-17-pgmb` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.4 KiB | [postgresql-17-pgmb_1.0.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-17-pgmb` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.4 KiB | [postgresql-17-pgmb_1.0.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-17-pgmb` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 7.4 KiB | [postgresql-17-pgmb_1.0.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PIGSTY~resolute_arm64.deb) |
+| `postgresql-17-pgmb` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 8.8 KiB | [postgresql-17-pgmb_1.0.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-pgmb` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 8.8 KiB | [postgresql-17-pgmb_1.0.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-pgmb` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 8.8 KiB | [postgresql-17-pgmb_1.0.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PGSTY~trixie_all.deb) |
+| `postgresql-17-pgmb` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 8.8 KiB | [postgresql-17-pgmb_1.0.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PGSTY~trixie_all.deb) |
+| `postgresql-17-pgmb` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 7.4 KiB | [postgresql-17-pgmb_1.0.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PGSTY~jammy_all.deb) |
+| `postgresql-17-pgmb` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 7.4 KiB | [postgresql-17-pgmb_1.0.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PGSTY~jammy_all.deb) |
+| `postgresql-17-pgmb` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.4 KiB | [postgresql-17-pgmb_1.0.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PGSTY~noble_all.deb) |
+| `postgresql-17-pgmb` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.4 KiB | [postgresql-17-pgmb_1.0.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PGSTY~noble_all.deb) |
+| `postgresql-17-pgmb` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.4 KiB | [postgresql-17-pgmb_1.0.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PGSTY~resolute_all.deb) |
+| `postgresql-17-pgmb` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 7.4 KiB | [postgresql-17-pgmb_1.0.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-17-pgmb_1.0.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -131,27 +142,21 @@ page_width: full
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgmb_16` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 12.4 KiB | [pgmb_16-1.0.0-2PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmb_16-1.0.0-2PGSTY.el8.noarch.rpm) |
-| `pgmb_16` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 12.3 KiB | [pgmb_16-1.0.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmb_16-1.0.0-1PIGSTY.el8.x86_64.rpm) |
 | `pgmb_16` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 12.4 KiB | [pgmb_16-1.0.0-2PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmb_16-1.0.0-2PGSTY.el8.noarch.rpm) |
-| `pgmb_16` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 12.3 KiB | [pgmb_16-1.0.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmb_16-1.0.0-1PIGSTY.el8.aarch64.rpm) |
 | `pgmb_16` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 12.4 KiB | [pgmb_16-1.0.0-2PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmb_16-1.0.0-2PGSTY.el9.noarch.rpm) |
-| `pgmb_16` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 12.3 KiB | [pgmb_16-1.0.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmb_16-1.0.0-1PIGSTY.el9.x86_64.rpm) |
 | `pgmb_16` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 12.4 KiB | [pgmb_16-1.0.0-2PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmb_16-1.0.0-2PGSTY.el9.noarch.rpm) |
-| `pgmb_16` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 12.2 KiB | [pgmb_16-1.0.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmb_16-1.0.0-1PIGSTY.el9.aarch64.rpm) |
 | `pgmb_16` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 12.5 KiB | [pgmb_16-1.0.0-2PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmb_16-1.0.0-2PGSTY.el10.noarch.rpm) |
-| `pgmb_16` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 12.4 KiB | [pgmb_16-1.0.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmb_16-1.0.0-1PIGSTY.el10.x86_64.rpm) |
 | `pgmb_16` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 12.5 KiB | [pgmb_16-1.0.0-2PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmb_16-1.0.0-2PGSTY.el10.noarch.rpm) |
-| `pgmb_16` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 12.4 KiB | [pgmb_16-1.0.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmb_16-1.0.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-16-pgmb` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 8.7 KiB | [postgresql-16-pgmb_1.0.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-16-pgmb` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 8.7 KiB | [postgresql-16-pgmb_1.0.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-16-pgmb` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 8.7 KiB | [postgresql-16-pgmb_1.0.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-16-pgmb` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 8.7 KiB | [postgresql-16-pgmb_1.0.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-16-pgmb` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 7.4 KiB | [postgresql-16-pgmb_1.0.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-16-pgmb` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 7.4 KiB | [postgresql-16-pgmb_1.0.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-16-pgmb` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.4 KiB | [postgresql-16-pgmb_1.0.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-16-pgmb` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.4 KiB | [postgresql-16-pgmb_1.0.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-16-pgmb` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.4 KiB | [postgresql-16-pgmb_1.0.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-16-pgmb` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 7.4 KiB | [postgresql-16-pgmb_1.0.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PIGSTY~resolute_arm64.deb) |
+| `postgresql-16-pgmb` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 8.8 KiB | [postgresql-16-pgmb_1.0.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-pgmb` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 8.8 KiB | [postgresql-16-pgmb_1.0.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-pgmb` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 8.8 KiB | [postgresql-16-pgmb_1.0.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PGSTY~trixie_all.deb) |
+| `postgresql-16-pgmb` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 8.8 KiB | [postgresql-16-pgmb_1.0.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PGSTY~trixie_all.deb) |
+| `postgresql-16-pgmb` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 7.4 KiB | [postgresql-16-pgmb_1.0.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PGSTY~jammy_all.deb) |
+| `postgresql-16-pgmb` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 7.4 KiB | [postgresql-16-pgmb_1.0.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PGSTY~jammy_all.deb) |
+| `postgresql-16-pgmb` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.4 KiB | [postgresql-16-pgmb_1.0.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PGSTY~noble_all.deb) |
+| `postgresql-16-pgmb` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.4 KiB | [postgresql-16-pgmb_1.0.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PGSTY~noble_all.deb) |
+| `postgresql-16-pgmb` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.4 KiB | [postgresql-16-pgmb_1.0.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PGSTY~resolute_all.deb) |
+| `postgresql-16-pgmb` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 7.4 KiB | [postgresql-16-pgmb_1.0.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-16-pgmb_1.0.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -160,56 +165,21 @@ page_width: full
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgmb_15` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 12.4 KiB | [pgmb_15-1.0.0-2PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmb_15-1.0.0-2PGSTY.el8.noarch.rpm) |
-| `pgmb_15` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 12.3 KiB | [pgmb_15-1.0.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmb_15-1.0.0-1PIGSTY.el8.x86_64.rpm) |
 | `pgmb_15` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 12.4 KiB | [pgmb_15-1.0.0-2PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmb_15-1.0.0-2PGSTY.el8.noarch.rpm) |
-| `pgmb_15` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 12.3 KiB | [pgmb_15-1.0.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmb_15-1.0.0-1PIGSTY.el8.aarch64.rpm) |
 | `pgmb_15` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 12.4 KiB | [pgmb_15-1.0.0-2PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmb_15-1.0.0-2PGSTY.el9.noarch.rpm) |
-| `pgmb_15` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 12.3 KiB | [pgmb_15-1.0.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmb_15-1.0.0-1PIGSTY.el9.x86_64.rpm) |
 | `pgmb_15` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 12.4 KiB | [pgmb_15-1.0.0-2PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmb_15-1.0.0-2PGSTY.el9.noarch.rpm) |
-| `pgmb_15` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 12.2 KiB | [pgmb_15-1.0.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmb_15-1.0.0-1PIGSTY.el9.aarch64.rpm) |
 | `pgmb_15` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 12.5 KiB | [pgmb_15-1.0.0-2PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmb_15-1.0.0-2PGSTY.el10.noarch.rpm) |
-| `pgmb_15` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 12.4 KiB | [pgmb_15-1.0.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmb_15-1.0.0-1PIGSTY.el10.x86_64.rpm) |
 | `pgmb_15` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 12.5 KiB | [pgmb_15-1.0.0-2PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmb_15-1.0.0-2PGSTY.el10.noarch.rpm) |
-| `pgmb_15` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 12.4 KiB | [pgmb_15-1.0.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmb_15-1.0.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-15-pgmb` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 8.8 KiB | [postgresql-15-pgmb_1.0.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-15-pgmb` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 8.7 KiB | [postgresql-15-pgmb_1.0.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-15-pgmb` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 8.8 KiB | [postgresql-15-pgmb_1.0.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-15-pgmb` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 8.7 KiB | [postgresql-15-pgmb_1.0.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-15-pgmb` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 7.4 KiB | [postgresql-15-pgmb_1.0.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-15-pgmb` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 7.4 KiB | [postgresql-15-pgmb_1.0.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-15-pgmb` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.4 KiB | [postgresql-15-pgmb_1.0.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-15-pgmb` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.4 KiB | [postgresql-15-pgmb_1.0.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-15-pgmb` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.4 KiB | [postgresql-15-pgmb_1.0.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-15-pgmb` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 7.4 KiB | [postgresql-15-pgmb_1.0.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PIGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pgmb_14` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 12.4 KiB | [pgmb_14-1.0.0-2PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmb_14-1.0.0-2PGSTY.el8.noarch.rpm) |
-| `pgmb_14` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 12.3 KiB | [pgmb_14-1.0.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmb_14-1.0.0-1PIGSTY.el8.x86_64.rpm) |
-| `pgmb_14` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 12.4 KiB | [pgmb_14-1.0.0-2PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmb_14-1.0.0-2PGSTY.el8.noarch.rpm) |
-| `pgmb_14` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 12.3 KiB | [pgmb_14-1.0.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmb_14-1.0.0-1PIGSTY.el8.aarch64.rpm) |
-| `pgmb_14` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 12.4 KiB | [pgmb_14-1.0.0-2PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmb_14-1.0.0-2PGSTY.el9.noarch.rpm) |
-| `pgmb_14` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 12.2 KiB | [pgmb_14-1.0.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmb_14-1.0.0-1PIGSTY.el9.x86_64.rpm) |
-| `pgmb_14` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 12.4 KiB | [pgmb_14-1.0.0-2PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmb_14-1.0.0-2PGSTY.el9.noarch.rpm) |
-| `pgmb_14` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 12.2 KiB | [pgmb_14-1.0.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmb_14-1.0.0-1PIGSTY.el9.aarch64.rpm) |
-| `pgmb_14` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 12.5 KiB | [pgmb_14-1.0.0-2PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmb_14-1.0.0-2PGSTY.el10.noarch.rpm) |
-| `pgmb_14` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 12.4 KiB | [pgmb_14-1.0.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmb_14-1.0.0-1PIGSTY.el10.x86_64.rpm) |
-| `pgmb_14` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 12.5 KiB | [pgmb_14-1.0.0-2PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmb_14-1.0.0-2PGSTY.el10.noarch.rpm) |
-| `pgmb_14` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 12.4 KiB | [pgmb_14-1.0.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmb_14-1.0.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-14-pgmb` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 8.8 KiB | [postgresql-14-pgmb_1.0.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-14-pgmb_1.0.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-14-pgmb` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 8.8 KiB | [postgresql-14-pgmb_1.0.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-14-pgmb_1.0.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-14-pgmb` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 8.7 KiB | [postgresql-14-pgmb_1.0.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-14-pgmb_1.0.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-14-pgmb` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 8.7 KiB | [postgresql-14-pgmb_1.0.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-14-pgmb_1.0.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-14-pgmb` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 7.4 KiB | [postgresql-14-pgmb_1.0.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-14-pgmb_1.0.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-14-pgmb` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 7.4 KiB | [postgresql-14-pgmb_1.0.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-14-pgmb_1.0.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-14-pgmb` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.4 KiB | [postgresql-14-pgmb_1.0.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-14-pgmb_1.0.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-14-pgmb` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.4 KiB | [postgresql-14-pgmb_1.0.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-14-pgmb_1.0.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-14-pgmb` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.4 KiB | [postgresql-14-pgmb_1.0.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-14-pgmb_1.0.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-14-pgmb` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 7.4 KiB | [postgresql-14-pgmb_1.0.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-14-pgmb_1.0.0-1PIGSTY~resolute_arm64.deb) |
+| `postgresql-15-pgmb` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 8.8 KiB | [postgresql-15-pgmb_1.0.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-15-pgmb` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 8.8 KiB | [postgresql-15-pgmb_1.0.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-15-pgmb` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 8.8 KiB | [postgresql-15-pgmb_1.0.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PGSTY~trixie_all.deb) |
+| `postgresql-15-pgmb` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 8.8 KiB | [postgresql-15-pgmb_1.0.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PGSTY~trixie_all.deb) |
+| `postgresql-15-pgmb` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 7.4 KiB | [postgresql-15-pgmb_1.0.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PGSTY~jammy_all.deb) |
+| `postgresql-15-pgmb` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 7.4 KiB | [postgresql-15-pgmb_1.0.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PGSTY~jammy_all.deb) |
+| `postgresql-15-pgmb` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.4 KiB | [postgresql-15-pgmb_1.0.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PGSTY~noble_all.deb) |
+| `postgresql-15-pgmb` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.4 KiB | [postgresql-15-pgmb_1.0.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PGSTY~noble_all.deb) |
+| `postgresql-15-pgmb` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.4 KiB | [postgresql-15-pgmb_1.0.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PGSTY~resolute_all.deb) |
+| `postgresql-15-pgmb` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 7.4 KiB | [postgresql-15-pgmb_1.0.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmb/postgresql-15-pgmb_1.0.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -218,7 +188,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/fraruiz/pgmb" title="Repository" icon="github" subtitle="github.com/fraruiz/pgmb" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pgmb-1.0.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pgmb-1.0.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="pgmb-1.0.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -238,13 +208,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pgmb;		# install via package name, for the active PG version
+pig install pgmb;		# install by package name
 
+pig install pgmb -v 19;   # install for PG 19
 pig install pgmb -v 18;   # install for PG 18
 pig install pgmb -v 17;   # install for PG 17
 pig install pgmb -v 16;   # install for PG 16
 pig install pgmb -v 15;   # install for PG 15
-pig install pgmb -v 14;   # install for PG 14
 
 ```
 

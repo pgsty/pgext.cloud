@@ -3,21 +3,23 @@ title: "pgs3"
 linkTitle: "pgs3"
 description: "S3-compatible object storage endpoint implemented inside PostgreSQL"
 weight: 9430
+pgext_generated: true
 categories: ["SIM"]
+packaged: true
 languages: ["Rust"]
 licenses: ["Apache-2.0"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pgs3**](https://github.com/pgsty/pgs3) : S3-compatible object storage endpoint implemented inside PostgreSQL
+[**pgs3**](https://github.com/pgsty/pgs3) · S3-compatible object storage endpoint implemented inside PostgreSQL
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **9430** | {{< badge content="pgs3" link="https://github.com/pgsty/pgs3" >}} | {{< ext "pgs3" >}} | `0.1.1` | {{< category "SIM" >}} | {{< license "Apache-2.0" >}} | {{< language "Rust" >}} |
+| **9430** | {{< badge content="pgs3" link="https://github.com/pgsty/pgs3" >}} | {{< ext "pgs3" >}} | `0.1.2` | {{< category "SIM" >}} | {{< license "Apache-2.0" >}} | {{< language "Rust" >}} |
 {.wide .expand}
 
 
@@ -32,61 +34,82 @@ page_width: full
 |    **Schemas**    | `pgs3` |
 |   **See Also**    | {{< ext "aws_s3" >}} {{< ext "pg_lake" >}} {{< ext "pg_parquet" >}} {{< ext "pg_ducklake" >}} {{< ext "omni_aws" >}} |
 
-> [!Note] Early alpha; PG17-18; endpoint startup requires preload or pgs3.start(); TLS terminates externally; small-object and 100,000-object Fork performance gates remain unmet.
+> [!Note] Alpha. Start the endpoint via preload or pgs3.start(). Terminate TLS externally. Small-object and large Fork performance targets remain unmet.
 
 
 ## Packages
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.1` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} {{< bg "14" "" "red" >}} | `pgs3` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.1` | {{< bg "18" "pgs3_18" "green" >}} {{< bg "17" "pgs3_17" "green" >}} {{< bg "16" "pgs3_16" "red" >}} {{< bg "15" "pgs3_15" "red" >}} {{< bg "14" "pgs3_14" "red" >}} | `pgs3_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.1` | {{< bg "18" "postgresql-18-pgs3" "green" >}} {{< bg "17" "postgresql-17-pgs3" "green" >}} {{< bg "16" "postgresql-16-pgs3" "red" >}} {{< bg "15" "postgresql-15-pgs3" "red" >}} {{< bg "14" "postgresql-14-pgs3" "red" >}} | `postgresql-$v-pgs3` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.2` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} | `pgs3` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.2` | {{< bg "19" "pgs3_19" "green" >}} {{< bg "18" "pgs3_18" "green" >}} {{< bg "17" "pgs3_17" "green" >}} {{< bg "16" "pgs3_16" "red" >}} {{< bg "15" "pgs3_15" "red" >}} | `pgs3_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.2` | {{< bg "19" "postgresql-19-pgs3" "green" >}} {{< bg "18" "postgresql-18-pgs3" "green" >}} {{< bg "17" "postgresql-17-pgs3" "green" >}} {{< bg "16" "postgresql-16-pgs3" "red" >}} {{< bg "15" "postgresql-15-pgs3" "red" >}} | `postgresql-$v-pgs3` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "pgs3_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgs3_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgs3_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgs3_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgs3_14 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "pgs3_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgs3_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgs3_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgs3_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgs3_14 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "pgs3_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgs3_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgs3_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgs3_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgs3_14 : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "pgs3_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgs3_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgs3_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgs3_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgs3_14 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "pgs3_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgs3_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgs3_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgs3_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgs3_14 : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "pgs3_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgs3_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgs3_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgs3_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgs3_14 : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgs3 : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgs3 : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgs3 : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgs3 : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgs3 : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgs3 : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgs3 : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgs3 : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgs3 : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgs3 : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pgs3_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.1" "pgs3_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgs3_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgs3_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgs3_15 : N/A 0" "gray" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pgs3_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.1" "pgs3_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.1" "pgs3_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgs3_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgs3_15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.1.2" "pgs3_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pgs3_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pgs3_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgs3_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgs3_15 : N/A 0" "gray" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.1.2" "pgs3_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pgs3_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pgs3_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgs3_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgs3_15 : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.1.2" "pgs3_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pgs3_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pgs3_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgs3_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgs3_15 : N/A 0" "gray" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.1.2" "pgs3_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pgs3_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "pgs3_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgs3_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgs3_15 : N/A 0" "gray" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-19-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-19-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-19-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-19-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-19-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-19-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-19-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-19-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-19-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-19-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-18-pgs3 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.2" "postgresql-17-pgs3 : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgs3 : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgs3 : N/A 0" "gray" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pgs3_19` | `0.1.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 692.8 KiB | [pgs3_19-0.1.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgs3_19-0.1.2-1PGSTY.el9.x86_64.rpm) |
+| `pgs3_19` | `0.1.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 667.5 KiB | [pgs3_19-0.1.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgs3_19-0.1.2-1PGSTY.el9.aarch64.rpm) |
+| `pgs3_19` | `0.1.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 693.2 KiB | [pgs3_19-0.1.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgs3_19-0.1.2-1PGSTY.el10.x86_64.rpm) |
+| `pgs3_19` | `0.1.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 668.6 KiB | [pgs3_19-0.1.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgs3_19-0.1.2-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-pgs3` | `0.1.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 609.9 KiB | [postgresql-19-pgs3_0.1.2-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-pgs3` | `0.1.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 545.9 KiB | [postgresql-19-pgs3_0.1.2-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-pgs3` | `0.1.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 609.9 KiB | [postgresql-19-pgs3_0.1.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-pgs3` | `0.1.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 545.1 KiB | [postgresql-19-pgs3_0.1.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-pgs3` | `0.1.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 658.4 KiB | [postgresql-19-pgs3_0.1.2-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-pgs3` | `0.1.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 629.8 KiB | [postgresql-19-pgs3_0.1.2-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-pgs3` | `0.1.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 652.9 KiB | [postgresql-19-pgs3_0.1.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-pgs3` | `0.1.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 624.9 KiB | [postgresql-19-pgs3_0.1.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-pgs3` | `0.1.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 652.0 KiB | [postgresql-19-pgs3_0.1.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-pgs3` | `0.1.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 623.8 KiB | [postgresql-19-pgs3_0.1.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-19-pgs3_0.1.2-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgs3_18` | `0.1.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 919.2 KiB | [pgs3_18-0.1.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgs3_18-0.1.1-1PGSTY.el8.x86_64.rpm) |
 | `pgs3_18` | `0.1.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 740.1 KiB | [pgs3_18-0.1.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgs3_18-0.1.1-1PGSTY.el8.aarch64.rpm) |
-| `pgs3_18` | `0.1.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 892.7 KiB | [pgs3_18-0.1.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgs3_18-0.1.1-1PGSTY.el9.x86_64.rpm) |
-| `pgs3_18` | `0.1.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 795.8 KiB | [pgs3_18-0.1.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgs3_18-0.1.1-1PGSTY.el9.aarch64.rpm) |
-| `pgs3_18` | `0.1.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 892.7 KiB | [pgs3_18-0.1.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgs3_18-0.1.1-1PGSTY.el10.x86_64.rpm) |
-| `pgs3_18` | `0.1.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 796.7 KiB | [pgs3_18-0.1.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgs3_18-0.1.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pgs3` | `0.1.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 796.1 KiB | [postgresql-18-pgs3_0.1.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pgs3` | `0.1.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 655.4 KiB | [postgresql-18-pgs3_0.1.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pgs3` | `0.1.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 796.4 KiB | [postgresql-18-pgs3_0.1.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-pgs3` | `0.1.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 657.6 KiB | [postgresql-18-pgs3_0.1.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-pgs3` | `0.1.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 863.0 KiB | [postgresql-18-pgs3_0.1.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-pgs3` | `0.1.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 767.4 KiB | [postgresql-18-pgs3_0.1.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-pgs3` | `0.1.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 858.2 KiB | [postgresql-18-pgs3_0.1.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-pgs3` | `0.1.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 762.8 KiB | [postgresql-18-pgs3_0.1.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-pgs3` | `0.1.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 856.0 KiB | [postgresql-18-pgs3_0.1.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-pgs3` | `0.1.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 760.0 KiB | [postgresql-18-pgs3_0.1.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-18-pgs3_0.1.1-1PGSTY~resolute_arm64.deb) |
+| `pgs3_18` | `0.1.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 689.3 KiB | [pgs3_18-0.1.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgs3_18-0.1.2-1PGSTY.el9.x86_64.rpm) |
+| `pgs3_18` | `0.1.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 665.0 KiB | [pgs3_18-0.1.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgs3_18-0.1.2-1PGSTY.el9.aarch64.rpm) |
+| `pgs3_18` | `0.1.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 689.9 KiB | [pgs3_18-0.1.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgs3_18-0.1.2-1PGSTY.el10.x86_64.rpm) |
+| `pgs3_18` | `0.1.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 664.9 KiB | [pgs3_18-0.1.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgs3_18-0.1.2-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-pgs3` | `0.1.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 608.2 KiB | [postgresql-18-pgs3_0.1.2-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-pgs3` | `0.1.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 543.2 KiB | [postgresql-18-pgs3_0.1.2-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pgs3` | `0.1.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 608.3 KiB | [postgresql-18-pgs3_0.1.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-pgs3` | `0.1.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 543.9 KiB | [postgresql-18-pgs3_0.1.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-pgs3` | `0.1.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 656.0 KiB | [postgresql-18-pgs3_0.1.2-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pgs3` | `0.1.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 627.5 KiB | [postgresql-18-pgs3_0.1.2-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pgs3` | `0.1.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 650.3 KiB | [postgresql-18-pgs3_0.1.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-pgs3` | `0.1.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 623.0 KiB | [postgresql-18-pgs3_0.1.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-pgs3` | `0.1.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 649.3 KiB | [postgresql-18-pgs3_0.1.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pgs3` | `0.1.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 621.8 KiB | [postgresql-18-pgs3_0.1.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-18-pgs3_0.1.2-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -96,20 +119,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgs3_17` | `0.1.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 919.1 KiB | [pgs3_17-0.1.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgs3_17-0.1.1-1PGSTY.el8.x86_64.rpm) |
 | `pgs3_17` | `0.1.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 740.0 KiB | [pgs3_17-0.1.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgs3_17-0.1.1-1PGSTY.el8.aarch64.rpm) |
-| `pgs3_17` | `0.1.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 892.9 KiB | [pgs3_17-0.1.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgs3_17-0.1.1-1PGSTY.el9.x86_64.rpm) |
-| `pgs3_17` | `0.1.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 796.2 KiB | [pgs3_17-0.1.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgs3_17-0.1.1-1PGSTY.el9.aarch64.rpm) |
-| `pgs3_17` | `0.1.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 892.9 KiB | [pgs3_17-0.1.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgs3_17-0.1.1-1PGSTY.el10.x86_64.rpm) |
-| `pgs3_17` | `0.1.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 794.9 KiB | [pgs3_17-0.1.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgs3_17-0.1.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pgs3` | `0.1.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 796.4 KiB | [postgresql-17-pgs3_0.1.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pgs3` | `0.1.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 654.9 KiB | [postgresql-17-pgs3_0.1.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pgs3` | `0.1.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 796.4 KiB | [postgresql-17-pgs3_0.1.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-pgs3` | `0.1.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 654.8 KiB | [postgresql-17-pgs3_0.1.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-pgs3` | `0.1.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 862.9 KiB | [postgresql-17-pgs3_0.1.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-pgs3` | `0.1.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 767.5 KiB | [postgresql-17-pgs3_0.1.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-pgs3` | `0.1.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 858.2 KiB | [postgresql-17-pgs3_0.1.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-pgs3` | `0.1.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 762.1 KiB | [postgresql-17-pgs3_0.1.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-pgs3` | `0.1.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 856.0 KiB | [postgresql-17-pgs3_0.1.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-pgs3` | `0.1.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 759.9 KiB | [postgresql-17-pgs3_0.1.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-17-pgs3_0.1.1-1PGSTY~resolute_arm64.deb) |
+| `pgs3_17` | `0.1.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 686.1 KiB | [pgs3_17-0.1.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgs3_17-0.1.2-1PGSTY.el9.x86_64.rpm) |
+| `pgs3_17` | `0.1.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 660.9 KiB | [pgs3_17-0.1.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgs3_17-0.1.2-1PGSTY.el9.aarch64.rpm) |
+| `pgs3_17` | `0.1.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 686.5 KiB | [pgs3_17-0.1.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgs3_17-0.1.2-1PGSTY.el10.x86_64.rpm) |
+| `pgs3_17` | `0.1.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 661.4 KiB | [pgs3_17-0.1.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgs3_17-0.1.2-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-pgs3` | `0.1.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 605.0 KiB | [postgresql-17-pgs3_0.1.2-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-pgs3` | `0.1.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 542.6 KiB | [postgresql-17-pgs3_0.1.2-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-pgs3` | `0.1.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 606.0 KiB | [postgresql-17-pgs3_0.1.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-pgs3` | `0.1.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 541.9 KiB | [postgresql-17-pgs3_0.1.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-pgs3` | `0.1.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 653.4 KiB | [postgresql-17-pgs3_0.1.2-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-pgs3` | `0.1.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 625.3 KiB | [postgresql-17-pgs3_0.1.2-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-pgs3` | `0.1.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 647.1 KiB | [postgresql-17-pgs3_0.1.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-pgs3` | `0.1.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 620.1 KiB | [postgresql-17-pgs3_0.1.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-pgs3` | `0.1.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 646.9 KiB | [postgresql-17-pgs3_0.1.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-pgs3` | `0.1.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 618.8 KiB | [postgresql-17-pgs3_0.1.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgs3/postgresql-17-pgs3_0.1.2-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -118,7 +141,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/pgsty/pgs3" title="Repository" icon="github" subtitle="github.com/pgsty/pgs3" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pgs3-0.1.1.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pgs3-0.1.2.tar.gz" title="Source file" icon="clipboard-list" subtitle="pgs3-0.1.2.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -138,8 +161,9 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pgs3;		# install via package name, for the active PG version
+pig install pgs3;		# install by package name
 
+pig install pgs3 -v 19;   # install for PG 19
 pig install pgs3 -v 18;   # install for PG 18
 pig install pgs3 -v 17;   # install for PG 17
 
@@ -163,14 +187,14 @@ CREATE EXTENSION pgs3;
 
 Sources:
 
-- [Official release v0.1.1](https://github.com/pgsty/pgs3/releases/tag/v0.1.1)
-- [Official README v0.1.1](https://github.com/pgsty/pgs3/blob/v0.1.1/README.md)
-- [Extension control file](https://github.com/pgsty/pgs3/blob/v0.1.1/pgs3.control)
-- [Configuration reference](https://github.com/pgsty/pgs3/blob/v0.1.1/docs/guc.md)
-- [Operations guide](https://github.com/pgsty/pgs3/blob/v0.1.1/docs/operations.md)
-- [Known limitations](https://github.com/pgsty/pgs3/blob/v0.1.1/docs/known-limitations.md)
+- [Official release v0.1.2](https://github.com/pgsty/pgs3/releases/tag/v0.1.2)
+- [Official README v0.1.2](https://github.com/pgsty/pgs3/blob/v0.1.2/README.md)
+- [Extension control file](https://github.com/pgsty/pgs3/blob/v0.1.2/pgs3.control)
+- [Configuration reference](https://github.com/pgsty/pgs3/blob/v0.1.2/docs/guc.md)
+- [Operations guide](https://github.com/pgsty/pgs3/blob/v0.1.2/docs/operations.md)
+- [Known limitations](https://github.com/pgsty/pgs3/blob/v0.1.2/docs/known-limitations.md)
 
-`pgs3` 0.1.1 turns one PostgreSQL database into a path-style S3-compatible endpoint. PostgreSQL background workers authenticate SigV4 requests and execute versioned object operations against ordinary SQL tables, so object metadata, payloads, authorization, WAL, physical backup, and recovery remain inside PostgreSQL. It targets PostgreSQL 17 and 18 and remains early-alpha software.
+`pgs3` 0.1.2 turns one PostgreSQL database into a path-style S3-compatible endpoint. PostgreSQL background workers authenticate SigV4 requests and execute versioned object operations against ordinary SQL tables, so object metadata, payloads, authorization, WAL, physical backup, and recovery remain inside PostgreSQL. It targets PostgreSQL 17–19 and remains early-alpha software.
 
 ### Core Workflow
 
@@ -230,6 +254,15 @@ SigV4 requires reversibly stored secrets, so database backups and replicas conta
 
 ### Compatibility and Limitations
 
-The packaged and upstream-supported paths are PostgreSQL 17 and 18 with pgrx 0.19.2. Version 0.1.1 includes the tested `0.1.0 -> 0.1.1` extension upgrade edge.
+Upstream 0.1.2 supports PostgreSQL 17–19 with pgrx 0.20.1. It supplies the `0.1.0 -> 0.1.1 -> 0.1.2` upgrade chain and preserves existing SQL objects and data. Binaries built against PostgreSQL 17.12 or 18.7 headers require at least those minor releases.
 
 `pgs3` is not a general-purpose production S3 replacement. Virtual-host addressing, built-in TLS, IAM or bucket-policy languages, ACLs, lifecycle rules, and cross-database routing are not implemented. Small-object GET/PUT targets and the 100,000-object Fork target are not met, and full-object GET currently materializes the response in memory. Set a deployment-specific object-size limit and review the upstream limitations before exposing an endpoint.
+
+### Upgrade to 0.1.2
+
+Install the matching library and generated installation/update SQL files, then restart PostgreSQL and update every database containing the extension:
+
+```sql
+ALTER EXTENSION pgs3 UPDATE;
+SELECT pgs3.extension_version();
+```

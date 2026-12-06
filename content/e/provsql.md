@@ -3,21 +3,23 @@ title: "provsql"
 linkTitle: "provsql"
 description: "Semiring provenance and probability management for PostgreSQL"
 weight: 2900
+pgext_generated: true
 categories: ["FEAT"]
+packaged: true
 languages: ["C++"]
 licenses: ["MIT"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**provsql**](https://github.com/PierreSenellart/provsql) : Semiring provenance and probability management for PostgreSQL
+[**provsql**](https://github.com/PierreSenellart/provsql) · Semiring provenance and probability management for PostgreSQL
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **2900** | {{< badge content="provsql" link="https://github.com/PierreSenellart/provsql" >}} | {{< ext "provsql" >}} | `1.13.1` | {{< category "FEAT" >}} | {{< license "MIT" >}} | {{< language "C++" >}} |
+| **2900** | {{< badge content="provsql" link="https://github.com/PierreSenellart/provsql" >}} | {{< ext "provsql" >}} | `1.14.1` | {{< category "FEAT" >}} | {{< license "MIT" >}} | {{< language "C++" >}} |
 {.wide .expand}
 
 
@@ -40,54 +42,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.13.1` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `provsql` | `uuid-ossp` |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.13.1` | {{< bg "18" "provsql_18" "green" >}} {{< bg "17" "provsql_17" "green" >}} {{< bg "16" "provsql_16" "green" >}} {{< bg "15" "provsql_15" "green" >}} {{< bg "14" "provsql_14" "green" >}} | `provsql_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.13.1` | {{< bg "18" "postgresql-18-provsql" "green" >}} {{< bg "17" "postgresql-17-provsql" "green" >}} {{< bg "16" "postgresql-16-provsql" "green" >}} {{< bg "15" "postgresql-15-provsql" "green" >}} {{< bg "14" "postgresql-14-provsql" "green" >}} | `postgresql-$v-provsql` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.14.1` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `provsql` | `uuid-ossp` |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.14.1` | {{< bg "19" "provsql_19" "green" >}} {{< bg "18" "provsql_18" "green" >}} {{< bg "17" "provsql_17" "green" >}} {{< bg "16" "provsql_16" "green" >}} {{< bg "15" "provsql_15" "green" >}} | `provsql_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.14.1` | {{< bg "19" "postgresql-19-provsql" "green" >}} {{< bg "18" "postgresql-18-provsql" "green" >}} {{< bg "17" "postgresql-17-provsql" "green" >}} {{< bg "16" "postgresql-16-provsql" "green" >}} {{< bg "15" "postgresql-15-provsql" "green" >}} | `postgresql-$v-provsql` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.13.1" "provsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.13.1" "provsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.13.1" "provsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.13.1" "provsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.13.1" "provsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.13.1" "provsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "provsql_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-15-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-14-provsql : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-15-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-14-provsql : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-15-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-14-provsql : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-15-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-14-provsql : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-15-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-14-provsql : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-15-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-14-provsql : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-15-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-14-provsql : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-15-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-14-provsql : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-15-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-14-provsql : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-15-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.13.1" "postgresql-14-provsql : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "provsql_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.14.1" "provsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "provsql_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.14.1" "provsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.14.1" "provsql_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.14.1" "provsql_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.14.1" "provsql_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.14.1" "provsql_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "provsql_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-19-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-15-provsql : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-19-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-15-provsql : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-19-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-15-provsql : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-19-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-15-provsql : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-19-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-15-provsql : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-19-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-15-provsql : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-19-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-15-provsql : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-19-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-15-provsql : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-19-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-15-provsql : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-19-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-18-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-17-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-16-provsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.14.1" "postgresql-15-provsql : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `provsql_19` | `1.14.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 7.2 MiB | [provsql_19-1.14.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/provsql_19-1.14.1-1PGSTY.el9.x86_64.rpm) |
+| `provsql_19` | `1.14.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 7.1 MiB | [provsql_19-1.14.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/provsql_19-1.14.1-1PGSTY.el9.aarch64.rpm) |
+| `provsql_19` | `1.14.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 7.3 MiB | [provsql_19-1.14.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/provsql_19-1.14.1-1PGSTY.el10.x86_64.rpm) |
+| `provsql_19` | `1.14.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 7.2 MiB | [provsql_19-1.14.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/provsql_19-1.14.1-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-provsql` | `1.14.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 6.7 MiB | [postgresql-19-provsql_1.14.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-provsql` | `1.14.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 6.5 MiB | [postgresql-19-provsql_1.14.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-provsql` | `1.14.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 6.9 MiB | [postgresql-19-provsql_1.14.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-provsql` | `1.14.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 6.7 MiB | [postgresql-19-provsql_1.14.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-provsql` | `1.14.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 7.2 MiB | [postgresql-19-provsql_1.14.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-provsql` | `1.14.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 7.1 MiB | [postgresql-19-provsql_1.14.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-provsql` | `1.14.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.2 MiB | [postgresql-19-provsql_1.14.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-provsql` | `1.14.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.1 MiB | [postgresql-19-provsql_1.14.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-provsql` | `1.14.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.3 MiB | [postgresql-19-provsql_1.14.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-provsql` | `1.14.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 7.2 MiB | [postgresql-19-provsql_1.14.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-19-provsql_1.14.1-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `provsql_18` | `1.13.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 7.4 MiB | [provsql_18-1.13.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/provsql_18-1.13.1-1PGSTY.el8.x86_64.rpm) |
-| `provsql_18` | `1.13.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 7.0 MiB | [provsql_18-1.13.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/provsql_18-1.13.1-1PGSTY.el8.aarch64.rpm) |
-| `provsql_18` | `1.13.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 7.0 MiB | [provsql_18-1.13.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/provsql_18-1.13.1-1PGSTY.el9.x86_64.rpm) |
-| `provsql_18` | `1.13.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 6.9 MiB | [provsql_18-1.13.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/provsql_18-1.13.1-1PGSTY.el9.aarch64.rpm) |
-| `provsql_18` | `1.13.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 7.2 MiB | [provsql_18-1.13.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/provsql_18-1.13.1-1PGSTY.el10.x86_64.rpm) |
-| `provsql_18` | `1.13.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 7.0 MiB | [provsql_18-1.13.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/provsql_18-1.13.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-provsql` | `1.13.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 6.5 MiB | [postgresql-18-provsql_1.13.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-18-provsql_1.13.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-provsql` | `1.13.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 6.3 MiB | [postgresql-18-provsql_1.13.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-18-provsql_1.13.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-provsql` | `1.13.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 6.7 MiB | [postgresql-18-provsql_1.13.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-18-provsql_1.13.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-provsql` | `1.13.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 6.5 MiB | [postgresql-18-provsql_1.13.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-18-provsql_1.13.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-provsql` | `1.13.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 6.9 MiB | [postgresql-18-provsql_1.13.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-18-provsql_1.13.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-provsql` | `1.13.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 6.9 MiB | [postgresql-18-provsql_1.13.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-18-provsql_1.13.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-provsql` | `1.13.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 6.9 MiB | [postgresql-18-provsql_1.13.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-18-provsql_1.13.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-provsql` | `1.13.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 6.9 MiB | [postgresql-18-provsql_1.13.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-18-provsql_1.13.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-provsql` | `1.13.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.1 MiB | [postgresql-18-provsql_1.13.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-18-provsql_1.13.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-provsql` | `1.13.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 6.9 MiB | [postgresql-18-provsql_1.13.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-18-provsql_1.13.1-1PGSTY~resolute_arm64.deb) |
+| `provsql_18` | `1.14.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 7.6 MiB | [provsql_18-1.14.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/provsql_18-1.14.1-1PGSTY.el8.x86_64.rpm) |
+| `provsql_18` | `1.14.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 7.2 MiB | [provsql_18-1.14.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/provsql_18-1.14.1-1PGSTY.el8.aarch64.rpm) |
+| `provsql_18` | `1.14.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 7.2 MiB | [provsql_18-1.14.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/provsql_18-1.14.1-1PGSTY.el9.x86_64.rpm) |
+| `provsql_18` | `1.14.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 7.1 MiB | [provsql_18-1.14.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/provsql_18-1.14.1-1PGSTY.el9.aarch64.rpm) |
+| `provsql_18` | `1.14.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 7.3 MiB | [provsql_18-1.14.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/provsql_18-1.14.1-1PGSTY.el10.x86_64.rpm) |
+| `provsql_18` | `1.14.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 7.2 MiB | [provsql_18-1.14.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/provsql_18-1.14.1-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-provsql` | `1.14.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 6.7 MiB | [postgresql-18-provsql_1.14.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-provsql` | `1.14.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 6.5 MiB | [postgresql-18-provsql_1.14.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-provsql` | `1.14.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 6.9 MiB | [postgresql-18-provsql_1.14.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-provsql` | `1.14.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 6.7 MiB | [postgresql-18-provsql_1.14.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-provsql` | `1.14.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 7.2 MiB | [postgresql-18-provsql_1.14.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-provsql` | `1.14.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 7.1 MiB | [postgresql-18-provsql_1.14.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-provsql` | `1.14.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.2 MiB | [postgresql-18-provsql_1.14.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-provsql` | `1.14.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.1 MiB | [postgresql-18-provsql_1.14.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-provsql` | `1.14.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.3 MiB | [postgresql-18-provsql_1.14.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-provsql` | `1.14.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 7.2 MiB | [postgresql-18-provsql_1.14.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-18-provsql_1.14.1-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -95,22 +118,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `provsql_17` | `1.13.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 7.3 MiB | [provsql_17-1.13.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/provsql_17-1.13.1-1PGSTY.el8.x86_64.rpm) |
-| `provsql_17` | `1.13.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 7.0 MiB | [provsql_17-1.13.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/provsql_17-1.13.1-1PGSTY.el8.aarch64.rpm) |
-| `provsql_17` | `1.13.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 7.0 MiB | [provsql_17-1.13.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/provsql_17-1.13.1-1PGSTY.el9.x86_64.rpm) |
-| `provsql_17` | `1.13.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 6.9 MiB | [provsql_17-1.13.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/provsql_17-1.13.1-1PGSTY.el9.aarch64.rpm) |
-| `provsql_17` | `1.13.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 7.2 MiB | [provsql_17-1.13.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/provsql_17-1.13.1-1PGSTY.el10.x86_64.rpm) |
-| `provsql_17` | `1.13.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 7.0 MiB | [provsql_17-1.13.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/provsql_17-1.13.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-provsql` | `1.13.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 6.5 MiB | [postgresql-17-provsql_1.13.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-17-provsql_1.13.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-provsql` | `1.13.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 6.3 MiB | [postgresql-17-provsql_1.13.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-17-provsql_1.13.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-provsql` | `1.13.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 6.7 MiB | [postgresql-17-provsql_1.13.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-17-provsql_1.13.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-provsql` | `1.13.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 6.5 MiB | [postgresql-17-provsql_1.13.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-17-provsql_1.13.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-provsql` | `1.13.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 7.9 MiB | [postgresql-17-provsql_1.13.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-17-provsql_1.13.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-provsql` | `1.13.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 7.9 MiB | [postgresql-17-provsql_1.13.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-17-provsql_1.13.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-provsql` | `1.13.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 6.9 MiB | [postgresql-17-provsql_1.13.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-17-provsql_1.13.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-provsql` | `1.13.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 6.9 MiB | [postgresql-17-provsql_1.13.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-17-provsql_1.13.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-provsql` | `1.13.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.1 MiB | [postgresql-17-provsql_1.13.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-17-provsql_1.13.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-provsql` | `1.13.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 6.9 MiB | [postgresql-17-provsql_1.13.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-17-provsql_1.13.1-1PGSTY~resolute_arm64.deb) |
+| `provsql_17` | `1.14.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 7.5 MiB | [provsql_17-1.14.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/provsql_17-1.14.1-1PGSTY.el8.x86_64.rpm) |
+| `provsql_17` | `1.14.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 7.2 MiB | [provsql_17-1.14.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/provsql_17-1.14.1-1PGSTY.el8.aarch64.rpm) |
+| `provsql_17` | `1.14.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 7.2 MiB | [provsql_17-1.14.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/provsql_17-1.14.1-1PGSTY.el9.x86_64.rpm) |
+| `provsql_17` | `1.14.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 7.1 MiB | [provsql_17-1.14.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/provsql_17-1.14.1-1PGSTY.el9.aarch64.rpm) |
+| `provsql_17` | `1.14.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 7.3 MiB | [provsql_17-1.14.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/provsql_17-1.14.1-1PGSTY.el10.x86_64.rpm) |
+| `provsql_17` | `1.14.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 7.1 MiB | [provsql_17-1.14.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/provsql_17-1.14.1-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-provsql` | `1.14.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 6.7 MiB | [postgresql-17-provsql_1.14.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-provsql` | `1.14.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 6.5 MiB | [postgresql-17-provsql_1.14.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-provsql` | `1.14.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 6.9 MiB | [postgresql-17-provsql_1.14.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-provsql` | `1.14.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 6.7 MiB | [postgresql-17-provsql_1.14.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-provsql` | `1.14.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 8.2 MiB | [postgresql-17-provsql_1.14.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-provsql` | `1.14.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 8.1 MiB | [postgresql-17-provsql_1.14.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-provsql` | `1.14.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.2 MiB | [postgresql-17-provsql_1.14.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-provsql` | `1.14.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.1 MiB | [postgresql-17-provsql_1.14.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-provsql` | `1.14.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.3 MiB | [postgresql-17-provsql_1.14.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-provsql` | `1.14.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 7.2 MiB | [postgresql-17-provsql_1.14.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-17-provsql_1.14.1-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -118,22 +141,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `provsql_16` | `1.13.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 7.4 MiB | [provsql_16-1.13.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/provsql_16-1.13.1-1PGSTY.el8.x86_64.rpm) |
-| `provsql_16` | `1.13.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 7.0 MiB | [provsql_16-1.13.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/provsql_16-1.13.1-1PGSTY.el8.aarch64.rpm) |
-| `provsql_16` | `1.13.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 7.0 MiB | [provsql_16-1.13.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/provsql_16-1.13.1-1PGSTY.el9.x86_64.rpm) |
-| `provsql_16` | `1.13.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 6.9 MiB | [provsql_16-1.13.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/provsql_16-1.13.1-1PGSTY.el9.aarch64.rpm) |
-| `provsql_16` | `1.13.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 7.2 MiB | [provsql_16-1.13.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/provsql_16-1.13.1-1PGSTY.el10.x86_64.rpm) |
-| `provsql_16` | `1.13.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 7.0 MiB | [provsql_16-1.13.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/provsql_16-1.13.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-16-provsql` | `1.13.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 6.5 MiB | [postgresql-16-provsql_1.13.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-16-provsql_1.13.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-16-provsql` | `1.13.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 6.3 MiB | [postgresql-16-provsql_1.13.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-16-provsql_1.13.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-16-provsql` | `1.13.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 6.7 MiB | [postgresql-16-provsql_1.13.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-16-provsql_1.13.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-16-provsql` | `1.13.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 6.5 MiB | [postgresql-16-provsql_1.13.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-16-provsql_1.13.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-16-provsql` | `1.13.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 7.9 MiB | [postgresql-16-provsql_1.13.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-16-provsql_1.13.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-16-provsql` | `1.13.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 7.9 MiB | [postgresql-16-provsql_1.13.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-16-provsql_1.13.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-16-provsql` | `1.13.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 6.9 MiB | [postgresql-16-provsql_1.13.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-16-provsql_1.13.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-provsql` | `1.13.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.1 MiB | [postgresql-16-provsql_1.13.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-16-provsql_1.13.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-16-provsql` | `1.13.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.1 MiB | [postgresql-16-provsql_1.13.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-16-provsql_1.13.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-16-provsql` | `1.13.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 6.9 MiB | [postgresql-16-provsql_1.13.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-16-provsql_1.13.1-1PGSTY~resolute_arm64.deb) |
+| `provsql_16` | `1.14.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 7.5 MiB | [provsql_16-1.14.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/provsql_16-1.14.1-1PGSTY.el8.x86_64.rpm) |
+| `provsql_16` | `1.14.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 7.2 MiB | [provsql_16-1.14.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/provsql_16-1.14.1-1PGSTY.el8.aarch64.rpm) |
+| `provsql_16` | `1.14.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 7.2 MiB | [provsql_16-1.14.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/provsql_16-1.14.1-1PGSTY.el9.x86_64.rpm) |
+| `provsql_16` | `1.14.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 7.1 MiB | [provsql_16-1.14.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/provsql_16-1.14.1-1PGSTY.el9.aarch64.rpm) |
+| `provsql_16` | `1.14.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 7.3 MiB | [provsql_16-1.14.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/provsql_16-1.14.1-1PGSTY.el10.x86_64.rpm) |
+| `provsql_16` | `1.14.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 7.1 MiB | [provsql_16-1.14.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/provsql_16-1.14.1-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-provsql` | `1.14.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 6.7 MiB | [postgresql-16-provsql_1.14.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-provsql` | `1.14.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 6.5 MiB | [postgresql-16-provsql_1.14.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-provsql` | `1.14.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 6.9 MiB | [postgresql-16-provsql_1.14.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-provsql` | `1.14.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 6.7 MiB | [postgresql-16-provsql_1.14.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-provsql` | `1.14.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 8.2 MiB | [postgresql-16-provsql_1.14.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-provsql` | `1.14.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 8.1 MiB | [postgresql-16-provsql_1.14.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-provsql` | `1.14.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.2 MiB | [postgresql-16-provsql_1.14.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-provsql` | `1.14.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.1 MiB | [postgresql-16-provsql_1.14.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-provsql` | `1.14.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.3 MiB | [postgresql-16-provsql_1.14.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-provsql` | `1.14.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 7.2 MiB | [postgresql-16-provsql_1.14.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-16-provsql_1.14.1-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -141,45 +164,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `provsql_15` | `1.13.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 7.4 MiB | [provsql_15-1.13.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/provsql_15-1.13.1-1PGSTY.el8.x86_64.rpm) |
-| `provsql_15` | `1.13.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 7.1 MiB | [provsql_15-1.13.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/provsql_15-1.13.1-1PGSTY.el8.aarch64.rpm) |
-| `provsql_15` | `1.13.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 7.1 MiB | [provsql_15-1.13.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/provsql_15-1.13.1-1PGSTY.el9.x86_64.rpm) |
-| `provsql_15` | `1.13.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 7.0 MiB | [provsql_15-1.13.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/provsql_15-1.13.1-1PGSTY.el9.aarch64.rpm) |
-| `provsql_15` | `1.13.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 7.2 MiB | [provsql_15-1.13.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/provsql_15-1.13.1-1PGSTY.el10.x86_64.rpm) |
-| `provsql_15` | `1.13.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 7.0 MiB | [provsql_15-1.13.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/provsql_15-1.13.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-15-provsql` | `1.13.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 6.6 MiB | [postgresql-15-provsql_1.13.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-15-provsql_1.13.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-15-provsql` | `1.13.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 7.7 MiB | [postgresql-15-provsql_1.13.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-15-provsql_1.13.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-15-provsql` | `1.13.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 6.8 MiB | [postgresql-15-provsql_1.13.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-15-provsql_1.13.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-15-provsql` | `1.13.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 6.6 MiB | [postgresql-15-provsql_1.13.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-15-provsql_1.13.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-15-provsql` | `1.13.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 8.0 MiB | [postgresql-15-provsql_1.13.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-15-provsql_1.13.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-15-provsql` | `1.13.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 8.0 MiB | [postgresql-15-provsql_1.13.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-15-provsql_1.13.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-15-provsql` | `1.13.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.0 MiB | [postgresql-15-provsql_1.13.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-15-provsql_1.13.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-15-provsql` | `1.13.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.0 MiB | [postgresql-15-provsql_1.13.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-15-provsql_1.13.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-15-provsql` | `1.13.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.2 MiB | [postgresql-15-provsql_1.13.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-15-provsql_1.13.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-15-provsql` | `1.13.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 7.0 MiB | [postgresql-15-provsql_1.13.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-15-provsql_1.13.1-1PGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `provsql_14` | `1.13.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 7.4 MiB | [provsql_14-1.13.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/provsql_14-1.13.1-1PGSTY.el8.x86_64.rpm) |
-| `provsql_14` | `1.13.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 7.0 MiB | [provsql_14-1.13.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/provsql_14-1.13.1-1PGSTY.el8.aarch64.rpm) |
-| `provsql_14` | `1.13.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 7.1 MiB | [provsql_14-1.13.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/provsql_14-1.13.1-1PGSTY.el9.x86_64.rpm) |
-| `provsql_14` | `1.13.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 6.9 MiB | [provsql_14-1.13.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/provsql_14-1.13.1-1PGSTY.el9.aarch64.rpm) |
-| `provsql_14` | `1.13.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 7.2 MiB | [provsql_14-1.13.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/provsql_14-1.13.1-1PGSTY.el10.x86_64.rpm) |
-| `provsql_14` | `1.13.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 7.0 MiB | [provsql_14-1.13.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/provsql_14-1.13.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-14-provsql` | `1.13.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 6.5 MiB | [postgresql-14-provsql_1.13.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-14-provsql_1.13.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-14-provsql` | `1.13.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 6.4 MiB | [postgresql-14-provsql_1.13.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-14-provsql_1.13.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-14-provsql` | `1.13.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 6.7 MiB | [postgresql-14-provsql_1.13.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-14-provsql_1.13.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-14-provsql` | `1.13.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 6.5 MiB | [postgresql-14-provsql_1.13.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-14-provsql_1.13.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-14-provsql` | `1.13.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 8.0 MiB | [postgresql-14-provsql_1.13.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-14-provsql_1.13.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-14-provsql` | `1.13.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 7.9 MiB | [postgresql-14-provsql_1.13.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-14-provsql_1.13.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-14-provsql` | `1.13.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.0 MiB | [postgresql-14-provsql_1.13.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-14-provsql_1.13.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-14-provsql` | `1.13.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 6.9 MiB | [postgresql-14-provsql_1.13.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-14-provsql_1.13.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-14-provsql` | `1.13.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.2 MiB | [postgresql-14-provsql_1.13.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-14-provsql_1.13.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-14-provsql` | `1.13.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 7.0 MiB | [postgresql-14-provsql_1.13.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-14-provsql_1.13.1-1PGSTY~resolute_arm64.deb) |
+| `provsql_15` | `1.14.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 7.6 MiB | [provsql_15-1.14.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/provsql_15-1.14.1-1PGSTY.el8.x86_64.rpm) |
+| `provsql_15` | `1.14.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 7.3 MiB | [provsql_15-1.14.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/provsql_15-1.14.1-1PGSTY.el8.aarch64.rpm) |
+| `provsql_15` | `1.14.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 7.3 MiB | [provsql_15-1.14.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/provsql_15-1.14.1-1PGSTY.el9.x86_64.rpm) |
+| `provsql_15` | `1.14.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 7.1 MiB | [provsql_15-1.14.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/provsql_15-1.14.1-1PGSTY.el9.aarch64.rpm) |
+| `provsql_15` | `1.14.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 7.4 MiB | [provsql_15-1.14.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/provsql_15-1.14.1-1PGSTY.el10.x86_64.rpm) |
+| `provsql_15` | `1.14.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 7.2 MiB | [provsql_15-1.14.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/provsql_15-1.14.1-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-provsql` | `1.14.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 6.8 MiB | [postgresql-15-provsql_1.14.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-provsql` | `1.14.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 6.6 MiB | [postgresql-15-provsql_1.14.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-provsql` | `1.14.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 7.0 MiB | [postgresql-15-provsql_1.14.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-provsql` | `1.14.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 6.8 MiB | [postgresql-15-provsql_1.14.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-provsql` | `1.14.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 8.3 MiB | [postgresql-15-provsql_1.14.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-provsql` | `1.14.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 8.2 MiB | [postgresql-15-provsql_1.14.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-provsql` | `1.14.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.3 MiB | [postgresql-15-provsql_1.14.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-provsql` | `1.14.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.2 MiB | [postgresql-15-provsql_1.14.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-provsql` | `1.14.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.4 MiB | [postgresql-15-provsql_1.14.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-provsql` | `1.14.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 7.3 MiB | [postgresql-15-provsql_1.14.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/provsql/postgresql-15-provsql_1.14.1-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -188,7 +188,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/PierreSenellart/provsql" title="Repository" icon="github" subtitle="github.com/PierreSenellart/provsql" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="provsql-1.13.1.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/provsql-1.14.1.tar.gz" title="Source file" icon="clipboard-list" subtitle="provsql-1.14.1.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -208,13 +208,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install provsql;		# install via package name, for the active PG version
+pig install provsql;		# install by package name
 
+pig install provsql -v 19;   # install for PG 19
 pig install provsql -v 18;   # install for PG 18
 pig install provsql -v 17;   # install for PG 17
 pig install provsql -v 16;   # install for PG 16
 pig install provsql -v 15;   # install for PG 15
-pig install provsql -v 14;   # install for PG 14
 
 ```
 
@@ -236,6 +236,14 @@ CREATE EXTENSION provsql CASCADE; -- requires uuid-ossp
 
 Sources:
 
+- [CHANGELOG.md](https://github.com/PierreSenellart/provsql/blob/12154cdd250be7fa469b200589d89a350599bb1f/CHANGELOG.md)
+- [provsql.common.control](https://github.com/PierreSenellart/provsql/blob/12154cdd250be7fa469b200589d89a350599bb1f/provsql.common.control)
+- [README.md](https://github.com/PierreSenellart/provsql/blob/12154cdd250be7fa469b200589d89a350599bb1f/README.md)
+
+- [ProvSQL 1.14.0 changelog](https://github.com/PierreSenellart/provsql/blob/v1.14.0/CHANGELOG.md)
+- [1.13.1 to 1.14.0 SQL](https://api.pgxn.org/src/provsql/provsql-1.14.0/sql/upgrades/provsql--1.13.1--1.14.0.sql)
+- [ProvSQL 1.14.0 control](https://api.pgxn.org/src/provsql/provsql-1.14.0/provsql.common.control)
+- [ProvSQL 1.14.0 README](https://api.pgxn.org/src/provsql/provsql-1.14.0/README.md)
 - [ProvSQL 1.13.0 documentation](https://github.com/PierreSenellart/provsql/blob/v1.13.0/doc/provsql.md)
 - [ProvSQL 1.13.0 release](https://github.com/PierreSenellart/provsql/releases/tag/v1.13.0)
 - [ProvSQL 1.13.0 changelog](https://github.com/PierreSenellart/provsql/blob/v1.13.0/CHANGELOG.md)
@@ -396,3 +404,23 @@ Long evaluations honor cancellation and statement timeouts. `provsql.max_memory`
 The circuit is stored outside ordinary SQL tables. `pg_dump` and logical replication carry tokens but do not preserve the circuit. A consistent physical backup must include all four store files, taken with the server stopped or through a whole-data-directory filesystem snapshot. Machine crashes can lose recently committed gates unless `provsql.store_synchronous_commit` is enabled; missing gates can be read as independent inputs with probability 1. Queries can write circuit gates even inside read-only transactions, and the store is not fully transaction-isolated.
 
 On PostgreSQL 15+, `provsql.store_wal_logging` requires synchronous store commits and a fresh base backup for existing replicas. Standbys then refuse circuit-writing provenance queries. Keep this option off on storage-layer WAL forks listed by upstream, including Aurora, Neon, AlloyDB and HorizonDB. Major-version PostgreSQL upgrades need separate store-file migration. `provsql.check_store()` checks consistency; `provsql.circuit_cleanup()` needs exclusive use of the database and retains only tokens reachable from the documented table-column types.
+
+### 1.14.0 Exact Probability Performance
+
+```sql
+ALTER EXTENSION provsql UPDATE;
+```
+
+Version 1.14.0 evaluates independent lineage parts separately and reuses d-DNNFs with the same canonical circuit structure within a session. New settings are `provsql.idp_fold`, `provsql.prob_cache`, and `provsql.prob_cache_size`. Probability results are unchanged, but `provsql.last_eval_method` can now report `fold` or `cache:<method>`.
+
+A method that exceeds its expected budget may be retried with a larger budget. An automatically selected external compiler that runs far too long is stopped and reconsidered; a compiler named explicitly, or the last remaining method, still runs until `statement_timeout`. Reconnect sessions after replacing the preloaded library, then apply the SQL upgrade.
+
+### Version 1.14.1
+
+The current release supports PostgreSQL 11–19 and changes `add_provenance` to fill the provenance column during a table rewrite instead of a subsequent UPDATE. Existing UPDATE triggers therefore do not run for that initialization; old REPEATABLE READ snapshots have the visibility boundary of a table rewrite. Plan the operation with its locking and snapshot effects in mind.
+
+It also corrects aggregate conditions and d-tree evaluation. Replace the matching preloaded library, restart PostgreSQL, apply the SQL upgrade and reconnect old sessions. Preserve the separate circuit-store backup described above.
+
+```sql
+ALTER EXTENSION provsql UPDATE TO '1.14.1';
+```

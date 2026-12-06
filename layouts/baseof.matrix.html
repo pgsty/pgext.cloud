@@ -3,8 +3,8 @@ Base template for the global matrix.
 
 The matrix is a single instrument that wants the whole canvas: the reading
 shell's sidebar and outline would take a third of the width the grid needs to
-fit eighty columns on one screen. So this base keeps the site header and the
-footer and nothing between them.
+fit every platform column on one screen. So this base keeps the site header and
+the footer and nothing between them.
 */ -}}
 {{- .Page.Store.Set "tdOutputFormat" "html" -}}
 <!doctype html>
@@ -12,9 +12,10 @@ footer and nothing between them.
   <head>
     {{ partial "head.html" . }}
   </head>
-  <body class="td-{{ .Kind }} td-shell-chrome td-shell-chrome--navbar pgx-matrix-body">
+  {{- $navbar := partial "shell/navbar-enabled.html" . }}
+  <body class="td-{{ .Kind }} td-shell-chrome{{ if $navbar }} td-shell-chrome--navbar{{ end }} pgx-matrix-body{{ with .Page.Params.body_class }} {{ . }}{{ end }}">
     {{ partial "skip-link.html" . }}
-    {{ if partial "shell/navbar-enabled.html" . }}{{ partial "navbar.html" . }}{{ end }}
+    {{ if $navbar }}{{ partial "navbar.html" . }}{{ else }}{{ partial "shell/subnav.html" . }}{{ end }}
     <div class="container-fluid td-outer">
       <main id="td-main-content" class="td-main" tabindex="-1">
         {{ partial "version-banner.html" . }}

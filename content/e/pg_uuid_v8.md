@@ -3,14 +3,16 @@ title: "pg_uuid_v8"
 linkTitle: "pg_uuid_v8"
 description: "UUID v8 generator with embedded timestamps for PostgreSQL"
 weight: 4530
+pgext_generated: true
 categories: ["FUNC"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_uuid_v8**](https://github.com/ineron/pg_uuid_v8) : UUID v8 generator with embedded timestamps for PostgreSQL
+[**pg_uuid_v8**](https://github.com/ineron/pg_uuid_v8) · UUID v8 generator with embedded timestamps for PostgreSQL
 
 
 ## Overview
@@ -29,63 +31,85 @@ page_width: full
 
 | **Relationships** |   |
 |:-----------------:|:----|
+|    **Schemas**    | `public` |
 |   **See Also**    | {{< ext "pg_uuidv7" >}} {{< ext "sequential_uuids" >}} {{< ext "snowflake" >}} {{< ext "pg_idkit" >}} {{< ext "pgx_ulid" >}} {{< ext "uuid-ossp" >}} {{< ext "typeid" >}} {{< ext "permuteseq" >}} |
 
-> [!Note] Upstream 1.1.0 ships on PGXN only; pinned to public so uuid operator commutators resolve on PostgreSQL 17 and 18.
+> [!Note] Pigsty packages pin the public schema.
 
 
 ## Packages
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.1.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pg_uuid_v8` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.1.0` | {{< bg "18" "pg_uuid_v8_18" "green" >}} {{< bg "17" "pg_uuid_v8_17" "green" >}} {{< bg "16" "pg_uuid_v8_16" "green" >}} {{< bg "15" "pg_uuid_v8_15" "green" >}} {{< bg "14" "pg_uuid_v8_14" "green" >}} | `pg_uuid_v8_$v` | `openssl` |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.1.0` | {{< bg "18" "postgresql-18-pg-uuid-v8" "green" >}} {{< bg "17" "postgresql-17-pg-uuid-v8" "green" >}} {{< bg "16" "postgresql-16-pg-uuid-v8" "green" >}} {{< bg "15" "postgresql-15-pg-uuid-v8" "green" >}} {{< bg "14" "postgresql-14-pg-uuid-v8" "green" >}} | `postgresql-$v-pg-uuid-v8` | `libssl3 | libssl3t64` |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.1.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_uuid_v8` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.1.0` | {{< bg "19" "pg_uuid_v8_19" "green" >}} {{< bg "18" "pg_uuid_v8_18" "green" >}} {{< bg "17" "pg_uuid_v8_17" "green" >}} {{< bg "16" "pg_uuid_v8_16" "green" >}} {{< bg "15" "pg_uuid_v8_15" "green" >}} | `pg_uuid_v8_$v` | `openssl` |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.1.0` | {{< bg "19" "postgresql-19-pg-uuid-v8" "green" >}} {{< bg "18" "postgresql-18-pg-uuid-v8" "green" >}} {{< bg "17" "postgresql-17-pg-uuid-v8" "green" >}} {{< bg "16" "postgresql-16-pg-uuid-v8" "green" >}} {{< bg "15" "postgresql-15-pg-uuid-v8" "green" >}} | `postgresql-$v-pg-uuid-v8` | `libssl3 | libssl3t64` |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-uuid-v8 : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-uuid-v8 : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-uuid-v8 : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-uuid-v8 : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-uuid-v8 : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-uuid-v8 : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-uuid-v8 : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-uuid-v8 : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-uuid-v8 : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-14-pg-uuid-v8 : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_uuid_v8_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_uuid_v8_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_uuid_v8_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-uuid-v8 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-uuid-v8 : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_uuid_v8_19` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 20.2 KiB | [pg_uuid_v8_19-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_uuid_v8_19-1.1.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_uuid_v8_19` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 20.0 KiB | [pg_uuid_v8_19-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_uuid_v8_19-1.1.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_uuid_v8_19` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 20.4 KiB | [pg_uuid_v8_19-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_uuid_v8_19-1.1.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_uuid_v8_19` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 20.5 KiB | [pg_uuid_v8_19-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_uuid_v8_19-1.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-pg-uuid-v8` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.2 KiB | [postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-uuid-v8/postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-pg-uuid-v8` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 20.0 KiB | [postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-uuid-v8/postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-pg-uuid-v8` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.3 KiB | [postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-uuid-v8/postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-pg-uuid-v8` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 20.1 KiB | [postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-uuid-v8/postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-pg-uuid-v8` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 20.9 KiB | [postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-pg-uuid-v8` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 20.9 KiB | [postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-pg-uuid-v8` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.1 KiB | [postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-pg-uuid-v8` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.6 KiB | [postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-pg-uuid-v8` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 21.0 KiB | [postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-pg-uuid-v8` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.1 KiB | [postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-19-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_uuid_v8_18` | `1.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 20.3 KiB | [pg_uuid_v8_18-1.1.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_uuid_v8_18-1.1.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_uuid_v8_18` | `1.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 20.6 KiB | [pg_uuid_v8_18-1.1.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_uuid_v8_18-1.1.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_uuid_v8_18` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 20.1 KiB | [pg_uuid_v8_18-1.1.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_uuid_v8_18-1.1.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_uuid_v8_18` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 20.1 KiB | [pg_uuid_v8_18-1.1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_uuid_v8_18-1.1.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_uuid_v8_18` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 20.3 KiB | [pg_uuid_v8_18-1.1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_uuid_v8_18-1.1.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_uuid_v8_18` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 20.6 KiB | [pg_uuid_v8_18-1.1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_uuid_v8_18-1.1.0-1PIGSTY.el10.aarch64.rpm) |
+| `pg_uuid_v8_18` | `1.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.8 KiB | [pg_uuid_v8_18-1.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_uuid_v8_18-1.1.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_uuid_v8_18` | `1.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 20.0 KiB | [pg_uuid_v8_18-1.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_uuid_v8_18-1.1.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_uuid_v8_18` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 20.2 KiB | [pg_uuid_v8_18-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_uuid_v8_18-1.1.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_uuid_v8_18` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 20.0 KiB | [pg_uuid_v8_18-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_uuid_v8_18-1.1.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_uuid_v8_18` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 20.4 KiB | [pg_uuid_v8_18-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_uuid_v8_18-1.1.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_uuid_v8_18` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 20.5 KiB | [pg_uuid_v8_18-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_uuid_v8_18-1.1.0-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-18-pg-uuid-v8` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.2 KiB | [postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-uuid-v8/postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pg-uuid-v8` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 19.9 KiB | [postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-uuid-v8/postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pg-uuid-v8` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 20.0 KiB | [postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-uuid-v8/postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-18-pg-uuid-v8` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.2 KiB | [postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-uuid-v8/postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~trixie_amd64.deb) |
 | `postgresql-18-pg-uuid-v8` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 20.0 KiB | [postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-uuid-v8/postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-pg-uuid-v8` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 20.8 KiB | [postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-pg-uuid-v8` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 20.8 KiB | [postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-pg-uuid-v8` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.0 KiB | [postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-pg-uuid-v8` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.5 KiB | [postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-pg-uuid-v8` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 20.9 KiB | [postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-pg-uuid-v8` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.0 KiB | [postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb) |
+| `postgresql-18-pg-uuid-v8` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 20.9 KiB | [postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pg-uuid-v8` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 20.9 KiB | [postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pg-uuid-v8` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.1 KiB | [postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-pg-uuid-v8` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.6 KiB | [postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-pg-uuid-v8` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 21.0 KiB | [postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pg-uuid-v8` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.1 KiB | [postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-18-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -93,22 +117,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_uuid_v8_17` | `1.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 20.3 KiB | [pg_uuid_v8_17-1.1.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_uuid_v8_17-1.1.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_uuid_v8_17` | `1.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 20.6 KiB | [pg_uuid_v8_17-1.1.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_uuid_v8_17-1.1.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_uuid_v8_17` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 20.1 KiB | [pg_uuid_v8_17-1.1.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_uuid_v8_17-1.1.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_uuid_v8_17` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 20.2 KiB | [pg_uuid_v8_17-1.1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_uuid_v8_17-1.1.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_uuid_v8_17` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 20.3 KiB | [pg_uuid_v8_17-1.1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_uuid_v8_17-1.1.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_uuid_v8_17` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 20.6 KiB | [pg_uuid_v8_17-1.1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_uuid_v8_17-1.1.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pg-uuid-v8` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.1 KiB | [postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-uuid-v8/postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~bookworm_amd64.deb) |
+| `pg_uuid_v8_17` | `1.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.8 KiB | [pg_uuid_v8_17-1.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_uuid_v8_17-1.1.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_uuid_v8_17` | `1.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 20.0 KiB | [pg_uuid_v8_17-1.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_uuid_v8_17-1.1.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_uuid_v8_17` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 20.2 KiB | [pg_uuid_v8_17-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_uuid_v8_17-1.1.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_uuid_v8_17` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 20.1 KiB | [pg_uuid_v8_17-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_uuid_v8_17-1.1.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_uuid_v8_17` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 20.4 KiB | [pg_uuid_v8_17-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_uuid_v8_17-1.1.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_uuid_v8_17` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 20.5 KiB | [pg_uuid_v8_17-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_uuid_v8_17-1.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-pg-uuid-v8` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.2 KiB | [postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-uuid-v8/postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-17-pg-uuid-v8` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 19.9 KiB | [postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-uuid-v8/postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pg-uuid-v8` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.1 KiB | [postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-uuid-v8/postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-pg-uuid-v8` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 19.9 KiB | [postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-uuid-v8/postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-pg-uuid-v8` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.5 KiB | [postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-pg-uuid-v8` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.4 KiB | [postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-pg-uuid-v8` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.0 KiB | [postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-pg-uuid-v8` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.5 KiB | [postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-pg-uuid-v8` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 20.9 KiB | [postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-pg-uuid-v8` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.0 KiB | [postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb) |
+| `postgresql-17-pg-uuid-v8` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.2 KiB | [postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-uuid-v8/postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-pg-uuid-v8` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 20.0 KiB | [postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-uuid-v8/postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-pg-uuid-v8` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.6 KiB | [postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-pg-uuid-v8` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.5 KiB | [postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-pg-uuid-v8` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.1 KiB | [postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-pg-uuid-v8` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.6 KiB | [postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-pg-uuid-v8` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 21.0 KiB | [postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-pg-uuid-v8` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.1 KiB | [postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-17-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -116,22 +140,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_uuid_v8_16` | `1.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 20.3 KiB | [pg_uuid_v8_16-1.1.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_uuid_v8_16-1.1.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_uuid_v8_16` | `1.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 20.6 KiB | [pg_uuid_v8_16-1.1.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_uuid_v8_16-1.1.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_uuid_v8_16` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 20.1 KiB | [pg_uuid_v8_16-1.1.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_uuid_v8_16-1.1.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_uuid_v8_16` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 20.2 KiB | [pg_uuid_v8_16-1.1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_uuid_v8_16-1.1.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_uuid_v8_16` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 20.3 KiB | [pg_uuid_v8_16-1.1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_uuid_v8_16-1.1.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_uuid_v8_16` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 20.6 KiB | [pg_uuid_v8_16-1.1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_uuid_v8_16-1.1.0-1PIGSTY.el10.aarch64.rpm) |
+| `pg_uuid_v8_16` | `1.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.8 KiB | [pg_uuid_v8_16-1.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_uuid_v8_16-1.1.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_uuid_v8_16` | `1.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 20.0 KiB | [pg_uuid_v8_16-1.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_uuid_v8_16-1.1.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_uuid_v8_16` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 20.2 KiB | [pg_uuid_v8_16-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_uuid_v8_16-1.1.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_uuid_v8_16` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 20.1 KiB | [pg_uuid_v8_16-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_uuid_v8_16-1.1.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_uuid_v8_16` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 20.4 KiB | [pg_uuid_v8_16-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_uuid_v8_16-1.1.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_uuid_v8_16` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 20.5 KiB | [pg_uuid_v8_16-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_uuid_v8_16-1.1.0-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-16-pg-uuid-v8` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.2 KiB | [postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-uuid-v8/postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-16-pg-uuid-v8` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 19.9 KiB | [postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-uuid-v8/postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-pg-uuid-v8` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 20.0 KiB | [postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-uuid-v8/postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-16-pg-uuid-v8` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.2 KiB | [postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-uuid-v8/postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-16-pg-uuid-v8` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 19.9 KiB | [postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-uuid-v8/postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-16-pg-uuid-v8` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.5 KiB | [postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-16-pg-uuid-v8` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.4 KiB | [postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-16-pg-uuid-v8` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.0 KiB | [postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-pg-uuid-v8` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.5 KiB | [postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-16-pg-uuid-v8` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 20.9 KiB | [postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-16-pg-uuid-v8` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.0 KiB | [postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb) |
+| `postgresql-16-pg-uuid-v8` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 20.0 KiB | [postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-uuid-v8/postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-pg-uuid-v8` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.6 KiB | [postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-pg-uuid-v8` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.5 KiB | [postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-pg-uuid-v8` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.1 KiB | [postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-pg-uuid-v8` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.6 KiB | [postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-pg-uuid-v8` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 21.0 KiB | [postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-pg-uuid-v8` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.1 KiB | [postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-16-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -139,45 +163,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_uuid_v8_15` | `1.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 20.3 KiB | [pg_uuid_v8_15-1.1.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_uuid_v8_15-1.1.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_uuid_v8_15` | `1.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 20.6 KiB | [pg_uuid_v8_15-1.1.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_uuid_v8_15-1.1.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_uuid_v8_15` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 20.1 KiB | [pg_uuid_v8_15-1.1.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_uuid_v8_15-1.1.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_uuid_v8_15` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 20.2 KiB | [pg_uuid_v8_15-1.1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_uuid_v8_15-1.1.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_uuid_v8_15` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 20.3 KiB | [pg_uuid_v8_15-1.1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_uuid_v8_15-1.1.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_uuid_v8_15` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 20.6 KiB | [pg_uuid_v8_15-1.1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_uuid_v8_15-1.1.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-15-pg-uuid-v8` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.2 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-15-pg-uuid-v8` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 19.9 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-15-pg-uuid-v8` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.2 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-15-pg-uuid-v8` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 19.9 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-15-pg-uuid-v8` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.5 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-15-pg-uuid-v8` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.4 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-15-pg-uuid-v8` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.0 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-15-pg-uuid-v8` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.5 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-15-pg-uuid-v8` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 20.9 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-15-pg-uuid-v8` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.0 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_uuid_v8_14` | `1.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 20.3 KiB | [pg_uuid_v8_14-1.1.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_uuid_v8_14-1.1.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_uuid_v8_14` | `1.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 20.6 KiB | [pg_uuid_v8_14-1.1.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_uuid_v8_14-1.1.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_uuid_v8_14` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 20.1 KiB | [pg_uuid_v8_14-1.1.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_uuid_v8_14-1.1.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_uuid_v8_14` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 20.2 KiB | [pg_uuid_v8_14-1.1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_uuid_v8_14-1.1.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_uuid_v8_14` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 20.3 KiB | [pg_uuid_v8_14-1.1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_uuid_v8_14-1.1.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_uuid_v8_14` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 20.5 KiB | [pg_uuid_v8_14-1.1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_uuid_v8_14-1.1.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-14-pg-uuid-v8` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.1 KiB | [postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-uuid-v8/postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-14-pg-uuid-v8` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 19.9 KiB | [postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-uuid-v8/postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-14-pg-uuid-v8` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.1 KiB | [postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-uuid-v8/postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-14-pg-uuid-v8` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 19.9 KiB | [postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-uuid-v8/postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-14-pg-uuid-v8` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.4 KiB | [postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-14-pg-uuid-v8` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.4 KiB | [postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-14-pg-uuid-v8` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.0 KiB | [postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-14-pg-uuid-v8` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.5 KiB | [postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-14-pg-uuid-v8` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 20.9 KiB | [postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-14-pg-uuid-v8` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.0 KiB | [postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-14-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb) |
+| `pg_uuid_v8_15` | `1.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.8 KiB | [pg_uuid_v8_15-1.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_uuid_v8_15-1.1.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_uuid_v8_15` | `1.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 20.0 KiB | [pg_uuid_v8_15-1.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_uuid_v8_15-1.1.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_uuid_v8_15` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 20.2 KiB | [pg_uuid_v8_15-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_uuid_v8_15-1.1.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_uuid_v8_15` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 20.1 KiB | [pg_uuid_v8_15-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_uuid_v8_15-1.1.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_uuid_v8_15` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 20.4 KiB | [pg_uuid_v8_15-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_uuid_v8_15-1.1.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_uuid_v8_15` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 20.5 KiB | [pg_uuid_v8_15-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_uuid_v8_15-1.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-pg-uuid-v8` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.3 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-pg-uuid-v8` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 20.0 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-pg-uuid-v8` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.3 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-pg-uuid-v8` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 20.0 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-pg-uuid-v8` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.6 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-pg-uuid-v8` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.5 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-pg-uuid-v8` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.1 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-pg-uuid-v8` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.7 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-pg-uuid-v8` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 21.0 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-pg-uuid-v8` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.1 KiB | [postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-uuid-v8/postgresql-15-pg-uuid-v8_1.1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -186,7 +187,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/ineron/pg_uuid_v8" title="Repository" icon="github" subtitle="github.com/ineron/pg_uuid_v8" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pg_uuid_v8-1.1.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_uuid_v8-1.1.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_uuid_v8-1.1.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -206,13 +207,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_uuid_v8;		# install via package name, for the active PG version
+pig install pg_uuid_v8;		# install by package name
 
+pig install pg_uuid_v8 -v 19;   # install for PG 19
 pig install pg_uuid_v8 -v 18;   # install for PG 18
 pig install pg_uuid_v8 -v 17;   # install for PG 17
 pig install pg_uuid_v8 -v 16;   # install for PG 16
 pig install pg_uuid_v8 -v 15;   # install for PG 15
-pig install pg_uuid_v8 -v 14;   # install for PG 14
 
 ```
 
@@ -309,4 +310,4 @@ ALTER EXTENSION pg_uuid_v8 UPDATE TO '1.1';
 
 Version 1.1 changes timestamp storage from microseconds to milliseconds. The old 48-bit microsecond field rolled over about every 8.9 years and could not reliably recover current absolute dates; the 48-bit millisecond field lasts about 8,925 years. Relative ordering of pre-1.1 values was unaffected, but absolute time extraction and range predicates for those existing values remain unreliable after the upgrade because their encoded representation is not rewritten.
 
-The PGXN metadata targets PostgreSQL 12 or later; current Pigsty packages cover PostgreSQL 14–18. Pigsty packages pin the extension to `public` and make it non-relocatable so the added operators resolve consistently. Keep an ordinary `created_at` column when provenance, auditability, sub-millisecond precision, or migrations across seeds and modes matter.
+The PGXN metadata targets PostgreSQL 12 or later; current Pigsty packages cover PostgreSQL 15–19. Pigsty packages pin the extension to `public` and make it non-relocatable so the added operators resolve consistently. Keep an ordinary `created_at` column when provenance, auditability, sub-millisecond precision, or migrations across seeds and modes matter.

@@ -3,14 +3,16 @@ title: "pg_pathcheck"
 linkTitle: "pg_pathcheck"
 description: "Validate planner Path trees for freed or corrupt memory"
 weight: 5250
+pgext_generated: true
 categories: ["ADMIN"]
+packaged: true
 languages: ["C"]
 licenses: ["MIT"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_pathcheck**](https://github.com/danolivo/pg_pathcheck) : Validate planner Path trees for freed or corrupt memory
+[**pg_pathcheck**](https://github.com/danolivo/pg_pathcheck) · Validate planner Path trees for freed or corrupt memory
 
 
 ## Overview
@@ -38,30 +40,30 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.9.1` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} {{< bg "14" "" "red" >}} | `pg_pathcheck` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.9.1` | {{< bg "18" "pg_pathcheck_18" "green" >}} {{< bg "17" "pg_pathcheck_17" "green" >}} {{< bg "16" "pg_pathcheck_16" "red" >}} {{< bg "15" "pg_pathcheck_15" "red" >}} {{< bg "14" "pg_pathcheck_14" "red" >}} | `pg_pathcheck_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.9.1` | {{< bg "18" "postgresql-18-pg-pathcheck" "green" >}} {{< bg "17" "postgresql-17-pg-pathcheck" "green" >}} {{< bg "16" "postgresql-16-pg-pathcheck" "red" >}} {{< bg "15" "postgresql-15-pg-pathcheck" "red" >}} {{< bg "14" "postgresql-14-pg-pathcheck" "red" >}} | `postgresql-$v-pg-pathcheck` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.9.1` | {{< bg "19" "" "red" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} | `pg_pathcheck` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.9.1` | {{< bg "19" "pg_pathcheck_19" "red" >}} {{< bg "18" "pg_pathcheck_18" "green" >}} {{< bg "17" "pg_pathcheck_17" "green" >}} {{< bg "16" "pg_pathcheck_16" "red" >}} {{< bg "15" "pg_pathcheck_15" "red" >}} | `pg_pathcheck_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.9.1` | {{< bg "19" "postgresql-19-pg-pathcheck" "red" >}} {{< bg "18" "postgresql-18-pg-pathcheck" "green" >}} {{< bg "17" "postgresql-17-pg-pathcheck" "green" >}} {{< bg "16" "postgresql-16-pg-pathcheck" "red" >}} {{< bg "15" "postgresql-15-pg-pathcheck" "red" >}} | `postgresql-$v-pg-pathcheck` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_pathcheck_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_pathcheck_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_pathcheck_14 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_pathcheck_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_pathcheck_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_pathcheck_14 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_pathcheck_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_pathcheck_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_pathcheck_14 : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_pathcheck_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_pathcheck_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_pathcheck_14 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_pathcheck_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_pathcheck_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_pathcheck_14 : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_pathcheck_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_pathcheck_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_pathcheck_14 : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-pathcheck : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-pathcheck : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-pathcheck : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-pathcheck : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-pathcheck : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-pathcheck : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-pathcheck : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-pathcheck : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-pathcheck : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-pathcheck : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_pathcheck_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_pathcheck_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_pathcheck_15 : N/A 0" "gray" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_pathcheck_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_pathcheck_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_pathcheck_15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "N/A" "pg_pathcheck_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_pathcheck_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_pathcheck_15 : N/A 0" "gray" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "N/A" "pg_pathcheck_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_pathcheck_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_pathcheck_15 : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "N/A" "pg_pathcheck_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_pathcheck_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_pathcheck_15 : N/A 0" "gray" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "N/A" "pg_pathcheck_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "pg_pathcheck_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_pathcheck_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_pathcheck_15 : N/A 0" "gray" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "N/A" "postgresql-19-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "N/A" "postgresql-19-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "N/A" "postgresql-19-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "N/A" "postgresql-19-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "N/A" "postgresql-19-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "N/A" "postgresql-19-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "N/A" "postgresql-19-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "N/A" "postgresql-19-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "N/A" "postgresql-19-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "N/A" "postgresql-19-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-18-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.9.1" "postgresql-17-pg-pathcheck : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-pathcheck : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-pathcheck : N/A 0" "gray" >}} |
 {.matrix .wide .expand}
 
 
@@ -70,22 +72,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_pathcheck_18` | `0.9.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 28.2 KiB | [pg_pathcheck_18-0.9.1-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_pathcheck_18-0.9.1-1PIGSTY.el8.x86_64.rpm) |
-| `pg_pathcheck_18` | `0.9.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 28.7 KiB | [pg_pathcheck_18-0.9.1-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_pathcheck_18-0.9.1-1PIGSTY.el8.aarch64.rpm) |
-| `pg_pathcheck_18` | `0.9.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 28.6 KiB | [pg_pathcheck_18-0.9.1-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_pathcheck_18-0.9.1-1PIGSTY.el9.x86_64.rpm) |
-| `pg_pathcheck_18` | `0.9.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 29.4 KiB | [pg_pathcheck_18-0.9.1-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_pathcheck_18-0.9.1-1PIGSTY.el9.aarch64.rpm) |
-| `pg_pathcheck_18` | `0.9.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.8 KiB | [pg_pathcheck_18-0.9.1-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_pathcheck_18-0.9.1-1PIGSTY.el10.x86_64.rpm) |
-| `pg_pathcheck_18` | `0.9.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 29.4 KiB | [pg_pathcheck_18-0.9.1-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_pathcheck_18-0.9.1-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pg-pathcheck` | `0.9.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 60.0 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pg-pathcheck` | `0.9.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 59.9 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pg-pathcheck` | `0.9.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 59.8 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-pg-pathcheck` | `0.9.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 60.0 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-pg-pathcheck` | `0.9.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 67.2 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-pg-pathcheck` | `0.9.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 67.0 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-pg-pathcheck` | `0.9.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 63.1 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~noble_amd64.deb) |
-| `postgresql-18-pg-pathcheck` | `0.9.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 62.9 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~noble_arm64.deb) |
-| `postgresql-18-pg-pathcheck` | `0.9.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 62.2 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-pg-pathcheck` | `0.9.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 62.3 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PIGSTY~resolute_arm64.deb) |
+| `pg_pathcheck_18` | `0.9.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 68.0 KiB | [pg_pathcheck_18-0.9.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_pathcheck_18-0.9.1-1PGSTY.el8.x86_64.rpm) |
+| `pg_pathcheck_18` | `0.9.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 68.6 KiB | [pg_pathcheck_18-0.9.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_pathcheck_18-0.9.1-1PGSTY.el8.aarch64.rpm) |
+| `pg_pathcheck_18` | `0.9.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 70.0 KiB | [pg_pathcheck_18-0.9.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_pathcheck_18-0.9.1-1PGSTY.el9.x86_64.rpm) |
+| `pg_pathcheck_18` | `0.9.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 70.6 KiB | [pg_pathcheck_18-0.9.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_pathcheck_18-0.9.1-1PGSTY.el9.aarch64.rpm) |
+| `pg_pathcheck_18` | `0.9.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 70.3 KiB | [pg_pathcheck_18-0.9.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_pathcheck_18-0.9.1-1PGSTY.el10.x86_64.rpm) |
+| `pg_pathcheck_18` | `0.9.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 70.8 KiB | [pg_pathcheck_18-0.9.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_pathcheck_18-0.9.1-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-pg-pathcheck` | `0.9.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 60.0 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-pg-pathcheck` | `0.9.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 60.0 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pg-pathcheck` | `0.9.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 59.9 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-pg-pathcheck` | `0.9.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 60.1 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-pg-pathcheck` | `0.9.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 67.3 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pg-pathcheck` | `0.9.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 67.1 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pg-pathcheck` | `0.9.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 62.9 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-pg-pathcheck` | `0.9.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 63.0 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-pg-pathcheck` | `0.9.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 62.3 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pg-pathcheck` | `0.9.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 62.4 KiB | [postgresql-18-pg-pathcheck_0.9.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-pathcheck/postgresql-18-pg-pathcheck_0.9.1-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -93,22 +95,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_pathcheck_17` | `0.9.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 28.2 KiB | [pg_pathcheck_17-0.9.1-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_pathcheck_17-0.9.1-1PIGSTY.el8.x86_64.rpm) |
-| `pg_pathcheck_17` | `0.9.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 28.7 KiB | [pg_pathcheck_17-0.9.1-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_pathcheck_17-0.9.1-1PIGSTY.el8.aarch64.rpm) |
-| `pg_pathcheck_17` | `0.9.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 28.5 KiB | [pg_pathcheck_17-0.9.1-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_pathcheck_17-0.9.1-1PIGSTY.el9.x86_64.rpm) |
-| `pg_pathcheck_17` | `0.9.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 29.3 KiB | [pg_pathcheck_17-0.9.1-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_pathcheck_17-0.9.1-1PIGSTY.el9.aarch64.rpm) |
-| `pg_pathcheck_17` | `0.9.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.7 KiB | [pg_pathcheck_17-0.9.1-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_pathcheck_17-0.9.1-1PIGSTY.el10.x86_64.rpm) |
-| `pg_pathcheck_17` | `0.9.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 29.6 KiB | [pg_pathcheck_17-0.9.1-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_pathcheck_17-0.9.1-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pg-pathcheck` | `0.9.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 59.5 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pg-pathcheck` | `0.9.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 59.5 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pg-pathcheck` | `0.9.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 59.3 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-17-pg-pathcheck` | `0.9.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 59.6 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-17-pg-pathcheck` | `0.9.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 70.4 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-pg-pathcheck` | `0.9.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 71.0 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-pg-pathcheck` | `0.9.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 62.4 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~noble_amd64.deb) |
-| `postgresql-17-pg-pathcheck` | `0.9.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 62.5 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~noble_arm64.deb) |
-| `postgresql-17-pg-pathcheck` | `0.9.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 61.8 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-17-pg-pathcheck` | `0.9.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 61.9 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PIGSTY~resolute_arm64.deb) |
+| `pg_pathcheck_17` | `0.9.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 67.4 KiB | [pg_pathcheck_17-0.9.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_pathcheck_17-0.9.1-1PGSTY.el8.x86_64.rpm) |
+| `pg_pathcheck_17` | `0.9.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 68.1 KiB | [pg_pathcheck_17-0.9.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_pathcheck_17-0.9.1-1PGSTY.el8.aarch64.rpm) |
+| `pg_pathcheck_17` | `0.9.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 69.7 KiB | [pg_pathcheck_17-0.9.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_pathcheck_17-0.9.1-1PGSTY.el9.x86_64.rpm) |
+| `pg_pathcheck_17` | `0.9.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 70.1 KiB | [pg_pathcheck_17-0.9.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_pathcheck_17-0.9.1-1PGSTY.el9.aarch64.rpm) |
+| `pg_pathcheck_17` | `0.9.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 69.8 KiB | [pg_pathcheck_17-0.9.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_pathcheck_17-0.9.1-1PGSTY.el10.x86_64.rpm) |
+| `pg_pathcheck_17` | `0.9.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 70.2 KiB | [pg_pathcheck_17-0.9.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_pathcheck_17-0.9.1-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-pg-pathcheck` | `0.9.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 59.6 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-pg-pathcheck` | `0.9.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 59.6 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-pg-pathcheck` | `0.9.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 59.4 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-pg-pathcheck` | `0.9.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 59.7 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-pg-pathcheck` | `0.9.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 70.5 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-pg-pathcheck` | `0.9.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 71.1 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-pg-pathcheck` | `0.9.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 62.5 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-pg-pathcheck` | `0.9.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 62.6 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-pg-pathcheck` | `0.9.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 61.9 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-pg-pathcheck` | `0.9.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 62.0 KiB | [postgresql-17-pg-pathcheck_0.9.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-pathcheck/postgresql-17-pg-pathcheck_0.9.1-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -117,7 +119,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/danolivo/pg_pathcheck" title="Repository" icon="github" subtitle="github.com/danolivo/pg_pathcheck" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pg_pathcheck-0.9.1-pg17-18.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_pathcheck-0.9.1-pg17-18.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_pathcheck-0.9.1-pg17-18.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -137,7 +139,7 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_pathcheck;		# install via package name, for the active PG version
+pig install pg_pathcheck;		# install by package name
 
 pig install pg_pathcheck -v 18;   # install for PG 18
 pig install pg_pathcheck -v 17;   # install for PG 17

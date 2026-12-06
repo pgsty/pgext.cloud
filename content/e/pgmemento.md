@@ -3,14 +3,16 @@ title: "pgmemento"
 linkTitle: "pgmemento"
 description: "Transaction-based audit trail with schema versioning"
 weight: 7190
+pgext_generated: true
 categories: ["SEC"]
+packaged: true
 languages: ["SQL"]
 licenses: ["LGPL-3.0"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pgmemento**](https://github.com/pgMemento/pgMemento) : Transaction-based audit trail with schema versioning
+[**pgmemento**](https://github.com/pgMemento/pgMemento) · Transaction-based audit trail with schema versioning
 
 
 ## Overview
@@ -39,54 +41,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.7.4` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pgmemento` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.7.4` | {{< bg "18" "pgmemento_18" "green" >}} {{< bg "17" "pgmemento_17" "green" >}} {{< bg "16" "pgmemento_16" "green" >}} {{< bg "15" "pgmemento_15" "green" >}} {{< bg "14" "pgmemento_14" "green" >}} | `pgmemento_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.7.4` | {{< bg "18" "postgresql-18-pgmemento" "green" >}} {{< bg "17" "postgresql-17-pgmemento" "green" >}} {{< bg "16" "postgresql-16-pgmemento" "green" >}} {{< bg "15" "postgresql-15-pgmemento" "green" >}} {{< bg "14" "postgresql-14-pgmemento" "green" >}} | `postgresql-$v-pgmemento` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.7.4` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pgmemento` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.7.4` | {{< bg "19" "pgmemento_19" "green" >}} {{< bg "18" "pgmemento_18" "green" >}} {{< bg "17" "pgmemento_17" "green" >}} {{< bg "16" "pgmemento_16" "green" >}} {{< bg "15" "pgmemento_15" "green" >}} | `pgmemento_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.7.4` | {{< bg "19" "postgresql-19-pgmemento" "green" >}} {{< bg "18" "postgresql-18-pgmemento" "green" >}} {{< bg "17" "postgresql-17-pgmemento" "green" >}} {{< bg "16" "postgresql-16-pgmemento" "green" >}} {{< bg "15" "postgresql-15-pgmemento" "green" >}} | `postgresql-$v-pgmemento` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-14-pgmemento : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-14-pgmemento : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-14-pgmemento : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-14-pgmemento : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-14-pgmemento : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-14-pgmemento : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-14-pgmemento : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-14-pgmemento : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-14-pgmemento : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-14-pgmemento : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pgmemento_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pgmemento_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "pgmemento_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-19-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-19-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-19-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-19-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-19-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-19-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-19-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-19-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-19-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-19-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-18-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-17-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-16-pgmemento : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.7.4" "postgresql-15-pgmemento : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pgmemento_19` | `0.7.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 43.7 KiB | [pgmemento_19-0.7.4-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmemento_19-0.7.4-1PGSTY.el9.noarch.rpm) |
+| `pgmemento_19` | `0.7.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 43.7 KiB | [pgmemento_19-0.7.4-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmemento_19-0.7.4-1PGSTY.el9.noarch.rpm) |
+| `pgmemento_19` | `0.7.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 43.8 KiB | [pgmemento_19-0.7.4-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmemento_19-0.7.4-1PGSTY.el10.noarch.rpm) |
+| `pgmemento_19` | `0.7.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 43.8 KiB | [pgmemento_19-0.7.4-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmemento_19-0.7.4-1PGSTY.el10.noarch.rpm) |
+| `postgresql-19-pgmemento` | `0.7.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 34.2 KiB | [postgresql-19-pgmemento_0.7.4-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-19-pgmemento_0.7.4-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-pgmemento` | `0.7.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 34.2 KiB | [postgresql-19-pgmemento_0.7.4-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-19-pgmemento_0.7.4-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-pgmemento` | `0.7.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 34.2 KiB | [postgresql-19-pgmemento_0.7.4-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-19-pgmemento_0.7.4-1PGSTY~trixie_all.deb) |
+| `postgresql-19-pgmemento` | `0.7.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 34.2 KiB | [postgresql-19-pgmemento_0.7.4-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-19-pgmemento_0.7.4-1PGSTY~trixie_all.deb) |
+| `postgresql-19-pgmemento` | `0.7.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 35.0 KiB | [postgresql-19-pgmemento_0.7.4-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-19-pgmemento_0.7.4-1PGSTY~jammy_all.deb) |
+| `postgresql-19-pgmemento` | `0.7.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 35.0 KiB | [postgresql-19-pgmemento_0.7.4-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-19-pgmemento_0.7.4-1PGSTY~jammy_all.deb) |
+| `postgresql-19-pgmemento` | `0.7.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 35.0 KiB | [postgresql-19-pgmemento_0.7.4-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-19-pgmemento_0.7.4-1PGSTY~noble_all.deb) |
+| `postgresql-19-pgmemento` | `0.7.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 35.0 KiB | [postgresql-19-pgmemento_0.7.4-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-19-pgmemento_0.7.4-1PGSTY~noble_all.deb) |
+| `postgresql-19-pgmemento` | `0.7.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 35.0 KiB | [postgresql-19-pgmemento_0.7.4-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-19-pgmemento_0.7.4-1PGSTY~resolute_all.deb) |
+| `postgresql-19-pgmemento` | `0.7.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 35.0 KiB | [postgresql-19-pgmemento_0.7.4-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-19-pgmemento_0.7.4-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pgmemento_18` | `0.7.4` | [el8.x86_64](/os/el8.x86_64) | pigsty | 46.4 KiB | [pgmemento_18-0.7.4-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmemento_18-0.7.4-1PIGSTY.el8.noarch.rpm) |
-| `pgmemento_18` | `0.7.4` | [el8.aarch64](/os/el8.aarch64) | pigsty | 46.3 KiB | [pgmemento_18-0.7.4-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmemento_18-0.7.4-1PIGSTY.el8.noarch.rpm) |
-| `pgmemento_18` | `0.7.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 43.7 KiB | [pgmemento_18-0.7.4-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmemento_18-0.7.4-1PIGSTY.el9.noarch.rpm) |
-| `pgmemento_18` | `0.7.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 43.7 KiB | [pgmemento_18-0.7.4-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmemento_18-0.7.4-1PIGSTY.el9.noarch.rpm) |
-| `pgmemento_18` | `0.7.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 43.9 KiB | [pgmemento_18-0.7.4-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmemento_18-0.7.4-1PIGSTY.el10.noarch.rpm) |
-| `pgmemento_18` | `0.7.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 43.8 KiB | [pgmemento_18-0.7.4-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmemento_18-0.7.4-1PIGSTY.el10.noarch.rpm) |
-| `postgresql-18-pgmemento` | `0.7.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 34.2 KiB | [postgresql-18-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb) |
-| `postgresql-18-pgmemento` | `0.7.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 34.2 KiB | [postgresql-18-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb) |
-| `postgresql-18-pgmemento` | `0.7.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 34.2 KiB | [postgresql-18-pgmemento_0.7.4-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PIGSTY~trixie_all.deb) |
-| `postgresql-18-pgmemento` | `0.7.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 34.2 KiB | [postgresql-18-pgmemento_0.7.4-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PIGSTY~trixie_all.deb) |
-| `postgresql-18-pgmemento` | `0.7.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 35.0 KiB | [postgresql-18-pgmemento_0.7.4-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PIGSTY~jammy_all.deb) |
-| `postgresql-18-pgmemento` | `0.7.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 35.0 KiB | [postgresql-18-pgmemento_0.7.4-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PIGSTY~jammy_all.deb) |
-| `postgresql-18-pgmemento` | `0.7.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 35.0 KiB | [postgresql-18-pgmemento_0.7.4-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PIGSTY~noble_all.deb) |
-| `postgresql-18-pgmemento` | `0.7.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 35.0 KiB | [postgresql-18-pgmemento_0.7.4-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PIGSTY~noble_all.deb) |
-| `postgresql-18-pgmemento` | `0.7.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 35.0 KiB | [postgresql-18-pgmemento_0.7.4-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PIGSTY~resolute_all.deb) |
-| `postgresql-18-pgmemento` | `0.7.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 35.0 KiB | [postgresql-18-pgmemento_0.7.4-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PIGSTY~resolute_all.deb) |
+| `pgmemento_18` | `0.7.4` | [el8.x86_64](/os/el8.x86_64) | pigsty | 46.3 KiB | [pgmemento_18-0.7.4-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmemento_18-0.7.4-1PGSTY.el8.noarch.rpm) |
+| `pgmemento_18` | `0.7.4` | [el8.aarch64](/os/el8.aarch64) | pigsty | 46.3 KiB | [pgmemento_18-0.7.4-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmemento_18-0.7.4-1PGSTY.el8.noarch.rpm) |
+| `pgmemento_18` | `0.7.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 43.7 KiB | [pgmemento_18-0.7.4-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmemento_18-0.7.4-1PGSTY.el9.noarch.rpm) |
+| `pgmemento_18` | `0.7.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 43.7 KiB | [pgmemento_18-0.7.4-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmemento_18-0.7.4-1PGSTY.el9.noarch.rpm) |
+| `pgmemento_18` | `0.7.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 43.8 KiB | [pgmemento_18-0.7.4-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmemento_18-0.7.4-1PGSTY.el10.noarch.rpm) |
+| `pgmemento_18` | `0.7.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 43.8 KiB | [pgmemento_18-0.7.4-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmemento_18-0.7.4-1PGSTY.el10.noarch.rpm) |
+| `postgresql-18-pgmemento` | `0.7.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 34.2 KiB | [postgresql-18-pgmemento_0.7.4-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-pgmemento` | `0.7.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 34.2 KiB | [postgresql-18-pgmemento_0.7.4-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-pgmemento` | `0.7.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 34.2 KiB | [postgresql-18-pgmemento_0.7.4-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PGSTY~trixie_all.deb) |
+| `postgresql-18-pgmemento` | `0.7.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 34.2 KiB | [postgresql-18-pgmemento_0.7.4-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PGSTY~trixie_all.deb) |
+| `postgresql-18-pgmemento` | `0.7.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 35.0 KiB | [postgresql-18-pgmemento_0.7.4-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PGSTY~jammy_all.deb) |
+| `postgresql-18-pgmemento` | `0.7.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 35.0 KiB | [postgresql-18-pgmemento_0.7.4-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PGSTY~jammy_all.deb) |
+| `postgresql-18-pgmemento` | `0.7.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 35.0 KiB | [postgresql-18-pgmemento_0.7.4-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PGSTY~noble_all.deb) |
+| `postgresql-18-pgmemento` | `0.7.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 35.0 KiB | [postgresql-18-pgmemento_0.7.4-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PGSTY~noble_all.deb) |
+| `postgresql-18-pgmemento` | `0.7.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 35.0 KiB | [postgresql-18-pgmemento_0.7.4-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PGSTY~resolute_all.deb) |
+| `postgresql-18-pgmemento` | `0.7.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 35.0 KiB | [postgresql-18-pgmemento_0.7.4-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-18-pgmemento_0.7.4-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -94,22 +117,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pgmemento_17` | `0.7.4` | [el8.x86_64](/os/el8.x86_64) | pigsty | 46.4 KiB | [pgmemento_17-0.7.4-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmemento_17-0.7.4-1PIGSTY.el8.noarch.rpm) |
-| `pgmemento_17` | `0.7.4` | [el8.aarch64](/os/el8.aarch64) | pigsty | 46.3 KiB | [pgmemento_17-0.7.4-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmemento_17-0.7.4-1PIGSTY.el8.noarch.rpm) |
-| `pgmemento_17` | `0.7.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 43.7 KiB | [pgmemento_17-0.7.4-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmemento_17-0.7.4-1PIGSTY.el9.noarch.rpm) |
-| `pgmemento_17` | `0.7.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 43.7 KiB | [pgmemento_17-0.7.4-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmemento_17-0.7.4-1PIGSTY.el9.noarch.rpm) |
-| `pgmemento_17` | `0.7.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 43.9 KiB | [pgmemento_17-0.7.4-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmemento_17-0.7.4-1PIGSTY.el10.noarch.rpm) |
-| `pgmemento_17` | `0.7.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 43.8 KiB | [pgmemento_17-0.7.4-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmemento_17-0.7.4-1PIGSTY.el10.noarch.rpm) |
-| `postgresql-17-pgmemento` | `0.7.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 34.2 KiB | [postgresql-17-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb) |
-| `postgresql-17-pgmemento` | `0.7.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 34.2 KiB | [postgresql-17-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb) |
-| `postgresql-17-pgmemento` | `0.7.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 34.2 KiB | [postgresql-17-pgmemento_0.7.4-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PIGSTY~trixie_all.deb) |
-| `postgresql-17-pgmemento` | `0.7.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 34.2 KiB | [postgresql-17-pgmemento_0.7.4-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PIGSTY~trixie_all.deb) |
-| `postgresql-17-pgmemento` | `0.7.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 35.0 KiB | [postgresql-17-pgmemento_0.7.4-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PIGSTY~jammy_all.deb) |
-| `postgresql-17-pgmemento` | `0.7.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 35.0 KiB | [postgresql-17-pgmemento_0.7.4-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PIGSTY~jammy_all.deb) |
-| `postgresql-17-pgmemento` | `0.7.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 35.0 KiB | [postgresql-17-pgmemento_0.7.4-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PIGSTY~noble_all.deb) |
-| `postgresql-17-pgmemento` | `0.7.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 35.0 KiB | [postgresql-17-pgmemento_0.7.4-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PIGSTY~noble_all.deb) |
-| `postgresql-17-pgmemento` | `0.7.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 35.1 KiB | [postgresql-17-pgmemento_0.7.4-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PIGSTY~resolute_all.deb) |
-| `postgresql-17-pgmemento` | `0.7.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 35.1 KiB | [postgresql-17-pgmemento_0.7.4-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PIGSTY~resolute_all.deb) |
+| `pgmemento_17` | `0.7.4` | [el8.x86_64](/os/el8.x86_64) | pigsty | 46.3 KiB | [pgmemento_17-0.7.4-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmemento_17-0.7.4-1PGSTY.el8.noarch.rpm) |
+| `pgmemento_17` | `0.7.4` | [el8.aarch64](/os/el8.aarch64) | pigsty | 46.3 KiB | [pgmemento_17-0.7.4-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmemento_17-0.7.4-1PGSTY.el8.noarch.rpm) |
+| `pgmemento_17` | `0.7.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 43.7 KiB | [pgmemento_17-0.7.4-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmemento_17-0.7.4-1PGSTY.el9.noarch.rpm) |
+| `pgmemento_17` | `0.7.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 43.7 KiB | [pgmemento_17-0.7.4-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmemento_17-0.7.4-1PGSTY.el9.noarch.rpm) |
+| `pgmemento_17` | `0.7.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 43.8 KiB | [pgmemento_17-0.7.4-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmemento_17-0.7.4-1PGSTY.el10.noarch.rpm) |
+| `pgmemento_17` | `0.7.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 43.8 KiB | [pgmemento_17-0.7.4-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmemento_17-0.7.4-1PGSTY.el10.noarch.rpm) |
+| `postgresql-17-pgmemento` | `0.7.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 34.2 KiB | [postgresql-17-pgmemento_0.7.4-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-pgmemento` | `0.7.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 34.2 KiB | [postgresql-17-pgmemento_0.7.4-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-pgmemento` | `0.7.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 34.2 KiB | [postgresql-17-pgmemento_0.7.4-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PGSTY~trixie_all.deb) |
+| `postgresql-17-pgmemento` | `0.7.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 34.2 KiB | [postgresql-17-pgmemento_0.7.4-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PGSTY~trixie_all.deb) |
+| `postgresql-17-pgmemento` | `0.7.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 35.0 KiB | [postgresql-17-pgmemento_0.7.4-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PGSTY~jammy_all.deb) |
+| `postgresql-17-pgmemento` | `0.7.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 35.0 KiB | [postgresql-17-pgmemento_0.7.4-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PGSTY~jammy_all.deb) |
+| `postgresql-17-pgmemento` | `0.7.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 35.0 KiB | [postgresql-17-pgmemento_0.7.4-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PGSTY~noble_all.deb) |
+| `postgresql-17-pgmemento` | `0.7.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 35.0 KiB | [postgresql-17-pgmemento_0.7.4-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PGSTY~noble_all.deb) |
+| `postgresql-17-pgmemento` | `0.7.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 35.0 KiB | [postgresql-17-pgmemento_0.7.4-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PGSTY~resolute_all.deb) |
+| `postgresql-17-pgmemento` | `0.7.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 35.0 KiB | [postgresql-17-pgmemento_0.7.4-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-17-pgmemento_0.7.4-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -117,22 +140,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pgmemento_16` | `0.7.4` | [el8.x86_64](/os/el8.x86_64) | pigsty | 46.4 KiB | [pgmemento_16-0.7.4-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmemento_16-0.7.4-1PIGSTY.el8.noarch.rpm) |
-| `pgmemento_16` | `0.7.4` | [el8.aarch64](/os/el8.aarch64) | pigsty | 46.3 KiB | [pgmemento_16-0.7.4-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmemento_16-0.7.4-1PIGSTY.el8.noarch.rpm) |
-| `pgmemento_16` | `0.7.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 43.7 KiB | [pgmemento_16-0.7.4-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmemento_16-0.7.4-1PIGSTY.el9.noarch.rpm) |
-| `pgmemento_16` | `0.7.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 43.7 KiB | [pgmemento_16-0.7.4-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmemento_16-0.7.4-1PIGSTY.el9.noarch.rpm) |
-| `pgmemento_16` | `0.7.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 43.9 KiB | [pgmemento_16-0.7.4-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmemento_16-0.7.4-1PIGSTY.el10.noarch.rpm) |
-| `pgmemento_16` | `0.7.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 43.8 KiB | [pgmemento_16-0.7.4-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmemento_16-0.7.4-1PIGSTY.el10.noarch.rpm) |
-| `postgresql-16-pgmemento` | `0.7.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 34.2 KiB | [postgresql-16-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb) |
-| `postgresql-16-pgmemento` | `0.7.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 34.2 KiB | [postgresql-16-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb) |
-| `postgresql-16-pgmemento` | `0.7.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 34.2 KiB | [postgresql-16-pgmemento_0.7.4-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PIGSTY~trixie_all.deb) |
-| `postgresql-16-pgmemento` | `0.7.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 34.2 KiB | [postgresql-16-pgmemento_0.7.4-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PIGSTY~trixie_all.deb) |
-| `postgresql-16-pgmemento` | `0.7.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 35.0 KiB | [postgresql-16-pgmemento_0.7.4-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PIGSTY~jammy_all.deb) |
-| `postgresql-16-pgmemento` | `0.7.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 35.0 KiB | [postgresql-16-pgmemento_0.7.4-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PIGSTY~jammy_all.deb) |
-| `postgresql-16-pgmemento` | `0.7.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 35.0 KiB | [postgresql-16-pgmemento_0.7.4-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PIGSTY~noble_all.deb) |
-| `postgresql-16-pgmemento` | `0.7.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 35.0 KiB | [postgresql-16-pgmemento_0.7.4-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PIGSTY~noble_all.deb) |
-| `postgresql-16-pgmemento` | `0.7.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 35.0 KiB | [postgresql-16-pgmemento_0.7.4-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PIGSTY~resolute_all.deb) |
-| `postgresql-16-pgmemento` | `0.7.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 35.0 KiB | [postgresql-16-pgmemento_0.7.4-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PIGSTY~resolute_all.deb) |
+| `pgmemento_16` | `0.7.4` | [el8.x86_64](/os/el8.x86_64) | pigsty | 46.3 KiB | [pgmemento_16-0.7.4-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmemento_16-0.7.4-1PGSTY.el8.noarch.rpm) |
+| `pgmemento_16` | `0.7.4` | [el8.aarch64](/os/el8.aarch64) | pigsty | 46.3 KiB | [pgmemento_16-0.7.4-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmemento_16-0.7.4-1PGSTY.el8.noarch.rpm) |
+| `pgmemento_16` | `0.7.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 43.7 KiB | [pgmemento_16-0.7.4-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmemento_16-0.7.4-1PGSTY.el9.noarch.rpm) |
+| `pgmemento_16` | `0.7.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 43.7 KiB | [pgmemento_16-0.7.4-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmemento_16-0.7.4-1PGSTY.el9.noarch.rpm) |
+| `pgmemento_16` | `0.7.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 43.8 KiB | [pgmemento_16-0.7.4-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmemento_16-0.7.4-1PGSTY.el10.noarch.rpm) |
+| `pgmemento_16` | `0.7.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 43.8 KiB | [pgmemento_16-0.7.4-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmemento_16-0.7.4-1PGSTY.el10.noarch.rpm) |
+| `postgresql-16-pgmemento` | `0.7.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 34.2 KiB | [postgresql-16-pgmemento_0.7.4-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-pgmemento` | `0.7.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 34.2 KiB | [postgresql-16-pgmemento_0.7.4-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-pgmemento` | `0.7.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 34.2 KiB | [postgresql-16-pgmemento_0.7.4-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PGSTY~trixie_all.deb) |
+| `postgresql-16-pgmemento` | `0.7.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 34.2 KiB | [postgresql-16-pgmemento_0.7.4-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PGSTY~trixie_all.deb) |
+| `postgresql-16-pgmemento` | `0.7.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 35.0 KiB | [postgresql-16-pgmemento_0.7.4-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PGSTY~jammy_all.deb) |
+| `postgresql-16-pgmemento` | `0.7.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 35.0 KiB | [postgresql-16-pgmemento_0.7.4-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PGSTY~jammy_all.deb) |
+| `postgresql-16-pgmemento` | `0.7.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 35.1 KiB | [postgresql-16-pgmemento_0.7.4-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PGSTY~noble_all.deb) |
+| `postgresql-16-pgmemento` | `0.7.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 35.1 KiB | [postgresql-16-pgmemento_0.7.4-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PGSTY~noble_all.deb) |
+| `postgresql-16-pgmemento` | `0.7.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 35.0 KiB | [postgresql-16-pgmemento_0.7.4-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PGSTY~resolute_all.deb) |
+| `postgresql-16-pgmemento` | `0.7.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 35.0 KiB | [postgresql-16-pgmemento_0.7.4-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-16-pgmemento_0.7.4-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -140,45 +163,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pgmemento_15` | `0.7.4` | [el8.x86_64](/os/el8.x86_64) | pigsty | 46.4 KiB | [pgmemento_15-0.7.4-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmemento_15-0.7.4-1PIGSTY.el8.noarch.rpm) |
-| `pgmemento_15` | `0.7.4` | [el8.aarch64](/os/el8.aarch64) | pigsty | 46.3 KiB | [pgmemento_15-0.7.4-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmemento_15-0.7.4-1PIGSTY.el8.noarch.rpm) |
-| `pgmemento_15` | `0.7.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 43.7 KiB | [pgmemento_15-0.7.4-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmemento_15-0.7.4-1PIGSTY.el9.noarch.rpm) |
-| `pgmemento_15` | `0.7.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 43.7 KiB | [pgmemento_15-0.7.4-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmemento_15-0.7.4-1PIGSTY.el9.noarch.rpm) |
-| `pgmemento_15` | `0.7.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 43.9 KiB | [pgmemento_15-0.7.4-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmemento_15-0.7.4-1PIGSTY.el10.noarch.rpm) |
-| `pgmemento_15` | `0.7.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 43.8 KiB | [pgmemento_15-0.7.4-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmemento_15-0.7.4-1PIGSTY.el10.noarch.rpm) |
-| `postgresql-15-pgmemento` | `0.7.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 34.2 KiB | [postgresql-15-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb) |
-| `postgresql-15-pgmemento` | `0.7.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 34.2 KiB | [postgresql-15-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb) |
-| `postgresql-15-pgmemento` | `0.7.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 34.2 KiB | [postgresql-15-pgmemento_0.7.4-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PIGSTY~trixie_all.deb) |
-| `postgresql-15-pgmemento` | `0.7.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 34.2 KiB | [postgresql-15-pgmemento_0.7.4-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PIGSTY~trixie_all.deb) |
-| `postgresql-15-pgmemento` | `0.7.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 35.0 KiB | [postgresql-15-pgmemento_0.7.4-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PIGSTY~jammy_all.deb) |
-| `postgresql-15-pgmemento` | `0.7.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 35.0 KiB | [postgresql-15-pgmemento_0.7.4-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PIGSTY~jammy_all.deb) |
-| `postgresql-15-pgmemento` | `0.7.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 35.0 KiB | [postgresql-15-pgmemento_0.7.4-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PIGSTY~noble_all.deb) |
-| `postgresql-15-pgmemento` | `0.7.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 35.0 KiB | [postgresql-15-pgmemento_0.7.4-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PIGSTY~noble_all.deb) |
-| `postgresql-15-pgmemento` | `0.7.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 35.0 KiB | [postgresql-15-pgmemento_0.7.4-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PIGSTY~resolute_all.deb) |
-| `postgresql-15-pgmemento` | `0.7.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 35.0 KiB | [postgresql-15-pgmemento_0.7.4-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PIGSTY~resolute_all.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pgmemento_14` | `0.7.4` | [el8.x86_64](/os/el8.x86_64) | pigsty | 46.4 KiB | [pgmemento_14-0.7.4-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmemento_14-0.7.4-1PIGSTY.el8.noarch.rpm) |
-| `pgmemento_14` | `0.7.4` | [el8.aarch64](/os/el8.aarch64) | pigsty | 46.3 KiB | [pgmemento_14-0.7.4-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmemento_14-0.7.4-1PIGSTY.el8.noarch.rpm) |
-| `pgmemento_14` | `0.7.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 43.7 KiB | [pgmemento_14-0.7.4-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmemento_14-0.7.4-1PIGSTY.el9.noarch.rpm) |
-| `pgmemento_14` | `0.7.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 43.7 KiB | [pgmemento_14-0.7.4-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmemento_14-0.7.4-1PIGSTY.el9.noarch.rpm) |
-| `pgmemento_14` | `0.7.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 43.9 KiB | [pgmemento_14-0.7.4-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmemento_14-0.7.4-1PIGSTY.el10.noarch.rpm) |
-| `pgmemento_14` | `0.7.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 43.8 KiB | [pgmemento_14-0.7.4-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmemento_14-0.7.4-1PIGSTY.el10.noarch.rpm) |
-| `postgresql-14-pgmemento` | `0.7.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 34.2 KiB | [postgresql-14-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-14-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb) |
-| `postgresql-14-pgmemento` | `0.7.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 34.2 KiB | [postgresql-14-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-14-pgmemento_0.7.4-1PIGSTY~bookworm_all.deb) |
-| `postgresql-14-pgmemento` | `0.7.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 34.2 KiB | [postgresql-14-pgmemento_0.7.4-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-14-pgmemento_0.7.4-1PIGSTY~trixie_all.deb) |
-| `postgresql-14-pgmemento` | `0.7.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 34.2 KiB | [postgresql-14-pgmemento_0.7.4-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-14-pgmemento_0.7.4-1PIGSTY~trixie_all.deb) |
-| `postgresql-14-pgmemento` | `0.7.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 35.0 KiB | [postgresql-14-pgmemento_0.7.4-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-14-pgmemento_0.7.4-1PIGSTY~jammy_all.deb) |
-| `postgresql-14-pgmemento` | `0.7.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 35.0 KiB | [postgresql-14-pgmemento_0.7.4-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-14-pgmemento_0.7.4-1PIGSTY~jammy_all.deb) |
-| `postgresql-14-pgmemento` | `0.7.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 35.0 KiB | [postgresql-14-pgmemento_0.7.4-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-14-pgmemento_0.7.4-1PIGSTY~noble_all.deb) |
-| `postgresql-14-pgmemento` | `0.7.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 35.0 KiB | [postgresql-14-pgmemento_0.7.4-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-14-pgmemento_0.7.4-1PIGSTY~noble_all.deb) |
-| `postgresql-14-pgmemento` | `0.7.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 35.0 KiB | [postgresql-14-pgmemento_0.7.4-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-14-pgmemento_0.7.4-1PIGSTY~resolute_all.deb) |
-| `postgresql-14-pgmemento` | `0.7.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 35.0 KiB | [postgresql-14-pgmemento_0.7.4-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-14-pgmemento_0.7.4-1PIGSTY~resolute_all.deb) |
+| `pgmemento_15` | `0.7.4` | [el8.x86_64](/os/el8.x86_64) | pigsty | 46.3 KiB | [pgmemento_15-0.7.4-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmemento_15-0.7.4-1PGSTY.el8.noarch.rpm) |
+| `pgmemento_15` | `0.7.4` | [el8.aarch64](/os/el8.aarch64) | pigsty | 46.3 KiB | [pgmemento_15-0.7.4-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmemento_15-0.7.4-1PGSTY.el8.noarch.rpm) |
+| `pgmemento_15` | `0.7.4` | [el9.x86_64](/os/el9.x86_64) | pigsty | 43.7 KiB | [pgmemento_15-0.7.4-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmemento_15-0.7.4-1PGSTY.el9.noarch.rpm) |
+| `pgmemento_15` | `0.7.4` | [el9.aarch64](/os/el9.aarch64) | pigsty | 43.7 KiB | [pgmemento_15-0.7.4-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmemento_15-0.7.4-1PGSTY.el9.noarch.rpm) |
+| `pgmemento_15` | `0.7.4` | [el10.x86_64](/os/el10.x86_64) | pigsty | 43.8 KiB | [pgmemento_15-0.7.4-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmemento_15-0.7.4-1PGSTY.el10.noarch.rpm) |
+| `pgmemento_15` | `0.7.4` | [el10.aarch64](/os/el10.aarch64) | pigsty | 43.8 KiB | [pgmemento_15-0.7.4-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmemento_15-0.7.4-1PGSTY.el10.noarch.rpm) |
+| `postgresql-15-pgmemento` | `0.7.4` | [d12.x86_64](/os/d12.x86_64) | pigsty | 34.2 KiB | [postgresql-15-pgmemento_0.7.4-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PGSTY~bookworm_all.deb) |
+| `postgresql-15-pgmemento` | `0.7.4` | [d12.aarch64](/os/d12.aarch64) | pigsty | 34.2 KiB | [postgresql-15-pgmemento_0.7.4-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PGSTY~bookworm_all.deb) |
+| `postgresql-15-pgmemento` | `0.7.4` | [d13.x86_64](/os/d13.x86_64) | pigsty | 34.2 KiB | [postgresql-15-pgmemento_0.7.4-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PGSTY~trixie_all.deb) |
+| `postgresql-15-pgmemento` | `0.7.4` | [d13.aarch64](/os/d13.aarch64) | pigsty | 34.2 KiB | [postgresql-15-pgmemento_0.7.4-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PGSTY~trixie_all.deb) |
+| `postgresql-15-pgmemento` | `0.7.4` | [u22.x86_64](/os/u22.x86_64) | pigsty | 35.0 KiB | [postgresql-15-pgmemento_0.7.4-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PGSTY~jammy_all.deb) |
+| `postgresql-15-pgmemento` | `0.7.4` | [u22.aarch64](/os/u22.aarch64) | pigsty | 35.0 KiB | [postgresql-15-pgmemento_0.7.4-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PGSTY~jammy_all.deb) |
+| `postgresql-15-pgmemento` | `0.7.4` | [u24.x86_64](/os/u24.x86_64) | pigsty | 35.0 KiB | [postgresql-15-pgmemento_0.7.4-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PGSTY~noble_all.deb) |
+| `postgresql-15-pgmemento` | `0.7.4` | [u24.aarch64](/os/u24.aarch64) | pigsty | 35.0 KiB | [postgresql-15-pgmemento_0.7.4-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PGSTY~noble_all.deb) |
+| `postgresql-15-pgmemento` | `0.7.4` | [u26.x86_64](/os/u26.x86_64) | pigsty | 35.0 KiB | [postgresql-15-pgmemento_0.7.4-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PGSTY~resolute_all.deb) |
+| `postgresql-15-pgmemento` | `0.7.4` | [u26.aarch64](/os/u26.aarch64) | pigsty | 35.0 KiB | [postgresql-15-pgmemento_0.7.4-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmemento/postgresql-15-pgmemento_0.7.4-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -187,7 +187,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/pgMemento/pgMemento" title="Repository" icon="github" subtitle="github.com/pgMemento/pgMemento" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pgmemento-0.7.4.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pgmemento-0.7.4.tar.gz" title="Source file" icon="clipboard-list" subtitle="pgmemento-0.7.4.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -207,13 +207,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pgmemento;		# install via package name, for the active PG version
+pig install pgmemento;		# install by package name
 
+pig install pgmemento -v 19;   # install for PG 19
 pig install pgmemento -v 18;   # install for PG 18
 pig install pgmemento -v 17;   # install for PG 17
 pig install pgmemento -v 16;   # install for PG 16
 pig install pgmemento -v 15;   # install for PG 15
-pig install pgmemento -v 14;   # install for PG 14
 
 ```
 

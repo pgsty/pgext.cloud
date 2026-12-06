@@ -3,14 +3,16 @@ title: "logical_ddl"
 linkTitle: "logical_ddl"
 description: "Replicate supported DDL changes over PostgreSQL logical replication"
 weight: 9530
+pgext_generated: true
 categories: ["ETL"]
+packaged: true
 languages: ["C"]
 licenses: ["MIT"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**logical_ddl**](https://github.com/samedyildirim/logical_ddl) : Replicate supported DDL changes over PostgreSQL logical replication
+[**logical_ddl**](https://github.com/samedyildirim/logical_ddl) · Replicate supported DDL changes over PostgreSQL logical replication
 
 
 ## Overview
@@ -39,54 +41,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `logical_ddl` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "18" "logical_ddl_18" "green" >}} {{< bg "17" "logical_ddl_17" "green" >}} {{< bg "16" "logical_ddl_16" "green" >}} {{< bg "15" "logical_ddl_15" "green" >}} {{< bg "14" "logical_ddl_14" "green" >}} | `logical_ddl_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "18" "postgresql-18-logical-ddl" "green" >}} {{< bg "17" "postgresql-17-logical-ddl" "green" >}} {{< bg "16" "postgresql-16-logical-ddl" "green" >}} {{< bg "15" "postgresql-15-logical-ddl" "green" >}} {{< bg "14" "postgresql-14-logical-ddl" "green" >}} | `postgresql-$v-logical-ddl` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `logical_ddl` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "19" "logical_ddl_19" "green" >}} {{< bg "18" "logical_ddl_18" "green" >}} {{< bg "17" "logical_ddl_17" "green" >}} {{< bg "16" "logical_ddl_16" "green" >}} {{< bg "15" "logical_ddl_15" "green" >}} | `logical_ddl_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "19" "postgresql-19-logical-ddl" "green" >}} {{< bg "18" "postgresql-18-logical-ddl" "green" >}} {{< bg "17" "postgresql-17-logical-ddl" "green" >}} {{< bg "16" "postgresql-16-logical-ddl" "green" >}} {{< bg "15" "postgresql-15-logical-ddl" "green" >}} | `postgresql-$v-logical-ddl` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-logical-ddl : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-logical-ddl : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-logical-ddl : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-logical-ddl : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-logical-ddl : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-logical-ddl : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-logical-ddl : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-logical-ddl : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-logical-ddl : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-logical-ddl : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "logical_ddl_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "logical_ddl_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "logical_ddl_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-logical-ddl : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-logical-ddl : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `logical_ddl_19` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 24.5 KiB | [logical_ddl_19-0.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/logical_ddl_19-0.1.0-1PGSTY.el9.x86_64.rpm) |
+| `logical_ddl_19` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 24.4 KiB | [logical_ddl_19-0.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/logical_ddl_19-0.1.0-1PGSTY.el9.aarch64.rpm) |
+| `logical_ddl_19` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 24.4 KiB | [logical_ddl_19-0.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/logical_ddl_19-0.1.0-1PGSTY.el10.x86_64.rpm) |
+| `logical_ddl_19` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 24.3 KiB | [logical_ddl_19-0.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/logical_ddl_19-0.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-logical-ddl` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 15.5 KiB | [postgresql-19-logical-ddl_0.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-19-logical-ddl_0.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-logical-ddl` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 15.4 KiB | [postgresql-19-logical-ddl_0.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-19-logical-ddl_0.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-logical-ddl` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 15.5 KiB | [postgresql-19-logical-ddl_0.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-19-logical-ddl_0.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-logical-ddl` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 15.4 KiB | [postgresql-19-logical-ddl_0.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-19-logical-ddl_0.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-logical-ddl` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 16.2 KiB | [postgresql-19-logical-ddl_0.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-19-logical-ddl_0.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-logical-ddl` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 16.2 KiB | [postgresql-19-logical-ddl_0.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-19-logical-ddl_0.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-logical-ddl` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 16.1 KiB | [postgresql-19-logical-ddl_0.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-19-logical-ddl_0.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-logical-ddl` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 15.9 KiB | [postgresql-19-logical-ddl_0.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-19-logical-ddl_0.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-logical-ddl` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 16.2 KiB | [postgresql-19-logical-ddl_0.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-19-logical-ddl_0.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-logical-ddl` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 16.0 KiB | [postgresql-19-logical-ddl_0.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-19-logical-ddl_0.1.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `logical_ddl_18` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 17.1 KiB | [logical_ddl_18-0.1.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/logical_ddl_18-0.1.0-1PIGSTY.el8.x86_64.rpm) |
-| `logical_ddl_18` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 17.3 KiB | [logical_ddl_18-0.1.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/logical_ddl_18-0.1.0-1PIGSTY.el8.aarch64.rpm) |
-| `logical_ddl_18` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 17.0 KiB | [logical_ddl_18-0.1.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/logical_ddl_18-0.1.0-1PIGSTY.el9.x86_64.rpm) |
-| `logical_ddl_18` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 17.1 KiB | [logical_ddl_18-0.1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/logical_ddl_18-0.1.0-1PIGSTY.el9.aarch64.rpm) |
-| `logical_ddl_18` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 17.2 KiB | [logical_ddl_18-0.1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/logical_ddl_18-0.1.0-1PIGSTY.el10.x86_64.rpm) |
-| `logical_ddl_18` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 17.3 KiB | [logical_ddl_18-0.1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/logical_ddl_18-0.1.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-logical-ddl` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 15.3 KiB | [postgresql-18-logical-ddl_0.1.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-logical-ddl` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 15.3 KiB | [postgresql-18-logical-ddl_0.1.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-logical-ddl` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 15.3 KiB | [postgresql-18-logical-ddl_0.1.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-logical-ddl` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 15.3 KiB | [postgresql-18-logical-ddl_0.1.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-logical-ddl` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 16.0 KiB | [postgresql-18-logical-ddl_0.1.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-logical-ddl` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 16.1 KiB | [postgresql-18-logical-ddl_0.1.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-logical-ddl` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 16.0 KiB | [postgresql-18-logical-ddl_0.1.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-18-logical-ddl` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 15.7 KiB | [postgresql-18-logical-ddl_0.1.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-18-logical-ddl` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 16.1 KiB | [postgresql-18-logical-ddl_0.1.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-logical-ddl` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 15.9 KiB | [postgresql-18-logical-ddl_0.1.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PIGSTY~resolute_arm64.deb) |
+| `logical_ddl_18` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 24.0 KiB | [logical_ddl_18-0.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/logical_ddl_18-0.1.0-1PGSTY.el8.x86_64.rpm) |
+| `logical_ddl_18` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 24.2 KiB | [logical_ddl_18-0.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/logical_ddl_18-0.1.0-1PGSTY.el8.aarch64.rpm) |
+| `logical_ddl_18` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 24.4 KiB | [logical_ddl_18-0.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/logical_ddl_18-0.1.0-1PGSTY.el9.x86_64.rpm) |
+| `logical_ddl_18` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 24.4 KiB | [logical_ddl_18-0.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/logical_ddl_18-0.1.0-1PGSTY.el9.aarch64.rpm) |
+| `logical_ddl_18` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 24.4 KiB | [logical_ddl_18-0.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/logical_ddl_18-0.1.0-1PGSTY.el10.x86_64.rpm) |
+| `logical_ddl_18` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 24.3 KiB | [logical_ddl_18-0.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/logical_ddl_18-0.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-logical-ddl` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 15.5 KiB | [postgresql-18-logical-ddl_0.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-logical-ddl` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 15.4 KiB | [postgresql-18-logical-ddl_0.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-logical-ddl` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 15.4 KiB | [postgresql-18-logical-ddl_0.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-logical-ddl` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 15.4 KiB | [postgresql-18-logical-ddl_0.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-logical-ddl` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 16.1 KiB | [postgresql-18-logical-ddl_0.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-logical-ddl` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 16.2 KiB | [postgresql-18-logical-ddl_0.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-logical-ddl` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 16.1 KiB | [postgresql-18-logical-ddl_0.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-logical-ddl` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 15.9 KiB | [postgresql-18-logical-ddl_0.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-logical-ddl` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 16.2 KiB | [postgresql-18-logical-ddl_0.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-logical-ddl` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 16.0 KiB | [postgresql-18-logical-ddl_0.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-18-logical-ddl_0.1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -94,22 +117,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `logical_ddl_17` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 17.1 KiB | [logical_ddl_17-0.1.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/logical_ddl_17-0.1.0-1PIGSTY.el8.x86_64.rpm) |
-| `logical_ddl_17` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 17.3 KiB | [logical_ddl_17-0.1.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/logical_ddl_17-0.1.0-1PIGSTY.el8.aarch64.rpm) |
-| `logical_ddl_17` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 17.0 KiB | [logical_ddl_17-0.1.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/logical_ddl_17-0.1.0-1PIGSTY.el9.x86_64.rpm) |
-| `logical_ddl_17` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 17.1 KiB | [logical_ddl_17-0.1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/logical_ddl_17-0.1.0-1PIGSTY.el9.aarch64.rpm) |
-| `logical_ddl_17` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 17.2 KiB | [logical_ddl_17-0.1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/logical_ddl_17-0.1.0-1PIGSTY.el10.x86_64.rpm) |
-| `logical_ddl_17` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 17.3 KiB | [logical_ddl_17-0.1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/logical_ddl_17-0.1.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-logical-ddl` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 15.3 KiB | [postgresql-17-logical-ddl_0.1.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-logical-ddl` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 15.3 KiB | [postgresql-17-logical-ddl_0.1.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-logical-ddl` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 15.3 KiB | [postgresql-17-logical-ddl_0.1.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-17-logical-ddl` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 15.3 KiB | [postgresql-17-logical-ddl_0.1.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-17-logical-ddl` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 18.6 KiB | [postgresql-17-logical-ddl_0.1.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-logical-ddl` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 18.7 KiB | [postgresql-17-logical-ddl_0.1.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-logical-ddl` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 16.0 KiB | [postgresql-17-logical-ddl_0.1.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-17-logical-ddl` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 15.7 KiB | [postgresql-17-logical-ddl_0.1.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-17-logical-ddl` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 16.1 KiB | [postgresql-17-logical-ddl_0.1.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-17-logical-ddl` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 15.9 KiB | [postgresql-17-logical-ddl_0.1.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PIGSTY~resolute_arm64.deb) |
+| `logical_ddl_17` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 24.0 KiB | [logical_ddl_17-0.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/logical_ddl_17-0.1.0-1PGSTY.el8.x86_64.rpm) |
+| `logical_ddl_17` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 24.2 KiB | [logical_ddl_17-0.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/logical_ddl_17-0.1.0-1PGSTY.el8.aarch64.rpm) |
+| `logical_ddl_17` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 24.4 KiB | [logical_ddl_17-0.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/logical_ddl_17-0.1.0-1PGSTY.el9.x86_64.rpm) |
+| `logical_ddl_17` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 24.4 KiB | [logical_ddl_17-0.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/logical_ddl_17-0.1.0-1PGSTY.el9.aarch64.rpm) |
+| `logical_ddl_17` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 24.4 KiB | [logical_ddl_17-0.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/logical_ddl_17-0.1.0-1PGSTY.el10.x86_64.rpm) |
+| `logical_ddl_17` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 24.3 KiB | [logical_ddl_17-0.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/logical_ddl_17-0.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-logical-ddl` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 15.4 KiB | [postgresql-17-logical-ddl_0.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-logical-ddl` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 15.4 KiB | [postgresql-17-logical-ddl_0.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-logical-ddl` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 15.4 KiB | [postgresql-17-logical-ddl_0.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-logical-ddl` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 15.4 KiB | [postgresql-17-logical-ddl_0.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-logical-ddl` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 18.7 KiB | [postgresql-17-logical-ddl_0.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-logical-ddl` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 18.8 KiB | [postgresql-17-logical-ddl_0.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-logical-ddl` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 16.1 KiB | [postgresql-17-logical-ddl_0.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-logical-ddl` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 15.9 KiB | [postgresql-17-logical-ddl_0.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-logical-ddl` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 16.2 KiB | [postgresql-17-logical-ddl_0.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-logical-ddl` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 16.0 KiB | [postgresql-17-logical-ddl_0.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-17-logical-ddl_0.1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -117,22 +140,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `logical_ddl_16` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 17.1 KiB | [logical_ddl_16-0.1.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/logical_ddl_16-0.1.0-1PIGSTY.el8.x86_64.rpm) |
-| `logical_ddl_16` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 17.3 KiB | [logical_ddl_16-0.1.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/logical_ddl_16-0.1.0-1PIGSTY.el8.aarch64.rpm) |
-| `logical_ddl_16` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 17.0 KiB | [logical_ddl_16-0.1.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/logical_ddl_16-0.1.0-1PIGSTY.el9.x86_64.rpm) |
-| `logical_ddl_16` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 17.1 KiB | [logical_ddl_16-0.1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/logical_ddl_16-0.1.0-1PIGSTY.el9.aarch64.rpm) |
-| `logical_ddl_16` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 17.2 KiB | [logical_ddl_16-0.1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/logical_ddl_16-0.1.0-1PIGSTY.el10.x86_64.rpm) |
-| `logical_ddl_16` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 17.3 KiB | [logical_ddl_16-0.1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/logical_ddl_16-0.1.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-16-logical-ddl` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 15.3 KiB | [postgresql-16-logical-ddl_0.1.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-16-logical-ddl` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 15.2 KiB | [postgresql-16-logical-ddl_0.1.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-16-logical-ddl` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 15.3 KiB | [postgresql-16-logical-ddl_0.1.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-16-logical-ddl` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 15.3 KiB | [postgresql-16-logical-ddl_0.1.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-16-logical-ddl` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 18.5 KiB | [postgresql-16-logical-ddl_0.1.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-16-logical-ddl` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 18.6 KiB | [postgresql-16-logical-ddl_0.1.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-16-logical-ddl` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 16.0 KiB | [postgresql-16-logical-ddl_0.1.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-16-logical-ddl` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 15.7 KiB | [postgresql-16-logical-ddl_0.1.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-16-logical-ddl` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 16.1 KiB | [postgresql-16-logical-ddl_0.1.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-16-logical-ddl` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 15.9 KiB | [postgresql-16-logical-ddl_0.1.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PIGSTY~resolute_arm64.deb) |
+| `logical_ddl_16` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 24.0 KiB | [logical_ddl_16-0.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/logical_ddl_16-0.1.0-1PGSTY.el8.x86_64.rpm) |
+| `logical_ddl_16` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 24.2 KiB | [logical_ddl_16-0.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/logical_ddl_16-0.1.0-1PGSTY.el8.aarch64.rpm) |
+| `logical_ddl_16` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 24.4 KiB | [logical_ddl_16-0.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/logical_ddl_16-0.1.0-1PGSTY.el9.x86_64.rpm) |
+| `logical_ddl_16` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 24.4 KiB | [logical_ddl_16-0.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/logical_ddl_16-0.1.0-1PGSTY.el9.aarch64.rpm) |
+| `logical_ddl_16` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 24.4 KiB | [logical_ddl_16-0.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/logical_ddl_16-0.1.0-1PGSTY.el10.x86_64.rpm) |
+| `logical_ddl_16` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 24.3 KiB | [logical_ddl_16-0.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/logical_ddl_16-0.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-logical-ddl` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 15.4 KiB | [postgresql-16-logical-ddl_0.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-logical-ddl` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 15.4 KiB | [postgresql-16-logical-ddl_0.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-logical-ddl` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 15.4 KiB | [postgresql-16-logical-ddl_0.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-logical-ddl` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 15.4 KiB | [postgresql-16-logical-ddl_0.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-logical-ddl` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 18.6 KiB | [postgresql-16-logical-ddl_0.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-logical-ddl` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 18.7 KiB | [postgresql-16-logical-ddl_0.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-logical-ddl` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 16.1 KiB | [postgresql-16-logical-ddl_0.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-logical-ddl` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 15.9 KiB | [postgresql-16-logical-ddl_0.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-logical-ddl` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 16.2 KiB | [postgresql-16-logical-ddl_0.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-logical-ddl` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 16.0 KiB | [postgresql-16-logical-ddl_0.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-16-logical-ddl_0.1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -140,45 +163,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `logical_ddl_15` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 17.1 KiB | [logical_ddl_15-0.1.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/logical_ddl_15-0.1.0-1PIGSTY.el8.x86_64.rpm) |
-| `logical_ddl_15` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 17.3 KiB | [logical_ddl_15-0.1.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/logical_ddl_15-0.1.0-1PIGSTY.el8.aarch64.rpm) |
-| `logical_ddl_15` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 17.0 KiB | [logical_ddl_15-0.1.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/logical_ddl_15-0.1.0-1PIGSTY.el9.x86_64.rpm) |
-| `logical_ddl_15` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 17.1 KiB | [logical_ddl_15-0.1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/logical_ddl_15-0.1.0-1PIGSTY.el9.aarch64.rpm) |
-| `logical_ddl_15` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 17.2 KiB | [logical_ddl_15-0.1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/logical_ddl_15-0.1.0-1PIGSTY.el10.x86_64.rpm) |
-| `logical_ddl_15` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 17.3 KiB | [logical_ddl_15-0.1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/logical_ddl_15-0.1.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-15-logical-ddl` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 15.3 KiB | [postgresql-15-logical-ddl_0.1.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-15-logical-ddl` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 15.3 KiB | [postgresql-15-logical-ddl_0.1.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-15-logical-ddl` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 15.3 KiB | [postgresql-15-logical-ddl_0.1.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-15-logical-ddl` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 15.3 KiB | [postgresql-15-logical-ddl_0.1.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-15-logical-ddl` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 18.5 KiB | [postgresql-15-logical-ddl_0.1.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-15-logical-ddl` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 18.6 KiB | [postgresql-15-logical-ddl_0.1.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-15-logical-ddl` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 16.0 KiB | [postgresql-15-logical-ddl_0.1.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-15-logical-ddl` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 15.8 KiB | [postgresql-15-logical-ddl_0.1.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-15-logical-ddl` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 16.1 KiB | [postgresql-15-logical-ddl_0.1.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-15-logical-ddl` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 15.9 KiB | [postgresql-15-logical-ddl_0.1.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PIGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `logical_ddl_14` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 17.1 KiB | [logical_ddl_14-0.1.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/logical_ddl_14-0.1.0-1PIGSTY.el8.x86_64.rpm) |
-| `logical_ddl_14` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 17.3 KiB | [logical_ddl_14-0.1.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/logical_ddl_14-0.1.0-1PIGSTY.el8.aarch64.rpm) |
-| `logical_ddl_14` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 17.0 KiB | [logical_ddl_14-0.1.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/logical_ddl_14-0.1.0-1PIGSTY.el9.x86_64.rpm) |
-| `logical_ddl_14` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 17.1 KiB | [logical_ddl_14-0.1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/logical_ddl_14-0.1.0-1PIGSTY.el9.aarch64.rpm) |
-| `logical_ddl_14` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 17.2 KiB | [logical_ddl_14-0.1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/logical_ddl_14-0.1.0-1PIGSTY.el10.x86_64.rpm) |
-| `logical_ddl_14` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 17.3 KiB | [logical_ddl_14-0.1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/logical_ddl_14-0.1.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-14-logical-ddl` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 15.3 KiB | [postgresql-14-logical-ddl_0.1.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-14-logical-ddl_0.1.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-14-logical-ddl` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 15.3 KiB | [postgresql-14-logical-ddl_0.1.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-14-logical-ddl_0.1.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-14-logical-ddl` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 15.3 KiB | [postgresql-14-logical-ddl_0.1.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-14-logical-ddl_0.1.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-14-logical-ddl` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 15.3 KiB | [postgresql-14-logical-ddl_0.1.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-14-logical-ddl_0.1.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-14-logical-ddl` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 18.5 KiB | [postgresql-14-logical-ddl_0.1.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-14-logical-ddl_0.1.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-14-logical-ddl` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 18.5 KiB | [postgresql-14-logical-ddl_0.1.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-14-logical-ddl_0.1.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-14-logical-ddl` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 15.9 KiB | [postgresql-14-logical-ddl_0.1.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-14-logical-ddl_0.1.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-14-logical-ddl` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 15.7 KiB | [postgresql-14-logical-ddl_0.1.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-14-logical-ddl_0.1.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-14-logical-ddl` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 16.0 KiB | [postgresql-14-logical-ddl_0.1.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-14-logical-ddl_0.1.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-14-logical-ddl` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 15.9 KiB | [postgresql-14-logical-ddl_0.1.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-14-logical-ddl_0.1.0-1PIGSTY~resolute_arm64.deb) |
+| `logical_ddl_15` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 24.0 KiB | [logical_ddl_15-0.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/logical_ddl_15-0.1.0-1PGSTY.el8.x86_64.rpm) |
+| `logical_ddl_15` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 24.3 KiB | [logical_ddl_15-0.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/logical_ddl_15-0.1.0-1PGSTY.el8.aarch64.rpm) |
+| `logical_ddl_15` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 24.5 KiB | [logical_ddl_15-0.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/logical_ddl_15-0.1.0-1PGSTY.el9.x86_64.rpm) |
+| `logical_ddl_15` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 24.4 KiB | [logical_ddl_15-0.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/logical_ddl_15-0.1.0-1PGSTY.el9.aarch64.rpm) |
+| `logical_ddl_15` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 24.4 KiB | [logical_ddl_15-0.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/logical_ddl_15-0.1.0-1PGSTY.el10.x86_64.rpm) |
+| `logical_ddl_15` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 24.3 KiB | [logical_ddl_15-0.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/logical_ddl_15-0.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-logical-ddl` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 15.4 KiB | [postgresql-15-logical-ddl_0.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-logical-ddl` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 15.4 KiB | [postgresql-15-logical-ddl_0.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-logical-ddl` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 15.5 KiB | [postgresql-15-logical-ddl_0.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-logical-ddl` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 15.4 KiB | [postgresql-15-logical-ddl_0.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-logical-ddl` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 18.6 KiB | [postgresql-15-logical-ddl_0.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-logical-ddl` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 18.7 KiB | [postgresql-15-logical-ddl_0.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-logical-ddl` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 16.1 KiB | [postgresql-15-logical-ddl_0.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-logical-ddl` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 15.9 KiB | [postgresql-15-logical-ddl_0.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-logical-ddl` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 16.2 KiB | [postgresql-15-logical-ddl_0.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-logical-ddl` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 16.0 KiB | [postgresql-15-logical-ddl_0.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/logical-ddl/postgresql-15-logical-ddl_0.1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -187,7 +187,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/samedyildirim/logical_ddl" title="Repository" icon="github" subtitle="github.com/samedyildirim/logical_ddl" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="logical_ddl-0.1.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/logical_ddl-0.1.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="logical_ddl-0.1.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -207,13 +207,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install logical_ddl;		# install via package name, for the active PG version
+pig install logical_ddl;		# install by package name
 
+pig install logical_ddl -v 19;   # install for PG 19
 pig install logical_ddl -v 18;   # install for PG 18
 pig install logical_ddl -v 17;   # install for PG 17
 pig install logical_ddl -v 16;   # install for PG 16
 pig install logical_ddl -v 15;   # install for PG 15
-pig install logical_ddl -v 14;   # install for PG 14
 
 ```
 

@@ -3,21 +3,23 @@ title: "vchord"
 linkTitle: "vchord"
 description: "Vector database plugin for Postgres, written in Rust"
 weight: 1810
+pgext_generated: true
 categories: ["RAG"]
+packaged: true
 languages: ["Rust"]
 licenses: ["AGPL-3.0-only"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**vchord**](https://vchord.pgsty.com/docs/vchord/) : Vector database plugin for Postgres, written in Rust
+[**vchord**](https://vchord.pgsty.com/docs/vchord/) · Vector database plugin for Postgres, written in Rust
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **1810** | {{< badge content="vchord" link="https://vchord.pgsty.com/docs/vchord/" >}} | {{< ext "vchord" >}} | `1.3.0` | {{< category "RAG" >}} | {{< license "AGPL-3.0-only" >}} | {{< language "Rust" >}} |
+| **1810** | {{< badge content="vchord" link="https://vchord.pgsty.com/docs/vchord/" >}} | {{< ext "vchord" >}} | `1.5.0` | {{< category "RAG" >}} | {{< license "AGPL-3.0-only" >}} | {{< language "Rust" >}} |
 {.wide .expand}
 
 
@@ -32,61 +34,82 @@ page_width: full
 |   **Requires**    | {{< ext "vector" >}} |
 |   **See Also**    | {{< ext "vector" >}} {{< ext "vectorscale" >}} {{< ext "pgcontext" >}} {{< ext "vectorize" >}} {{< ext "pg_rrf" >}} {{< ext "pg_search" >}} {{< ext "vchord_bm25" >}} {{< ext "pg_bestmatch" >}} {{< ext "pgml" >}} {{< ext "pg4ml" >}} |
 
-> [!Note] PGSTY fork; requires vector and preload. Reissued 1.2.0 tag archive is byte-identical; 1.2.0-2PGSTY rebuilt and locally indexed across six RPM and ten DEB platforms, PG14-18. vchordg/halfvec scans can return distances out of order; explicitly rerank candidates when strict order is required. CDN sync pending.
+> [!Note] PGSTY fork; requires vector and preload; vchordg/halfvec scans can return distances out of order; rerank for strict order.
 
 
 ## Packages
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.3.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `vchord` | `vector` |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.3.0` | {{< bg "18" "vchord_18" "green" >}} {{< bg "17" "vchord_17" "green" >}} {{< bg "16" "vchord_16" "green" >}} {{< bg "15" "vchord_15" "green" >}} {{< bg "14" "vchord_14" "green" >}} | `vchord_$v` | `pgvector_$v` |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.3.0` | {{< bg "18" "postgresql-18-vchord" "green" >}} {{< bg "17" "postgresql-17-vchord" "green" >}} {{< bg "16" "postgresql-16-vchord" "green" >}} {{< bg "15" "postgresql-15-vchord" "green" >}} {{< bg "14" "postgresql-14-vchord" "green" >}} | `postgresql-$v-vchord` | `postgresql-$v-pgvector` |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.5.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `vchord` | `vector` |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.5.0` | {{< bg "19" "vchord_19" "green" >}} {{< bg "18" "vchord_18" "green" >}} {{< bg "17" "vchord_17" "green" >}} {{< bg "16" "vchord_16" "green" >}} {{< bg "15" "vchord_15" "green" >}} | `vchord_$v` | `pgvector_$v` |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.5.0` | {{< bg "19" "postgresql-19-vchord" "green" >}} {{< bg "18" "postgresql-18-vchord" "green" >}} {{< bg "17" "postgresql-17-vchord" "green" >}} {{< bg "16" "postgresql-16-vchord" "green" >}} {{< bg "15" "postgresql-15-vchord" "green" >}} | `postgresql-$v-vchord` | `postgresql-$v-pgvector` |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.3.0" "vchord_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.3.0" "vchord_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.3.0" "vchord_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.3.0" "vchord_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.3.0" "vchord_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.3.0" "vchord_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-14-vchord : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-14-vchord : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-14-vchord : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-14-vchord : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-14-vchord : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-14-vchord : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-14-vchord : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-14-vchord : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-14-vchord : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-15-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "postgresql-14-vchord : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "vchord_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.3.0" "vchord_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "vchord_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.3.0" "vchord_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.3.0" "vchord_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "vchord_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "vchord_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "vchord_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "vchord_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "vchord_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "vchord_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "vchord_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "vchord_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "vchord_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "vchord_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "vchord_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "vchord_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "vchord_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "vchord_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "vchord_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "vchord_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "vchord_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "vchord_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "vchord_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "vchord_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-vchord : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-vchord : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-vchord : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-vchord : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-vchord : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-vchord : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-vchord : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-vchord : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-vchord : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-vchord : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-vchord : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `vchord_19` | `1.5.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 3.5 MiB | [vchord_19-1.5.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/vchord_19-1.5.0-1PGSTY.el9.x86_64.rpm) |
+| `vchord_19` | `1.5.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.2 MiB | [vchord_19-1.5.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/vchord_19-1.5.0-1PGSTY.el9.aarch64.rpm) |
+| `vchord_19` | `1.5.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 3.6 MiB | [vchord_19-1.5.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/vchord_19-1.5.0-1PGSTY.el10.x86_64.rpm) |
+| `vchord_19` | `1.5.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.2 MiB | [vchord_19-1.5.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/vchord_19-1.5.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-vchord` | `1.5.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.6 MiB | [postgresql-19-vchord_1.5.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-19-vchord_1.5.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-vchord` | `1.5.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.1 MiB | [postgresql-19-vchord_1.5.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-19-vchord_1.5.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-vchord` | `1.5.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.6 MiB | [postgresql-19-vchord_1.5.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-19-vchord_1.5.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-vchord` | `1.5.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.1 MiB | [postgresql-19-vchord_1.5.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-19-vchord_1.5.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-vchord` | `1.5.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.9 MiB | [postgresql-19-vchord_1.5.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-19-vchord_1.5.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-vchord` | `1.5.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.5 MiB | [postgresql-19-vchord_1.5.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-19-vchord_1.5.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-vchord` | `1.5.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.9 MiB | [postgresql-19-vchord_1.5.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-19-vchord_1.5.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-vchord` | `1.5.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.5 MiB | [postgresql-19-vchord_1.5.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-19-vchord_1.5.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-vchord` | `1.5.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 2.8 MiB | [postgresql-19-vchord_1.5.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-19-vchord_1.5.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-vchord` | `1.5.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.5 MiB | [postgresql-19-vchord_1.5.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-19-vchord_1.5.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `vchord_18` | `1.3.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 3.4 MiB | [vchord_18-1.3.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/vchord_18-1.3.0-1PGSTY.el8.x86_64.rpm) |
 | `vchord_18` | `1.3.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 3.0 MiB | [vchord_18-1.3.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/vchord_18-1.3.0-1PGSTY.el8.aarch64.rpm) |
-| `vchord_18` | `1.3.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 3.4 MiB | [vchord_18-1.3.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/vchord_18-1.3.0-1PGSTY.el9.x86_64.rpm) |
-| `vchord_18` | `1.3.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.2 MiB | [vchord_18-1.3.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/vchord_18-1.3.0-1PGSTY.el9.aarch64.rpm) |
-| `vchord_18` | `1.3.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 3.4 MiB | [vchord_18-1.3.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/vchord_18-1.3.0-1PGSTY.el10.x86_64.rpm) |
-| `vchord_18` | `1.3.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.2 MiB | [vchord_18-1.3.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/vchord_18-1.3.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-vchord` | `1.3.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.9 MiB | [postgresql-18-vchord_1.3.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-18-vchord_1.3.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-vchord` | `1.3.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.5 MiB | [postgresql-18-vchord_1.3.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-18-vchord_1.3.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-vchord` | `1.3.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.9 MiB | [postgresql-18-vchord_1.3.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-18-vchord_1.3.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-vchord` | `1.3.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.5 MiB | [postgresql-18-vchord_1.3.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-18-vchord_1.3.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-vchord` | `1.3.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.2 MiB | [postgresql-18-vchord_1.3.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-18-vchord_1.3.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-vchord` | `1.3.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.0 MiB | [postgresql-18-vchord_1.3.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-18-vchord_1.3.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-vchord` | `1.3.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.2 MiB | [postgresql-18-vchord_1.3.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-18-vchord_1.3.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-vchord` | `1.3.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.0 MiB | [postgresql-18-vchord_1.3.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-18-vchord_1.3.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-vchord` | `1.3.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.1 MiB | [postgresql-18-vchord_1.3.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-18-vchord_1.3.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-vchord` | `1.3.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.9 MiB | [postgresql-18-vchord_1.3.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-18-vchord_1.3.0-1PGSTY~resolute_arm64.deb) |
+| `vchord_18` | `1.5.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 3.5 MiB | [vchord_18-1.5.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/vchord_18-1.5.0-1PGSTY.el9.x86_64.rpm) |
+| `vchord_18` | `1.5.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.2 MiB | [vchord_18-1.5.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/vchord_18-1.5.0-1PGSTY.el9.aarch64.rpm) |
+| `vchord_18` | `1.5.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 3.5 MiB | [vchord_18-1.5.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/vchord_18-1.5.0-1PGSTY.el10.x86_64.rpm) |
+| `vchord_18` | `1.5.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.2 MiB | [vchord_18-1.5.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/vchord_18-1.5.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-vchord` | `1.5.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.6 MiB | [postgresql-18-vchord_1.5.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-18-vchord_1.5.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-vchord` | `1.5.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.1 MiB | [postgresql-18-vchord_1.5.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-18-vchord_1.5.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-vchord` | `1.5.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.6 MiB | [postgresql-18-vchord_1.5.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-18-vchord_1.5.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-vchord` | `1.5.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.1 MiB | [postgresql-18-vchord_1.5.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-18-vchord_1.5.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-vchord` | `1.5.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.9 MiB | [postgresql-18-vchord_1.5.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-18-vchord_1.5.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-vchord` | `1.5.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.5 MiB | [postgresql-18-vchord_1.5.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-18-vchord_1.5.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-vchord` | `1.5.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.9 MiB | [postgresql-18-vchord_1.5.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-18-vchord_1.5.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-vchord` | `1.5.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.5 MiB | [postgresql-18-vchord_1.5.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-18-vchord_1.5.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-vchord` | `1.5.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 2.8 MiB | [postgresql-18-vchord_1.5.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-18-vchord_1.5.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-vchord` | `1.5.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.5 MiB | [postgresql-18-vchord_1.5.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-18-vchord_1.5.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -96,20 +119,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `vchord_17` | `1.3.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 3.4 MiB | [vchord_17-1.3.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/vchord_17-1.3.0-1PGSTY.el8.x86_64.rpm) |
 | `vchord_17` | `1.3.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 3.0 MiB | [vchord_17-1.3.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/vchord_17-1.3.0-1PGSTY.el8.aarch64.rpm) |
-| `vchord_17` | `1.3.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 3.4 MiB | [vchord_17-1.3.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/vchord_17-1.3.0-1PGSTY.el9.x86_64.rpm) |
-| `vchord_17` | `1.3.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.2 MiB | [vchord_17-1.3.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/vchord_17-1.3.0-1PGSTY.el9.aarch64.rpm) |
-| `vchord_17` | `1.3.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 3.4 MiB | [vchord_17-1.3.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/vchord_17-1.3.0-1PGSTY.el10.x86_64.rpm) |
-| `vchord_17` | `1.3.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.2 MiB | [vchord_17-1.3.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/vchord_17-1.3.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-vchord` | `1.3.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.9 MiB | [postgresql-17-vchord_1.3.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-17-vchord_1.3.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-vchord` | `1.3.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.5 MiB | [postgresql-17-vchord_1.3.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-17-vchord_1.3.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-vchord` | `1.3.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.9 MiB | [postgresql-17-vchord_1.3.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-17-vchord_1.3.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-vchord` | `1.3.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.5 MiB | [postgresql-17-vchord_1.3.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-17-vchord_1.3.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-vchord` | `1.3.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.2 MiB | [postgresql-17-vchord_1.3.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-17-vchord_1.3.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-vchord` | `1.3.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.0 MiB | [postgresql-17-vchord_1.3.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-17-vchord_1.3.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-vchord` | `1.3.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.2 MiB | [postgresql-17-vchord_1.3.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-17-vchord_1.3.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-vchord` | `1.3.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.0 MiB | [postgresql-17-vchord_1.3.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-17-vchord_1.3.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-vchord` | `1.3.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.1 MiB | [postgresql-17-vchord_1.3.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-17-vchord_1.3.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-vchord` | `1.3.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.9 MiB | [postgresql-17-vchord_1.3.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-17-vchord_1.3.0-1PGSTY~resolute_arm64.deb) |
+| `vchord_17` | `1.5.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 3.5 MiB | [vchord_17-1.5.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/vchord_17-1.5.0-1PGSTY.el9.x86_64.rpm) |
+| `vchord_17` | `1.5.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.2 MiB | [vchord_17-1.5.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/vchord_17-1.5.0-1PGSTY.el9.aarch64.rpm) |
+| `vchord_17` | `1.5.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 3.5 MiB | [vchord_17-1.5.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/vchord_17-1.5.0-1PGSTY.el10.x86_64.rpm) |
+| `vchord_17` | `1.5.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.2 MiB | [vchord_17-1.5.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/vchord_17-1.5.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-vchord` | `1.5.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.6 MiB | [postgresql-17-vchord_1.5.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-17-vchord_1.5.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-vchord` | `1.5.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.1 MiB | [postgresql-17-vchord_1.5.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-17-vchord_1.5.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-vchord` | `1.5.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.6 MiB | [postgresql-17-vchord_1.5.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-17-vchord_1.5.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-vchord` | `1.5.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.1 MiB | [postgresql-17-vchord_1.5.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-17-vchord_1.5.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-vchord` | `1.5.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.9 MiB | [postgresql-17-vchord_1.5.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-17-vchord_1.5.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-vchord` | `1.5.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.5 MiB | [postgresql-17-vchord_1.5.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-17-vchord_1.5.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-vchord` | `1.5.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.9 MiB | [postgresql-17-vchord_1.5.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-17-vchord_1.5.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-vchord` | `1.5.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.5 MiB | [postgresql-17-vchord_1.5.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-17-vchord_1.5.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-vchord` | `1.5.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 2.8 MiB | [postgresql-17-vchord_1.5.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-17-vchord_1.5.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-vchord` | `1.5.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.5 MiB | [postgresql-17-vchord_1.5.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-17-vchord_1.5.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -119,20 +142,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `vchord_16` | `1.3.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 3.3 MiB | [vchord_16-1.3.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/vchord_16-1.3.0-1PGSTY.el8.x86_64.rpm) |
 | `vchord_16` | `1.3.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 2.9 MiB | [vchord_16-1.3.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/vchord_16-1.3.0-1PGSTY.el8.aarch64.rpm) |
-| `vchord_16` | `1.3.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 3.4 MiB | [vchord_16-1.3.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/vchord_16-1.3.0-1PGSTY.el9.x86_64.rpm) |
-| `vchord_16` | `1.3.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.1 MiB | [vchord_16-1.3.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/vchord_16-1.3.0-1PGSTY.el9.aarch64.rpm) |
-| `vchord_16` | `1.3.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 3.4 MiB | [vchord_16-1.3.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/vchord_16-1.3.0-1PGSTY.el10.x86_64.rpm) |
-| `vchord_16` | `1.3.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.1 MiB | [vchord_16-1.3.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/vchord_16-1.3.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-16-vchord` | `1.3.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.9 MiB | [postgresql-16-vchord_1.3.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-16-vchord_1.3.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-16-vchord` | `1.3.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.5 MiB | [postgresql-16-vchord_1.3.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-16-vchord_1.3.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-16-vchord` | `1.3.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.9 MiB | [postgresql-16-vchord_1.3.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-16-vchord_1.3.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-16-vchord` | `1.3.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.5 MiB | [postgresql-16-vchord_1.3.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-16-vchord_1.3.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-16-vchord` | `1.3.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.1 MiB | [postgresql-16-vchord_1.3.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-16-vchord_1.3.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-16-vchord` | `1.3.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.9 MiB | [postgresql-16-vchord_1.3.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-16-vchord_1.3.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-16-vchord` | `1.3.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.1 MiB | [postgresql-16-vchord_1.3.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-16-vchord_1.3.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-vchord` | `1.3.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.9 MiB | [postgresql-16-vchord_1.3.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-16-vchord_1.3.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-16-vchord` | `1.3.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.1 MiB | [postgresql-16-vchord_1.3.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-16-vchord_1.3.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-16-vchord` | `1.3.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.9 MiB | [postgresql-16-vchord_1.3.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-16-vchord_1.3.0-1PGSTY~resolute_arm64.deb) |
+| `vchord_16` | `1.5.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 3.3 MiB | [vchord_16-1.5.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/vchord_16-1.5.0-1PGSTY.el9.x86_64.rpm) |
+| `vchord_16` | `1.5.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.0 MiB | [vchord_16-1.5.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/vchord_16-1.5.0-1PGSTY.el9.aarch64.rpm) |
+| `vchord_16` | `1.5.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 3.3 MiB | [vchord_16-1.5.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/vchord_16-1.5.0-1PGSTY.el10.x86_64.rpm) |
+| `vchord_16` | `1.5.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.0 MiB | [vchord_16-1.5.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/vchord_16-1.5.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-vchord` | `1.5.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.5 MiB | [postgresql-16-vchord_1.5.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-16-vchord_1.5.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-vchord` | `1.5.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.0 MiB | [postgresql-16-vchord_1.5.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-16-vchord_1.5.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-vchord` | `1.5.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.5 MiB | [postgresql-16-vchord_1.5.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-16-vchord_1.5.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-vchord` | `1.5.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.0 MiB | [postgresql-16-vchord_1.5.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-16-vchord_1.5.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-vchord` | `1.5.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.7 MiB | [postgresql-16-vchord_1.5.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-16-vchord_1.5.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-vchord` | `1.5.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.4 MiB | [postgresql-16-vchord_1.5.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-16-vchord_1.5.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-vchord` | `1.5.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.7 MiB | [postgresql-16-vchord_1.5.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-16-vchord_1.5.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-vchord` | `1.5.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.4 MiB | [postgresql-16-vchord_1.5.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-16-vchord_1.5.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-vchord` | `1.5.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 2.7 MiB | [postgresql-16-vchord_1.5.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-16-vchord_1.5.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-vchord` | `1.5.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.4 MiB | [postgresql-16-vchord_1.5.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-16-vchord_1.5.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -142,43 +165,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `vchord_15` | `1.3.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 3.3 MiB | [vchord_15-1.3.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/vchord_15-1.3.0-1PGSTY.el8.x86_64.rpm) |
 | `vchord_15` | `1.3.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 2.9 MiB | [vchord_15-1.3.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/vchord_15-1.3.0-1PGSTY.el8.aarch64.rpm) |
-| `vchord_15` | `1.3.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 3.3 MiB | [vchord_15-1.3.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/vchord_15-1.3.0-1PGSTY.el9.x86_64.rpm) |
-| `vchord_15` | `1.3.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.1 MiB | [vchord_15-1.3.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/vchord_15-1.3.0-1PGSTY.el9.aarch64.rpm) |
-| `vchord_15` | `1.3.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 3.3 MiB | [vchord_15-1.3.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/vchord_15-1.3.0-1PGSTY.el10.x86_64.rpm) |
-| `vchord_15` | `1.3.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.1 MiB | [vchord_15-1.3.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/vchord_15-1.3.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-15-vchord` | `1.3.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.9 MiB | [postgresql-15-vchord_1.3.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-15-vchord_1.3.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-15-vchord` | `1.3.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.5 MiB | [postgresql-15-vchord_1.3.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-15-vchord_1.3.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-15-vchord` | `1.3.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.9 MiB | [postgresql-15-vchord_1.3.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-15-vchord_1.3.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-15-vchord` | `1.3.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.5 MiB | [postgresql-15-vchord_1.3.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-15-vchord_1.3.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-15-vchord` | `1.3.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.1 MiB | [postgresql-15-vchord_1.3.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-15-vchord_1.3.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-15-vchord` | `1.3.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.9 MiB | [postgresql-15-vchord_1.3.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-15-vchord_1.3.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-15-vchord` | `1.3.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.1 MiB | [postgresql-15-vchord_1.3.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-15-vchord_1.3.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-15-vchord` | `1.3.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.9 MiB | [postgresql-15-vchord_1.3.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-15-vchord_1.3.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-15-vchord` | `1.3.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.1 MiB | [postgresql-15-vchord_1.3.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-15-vchord_1.3.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-15-vchord` | `1.3.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.9 MiB | [postgresql-15-vchord_1.3.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-15-vchord_1.3.0-1PGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `vchord_14` | `1.3.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 3.3 MiB | [vchord_14-1.3.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/vchord_14-1.3.0-1PGSTY.el8.x86_64.rpm) |
-| `vchord_14` | `1.3.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 2.9 MiB | [vchord_14-1.3.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/vchord_14-1.3.0-1PGSTY.el8.aarch64.rpm) |
-| `vchord_14` | `1.3.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 3.3 MiB | [vchord_14-1.3.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/vchord_14-1.3.0-1PGSTY.el9.x86_64.rpm) |
-| `vchord_14` | `1.3.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.1 MiB | [vchord_14-1.3.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/vchord_14-1.3.0-1PGSTY.el9.aarch64.rpm) |
-| `vchord_14` | `1.3.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 3.3 MiB | [vchord_14-1.3.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/vchord_14-1.3.0-1PGSTY.el10.x86_64.rpm) |
-| `vchord_14` | `1.3.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.1 MiB | [vchord_14-1.3.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/vchord_14-1.3.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-14-vchord` | `1.3.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.9 MiB | [postgresql-14-vchord_1.3.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-14-vchord_1.3.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-14-vchord` | `1.3.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.5 MiB | [postgresql-14-vchord_1.3.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-14-vchord_1.3.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-14-vchord` | `1.3.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.9 MiB | [postgresql-14-vchord_1.3.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-14-vchord_1.3.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-14-vchord` | `1.3.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.5 MiB | [postgresql-14-vchord_1.3.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-14-vchord_1.3.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-14-vchord` | `1.3.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.1 MiB | [postgresql-14-vchord_1.3.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-14-vchord_1.3.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-14-vchord` | `1.3.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.9 MiB | [postgresql-14-vchord_1.3.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-14-vchord_1.3.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-14-vchord` | `1.3.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.1 MiB | [postgresql-14-vchord_1.3.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-14-vchord_1.3.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-14-vchord` | `1.3.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.9 MiB | [postgresql-14-vchord_1.3.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-14-vchord_1.3.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-14-vchord` | `1.3.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.1 MiB | [postgresql-14-vchord_1.3.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-14-vchord_1.3.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-14-vchord` | `1.3.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.9 MiB | [postgresql-14-vchord_1.3.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-14-vchord_1.3.0-1PGSTY~resolute_arm64.deb) |
+| `vchord_15` | `1.5.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 3.3 MiB | [vchord_15-1.5.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/vchord_15-1.5.0-1PGSTY.el9.x86_64.rpm) |
+| `vchord_15` | `1.5.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.0 MiB | [vchord_15-1.5.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/vchord_15-1.5.0-1PGSTY.el9.aarch64.rpm) |
+| `vchord_15` | `1.5.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 3.3 MiB | [vchord_15-1.5.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/vchord_15-1.5.0-1PGSTY.el10.x86_64.rpm) |
+| `vchord_15` | `1.5.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.0 MiB | [vchord_15-1.5.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/vchord_15-1.5.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-vchord` | `1.5.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.5 MiB | [postgresql-15-vchord_1.5.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-15-vchord_1.5.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-vchord` | `1.5.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.0 MiB | [postgresql-15-vchord_1.5.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/v/vchord/postgresql-15-vchord_1.5.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-vchord` | `1.5.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.5 MiB | [postgresql-15-vchord_1.5.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-15-vchord_1.5.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-vchord` | `1.5.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.0 MiB | [postgresql-15-vchord_1.5.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/v/vchord/postgresql-15-vchord_1.5.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-vchord` | `1.5.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.7 MiB | [postgresql-15-vchord_1.5.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-15-vchord_1.5.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-vchord` | `1.5.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.4 MiB | [postgresql-15-vchord_1.5.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/v/vchord/postgresql-15-vchord_1.5.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-vchord` | `1.5.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.7 MiB | [postgresql-15-vchord_1.5.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-15-vchord_1.5.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-vchord` | `1.5.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.4 MiB | [postgresql-15-vchord_1.5.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/v/vchord/postgresql-15-vchord_1.5.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-vchord` | `1.5.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 2.7 MiB | [postgresql-15-vchord_1.5.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-15-vchord_1.5.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-vchord` | `1.5.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.4 MiB | [postgresql-15-vchord_1.5.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/v/vchord/postgresql-15-vchord_1.5.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -187,7 +187,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://vchord.pgsty.com/docs/vchord/" title="Repository" icon="link" subtitle="vchord.pgsty.com/docs/vchord/" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="vchord-1.3.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/vchord-1.5.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="vchord-1.5.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -207,13 +207,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install vchord;		# install via package name, for the active PG version
+pig install vchord;		# install by package name
 
+pig install vchord -v 19;   # install for PG 19
 pig install vchord -v 18;   # install for PG 18
 pig install vchord -v 17;   # install for PG 17
 pig install vchord -v 16;   # install for PG 16
 pig install vchord -v 15;   # install for PG 15
-pig install vchord -v 14;   # install for PG 14
 
 ```
 
@@ -235,6 +235,9 @@ CREATE EXTENSION vchord CASCADE; -- requires vector
 
 Sources:
 
+- [1.5.0 README](https://github.com/pgsty/vchord/blob/1.5.0/README.md)
+- [1.5.0 release](https://github.com/pgsty/vchord/blob/1.5.0/docs/release-notes/1.5.0.md)
+- [1.5.0 control](https://github.com/pgsty/vchord/blob/1.5.0/vchord.control)
 - [Installation and upgrades](https://vchord.pgsty.com/docs/vchord/getting-started/installation/)
 - [Partitioned vector indexes](https://vchord.pgsty.com/docs/vchord/usage/indexing/)
 - [Graph indexes and result ordering](https://vchord.pgsty.com/docs/vchord/usage/graph-index/)
@@ -244,7 +247,7 @@ Sources:
 - [1.2.0 release notes](https://vchord.pgsty.com/blog/release/vchord-1.2.0/)
 - [1.2.0 control file](https://github.com/pgsty/vchord/blob/1.2.0/vchord.control)
 
-`vchord` 1.2.0 provides approximate vector search on PostgreSQL 14–18. It uses pgvector's types and adds the partitioned `vchordrq` index and the disk graph `vchordg` index. It requires the `vector` extension, shared preloading, and superuser privileges to install. Graph indexing is documented as a preview feature.
+`vchord` 1.5.0 provides approximate vector search on PostgreSQL 15–19. It uses pgvector's types and adds the partitioned `vchordrq` index and the disk graph `vchordg` index. It requires the `vector` extension, shared preloading, and superuser privileges to install. Graph indexing is documented as a preview feature.
 
 ### Enable and Search
 
@@ -332,10 +335,24 @@ The query must return `ctid`; keep sequential scans enabled for the exact pass. 
 
 Keep normal vacuuming enabled: graph searches exclude deleted vertices after `VACUUM`, and index maintenance updates tuple/page statistics. `ANALYZE` alone does not rebuild or compact the index.
 
-Install matching 1.2.0 library and SQL files, restart PostgreSQL to load the new library, then update each database as the extension owner or an administrator:
+Install matching 1.5.0 library and SQL files, restart PostgreSQL to load the new library, then update each database as the extension owner or an administrator:
 
 ```sql
-ALTER EXTENSION vchord UPDATE TO '1.2.0';
+ALTER EXTENSION vchord UPDATE TO '1.5.0';
 ```
 
 The release provides upgrade paths from 0.2.0 through 1.1.1 without reindexing. Recheck representative rankings after upgrading: 1.2.0 fixes MaxSim candidate estimates, graph sphere filters, deleted-vertex visibility, and quantization edge cases, and raises the default reranking budget. The extension is relocatable; include its chosen schema in the search path or qualify its objects.
+
+### Version 1.4.0
+
+Version 1.4.0 supports PostgreSQL 15–19. PostgreSQL 14 requires a server upgrade first. Install matching files, restart PostgreSQL and apply `ALTER EXTENSION vchord UPDATE;` in each database.
+
+RQ filter key columns support equality, range and NULL conditions. `vchordrq.probes` selects initial lists; `vchordrq.max_probes` limits subsequent expansion and defaults to -1, allowing all lists. The initial probes are always honored. In 1.5.0, ordered keyed scans stream the initial probes and expand on demand; distances can decrease across refill rounds. Measure recall before lowering this cap.
+
+Ordinary 1.3.0 RQ indexes retain format 1001. A new index with filter key columns uses format 1003. Before returning to a 1.3.0 binary, remove keyed indexes under 1.4.0 and restore a compatible extension catalog or backup. A binary downgrade alone is insufficient. Sphere scans through both index methods remain approximate; use a verified sequential plan when every matching row is required.
+
+### Version 1.5.0 Maintenance
+
+Version 1.5.0 reads 1.4.0 indexes in place and retains their SQL objects and on-disk formats. Recheck ordering and recall for keyed RQ queries as well as graph queries; explicitly sort materialized candidates when strict ordering is required. Sphere rechecks, nullable-vector scans, prepared queries and prefiltering receive correctness fixes.
+
+Graph insertion and VACUUM connectivity are repaired. If an older VACUUM already removed an entire graph region, rebuild that affected index with `REINDEX INDEX CONCURRENTLY index_name;`; installing the new code cannot recreate links already lost.

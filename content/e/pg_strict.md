@@ -3,21 +3,23 @@ title: "pg_strict"
 linkTitle: "pg_strict"
 description: "Prevent dangerous UPDATE and DELETE without WHERE clause"
 weight: 5830
+pgext_generated: true
 categories: ["ADMIN"]
+packaged: true
 languages: ["Rust"]
 licenses: ["MIT"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_strict**](https://github.com/spa5k/pg_strict) : Prevent dangerous UPDATE and DELETE without WHERE clause
+[**pg_strict**](https://github.com/spa5k/pg_strict) · Prevent dangerous UPDATE and DELETE without WHERE clause
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **5830** | {{< badge content="pg_strict" link="https://github.com/spa5k/pg_strict" >}} | {{< ext "pg_strict" >}} | `1.0.5` | {{< category "ADMIN" >}} | {{< license "MIT" >}} | {{< language "Rust" >}} |
+| **5830** | {{< badge content="pg_strict" link="https://github.com/spa5k/pg_strict" >}} | {{< ext "pg_strict" >}} | `1.1.0` | {{< category "ADMIN" >}} | {{< license "MIT" >}} | {{< language "Rust" >}} |
 {.wide .expand}
 
 
@@ -31,59 +33,82 @@ page_width: full
 |:-----------------:|:----|
 |   **See Also**    | {{< ext "safeupdate" >}} {{< ext "pg_savior" >}} {{< ext "pg_drop_events" >}} {{< ext "table_log" >}} {{< ext "block_copy_command" >}} {{< ext "pg_kpart" >}} {{< ext "plan_filter" >}} |
 
+> [!Note] No SQL update path from 1.0.5.
+
 
 ## Packages
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.5` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pg_strict` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.5` | {{< bg "18" "pg_strict_18" "green" >}} {{< bg "17" "pg_strict_17" "green" >}} {{< bg "16" "pg_strict_16" "green" >}} {{< bg "15" "pg_strict_15" "green" >}} {{< bg "14" "pg_strict_14" "green" >}} | `pg_strict_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.5` | {{< bg "18" "postgresql-18-pg-strict" "green" >}} {{< bg "17" "postgresql-17-pg-strict" "green" >}} {{< bg "16" "postgresql-16-pg-strict" "green" >}} {{< bg "15" "postgresql-15-pg-strict" "green" >}} {{< bg "14" "postgresql-14-pg-strict" "green" >}} | `postgresql-$v-pg-strict` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.1.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_strict` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.1.0` | {{< bg "19" "pg_strict_19" "green" >}} {{< bg "18" "pg_strict_18" "green" >}} {{< bg "17" "pg_strict_17" "green" >}} {{< bg "16" "pg_strict_16" "green" >}} {{< bg "15" "pg_strict_15" "green" >}} | `pg_strict_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.1.0` | {{< bg "19" "postgresql-19-pg-strict" "green" >}} {{< bg "18" "postgresql-18-pg-strict" "green" >}} {{< bg "17" "postgresql-17-pg-strict" "green" >}} {{< bg "16" "postgresql-16-pg-strict" "green" >}} {{< bg "15" "postgresql-15-pg-strict" "green" >}} | `postgresql-$v-pg-strict` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "pg_strict_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-15-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-14-pg-strict : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-15-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-14-pg-strict : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-15-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-14-pg-strict : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-15-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-14-pg-strict : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-15-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-14-pg-strict : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-15-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-14-pg-strict : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-15-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-14-pg-strict : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-15-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-14-pg-strict : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-15-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-14-pg-strict : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-15-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.5" "postgresql-14-pg-strict : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_strict_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_strict_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_strict_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-strict : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-strict : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-strict : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-strict : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-strict : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-strict : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-strict : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-strict : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-strict : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-17-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-16-pg-strict : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-15-pg-strict : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_strict_19` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 754.2 KiB | [pg_strict_19-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_strict_19-1.1.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_strict_19` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 717.8 KiB | [pg_strict_19-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_strict_19-1.1.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_strict_19` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 757.6 KiB | [pg_strict_19-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_strict_19-1.1.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_strict_19` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 718.5 KiB | [pg_strict_19-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_strict_19-1.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-pg-strict` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 602.1 KiB | [postgresql-19-pg-strict_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-19-pg-strict_1.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-pg-strict` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 524.0 KiB | [postgresql-19-pg-strict_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-19-pg-strict_1.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-pg-strict` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 602.2 KiB | [postgresql-19-pg-strict_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-19-pg-strict_1.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-pg-strict` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 524.7 KiB | [postgresql-19-pg-strict_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-19-pg-strict_1.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-pg-strict` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 670.8 KiB | [postgresql-19-pg-strict_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-19-pg-strict_1.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-pg-strict` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 621.0 KiB | [postgresql-19-pg-strict_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-19-pg-strict_1.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-pg-strict` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 662.6 KiB | [postgresql-19-pg-strict_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-19-pg-strict_1.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-pg-strict` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 614.0 KiB | [postgresql-19-pg-strict_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-19-pg-strict_1.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-pg-strict` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 658.3 KiB | [postgresql-19-pg-strict_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-19-pg-strict_1.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-pg-strict` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 612.8 KiB | [postgresql-19-pg-strict_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-19-pg-strict_1.1.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_strict_18` | `1.0.5` | [el8.x86_64](/os/el8.x86_64) | pigsty | 863.8 KiB | [pg_strict_18-1.0.5-3PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_strict_18-1.0.5-3PIGSTY.el8.x86_64.rpm) |
-| `pg_strict_18` | `1.0.5` | [el8.aarch64](/os/el8.aarch64) | pigsty | 776.2 KiB | [pg_strict_18-1.0.5-3PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_strict_18-1.0.5-3PIGSTY.el8.aarch64.rpm) |
-| `pg_strict_18` | `1.0.5` | [el9.x86_64](/os/el9.x86_64) | pigsty | 872.1 KiB | [pg_strict_18-1.0.5-3PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_strict_18-1.0.5-3PIGSTY.el9.x86_64.rpm) |
-| `pg_strict_18` | `1.0.5` | [el9.aarch64](/os/el9.aarch64) | pigsty | 822.9 KiB | [pg_strict_18-1.0.5-3PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_strict_18-1.0.5-3PIGSTY.el9.aarch64.rpm) |
-| `pg_strict_18` | `1.0.5` | [el10.x86_64](/os/el10.x86_64) | pigsty | 872.0 KiB | [pg_strict_18-1.0.5-3PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_strict_18-1.0.5-3PIGSTY.el10.x86_64.rpm) |
-| `pg_strict_18` | `1.0.5` | [el10.aarch64](/os/el10.aarch64) | pigsty | 801.3 KiB | [pg_strict_18-1.0.5-3PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_strict_18-1.0.5-3PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pg-strict` | `1.0.5` | [d12.x86_64](/os/d12.x86_64) | pigsty | 689.2 KiB | [postgresql-18-pg-strict_1.0.5-3PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pg-strict` | `1.0.5` | [d12.aarch64](/os/d12.aarch64) | pigsty | 575.6 KiB | [postgresql-18-pg-strict_1.0.5-3PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pg-strict` | `1.0.5` | [d13.x86_64](/os/d13.x86_64) | pigsty | 689.7 KiB | [postgresql-18-pg-strict_1.0.5-3PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-pg-strict` | `1.0.5` | [d13.aarch64](/os/d13.aarch64) | pigsty | 576.3 KiB | [postgresql-18-pg-strict_1.0.5-3PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-pg-strict` | `1.0.5` | [u22.x86_64](/os/u22.x86_64) | pigsty | 769.8 KiB | [postgresql-18-pg-strict_1.0.5-3PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-pg-strict` | `1.0.5` | [u22.aarch64](/os/u22.aarch64) | pigsty | 678.9 KiB | [postgresql-18-pg-strict_1.0.5-3PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-pg-strict` | `1.0.5` | [u24.x86_64](/os/u24.x86_64) | pigsty | 760.3 KiB | [postgresql-18-pg-strict_1.0.5-3PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~noble_amd64.deb) |
-| `postgresql-18-pg-strict` | `1.0.5` | [u24.aarch64](/os/u24.aarch64) | pigsty | 671.7 KiB | [postgresql-18-pg-strict_1.0.5-3PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~noble_arm64.deb) |
-| `postgresql-18-pg-strict` | `1.0.5` | [u26.x86_64](/os/u26.x86_64) | pigsty | 754.8 KiB | [postgresql-18-pg-strict_1.0.5-3PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-pg-strict` | `1.0.5` | [u26.aarch64](/os/u26.aarch64) | pigsty | 670.7 KiB | [postgresql-18-pg-strict_1.0.5-3PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-18-pg-strict_1.0.5-3PIGSTY~resolute_arm64.deb) |
+| `pg_strict_18` | `1.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 732.6 KiB | [pg_strict_18-1.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_strict_18-1.1.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_strict_18` | `1.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 669.6 KiB | [pg_strict_18-1.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_strict_18-1.1.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_strict_18` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 752.2 KiB | [pg_strict_18-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_strict_18-1.1.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_strict_18` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 713.9 KiB | [pg_strict_18-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_strict_18-1.1.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_strict_18` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 755.5 KiB | [pg_strict_18-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_strict_18-1.1.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_strict_18` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 714.9 KiB | [pg_strict_18-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_strict_18-1.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-pg-strict` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 600.2 KiB | [postgresql-18-pg-strict_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-18-pg-strict_1.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-pg-strict` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 523.1 KiB | [postgresql-18-pg-strict_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-18-pg-strict_1.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pg-strict` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 599.9 KiB | [postgresql-18-pg-strict_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-18-pg-strict_1.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-pg-strict` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 524.7 KiB | [postgresql-18-pg-strict_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-18-pg-strict_1.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-pg-strict` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 666.3 KiB | [postgresql-18-pg-strict_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-18-pg-strict_1.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pg-strict` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 618.5 KiB | [postgresql-18-pg-strict_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-18-pg-strict_1.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pg-strict` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 659.2 KiB | [postgresql-18-pg-strict_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-18-pg-strict_1.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-pg-strict` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 612.0 KiB | [postgresql-18-pg-strict_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-18-pg-strict_1.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-pg-strict` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 656.0 KiB | [postgresql-18-pg-strict_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-18-pg-strict_1.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pg-strict` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 610.6 KiB | [postgresql-18-pg-strict_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-18-pg-strict_1.1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -91,22 +116,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_strict_17` | `1.0.5` | [el8.x86_64](/os/el8.x86_64) | pigsty | 860.9 KiB | [pg_strict_17-1.0.5-3PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_strict_17-1.0.5-3PIGSTY.el8.x86_64.rpm) |
-| `pg_strict_17` | `1.0.5` | [el8.aarch64](/os/el8.aarch64) | pigsty | 773.1 KiB | [pg_strict_17-1.0.5-3PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_strict_17-1.0.5-3PIGSTY.el8.aarch64.rpm) |
-| `pg_strict_17` | `1.0.5` | [el9.x86_64](/os/el9.x86_64) | pigsty | 869.9 KiB | [pg_strict_17-1.0.5-3PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_strict_17-1.0.5-3PIGSTY.el9.x86_64.rpm) |
-| `pg_strict_17` | `1.0.5` | [el9.aarch64](/os/el9.aarch64) | pigsty | 819.5 KiB | [pg_strict_17-1.0.5-3PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_strict_17-1.0.5-3PIGSTY.el9.aarch64.rpm) |
-| `pg_strict_17` | `1.0.5` | [el10.x86_64](/os/el10.x86_64) | pigsty | 871.6 KiB | [pg_strict_17-1.0.5-3PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_strict_17-1.0.5-3PIGSTY.el10.x86_64.rpm) |
-| `pg_strict_17` | `1.0.5` | [el10.aarch64](/os/el10.aarch64) | pigsty | 800.5 KiB | [pg_strict_17-1.0.5-3PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_strict_17-1.0.5-3PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pg-strict` | `1.0.5` | [d12.x86_64](/os/d12.x86_64) | pigsty | 687.8 KiB | [postgresql-17-pg-strict_1.0.5-3PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pg-strict` | `1.0.5` | [d12.aarch64](/os/d12.aarch64) | pigsty | 574.3 KiB | [postgresql-17-pg-strict_1.0.5-3PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pg-strict` | `1.0.5` | [d13.x86_64](/os/d13.x86_64) | pigsty | 687.2 KiB | [postgresql-17-pg-strict_1.0.5-3PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~trixie_amd64.deb) |
-| `postgresql-17-pg-strict` | `1.0.5` | [d13.aarch64](/os/d13.aarch64) | pigsty | 574.8 KiB | [postgresql-17-pg-strict_1.0.5-3PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~trixie_arm64.deb) |
-| `postgresql-17-pg-strict` | `1.0.5` | [u22.x86_64](/os/u22.x86_64) | pigsty | 768.1 KiB | [postgresql-17-pg-strict_1.0.5-3PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-pg-strict` | `1.0.5` | [u22.aarch64](/os/u22.aarch64) | pigsty | 678.1 KiB | [postgresql-17-pg-strict_1.0.5-3PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-pg-strict` | `1.0.5` | [u24.x86_64](/os/u24.x86_64) | pigsty | 758.0 KiB | [postgresql-17-pg-strict_1.0.5-3PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~noble_amd64.deb) |
-| `postgresql-17-pg-strict` | `1.0.5` | [u24.aarch64](/os/u24.aarch64) | pigsty | 670.0 KiB | [postgresql-17-pg-strict_1.0.5-3PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~noble_arm64.deb) |
-| `postgresql-17-pg-strict` | `1.0.5` | [u26.x86_64](/os/u26.x86_64) | pigsty | 753.0 KiB | [postgresql-17-pg-strict_1.0.5-3PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~resolute_amd64.deb) |
-| `postgresql-17-pg-strict` | `1.0.5` | [u26.aarch64](/os/u26.aarch64) | pigsty | 668.2 KiB | [postgresql-17-pg-strict_1.0.5-3PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-17-pg-strict_1.0.5-3PIGSTY~resolute_arm64.deb) |
+| `pg_strict_17` | `1.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 729.7 KiB | [pg_strict_17-1.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_strict_17-1.1.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_strict_17` | `1.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 666.6 KiB | [pg_strict_17-1.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_strict_17-1.1.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_strict_17` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 747.9 KiB | [pg_strict_17-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_strict_17-1.1.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_strict_17` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 709.3 KiB | [pg_strict_17-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_strict_17-1.1.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_strict_17` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 747.9 KiB | [pg_strict_17-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_strict_17-1.1.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_strict_17` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 710.7 KiB | [pg_strict_17-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_strict_17-1.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-pg-strict` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 597.1 KiB | [postgresql-17-pg-strict_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-17-pg-strict_1.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-pg-strict` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 520.1 KiB | [postgresql-17-pg-strict_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-17-pg-strict_1.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-pg-strict` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 597.6 KiB | [postgresql-17-pg-strict_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-17-pg-strict_1.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-pg-strict` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 520.8 KiB | [postgresql-17-pg-strict_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-17-pg-strict_1.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-pg-strict` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 664.4 KiB | [postgresql-17-pg-strict_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-17-pg-strict_1.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-pg-strict` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 615.9 KiB | [postgresql-17-pg-strict_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-17-pg-strict_1.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-pg-strict` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 657.5 KiB | [postgresql-17-pg-strict_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-17-pg-strict_1.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-pg-strict` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 608.1 KiB | [postgresql-17-pg-strict_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-17-pg-strict_1.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-pg-strict` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 653.8 KiB | [postgresql-17-pg-strict_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-17-pg-strict_1.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-pg-strict` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 607.1 KiB | [postgresql-17-pg-strict_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-17-pg-strict_1.1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -114,22 +139,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_strict_16` | `1.0.5` | [el8.x86_64](/os/el8.x86_64) | pigsty | 859.5 KiB | [pg_strict_16-1.0.5-3PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_strict_16-1.0.5-3PIGSTY.el8.x86_64.rpm) |
-| `pg_strict_16` | `1.0.5` | [el8.aarch64](/os/el8.aarch64) | pigsty | 771.1 KiB | [pg_strict_16-1.0.5-3PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_strict_16-1.0.5-3PIGSTY.el8.aarch64.rpm) |
-| `pg_strict_16` | `1.0.5` | [el9.x86_64](/os/el9.x86_64) | pigsty | 864.4 KiB | [pg_strict_16-1.0.5-3PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_strict_16-1.0.5-3PIGSTY.el9.x86_64.rpm) |
-| `pg_strict_16` | `1.0.5` | [el9.aarch64](/os/el9.aarch64) | pigsty | 817.4 KiB | [pg_strict_16-1.0.5-3PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_strict_16-1.0.5-3PIGSTY.el9.aarch64.rpm) |
-| `pg_strict_16` | `1.0.5` | [el10.x86_64](/os/el10.x86_64) | pigsty | 869.2 KiB | [pg_strict_16-1.0.5-3PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_strict_16-1.0.5-3PIGSTY.el10.x86_64.rpm) |
-| `pg_strict_16` | `1.0.5` | [el10.aarch64](/os/el10.aarch64) | pigsty | 800.1 KiB | [pg_strict_16-1.0.5-3PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_strict_16-1.0.5-3PIGSTY.el10.aarch64.rpm) |
-| `postgresql-16-pg-strict` | `1.0.5` | [d12.x86_64](/os/d12.x86_64) | pigsty | 686.5 KiB | [postgresql-16-pg-strict_1.0.5-3PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~bookworm_amd64.deb) |
-| `postgresql-16-pg-strict` | `1.0.5` | [d12.aarch64](/os/d12.aarch64) | pigsty | 573.6 KiB | [postgresql-16-pg-strict_1.0.5-3PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~bookworm_arm64.deb) |
-| `postgresql-16-pg-strict` | `1.0.5` | [d13.x86_64](/os/d13.x86_64) | pigsty | 687.0 KiB | [postgresql-16-pg-strict_1.0.5-3PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~trixie_amd64.deb) |
-| `postgresql-16-pg-strict` | `1.0.5` | [d13.aarch64](/os/d13.aarch64) | pigsty | 573.7 KiB | [postgresql-16-pg-strict_1.0.5-3PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~trixie_arm64.deb) |
-| `postgresql-16-pg-strict` | `1.0.5` | [u22.x86_64](/os/u22.x86_64) | pigsty | 765.3 KiB | [postgresql-16-pg-strict_1.0.5-3PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~jammy_amd64.deb) |
-| `postgresql-16-pg-strict` | `1.0.5` | [u22.aarch64](/os/u22.aarch64) | pigsty | 676.4 KiB | [postgresql-16-pg-strict_1.0.5-3PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~jammy_arm64.deb) |
-| `postgresql-16-pg-strict` | `1.0.5` | [u24.x86_64](/os/u24.x86_64) | pigsty | 757.4 KiB | [postgresql-16-pg-strict_1.0.5-3PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~noble_amd64.deb) |
-| `postgresql-16-pg-strict` | `1.0.5` | [u24.aarch64](/os/u24.aarch64) | pigsty | 668.7 KiB | [postgresql-16-pg-strict_1.0.5-3PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~noble_arm64.deb) |
-| `postgresql-16-pg-strict` | `1.0.5` | [u26.x86_64](/os/u26.x86_64) | pigsty | 752.1 KiB | [postgresql-16-pg-strict_1.0.5-3PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~resolute_amd64.deb) |
-| `postgresql-16-pg-strict` | `1.0.5` | [u26.aarch64](/os/u26.aarch64) | pigsty | 667.0 KiB | [postgresql-16-pg-strict_1.0.5-3PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-16-pg-strict_1.0.5-3PIGSTY~resolute_arm64.deb) |
+| `pg_strict_16` | `1.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 728.0 KiB | [pg_strict_16-1.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_strict_16-1.1.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_strict_16` | `1.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 664.3 KiB | [pg_strict_16-1.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_strict_16-1.1.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_strict_16` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 743.1 KiB | [pg_strict_16-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_strict_16-1.1.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_strict_16` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 708.0 KiB | [pg_strict_16-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_strict_16-1.1.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_strict_16` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 747.4 KiB | [pg_strict_16-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_strict_16-1.1.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_strict_16` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 708.4 KiB | [pg_strict_16-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_strict_16-1.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-pg-strict` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 596.5 KiB | [postgresql-16-pg-strict_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-16-pg-strict_1.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-pg-strict` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 521.5 KiB | [postgresql-16-pg-strict_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-16-pg-strict_1.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-pg-strict` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 596.6 KiB | [postgresql-16-pg-strict_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-16-pg-strict_1.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-pg-strict` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 520.5 KiB | [postgresql-16-pg-strict_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-16-pg-strict_1.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-pg-strict` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 663.3 KiB | [postgresql-16-pg-strict_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-16-pg-strict_1.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-pg-strict` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 614.8 KiB | [postgresql-16-pg-strict_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-16-pg-strict_1.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-pg-strict` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 655.9 KiB | [postgresql-16-pg-strict_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-16-pg-strict_1.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-pg-strict` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 607.4 KiB | [postgresql-16-pg-strict_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-16-pg-strict_1.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-pg-strict` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 652.9 KiB | [postgresql-16-pg-strict_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-16-pg-strict_1.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-pg-strict` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 606.4 KiB | [postgresql-16-pg-strict_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-16-pg-strict_1.1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -137,45 +162,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_strict_15` | `1.0.5` | [el8.x86_64](/os/el8.x86_64) | pigsty | 850.0 KiB | [pg_strict_15-1.0.5-3PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_strict_15-1.0.5-3PIGSTY.el8.x86_64.rpm) |
-| `pg_strict_15` | `1.0.5` | [el8.aarch64](/os/el8.aarch64) | pigsty | 762.0 KiB | [pg_strict_15-1.0.5-3PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_strict_15-1.0.5-3PIGSTY.el8.aarch64.rpm) |
-| `pg_strict_15` | `1.0.5` | [el9.x86_64](/os/el9.x86_64) | pigsty | 858.7 KiB | [pg_strict_15-1.0.5-3PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_strict_15-1.0.5-3PIGSTY.el9.x86_64.rpm) |
-| `pg_strict_15` | `1.0.5` | [el9.aarch64](/os/el9.aarch64) | pigsty | 807.5 KiB | [pg_strict_15-1.0.5-3PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_strict_15-1.0.5-3PIGSTY.el9.aarch64.rpm) |
-| `pg_strict_15` | `1.0.5` | [el10.x86_64](/os/el10.x86_64) | pigsty | 858.7 KiB | [pg_strict_15-1.0.5-3PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_strict_15-1.0.5-3PIGSTY.el10.x86_64.rpm) |
-| `pg_strict_15` | `1.0.5` | [el10.aarch64](/os/el10.aarch64) | pigsty | 796.8 KiB | [pg_strict_15-1.0.5-3PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_strict_15-1.0.5-3PIGSTY.el10.aarch64.rpm) |
-| `postgresql-15-pg-strict` | `1.0.5` | [d12.x86_64](/os/d12.x86_64) | pigsty | 680.2 KiB | [postgresql-15-pg-strict_1.0.5-3PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~bookworm_amd64.deb) |
-| `postgresql-15-pg-strict` | `1.0.5` | [d12.aarch64](/os/d12.aarch64) | pigsty | 569.4 KiB | [postgresql-15-pg-strict_1.0.5-3PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~bookworm_arm64.deb) |
-| `postgresql-15-pg-strict` | `1.0.5` | [d13.x86_64](/os/d13.x86_64) | pigsty | 680.4 KiB | [postgresql-15-pg-strict_1.0.5-3PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~trixie_amd64.deb) |
-| `postgresql-15-pg-strict` | `1.0.5` | [d13.aarch64](/os/d13.aarch64) | pigsty | 569.4 KiB | [postgresql-15-pg-strict_1.0.5-3PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~trixie_arm64.deb) |
-| `postgresql-15-pg-strict` | `1.0.5` | [u22.x86_64](/os/u22.x86_64) | pigsty | 757.3 KiB | [postgresql-15-pg-strict_1.0.5-3PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~jammy_amd64.deb) |
-| `postgresql-15-pg-strict` | `1.0.5` | [u22.aarch64](/os/u22.aarch64) | pigsty | 669.7 KiB | [postgresql-15-pg-strict_1.0.5-3PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~jammy_arm64.deb) |
-| `postgresql-15-pg-strict` | `1.0.5` | [u24.x86_64](/os/u24.x86_64) | pigsty | 749.5 KiB | [postgresql-15-pg-strict_1.0.5-3PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~noble_amd64.deb) |
-| `postgresql-15-pg-strict` | `1.0.5` | [u24.aarch64](/os/u24.aarch64) | pigsty | 663.1 KiB | [postgresql-15-pg-strict_1.0.5-3PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~noble_arm64.deb) |
-| `postgresql-15-pg-strict` | `1.0.5` | [u26.x86_64](/os/u26.x86_64) | pigsty | 745.4 KiB | [postgresql-15-pg-strict_1.0.5-3PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~resolute_amd64.deb) |
-| `postgresql-15-pg-strict` | `1.0.5` | [u26.aarch64](/os/u26.aarch64) | pigsty | 661.4 KiB | [postgresql-15-pg-strict_1.0.5-3PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-15-pg-strict_1.0.5-3PIGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_strict_14` | `1.0.5` | [el8.x86_64](/os/el8.x86_64) | pigsty | 847.9 KiB | [pg_strict_14-1.0.5-3PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_strict_14-1.0.5-3PIGSTY.el8.x86_64.rpm) |
-| `pg_strict_14` | `1.0.5` | [el8.aarch64](/os/el8.aarch64) | pigsty | 759.4 KiB | [pg_strict_14-1.0.5-3PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_strict_14-1.0.5-3PIGSTY.el8.aarch64.rpm) |
-| `pg_strict_14` | `1.0.5` | [el9.x86_64](/os/el9.x86_64) | pigsty | 856.5 KiB | [pg_strict_14-1.0.5-3PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_strict_14-1.0.5-3PIGSTY.el9.x86_64.rpm) |
-| `pg_strict_14` | `1.0.5` | [el9.aarch64](/os/el9.aarch64) | pigsty | 805.9 KiB | [pg_strict_14-1.0.5-3PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_strict_14-1.0.5-3PIGSTY.el9.aarch64.rpm) |
-| `pg_strict_14` | `1.0.5` | [el10.x86_64](/os/el10.x86_64) | pigsty | 856.2 KiB | [pg_strict_14-1.0.5-3PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_strict_14-1.0.5-3PIGSTY.el10.x86_64.rpm) |
-| `pg_strict_14` | `1.0.5` | [el10.aarch64](/os/el10.aarch64) | pigsty | 794.4 KiB | [pg_strict_14-1.0.5-3PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_strict_14-1.0.5-3PIGSTY.el10.aarch64.rpm) |
-| `postgresql-14-pg-strict` | `1.0.5` | [d12.x86_64](/os/d12.x86_64) | pigsty | 678.6 KiB | [postgresql-14-pg-strict_1.0.5-3PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-14-pg-strict_1.0.5-3PIGSTY~bookworm_amd64.deb) |
-| `postgresql-14-pg-strict` | `1.0.5` | [d12.aarch64](/os/d12.aarch64) | pigsty | 567.1 KiB | [postgresql-14-pg-strict_1.0.5-3PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-14-pg-strict_1.0.5-3PIGSTY~bookworm_arm64.deb) |
-| `postgresql-14-pg-strict` | `1.0.5` | [d13.x86_64](/os/d13.x86_64) | pigsty | 678.9 KiB | [postgresql-14-pg-strict_1.0.5-3PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-14-pg-strict_1.0.5-3PIGSTY~trixie_amd64.deb) |
-| `postgresql-14-pg-strict` | `1.0.5` | [d13.aarch64](/os/d13.aarch64) | pigsty | 567.6 KiB | [postgresql-14-pg-strict_1.0.5-3PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-14-pg-strict_1.0.5-3PIGSTY~trixie_arm64.deb) |
-| `postgresql-14-pg-strict` | `1.0.5` | [u22.x86_64](/os/u22.x86_64) | pigsty | 755.7 KiB | [postgresql-14-pg-strict_1.0.5-3PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-14-pg-strict_1.0.5-3PIGSTY~jammy_amd64.deb) |
-| `postgresql-14-pg-strict` | `1.0.5` | [u22.aarch64](/os/u22.aarch64) | pigsty | 667.6 KiB | [postgresql-14-pg-strict_1.0.5-3PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-14-pg-strict_1.0.5-3PIGSTY~jammy_arm64.deb) |
-| `postgresql-14-pg-strict` | `1.0.5` | [u24.x86_64](/os/u24.x86_64) | pigsty | 748.1 KiB | [postgresql-14-pg-strict_1.0.5-3PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-14-pg-strict_1.0.5-3PIGSTY~noble_amd64.deb) |
-| `postgresql-14-pg-strict` | `1.0.5` | [u24.aarch64](/os/u24.aarch64) | pigsty | 661.1 KiB | [postgresql-14-pg-strict_1.0.5-3PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-14-pg-strict_1.0.5-3PIGSTY~noble_arm64.deb) |
-| `postgresql-14-pg-strict` | `1.0.5` | [u26.x86_64](/os/u26.x86_64) | pigsty | 743.9 KiB | [postgresql-14-pg-strict_1.0.5-3PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-14-pg-strict_1.0.5-3PIGSTY~resolute_amd64.deb) |
-| `postgresql-14-pg-strict` | `1.0.5` | [u26.aarch64](/os/u26.aarch64) | pigsty | 658.4 KiB | [postgresql-14-pg-strict_1.0.5-3PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-14-pg-strict_1.0.5-3PIGSTY~resolute_arm64.deb) |
+| `pg_strict_15` | `1.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 723.3 KiB | [pg_strict_15-1.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_strict_15-1.1.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_strict_15` | `1.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 658.2 KiB | [pg_strict_15-1.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_strict_15-1.1.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_strict_15` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 738.7 KiB | [pg_strict_15-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_strict_15-1.1.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_strict_15` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 702.4 KiB | [pg_strict_15-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_strict_15-1.1.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_strict_15` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 737.4 KiB | [pg_strict_15-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_strict_15-1.1.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_strict_15` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 703.0 KiB | [pg_strict_15-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_strict_15-1.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-pg-strict` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 593.2 KiB | [postgresql-15-pg-strict_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-15-pg-strict_1.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-pg-strict` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 518.9 KiB | [postgresql-15-pg-strict_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-strict/postgresql-15-pg-strict_1.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-pg-strict` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 594.9 KiB | [postgresql-15-pg-strict_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-15-pg-strict_1.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-pg-strict` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 517.4 KiB | [postgresql-15-pg-strict_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-strict/postgresql-15-pg-strict_1.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-pg-strict` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 660.3 KiB | [postgresql-15-pg-strict_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-15-pg-strict_1.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-pg-strict` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 611.1 KiB | [postgresql-15-pg-strict_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-strict/postgresql-15-pg-strict_1.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-pg-strict` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 653.6 KiB | [postgresql-15-pg-strict_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-15-pg-strict_1.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-pg-strict` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 604.7 KiB | [postgresql-15-pg-strict_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-strict/postgresql-15-pg-strict_1.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-pg-strict` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 649.2 KiB | [postgresql-15-pg-strict_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-15-pg-strict_1.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-pg-strict` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 602.4 KiB | [postgresql-15-pg-strict_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-strict/postgresql-15-pg-strict_1.1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -184,7 +186,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/spa5k/pg_strict" title="Repository" icon="github" subtitle="github.com/spa5k/pg_strict" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pg_strict-1.0.5.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_strict-1.1.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_strict-1.1.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -204,13 +206,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_strict;		# install via package name, for the active PG version
+pig install pg_strict;		# install by package name
 
+pig install pg_strict -v 19;   # install for PG 19
 pig install pg_strict -v 18;   # install for PG 18
 pig install pg_strict -v 17;   # install for PG 17
 pig install pg_strict -v 16;   # install for PG 16
 pig install pg_strict -v 15;   # install for PG 15
-pig install pg_strict -v 14;   # install for PG 14
 
 ```
 
@@ -228,57 +230,51 @@ shared_preload_libraries = 'pg_strict';
 CREATE EXTENSION pg_strict;
 ```
 
-
-
-
 ## Usage
 
-Source: [README](https://github.com/spa5k/pg_strict/blob/master/README.md), [Release v1.0.5](https://github.com/spa5k/pg_strict/releases/tag/v1.0.5), [API source](https://github.com/spa5k/pg_strict/blob/master/src/api.rs)
+Sources:
 
-`pg_strict` blocks or warns on `UPDATE` and `DELETE` statements that omit a `WHERE` clause. It installs a `post_parse_analyze_hook`, so it must be loaded from `shared_preload_libraries`.
 
-### Required setup
+- [README.md](https://github.com/spa5k/pg_strict/blob/v1.1.0/README.md)
+- [pg_strict.control](https://github.com/spa5k/pg_strict/blob/v1.1.0/pg_strict.control)
+- [Cargo.toml](https://github.com/spa5k/pg_strict/blob/v1.1.0/Cargo.toml)
+- [src/api.rs](https://github.com/spa5k/pg_strict/blob/v1.1.0/src/api.rs)
+- [src/lib.rs](https://github.com/spa5k/pg_strict/blob/v1.1.0/src/lib.rs)
+- [src/guc.rs](https://github.com/spa5k/pg_strict/blob/v1.1.0/src/guc.rs)
 
-```sql
--- postgresql.conf
+`pg_strict` 1.1.0 warns or blocks top-level UPDATE and DELETE statements without a WHERE clause. Current builds support PostgreSQL 15–19; PostgreSQL 13/14 users need the older 1.0.5 release.
+
+### Enable the Hook
+
+Append the library to the existing preload list, restart PostgreSQL and create the extension with the required administrator privileges:
+
+```ini
 shared_preload_libraries = 'pg_strict'
-
-CREATE EXTENSION pg_strict;
 ```
 
-### GUCs
-
-- `pg_strict.require_where_on_update`
-- `pg_strict.require_where_on_delete`
-
-Each setting supports `off`, `warn`, and `on`.
-
 ```sql
+CREATE EXTENSION pg_strict;
 SET pg_strict.require_where_on_update = 'on';
 SET pg_strict.require_where_on_delete = 'warn';
 ```
 
-### Helper functions
+Both settings accept `off`, `warn` and `on`; they default to `off`. `SET LOCAL` scopes a setting to the current transaction. Preserve existing preload libraries when enabling the hook.
+
+### Inspect and Validate
 
 ```sql
 SELECT pg_strict_version();
 SELECT * FROM pg_strict_config();
-
 SELECT pg_strict_check_where_clause('DELETE FROM t', 'DELETE');
 SELECT pg_strict_validate_update('UPDATE t SET x = 1 WHERE id = 42');
 SELECT pg_strict_validate_delete('DELETE FROM t WHERE id = 42');
-
 SELECT pg_strict_enable_update();
 SELECT pg_strict_warn_delete();
 SELECT pg_strict_disable_delete();
 ```
 
-- `pg_strict_set_update_mode(mode)` and `pg_strict_set_delete_mode(mode)` provide generic mode setters.
-- `SET LOCAL` works for one-off bulk operations inside a transaction.
+`pg_strict_set_update_mode(mode)` and `pg_strict_set_delete_mode(mode)` set the corresponding mode. The helpers inspect statement shape; they do not execute a safe simulation of the update or prove its affected-row count.
 
-### Caveats
+### Limits and Upgrade
 
-- Enforcement is presence-based, not intent-based: any non-null `WHERE` clause satisfies the rule.
-- Only `UPDATE` and `DELETE` are checked.
-- Current upstream release is `1.0.5`; upstream documents PostgreSQL 13 through 18, while the Pigsty package row in `db/extension.csv` covers PostgreSQL 14 through 18.
-- The Pigsty note about `pgrx` 0.17.0 is packaging/build metadata, not a documented user-facing feature change.
+Enforcement is presence-based: any non-null WHERE clause satisfies it, including conditions that match every row. It is not an authorization boundary or a general safeguard for every nested statement shape. Version 1.1.0 updates hook compatibility for PostgreSQL 19; install the matching major's library, restart preloaded processes and use the supplied SQL files. Test representative application statements before relying on it.

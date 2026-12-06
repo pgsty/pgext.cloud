@@ -3,14 +3,16 @@ title: "cron_utils"
 linkTitle: "cron_utils"
 description: "Parse cron expressions and compute previous or next trigger times"
 weight: 1150
+pgext_generated: true
 categories: ["TIME"]
+packaged: true
 languages: ["SQL"]
 licenses: ["MIT"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**cron_utils**](https://github.com/Myshkouski/pg-cron-utils) : Parse cron expressions and compute previous or next trigger times
+[**cron_utils**](https://github.com/Myshkouski/pg-cron-utils) · Parse cron expressions and compute previous or next trigger times
 
 
 ## Overview
@@ -38,54 +40,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `cron_utils` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "18" "cron_utils_18" "green" >}} {{< bg "17" "cron_utils_17" "green" >}} {{< bg "16" "cron_utils_16" "green" >}} {{< bg "15" "cron_utils_15" "green" >}} {{< bg "14" "cron_utils_14" "green" >}} | `cron_utils_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "18" "postgresql-18-cron-utils" "green" >}} {{< bg "17" "postgresql-17-cron-utils" "green" >}} {{< bg "16" "postgresql-16-cron-utils" "green" >}} {{< bg "15" "postgresql-15-cron-utils" "green" >}} {{< bg "14" "postgresql-14-cron-utils" "green" >}} | `postgresql-$v-cron-utils` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `cron_utils` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "19" "cron_utils_19" "green" >}} {{< bg "18" "cron_utils_18" "green" >}} {{< bg "17" "cron_utils_17" "green" >}} {{< bg "16" "cron_utils_16" "green" >}} {{< bg "15" "cron_utils_15" "green" >}} | `cron_utils_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "19" "postgresql-19-cron-utils" "green" >}} {{< bg "18" "postgresql-18-cron-utils" "green" >}} {{< bg "17" "postgresql-17-cron-utils" "green" >}} {{< bg "16" "postgresql-16-cron-utils" "green" >}} {{< bg "15" "postgresql-15-cron-utils" "green" >}} | `postgresql-$v-cron-utils` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-cron-utils : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-cron-utils : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-cron-utils : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-cron-utils : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-cron-utils : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-cron-utils : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-cron-utils : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-cron-utils : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-cron-utils : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-cron-utils : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "cron_utils_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "cron_utils_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "cron_utils_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-cron-utils : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-cron-utils : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `cron_utils_19` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 11.5 KiB | [cron_utils_19-0.1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cron_utils_19-0.1.0-1PGSTY.el9.noarch.rpm) |
+| `cron_utils_19` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 11.5 KiB | [cron_utils_19-0.1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cron_utils_19-0.1.0-1PGSTY.el9.noarch.rpm) |
+| `cron_utils_19` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 11.6 KiB | [cron_utils_19-0.1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cron_utils_19-0.1.0-1PGSTY.el10.noarch.rpm) |
+| `cron_utils_19` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 11.6 KiB | [cron_utils_19-0.1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cron_utils_19-0.1.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-19-cron-utils` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 5.6 KiB | [postgresql-19-cron-utils_0.1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-19-cron-utils_0.1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-cron-utils` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 5.6 KiB | [postgresql-19-cron-utils_0.1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-19-cron-utils_0.1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-cron-utils` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 5.6 KiB | [postgresql-19-cron-utils_0.1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-19-cron-utils_0.1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-19-cron-utils` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 5.6 KiB | [postgresql-19-cron-utils_0.1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-19-cron-utils_0.1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-19-cron-utils` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.6 KiB | [postgresql-19-cron-utils_0.1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-19-cron-utils_0.1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-19-cron-utils` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 5.6 KiB | [postgresql-19-cron-utils_0.1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-19-cron-utils_0.1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-19-cron-utils` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.6 KiB | [postgresql-19-cron-utils_0.1.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-19-cron-utils_0.1.0-1PGSTY~noble_all.deb) |
+| `postgresql-19-cron-utils` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 5.6 KiB | [postgresql-19-cron-utils_0.1.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-19-cron-utils_0.1.0-1PGSTY~noble_all.deb) |
+| `postgresql-19-cron-utils` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.6 KiB | [postgresql-19-cron-utils_0.1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-19-cron-utils_0.1.0-1PGSTY~resolute_all.deb) |
+| `postgresql-19-cron-utils` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 5.6 KiB | [postgresql-19-cron-utils_0.1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-19-cron-utils_0.1.0-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `cron_utils_18` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 11.6 KiB | [cron_utils_18-0.1.0-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cron_utils_18-0.1.0-1PIGSTY.el8.noarch.rpm) |
-| `cron_utils_18` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 11.5 KiB | [cron_utils_18-0.1.0-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cron_utils_18-0.1.0-1PIGSTY.el8.noarch.rpm) |
-| `cron_utils_18` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 11.5 KiB | [cron_utils_18-0.1.0-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cron_utils_18-0.1.0-1PIGSTY.el9.noarch.rpm) |
-| `cron_utils_18` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 11.5 KiB | [cron_utils_18-0.1.0-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cron_utils_18-0.1.0-1PIGSTY.el9.noarch.rpm) |
-| `cron_utils_18` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 11.6 KiB | [cron_utils_18-0.1.0-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cron_utils_18-0.1.0-1PIGSTY.el10.noarch.rpm) |
-| `cron_utils_18` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 11.6 KiB | [cron_utils_18-0.1.0-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cron_utils_18-0.1.0-1PIGSTY.el10.noarch.rpm) |
-| `postgresql-18-cron-utils` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 5.5 KiB | [postgresql-18-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb) |
-| `postgresql-18-cron-utils` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 5.5 KiB | [postgresql-18-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb) |
-| `postgresql-18-cron-utils` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 5.5 KiB | [postgresql-18-cron-utils_0.1.0-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PIGSTY~trixie_all.deb) |
-| `postgresql-18-cron-utils` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 5.5 KiB | [postgresql-18-cron-utils_0.1.0-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PIGSTY~trixie_all.deb) |
-| `postgresql-18-cron-utils` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.5 KiB | [postgresql-18-cron-utils_0.1.0-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PIGSTY~jammy_all.deb) |
-| `postgresql-18-cron-utils` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 5.5 KiB | [postgresql-18-cron-utils_0.1.0-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PIGSTY~jammy_all.deb) |
-| `postgresql-18-cron-utils` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.5 KiB | [postgresql-18-cron-utils_0.1.0-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PIGSTY~noble_all.deb) |
-| `postgresql-18-cron-utils` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 5.5 KiB | [postgresql-18-cron-utils_0.1.0-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PIGSTY~noble_all.deb) |
-| `postgresql-18-cron-utils` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.5 KiB | [postgresql-18-cron-utils_0.1.0-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PIGSTY~resolute_all.deb) |
-| `postgresql-18-cron-utils` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 5.5 KiB | [postgresql-18-cron-utils_0.1.0-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PIGSTY~resolute_all.deb) |
+| `cron_utils_18` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 11.5 KiB | [cron_utils_18-0.1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cron_utils_18-0.1.0-1PGSTY.el8.noarch.rpm) |
+| `cron_utils_18` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 11.5 KiB | [cron_utils_18-0.1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cron_utils_18-0.1.0-1PGSTY.el8.noarch.rpm) |
+| `cron_utils_18` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 11.5 KiB | [cron_utils_18-0.1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cron_utils_18-0.1.0-1PGSTY.el9.noarch.rpm) |
+| `cron_utils_18` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 11.5 KiB | [cron_utils_18-0.1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cron_utils_18-0.1.0-1PGSTY.el9.noarch.rpm) |
+| `cron_utils_18` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 11.6 KiB | [cron_utils_18-0.1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cron_utils_18-0.1.0-1PGSTY.el10.noarch.rpm) |
+| `cron_utils_18` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 11.6 KiB | [cron_utils_18-0.1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cron_utils_18-0.1.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-18-cron-utils` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 5.6 KiB | [postgresql-18-cron-utils_0.1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-cron-utils` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 5.6 KiB | [postgresql-18-cron-utils_0.1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-cron-utils` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 5.6 KiB | [postgresql-18-cron-utils_0.1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-18-cron-utils` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 5.6 KiB | [postgresql-18-cron-utils_0.1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-18-cron-utils` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.6 KiB | [postgresql-18-cron-utils_0.1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-18-cron-utils` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 5.6 KiB | [postgresql-18-cron-utils_0.1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-18-cron-utils` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.6 KiB | [postgresql-18-cron-utils_0.1.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PGSTY~noble_all.deb) |
+| `postgresql-18-cron-utils` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 5.6 KiB | [postgresql-18-cron-utils_0.1.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PGSTY~noble_all.deb) |
+| `postgresql-18-cron-utils` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.6 KiB | [postgresql-18-cron-utils_0.1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PGSTY~resolute_all.deb) |
+| `postgresql-18-cron-utils` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 5.6 KiB | [postgresql-18-cron-utils_0.1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-18-cron-utils_0.1.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -93,22 +116,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `cron_utils_17` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 11.6 KiB | [cron_utils_17-0.1.0-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cron_utils_17-0.1.0-1PIGSTY.el8.noarch.rpm) |
-| `cron_utils_17` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 11.5 KiB | [cron_utils_17-0.1.0-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cron_utils_17-0.1.0-1PIGSTY.el8.noarch.rpm) |
-| `cron_utils_17` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 11.5 KiB | [cron_utils_17-0.1.0-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cron_utils_17-0.1.0-1PIGSTY.el9.noarch.rpm) |
-| `cron_utils_17` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 11.5 KiB | [cron_utils_17-0.1.0-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cron_utils_17-0.1.0-1PIGSTY.el9.noarch.rpm) |
-| `cron_utils_17` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 11.6 KiB | [cron_utils_17-0.1.0-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cron_utils_17-0.1.0-1PIGSTY.el10.noarch.rpm) |
-| `cron_utils_17` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 11.6 KiB | [cron_utils_17-0.1.0-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cron_utils_17-0.1.0-1PIGSTY.el10.noarch.rpm) |
-| `postgresql-17-cron-utils` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 5.5 KiB | [postgresql-17-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb) |
-| `postgresql-17-cron-utils` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 5.5 KiB | [postgresql-17-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb) |
-| `postgresql-17-cron-utils` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 5.5 KiB | [postgresql-17-cron-utils_0.1.0-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PIGSTY~trixie_all.deb) |
-| `postgresql-17-cron-utils` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 5.5 KiB | [postgresql-17-cron-utils_0.1.0-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PIGSTY~trixie_all.deb) |
-| `postgresql-17-cron-utils` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.5 KiB | [postgresql-17-cron-utils_0.1.0-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PIGSTY~jammy_all.deb) |
-| `postgresql-17-cron-utils` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 5.5 KiB | [postgresql-17-cron-utils_0.1.0-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PIGSTY~jammy_all.deb) |
-| `postgresql-17-cron-utils` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.5 KiB | [postgresql-17-cron-utils_0.1.0-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PIGSTY~noble_all.deb) |
-| `postgresql-17-cron-utils` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 5.5 KiB | [postgresql-17-cron-utils_0.1.0-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PIGSTY~noble_all.deb) |
-| `postgresql-17-cron-utils` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.5 KiB | [postgresql-17-cron-utils_0.1.0-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PIGSTY~resolute_all.deb) |
-| `postgresql-17-cron-utils` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 5.5 KiB | [postgresql-17-cron-utils_0.1.0-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PIGSTY~resolute_all.deb) |
+| `cron_utils_17` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 11.5 KiB | [cron_utils_17-0.1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cron_utils_17-0.1.0-1PGSTY.el8.noarch.rpm) |
+| `cron_utils_17` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 11.5 KiB | [cron_utils_17-0.1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cron_utils_17-0.1.0-1PGSTY.el8.noarch.rpm) |
+| `cron_utils_17` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 11.5 KiB | [cron_utils_17-0.1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cron_utils_17-0.1.0-1PGSTY.el9.noarch.rpm) |
+| `cron_utils_17` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 11.5 KiB | [cron_utils_17-0.1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cron_utils_17-0.1.0-1PGSTY.el9.noarch.rpm) |
+| `cron_utils_17` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 11.6 KiB | [cron_utils_17-0.1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cron_utils_17-0.1.0-1PGSTY.el10.noarch.rpm) |
+| `cron_utils_17` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 11.6 KiB | [cron_utils_17-0.1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cron_utils_17-0.1.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-17-cron-utils` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 5.6 KiB | [postgresql-17-cron-utils_0.1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-cron-utils` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 5.6 KiB | [postgresql-17-cron-utils_0.1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-cron-utils` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 5.6 KiB | [postgresql-17-cron-utils_0.1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-17-cron-utils` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 5.6 KiB | [postgresql-17-cron-utils_0.1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-17-cron-utils` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.6 KiB | [postgresql-17-cron-utils_0.1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-17-cron-utils` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 5.6 KiB | [postgresql-17-cron-utils_0.1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-17-cron-utils` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.6 KiB | [postgresql-17-cron-utils_0.1.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PGSTY~noble_all.deb) |
+| `postgresql-17-cron-utils` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 5.6 KiB | [postgresql-17-cron-utils_0.1.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PGSTY~noble_all.deb) |
+| `postgresql-17-cron-utils` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.6 KiB | [postgresql-17-cron-utils_0.1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PGSTY~resolute_all.deb) |
+| `postgresql-17-cron-utils` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 5.6 KiB | [postgresql-17-cron-utils_0.1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-17-cron-utils_0.1.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -116,22 +139,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `cron_utils_16` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 11.6 KiB | [cron_utils_16-0.1.0-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cron_utils_16-0.1.0-1PIGSTY.el8.noarch.rpm) |
-| `cron_utils_16` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 11.5 KiB | [cron_utils_16-0.1.0-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cron_utils_16-0.1.0-1PIGSTY.el8.noarch.rpm) |
-| `cron_utils_16` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 11.5 KiB | [cron_utils_16-0.1.0-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cron_utils_16-0.1.0-1PIGSTY.el9.noarch.rpm) |
-| `cron_utils_16` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 11.5 KiB | [cron_utils_16-0.1.0-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cron_utils_16-0.1.0-1PIGSTY.el9.noarch.rpm) |
-| `cron_utils_16` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 11.6 KiB | [cron_utils_16-0.1.0-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cron_utils_16-0.1.0-1PIGSTY.el10.noarch.rpm) |
-| `cron_utils_16` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 11.6 KiB | [cron_utils_16-0.1.0-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cron_utils_16-0.1.0-1PIGSTY.el10.noarch.rpm) |
-| `postgresql-16-cron-utils` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 5.5 KiB | [postgresql-16-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb) |
-| `postgresql-16-cron-utils` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 5.5 KiB | [postgresql-16-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb) |
-| `postgresql-16-cron-utils` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 5.5 KiB | [postgresql-16-cron-utils_0.1.0-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PIGSTY~trixie_all.deb) |
-| `postgresql-16-cron-utils` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 5.5 KiB | [postgresql-16-cron-utils_0.1.0-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PIGSTY~trixie_all.deb) |
-| `postgresql-16-cron-utils` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.4 KiB | [postgresql-16-cron-utils_0.1.0-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PIGSTY~jammy_all.deb) |
-| `postgresql-16-cron-utils` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 5.4 KiB | [postgresql-16-cron-utils_0.1.0-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PIGSTY~jammy_all.deb) |
-| `postgresql-16-cron-utils` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.5 KiB | [postgresql-16-cron-utils_0.1.0-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PIGSTY~noble_all.deb) |
-| `postgresql-16-cron-utils` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 5.5 KiB | [postgresql-16-cron-utils_0.1.0-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PIGSTY~noble_all.deb) |
-| `postgresql-16-cron-utils` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.5 KiB | [postgresql-16-cron-utils_0.1.0-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PIGSTY~resolute_all.deb) |
-| `postgresql-16-cron-utils` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 5.5 KiB | [postgresql-16-cron-utils_0.1.0-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PIGSTY~resolute_all.deb) |
+| `cron_utils_16` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 11.5 KiB | [cron_utils_16-0.1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cron_utils_16-0.1.0-1PGSTY.el8.noarch.rpm) |
+| `cron_utils_16` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 11.5 KiB | [cron_utils_16-0.1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cron_utils_16-0.1.0-1PGSTY.el8.noarch.rpm) |
+| `cron_utils_16` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 11.5 KiB | [cron_utils_16-0.1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cron_utils_16-0.1.0-1PGSTY.el9.noarch.rpm) |
+| `cron_utils_16` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 11.5 KiB | [cron_utils_16-0.1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cron_utils_16-0.1.0-1PGSTY.el9.noarch.rpm) |
+| `cron_utils_16` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 11.6 KiB | [cron_utils_16-0.1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cron_utils_16-0.1.0-1PGSTY.el10.noarch.rpm) |
+| `cron_utils_16` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 11.6 KiB | [cron_utils_16-0.1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cron_utils_16-0.1.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-16-cron-utils` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 5.6 KiB | [postgresql-16-cron-utils_0.1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-cron-utils` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 5.6 KiB | [postgresql-16-cron-utils_0.1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-cron-utils` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 5.6 KiB | [postgresql-16-cron-utils_0.1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-16-cron-utils` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 5.6 KiB | [postgresql-16-cron-utils_0.1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-16-cron-utils` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.6 KiB | [postgresql-16-cron-utils_0.1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-16-cron-utils` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 5.6 KiB | [postgresql-16-cron-utils_0.1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-16-cron-utils` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.6 KiB | [postgresql-16-cron-utils_0.1.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PGSTY~noble_all.deb) |
+| `postgresql-16-cron-utils` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 5.6 KiB | [postgresql-16-cron-utils_0.1.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PGSTY~noble_all.deb) |
+| `postgresql-16-cron-utils` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.6 KiB | [postgresql-16-cron-utils_0.1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PGSTY~resolute_all.deb) |
+| `postgresql-16-cron-utils` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 5.6 KiB | [postgresql-16-cron-utils_0.1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-16-cron-utils_0.1.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -139,45 +162,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `cron_utils_15` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 11.6 KiB | [cron_utils_15-0.1.0-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cron_utils_15-0.1.0-1PIGSTY.el8.noarch.rpm) |
-| `cron_utils_15` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 11.5 KiB | [cron_utils_15-0.1.0-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cron_utils_15-0.1.0-1PIGSTY.el8.noarch.rpm) |
-| `cron_utils_15` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 11.5 KiB | [cron_utils_15-0.1.0-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cron_utils_15-0.1.0-1PIGSTY.el9.noarch.rpm) |
-| `cron_utils_15` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 11.5 KiB | [cron_utils_15-0.1.0-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cron_utils_15-0.1.0-1PIGSTY.el9.noarch.rpm) |
-| `cron_utils_15` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 11.6 KiB | [cron_utils_15-0.1.0-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cron_utils_15-0.1.0-1PIGSTY.el10.noarch.rpm) |
-| `cron_utils_15` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 11.6 KiB | [cron_utils_15-0.1.0-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cron_utils_15-0.1.0-1PIGSTY.el10.noarch.rpm) |
-| `postgresql-15-cron-utils` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 5.5 KiB | [postgresql-15-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb) |
-| `postgresql-15-cron-utils` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 5.5 KiB | [postgresql-15-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb) |
-| `postgresql-15-cron-utils` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 5.5 KiB | [postgresql-15-cron-utils_0.1.0-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PIGSTY~trixie_all.deb) |
-| `postgresql-15-cron-utils` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 5.5 KiB | [postgresql-15-cron-utils_0.1.0-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PIGSTY~trixie_all.deb) |
-| `postgresql-15-cron-utils` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.5 KiB | [postgresql-15-cron-utils_0.1.0-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PIGSTY~jammy_all.deb) |
-| `postgresql-15-cron-utils` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 5.5 KiB | [postgresql-15-cron-utils_0.1.0-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PIGSTY~jammy_all.deb) |
-| `postgresql-15-cron-utils` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.5 KiB | [postgresql-15-cron-utils_0.1.0-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PIGSTY~noble_all.deb) |
-| `postgresql-15-cron-utils` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 5.5 KiB | [postgresql-15-cron-utils_0.1.0-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PIGSTY~noble_all.deb) |
-| `postgresql-15-cron-utils` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.5 KiB | [postgresql-15-cron-utils_0.1.0-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PIGSTY~resolute_all.deb) |
-| `postgresql-15-cron-utils` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 5.5 KiB | [postgresql-15-cron-utils_0.1.0-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PIGSTY~resolute_all.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `cron_utils_14` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 11.6 KiB | [cron_utils_14-0.1.0-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cron_utils_14-0.1.0-1PIGSTY.el8.noarch.rpm) |
-| `cron_utils_14` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 11.5 KiB | [cron_utils_14-0.1.0-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cron_utils_14-0.1.0-1PIGSTY.el8.noarch.rpm) |
-| `cron_utils_14` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 11.5 KiB | [cron_utils_14-0.1.0-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cron_utils_14-0.1.0-1PIGSTY.el9.noarch.rpm) |
-| `cron_utils_14` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 11.5 KiB | [cron_utils_14-0.1.0-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cron_utils_14-0.1.0-1PIGSTY.el9.noarch.rpm) |
-| `cron_utils_14` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 11.6 KiB | [cron_utils_14-0.1.0-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cron_utils_14-0.1.0-1PIGSTY.el10.noarch.rpm) |
-| `cron_utils_14` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 11.6 KiB | [cron_utils_14-0.1.0-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cron_utils_14-0.1.0-1PIGSTY.el10.noarch.rpm) |
-| `postgresql-14-cron-utils` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 5.5 KiB | [postgresql-14-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-14-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb) |
-| `postgresql-14-cron-utils` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 5.5 KiB | [postgresql-14-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-14-cron-utils_0.1.0-1PIGSTY~bookworm_all.deb) |
-| `postgresql-14-cron-utils` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 5.5 KiB | [postgresql-14-cron-utils_0.1.0-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-14-cron-utils_0.1.0-1PIGSTY~trixie_all.deb) |
-| `postgresql-14-cron-utils` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 5.5 KiB | [postgresql-14-cron-utils_0.1.0-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-14-cron-utils_0.1.0-1PIGSTY~trixie_all.deb) |
-| `postgresql-14-cron-utils` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.5 KiB | [postgresql-14-cron-utils_0.1.0-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-14-cron-utils_0.1.0-1PIGSTY~jammy_all.deb) |
-| `postgresql-14-cron-utils` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 5.5 KiB | [postgresql-14-cron-utils_0.1.0-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-14-cron-utils_0.1.0-1PIGSTY~jammy_all.deb) |
-| `postgresql-14-cron-utils` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.5 KiB | [postgresql-14-cron-utils_0.1.0-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-14-cron-utils_0.1.0-1PIGSTY~noble_all.deb) |
-| `postgresql-14-cron-utils` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 5.5 KiB | [postgresql-14-cron-utils_0.1.0-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-14-cron-utils_0.1.0-1PIGSTY~noble_all.deb) |
-| `postgresql-14-cron-utils` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.5 KiB | [postgresql-14-cron-utils_0.1.0-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-14-cron-utils_0.1.0-1PIGSTY~resolute_all.deb) |
-| `postgresql-14-cron-utils` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 5.5 KiB | [postgresql-14-cron-utils_0.1.0-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-14-cron-utils_0.1.0-1PIGSTY~resolute_all.deb) |
+| `cron_utils_15` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 11.5 KiB | [cron_utils_15-0.1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cron_utils_15-0.1.0-1PGSTY.el8.noarch.rpm) |
+| `cron_utils_15` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 11.5 KiB | [cron_utils_15-0.1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cron_utils_15-0.1.0-1PGSTY.el8.noarch.rpm) |
+| `cron_utils_15` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 11.5 KiB | [cron_utils_15-0.1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cron_utils_15-0.1.0-1PGSTY.el9.noarch.rpm) |
+| `cron_utils_15` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 11.5 KiB | [cron_utils_15-0.1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cron_utils_15-0.1.0-1PGSTY.el9.noarch.rpm) |
+| `cron_utils_15` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 11.6 KiB | [cron_utils_15-0.1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cron_utils_15-0.1.0-1PGSTY.el10.noarch.rpm) |
+| `cron_utils_15` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 11.6 KiB | [cron_utils_15-0.1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cron_utils_15-0.1.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-15-cron-utils` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 5.6 KiB | [postgresql-15-cron-utils_0.1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-15-cron-utils` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 5.6 KiB | [postgresql-15-cron-utils_0.1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-15-cron-utils` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 5.6 KiB | [postgresql-15-cron-utils_0.1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-15-cron-utils` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 5.6 KiB | [postgresql-15-cron-utils_0.1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-15-cron-utils` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.6 KiB | [postgresql-15-cron-utils_0.1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-15-cron-utils` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 5.6 KiB | [postgresql-15-cron-utils_0.1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-15-cron-utils` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.6 KiB | [postgresql-15-cron-utils_0.1.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PGSTY~noble_all.deb) |
+| `postgresql-15-cron-utils` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 5.6 KiB | [postgresql-15-cron-utils_0.1.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PGSTY~noble_all.deb) |
+| `postgresql-15-cron-utils` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.6 KiB | [postgresql-15-cron-utils_0.1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PGSTY~resolute_all.deb) |
+| `postgresql-15-cron-utils` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 5.6 KiB | [postgresql-15-cron-utils_0.1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cron-utils/postgresql-15-cron-utils_0.1.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -186,7 +186,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/Myshkouski/pg-cron-utils" title="Repository" icon="github" subtitle="github.com/Myshkouski/pg-cron-utils" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="cron_utils-0.1.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/cron_utils-0.1.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="cron_utils-0.1.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -206,13 +206,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install cron_utils;		# install via package name, for the active PG version
+pig install cron_utils;		# install by package name
 
+pig install cron_utils -v 19;   # install for PG 19
 pig install cron_utils -v 18;   # install for PG 18
 pig install cron_utils -v 17;   # install for PG 17
 pig install cron_utils -v 16;   # install for PG 16
 pig install cron_utils -v 15;   # install for PG 15
-pig install cron_utils -v 14;   # install for PG 14
 
 ```
 

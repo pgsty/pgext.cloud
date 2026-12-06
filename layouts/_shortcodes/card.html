@@ -8,26 +8,36 @@ generated and hand-written call sites intact:
   icon="cube"   the catalog's short icon names (see pgext/icon.html); a Font
                 Awesome class pair still passes through unchanged
 
-Everything else — title, link, badge, the inner Markdown body — follows the
-theme, and the rendered markup is the theme's own so it inherits the card CSS.
+Everything else — title, link, badge, image, image_alt, decorative, and the
+inner Markdown body — follows OINK 1.6.0, and the rendered markup is the
+theme's own so it inherits the card CSS.
 */ -}}
+{{- partial "content/shortcode-params.html" (dict "shortcode" . "allowed" (slice "title" "subtitle" "link" "icon" "badge" "image" "image_alt" "decorative")) -}}
+{{- $params := dict -}}
+{{- if .IsNamedParams }}{{ $params = .Params }}{{ end -}}
 {{- $title := "" -}}
 {{- $ok := true -}}
-{{- if or (not .Params) (not .IsNamedParams) (not (isset .Params "title")) -}}
+{{- if or (not .Params) (not .IsNamedParams) (not (isset $params "title")) -}}
   {{- warnf "shortcode %q requires named parameter title at %s; skipping the card" .Name .Position -}}
   {{- $ok = false -}}
 {{- else -}}
-  {{- $title = strings.TrimSpace (printf "%v" (.Get "title")) -}}
-  {{- if not $title -}}
-    {{- warnf "shortcode %q: title must not be empty at %s; skipping the card" .Name .Position -}}
+  {{- $titleParam := index $params "title" -}}
+  {{- if ne (printf "%T" $titleParam) "string" -}}
+    {{- warnf "shortcode %q: title must be a string at %s; skipping the card" .Name .Position -}}
     {{- $ok = false -}}
+  {{- else -}}
+    {{- $title = strings.TrimSpace $titleParam -}}
+    {{- if not $title -}}
+      {{- warnf "shortcode %q: title must not be empty at %s; skipping the card" .Name .Position -}}
+      {{- $ok = false -}}
+    {{- end -}}
   {{- end -}}
 {{- end -}}
 {{- if $ok -}}
   {{- $href := "" -}}
   {{- $external := false -}}
-  {{- if isset .Params "link" -}}
-    {{- $url := partial "content/url.html" (dict "name" .Name "parameter" "link" "position" .Position "value" (.Get "link") "kind" "link") -}}
+  {{- if isset $params "link" -}}
+    {{- $url := partial "content/url.html" (dict "name" .Name "parameter" "link" "position" .Position "value" (index $params "link") "kind" "link") -}}
     {{- $href = $url.href -}}
     {{- $external = $url.external -}}
     {{- /* Only content pages have language variants; shared static files do not. */ -}}
@@ -38,21 +48,50 @@ theme, and the rendered markup is the theme's own so it inherits the card CSS.
     {{- end -}}
   {{- end -}}
   {{- $icon := "" -}}
-  {{- if isset .Params "icon" }}{{ $icon = partial "pgext/icon.html" (.Get "icon") }}{{ end -}}
+  {{- if isset $params "icon" }}{{ $icon = partial "pgext/icon.html" (index $params "icon") }}{{ end -}}
   {{- $badge := "" -}}
-  {{- if isset .Params "badge" }}{{ $badge = strings.TrimSpace (printf "%v" (.Get "badge")) }}{{ end -}}
+  {{- if isset $params "badge" }}{{ $badge = strings.TrimSpace (printf "%v" (index $params "badge")) }}{{ end -}}
+  {{- $image := false -}}
+  {{- if isset $params "image" -}}
+    {{- $decorative := false -}}
+    {{- if isset $params "decorative" -}}
+      {{- $decorativeParam := index $params "decorative" -}}
+      {{- if ne (printf "%T" $decorativeParam) "bool" -}}
+        {{- warnf "shortcode %q: decorative must be boolean at %s; treating the image as meaningful" .Name .Position -}}
+      {{- else -}}
+        {{- $decorative = $decorativeParam -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $hasAlt := isset $params "image_alt" -}}
+    {{- if and $hasAlt $decorative -}}
+      {{- warnf "shortcode %q: image_alt and decorative are mutually exclusive at %s; keeping the alt text" .Name .Position -}}
+      {{- $decorative = false -}}
+    {{- end -}}
+    {{- $image = partial "content/image-resolve.html" (dict
+      "name" .Name "position" .Position "page" .Page "src" (index $params "image")
+      "hasAlt" $hasAlt "alt" (cond $hasAlt (index $params "image_alt") "") "decorative" $decorative "requireAlt" true
+    ) -}}
+  {{- else if or (isset $params "image_alt") (isset $params "decorative") -}}
+    {{- warnf "shortcode %q: image_alt/decorative require image at %s; ignoring them" .Name .Position -}}
+  {{- end -}}
   {{- $body := "" -}}
-  {{- if isset .Params "subtitle" }}{{ $body = strings.TrimSpace (printf "%v" (.Get "subtitle")) }}{{ end -}}
+  {{- if isset $params "subtitle" }}{{ $body = strings.TrimSpace (printf "%v" (index $params "subtitle")) }}{{ end -}}
   {{- with strings.TrimSpace (printf "%s" .InnerDeindent) }}{{ $body = . }}{{ end -}}
   {{- $format := lower (.Page.Store.Get "tdOutputFormat" | default "html") -}}
   {{- if eq $format "markdown" -}}
-    {{- $line := cond (ne $href "") (printf "[%s](%s)" $title $href) (printf "**%s**" $title) -}}
+    {{- $line := cond (ne $href "") (printf "[%s](%s)" (partial "content/markdown-escape.html" $title) (partial "content/markdown-url.html" $href)) (printf "**%s**" (partial "content/markdown-escape.html" $title)) -}}
+    {{- with $badge }}{{ $line = printf "%s (%s)" $line (partial "content/markdown-escape.html" .) }}{{ end -}}
     {{- with $body }}{{ $line = printf "%s — %s" $line (replaceRE `\s*\n\s*` " " .) }}{{ end }}
 - {{ $line | safeHTML }}
   {{- else -}}
-    {{- $scope := partial "content/shortcode-ordinal.html" . -}}
+    {{- $ordinal := partial "content/shortcode-ordinal.html" . -}}
+    {{- $scope := $ordinal -}}
+    {{- with .Parent }}{{ $scope = printf "%s-%s" (.Name | anchorize) $ordinal }}{{ end -}}
     {{- $id := printf "td-card-%s-%s" (md5 .Page.RelPermalink | truncate 8 "") $scope -}}
 <article id="{{ $id }}" class="td-content-card">
+{{- if and $image $image.src }}
+<img class="td-content-card__image" src="{{ $image.src }}" alt="{{ $image.alt }}"{{ if gt $image.width 0 }} width="{{ $image.width }}" height="{{ $image.height }}"{{ end }} loading="lazy" decoding="async">
+{{- end }}
 <div class="td-content-card__body">
 <div class="td-content-card__head">
 {{- with $icon }}<i class="{{ . }} td-content-card__icon" aria-hidden="true"></i>{{ end -}}
@@ -60,7 +99,7 @@ theme, and the rendered markup is the theme's own so it inherits the card CSS.
 {{- with $badge }}<span class="td-content-card__badge">{{ . }}</span>{{ end -}}
 </div>
 {{- if $body }}
-<div class="td-content-card__description">{{ partial "content/render-block.html" (dict "page" .Page "scope" (printf "card-%s" $scope) "content" $body "origin" (printf "shortcode %q at %s" .Name .Position)) }}</div>
+<div class="td-content-card__description">{{ partial "content/render-block.html" (dict "page" .Page "scope" (printf "card-%s" $ordinal) "content" $body "origin" (printf "shortcode %q at %s" .Name .Position)) }}</div>
 {{- end }}
 </div>
 </article>

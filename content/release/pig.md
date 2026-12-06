@@ -83,6 +83,7 @@ PIG `v1.10.4` refreshes the embedded PostgreSQL extension catalog from **620 to 
 | `pg_lion_citext` | `0.3.0` | 16–18 | Case-insensitive citext operator class for lion indexes |
 | `pg_lion_vector` | `0.3.0` | 16–18 | Filtered nearest-neighbor indexes for pgvector vector and halfvec |
 | `opencc` | `0.1.0` | 14–18 | OpenCC conversion between Simplified Chinese, Traditional Chinese, regional variants and Japanese Shinjitai |
+{.wide .expand}
 
 Installability depends on the target PostgreSQL major, operating system, architecture, and configured repository.
 

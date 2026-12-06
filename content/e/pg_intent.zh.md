@@ -1,0 +1,52 @@
+---
+title: "pg_intent"
+linkTitle: "pg_intent"
+description: "AlohaDB：基于规则的文档意图分类"
+weight: 102388
+pgext_generated: true
+categories: ["FTS"]
+languages: ["SQL"]
+licenses: ["MIT"]
+page_width: full
+---
+
+[**alohadb**](https://github.com/Vern-AllWorks-LLC/alohadb) · AlohaDB：基于规则的文档意图分类
+
+
+## 概览
+
+| ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
+|:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
+| **102388** | {{< badge content="pg_intent" link="https://github.com/Vern-AllWorks-LLC/alohadb" >}} | {{< ext "pg_intent" "alohadb" >}} | `1.1` | {{< category "FTS" >}} | {{< license "MIT" >}} | {{< language "SQL" >}} |
+{.wide .expand}
+
+PostgreSQL · 18
+
+
+## 用法
+
+来源：
+
+- [官方资料](https://github.com/Vern-AllWorks-LLC/alohadb/blob/v21.1.0/README.md)
+- [官方资料](https://github.com/Vern-AllWorks-LLC/alohadb/blob/v21.1.0/LICENSE)
+- [官方资料](https://github.com/Vern-AllWorks-LLC/alohadb/blob/v21.1.0/contrib/pg_intent/pg_intent.control)
+- [官方资料](https://github.com/Vern-AllWorks-LLC/alohadb/blob/v21.1.0/contrib/pg_intent/pg_intent--1.1.sql)
+- [官方资料](https://github.com/Vern-AllWorks-LLC/alohadb/blob/v21.1.0/contrib/pg_intent/meson.build)
+
+`pg_intent` `1.1` 提供基于规则的文档意图分类。本条目限定于 AlohaDB 21.1.0 的 PostgreSQL 18 分支，是预览模块；不表示可直接安装在标准 PostgreSQL 上。
+
+### 工作流程
+
+```sql
+CREATE EXTENSION pg_intent;
+SELECT intent_register('refund', 'Refund request', ARRAY['refund','return']);
+SELECT * FROM intent_infer('Please refund this order');
+```
+
+安装需要超级用户；运行函数还需相应对象权限。
+
+### 运行边界
+
+意图注册表、父级层次、文档标签与关键词短语匹配共同实现分类。intent_tag、intent_auto_tag 和 intent_find 管理带标签文档，循环检查保护意图层次。这是关键词与规则分类，不是概率推理。应审核词典变更以及扩展所建 public 表的授权。
+
+此模块对应上游旧名 `alohadb_intent`，应遵循 AlohaDB 的集群及对象改名流程，不能将其他项目的同名扩展当作替代品。升级前应演练依赖对象、权限和备份恢复。

@@ -1,7 +1,7 @@
 brand:
   name: PGEXT.CLOUD
   tagline: '**P**ostgre**SQL** **Ext**ension **Cloud**'
-  slogan: 收录每一个 PostgreSQL 扩展，并把其中最好的那些打成软件包。
+  slogan: PostgreSQL 扩展用法与 Linux 软件包目录。
 columns:
   - title: 目录
     links:
@@ -10,7 +10,7 @@ columns:
       - { label: 按分类, url: list/cate/ }
       - { label: 按语言, url: list/lang/ }
       - { label: 按许可证, url: list/license/ }
-      - { label: "PGEXT.CLOUD", url: "https://pgext.cloud/", external: true }
+      - { label: "实时目录与 API", url: "https://pgext.cloud/zh/", external: true }
   - title: 软件包
     links:
       - { label: 平台支持, url: os/ }

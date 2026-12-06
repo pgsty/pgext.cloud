@@ -16,19 +16,19 @@ weight: 200
 
 | 语言 | 数量 | 描述 |
 |:-------:|:-----:|:--------------|
-| {{< language "C" >}} | 437 | 传统的 PostgreSQL 扩展开发语言 |
-| {{< language "SQL" >}} | 84 | 纯 SQL 扩展和函数 |
+| {{< language "C" >}} | 440 | 传统的 PostgreSQL 扩展开发语言 |
+| {{< language "SQL" >}} | 86 | 纯 SQL 扩展和函数 |
 | {{< language "Rust" >}} | 70 | 使用 pgrx 框架用 Rust 编写的扩展 |
-| {{< language "C++" >}} | 17 | 使用 C++ 特性和库的扩展 |
+| {{< language "C++" >}} | 18 | 使用 C++ 特性和库的扩展 |
 | {{< language "Data" >}} | 10 | 仅包含数据的扩展 |
-| {{< language "PLpgSQL" >}} | 4 | 使用 PLpgSQL 编写的扩展 |
+| {{< language "PLpgSQL" >}} | 5 | 使用 PLpgSQL 编写的扩展 |
 | {{< language "Python" >}} | 2 | 使用 Python 编写的扩展 |
 | {{< language "Java" >}} | 1 | 在 JVM 上运行的扩展 |
 
 
 ## C
 
-{{< language "C" >}} {{< badge content="437 个扩展" color="gray" icon="cube" >}}
+{{< language "C" >}} {{< badge content="440 个扩展" color="gray" icon="cube" >}}
 
 传统的 PostgreSQL 扩展开发语言
 
@@ -157,6 +157,8 @@ weight: 200
 | 2977 | {{< alias "omni_worker" "omnigres" >}} | Omnigres 通用Worker池 |
 | 2978 | {{< alias "omni_xml" "omnigres" >}} | Omnigres XML工具包 |
 | 2979 | {{< alias "omni_yaml" "omnigres" >}} | Omnigres YAML工具包 |
+| 2988 | {{< alias "pg_plan_advice" >}} | 使用计划建议描述、复现并约束查询执行计划 |
+| 2989 | {{< alias "pg_stash_advice" >}} | 按查询 ID 存储并自动应用执行计划建议 |
 | 2990 | {{< alias "bloom" >}} | bloom 索引-基于指纹的索引 |
 | 3000 | {{< alias "pg_tle" >}} | AWS 可信语言扩展 |
 | 3011 | {{< alias "pljs" >}} | PL/JS 可信过程程序语言 |
@@ -216,6 +218,7 @@ weight: 200
 | 3790 | {{< alias "ip4r" >}} | PostgreSQL 的 IPv4/v6 和 IPv4/v6 范围索引类型 |
 | 3800 | {{< alias "uri" "pg_uri" >}} | URI数据类型 |
 | 3810 | {{< alias "emailaddr" "pg_emailaddr" >}} | Email地址数据类型 |
+| 3815 | {{< alias "postcode" >}} | 英国及国际邮编类型，支持格式校验和前缀索引查询 |
 | 3820 | {{< alias "acl" "pg_acl" >}} | ACL数据类型 |
 | 3850 | {{< alias "pg_duration" >}} | 用于表示时间段的强化数据类型 |
 | 3860 | {{< alias "pg_bikram_sambat" >}} | Bikram Sambat 日期类型与公历/尼泊尔历转换函数 |
@@ -475,7 +478,7 @@ weight: 200
 
 ## SQL
 
-{{< language "SQL" >}} {{< badge content="84 个扩展" color="gray" icon="cube" >}}
+{{< language "SQL" >}} {{< badge content="86 个扩展" color="gray" icon="cube" >}}
 
 纯 SQL 扩展和函数
 
@@ -502,6 +505,7 @@ weight: 200
 | 1950 | {{< alias "pgmnemo" >}} | PostgreSQL 单计划多模态智能体记忆扩展 |
 | 2270 | {{< alias "addressing_dictionary" >}} | 面向地址缩写归一化的全文检索词典与配置 |
 | 2500 | {{< alias "pg_fkpart" >}} | 按外键实用程序进行表分区的扩展 |
+| 2655 | {{< alias "pgq_node" >}} | 为级联 PgQ 队列注册节点并跟踪消费进度 |
 | 2660 | {{< alias "pgmq" >}} | 基于Postgres实现类似AWS SQS/RSMQ的消息队列 |
 | 2670 | {{< alias "pgmb" >}} | 一个简单的PostgreSQL消息代理系统 |
 | 2690 | {{< alias "fsm_core" >}} | PostgreSQL 有限状态机工具包 |
@@ -539,6 +543,7 @@ weight: 200
 | 5280 | {{< alias "pg_column_tetris" >}} | 强制采用最优列对齐顺序，以减少 PostgreSQL 行数据中的填充浪费。 |
 | 5290 | {{< alias "cat_tools" >}} | 用于操作 PostgreSQL 系统目录的工具集 |
 | 5300 | {{< alias "pg_living_assertions" >}} | 保存可执行 SQL 检查、核验日期和断言变更历史 |
+| 5310 | {{< alias "pg_promise_guard" >}} | 从系统目录检查未生效的约束、无效索引和已禁用的触发器 |
 | 5850 | {{< alias "pg_drop_events" >}} | 记录删表删列删视图的事务号，辅助PITR确定时间点 |
 | 5870 | {{< alias "pgelog" >}} | 通过伪自治事务实现扩展日志记录 |
 | 6000 | {{< alias "pg_profile" >}} | PostgreSQL 数据库负载记录与AWR报表工具 |
@@ -609,7 +614,7 @@ weight: 200
 | 2740 | {{< alias "pg_graphql" >}} | PG内的GraphQL支持 |
 | 2750 | {{< alias "pg_jsonschema" >}} | 提供JSON Schema校验能力 |
 | 2760 | {{< alias "jsonschema" >}} | PostgreSQL JSON Schema 校验函数 |
-| 2860 | {{< alias "pg_trickle" >}} | 为 PostgreSQL 18 提供流式表与差分视图维护 |
+| 2860 | {{< alias "pg_trickle" >}} | 为 PostgreSQL 提供流式表与差分视图维护 |
 | 2870 | {{< alias "pg_durable" >}} | PostgreSQL 内的 SQL 原生持久化工作流编排扩展 |
 | 2895 | {{< alias "pg_kv" >}} | 共享内存键值缓存、令牌桶限流与有序集合。 |
 | 2920 | {{< alias "pg_cardano" >}} | Cardano相关工具包：加密函数，地址编解码，区块链处理 |
@@ -636,7 +641,7 @@ weight: 200
 | 7070 | {{< alias "anon" "pg_anon" >}} | 数据匿名化处理工具 |
 | 7080 | {{< alias "pgsmcrypto" >}} | 为PostgreSQL提供商密算法支持：SM2,SM3,SM4 |
 | 7090 | {{< alias "pg_enigma" >}} | PostgreSQL 加密数据类型 |
-| 7180 | {{< alias "oidc_validator" "pg_oidc_validator_rust" >}} | 使用 Rust 与 pgrx 编写的 PostgreSQL 18 OIDC Bearer 令牌验证模块 |
+| 7180 | {{< alias "oidc_validator" "pg_oidc_validator_rust" >}} | 用于 PostgreSQL OAuth 认证的 OIDC Bearer 令牌验证模块 |
 | 7400 | {{< alias "pg_command_fw" >}} | PostgreSQL 的 DDL 与 utility 命令防火墙 |
 | 7440 | {{< alias "block_copy_command" >}} | 通过可配置的 ProcessUtility hook 阻止 COPY 命令 |
 | 7470 | {{< alias "pg_agent_gate" >}} | 为 Agent 数据库角色提供 SQL 提议、校验、受控执行与人工审批。 |
@@ -649,7 +654,7 @@ weight: 200
 
 ## C++
 
-{{< language "C++" >}} {{< badge content="17 个扩展" color="gray" icon="cube" >}}
+{{< language "C++" >}} {{< badge content="18 个扩展" color="gray" icon="cube" >}}
 
 使用 C++ 特性和库的扩展
 
@@ -665,6 +670,7 @@ weight: 200
 | 2900 | {{< alias "provsql" >}} | PostgreSQL 半环溯源、概率与不确定性管理扩展 |
 | 2930 | {{< alias "rdkit" >}} | 在PostgreSQL化学领域数据管理功能 |
 | 3010 | {{< alias "plv8" >}} | PL/JavaScript (v8) 可信过程程序语言 |
+| 3685 | {{< alias "iban" >}} | 国际银行账号类型，支持格式与校验位验证 |
 | 3830 | {{< alias "debversion" >}} | Debian版本号数据类型 |
 | 4160 | {{< alias "pg_json_diff" >}} | JSONB 差异比较、JSON Patch 与 JSON Merge Patch 函数 |
 | 4245 | {{< alias "re2" >}} | 使用 RE2 的 ClickHouse 兼容正则函数 |
@@ -696,7 +702,7 @@ weight: 200
 
 ## PLpgSQL
 
-{{< language "PLpgSQL" >}} {{< badge content="4 个扩展" color="gray" icon="cube" >}}
+{{< language "PLpgSQL" >}} {{< badge content="5 个扩展" color="gray" icon="cube" >}}
 
 使用 PLpgSQL 编写的扩展
 
@@ -704,6 +710,7 @@ weight: 200
 |:---:|:---|:---|
 | 1504 | {{< alias "postgis_tiger_geocoder" >}} | PostGIS tiger 地理编码器和反向地理编码器 |
 | 4220 | {{< alias "pg_relation_sql" >}} | 根据 PostgreSQL 外键生成可内联的关系导航 SQL 函数 |
+| 6100 | {{< alias "pg_plan_guard" >}} | 捕获 PostgreSQL 查询计划基线并检测计划变化 |
 | 6870 | {{< alias "powa" >}} | PostgreSQL 工作负载分析器-核心 |
 | 9820 | {{< alias "pg_fact_loader" >}} | 在 Postgres 中构建事实表 |
 

@@ -3,14 +3,16 @@ title: "random"
 linkTitle: "random"
 description: "random data generator"
 weight: 4800
+pgext_generated: true
 categories: ["FUNC"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_random**](https://github.com/tvondra/random) : random data generator
+[**pg_random**](https://github.com/tvondra/random) · random data generator
 
 
 ## Overview
@@ -36,54 +38,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.0.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pg_random` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.0.0` | {{< bg "18" "pg_random_18" "green" >}} {{< bg "17" "pg_random_17" "green" >}} {{< bg "16" "pg_random_16" "green" >}} {{< bg "15" "pg_random_15" "green" >}} {{< bg "14" "pg_random_14" "green" >}} | `pg_random_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.0.0` | {{< bg "18" "postgresql-18-random" "green" >}} {{< bg "17" "postgresql-17-random" "green" >}} {{< bg "16" "postgresql-16-random" "green" >}} {{< bg "15" "postgresql-15-random" "green" >}} {{< bg "14" "postgresql-14-random" "green" >}} | `postgresql-$v-random` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.0.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_random` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.0.0` | {{< bg "19" "pg_random_19" "green" >}} {{< bg "18" "pg_random_18" "green" >}} {{< bg "17" "pg_random_17" "green" >}} {{< bg "16" "pg_random_16" "green" >}} {{< bg "15" "pg_random_15" "green" >}} | `pg_random_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.0.0` | {{< bg "19" "postgresql-19-random" "green" >}} {{< bg "18" "postgresql-18-random" "green" >}} {{< bg "17" "postgresql-17-random" "green" >}} {{< bg "16" "postgresql-16-random" "green" >}} {{< bg "15" "postgresql-15-random" "green" >}} | `postgresql-$v-random` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-14-random : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-14-random : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-14-random : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-14-random : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-14-random : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-14-random : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-14-random : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-14-random : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-14-random : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-14-random : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_random_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_random_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "pg_random_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-19-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-19-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-19-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-19-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-19-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-19-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-19-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-19-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-19-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-19-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-18-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-17-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-16-random : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.0.0" "postgresql-15-random : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_random_19` | `2.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 28.9 KiB | [pg_random_19-2.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_random_19-2.0.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_random_19` | `2.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 28.2 KiB | [pg_random_19-2.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_random_19-2.0.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_random_19` | `2.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.7 KiB | [pg_random_19-2.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_random_19-2.0.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_random_19` | `2.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 28.6 KiB | [pg_random_19-2.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_random_19-2.0.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-random` | `2.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.4 KiB | [postgresql-19-random_2.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-19-random_2.0.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-random` | `2.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 20.1 KiB | [postgresql-19-random_2.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-19-random_2.0.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-random` | `2.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.4 KiB | [postgresql-19-random_2.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-19-random_2.0.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-random` | `2.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 20.2 KiB | [postgresql-19-random_2.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-19-random_2.0.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-random` | `2.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.7 KiB | [postgresql-19-random_2.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-19-random_2.0.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-random` | `2.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.2 KiB | [postgresql-19-random_2.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-19-random_2.0.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-random` | `2.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.5 KiB | [postgresql-19-random_2.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-19-random_2.0.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-random` | `2.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 21.2 KiB | [postgresql-19-random_2.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-19-random_2.0.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-random` | `2.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 21.5 KiB | [postgresql-19-random_2.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-19-random_2.0.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-random` | `2.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.4 KiB | [postgresql-19-random_2.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-19-random_2.0.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_random_18` | `2.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 17.1 KiB | [pg_random_18-2.0.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_random_18-2.0.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_random_18` | `2.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 16.9 KiB | [pg_random_18-2.0.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_random_18-2.0.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_random_18` | `2.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 17.1 KiB | [pg_random_18-2.0.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_random_18-2.0.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_random_18` | `2.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 16.7 KiB | [pg_random_18-2.0.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_random_18-2.0.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_random_18` | `2.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 17.0 KiB | [pg_random_18-2.0.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_random_18-2.0.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_random_18` | `2.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 16.9 KiB | [pg_random_18-2.0.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_random_18-2.0.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-random` | `2.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.2 KiB | [postgresql-18-random_2.0.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-18-random_2.0.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-random` | `2.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 20.0 KiB | [postgresql-18-random_2.0.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-18-random_2.0.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-random` | `2.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.3 KiB | [postgresql-18-random_2.0.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-18-random_2.0.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-random` | `2.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 20.1 KiB | [postgresql-18-random_2.0.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-18-random_2.0.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-random` | `2.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.6 KiB | [postgresql-18-random_2.0.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-18-random_2.0.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-random` | `2.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.1 KiB | [postgresql-18-random_2.0.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-18-random_2.0.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-random` | `2.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.4 KiB | [postgresql-18-random_2.0.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-18-random_2.0.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-18-random` | `2.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 21.1 KiB | [postgresql-18-random_2.0.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-18-random_2.0.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-18-random` | `2.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 21.4 KiB | [postgresql-18-random_2.0.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-18-random_2.0.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-random` | `2.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.3 KiB | [postgresql-18-random_2.0.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-18-random_2.0.0-1PIGSTY~resolute_arm64.deb) |
+| `pg_random_18` | `2.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 27.8 KiB | [pg_random_18-2.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_random_18-2.0.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_random_18` | `2.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 27.7 KiB | [pg_random_18-2.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_random_18-2.0.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_random_18` | `2.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 29.0 KiB | [pg_random_18-2.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_random_18-2.0.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_random_18` | `2.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 28.2 KiB | [pg_random_18-2.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_random_18-2.0.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_random_18` | `2.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.7 KiB | [pg_random_18-2.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_random_18-2.0.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_random_18` | `2.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 28.6 KiB | [pg_random_18-2.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_random_18-2.0.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-random` | `2.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.3 KiB | [postgresql-18-random_2.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-18-random_2.0.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-random` | `2.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 20.1 KiB | [postgresql-18-random_2.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-18-random_2.0.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-random` | `2.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.4 KiB | [postgresql-18-random_2.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-18-random_2.0.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-random` | `2.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 20.2 KiB | [postgresql-18-random_2.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-18-random_2.0.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-random` | `2.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.7 KiB | [postgresql-18-random_2.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-18-random_2.0.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-random` | `2.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.2 KiB | [postgresql-18-random_2.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-18-random_2.0.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-random` | `2.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.5 KiB | [postgresql-18-random_2.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-18-random_2.0.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-random` | `2.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 21.1 KiB | [postgresql-18-random_2.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-18-random_2.0.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-random` | `2.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 21.5 KiB | [postgresql-18-random_2.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-18-random_2.0.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-random` | `2.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.4 KiB | [postgresql-18-random_2.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-18-random_2.0.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -91,22 +114,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_random_17` | `2.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 17.1 KiB | [pg_random_17-2.0.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_random_17-2.0.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_random_17` | `2.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 16.9 KiB | [pg_random_17-2.0.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_random_17-2.0.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_random_17` | `2.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 17.1 KiB | [pg_random_17-2.0.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_random_17-2.0.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_random_17` | `2.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 16.7 KiB | [pg_random_17-2.0.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_random_17-2.0.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_random_17` | `2.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 17.0 KiB | [pg_random_17-2.0.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_random_17-2.0.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_random_17` | `2.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 16.9 KiB | [pg_random_17-2.0.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_random_17-2.0.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-random` | `2.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.3 KiB | [postgresql-17-random_2.0.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-17-random_2.0.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-random` | `2.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 20.0 KiB | [postgresql-17-random_2.0.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-17-random_2.0.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-random` | `2.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.3 KiB | [postgresql-17-random_2.0.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-17-random_2.0.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-17-random` | `2.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 20.1 KiB | [postgresql-17-random_2.0.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-17-random_2.0.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-17-random` | `2.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.9 KiB | [postgresql-17-random_2.0.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-17-random_2.0.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-random` | `2.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.4 KiB | [postgresql-17-random_2.0.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-17-random_2.0.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-random` | `2.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.4 KiB | [postgresql-17-random_2.0.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-17-random_2.0.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-17-random` | `2.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 21.0 KiB | [postgresql-17-random_2.0.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-17-random_2.0.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-17-random` | `2.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 21.4 KiB | [postgresql-17-random_2.0.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-17-random_2.0.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-17-random` | `2.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.2 KiB | [postgresql-17-random_2.0.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-17-random_2.0.0-1PIGSTY~resolute_arm64.deb) |
+| `pg_random_17` | `2.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 27.8 KiB | [pg_random_17-2.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_random_17-2.0.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_random_17` | `2.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 27.7 KiB | [pg_random_17-2.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_random_17-2.0.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_random_17` | `2.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 28.9 KiB | [pg_random_17-2.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_random_17-2.0.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_random_17` | `2.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 28.2 KiB | [pg_random_17-2.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_random_17-2.0.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_random_17` | `2.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.6 KiB | [pg_random_17-2.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_random_17-2.0.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_random_17` | `2.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 28.5 KiB | [pg_random_17-2.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_random_17-2.0.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-random` | `2.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.3 KiB | [postgresql-17-random_2.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-17-random_2.0.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-random` | `2.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 20.1 KiB | [postgresql-17-random_2.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-17-random_2.0.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-random` | `2.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.4 KiB | [postgresql-17-random_2.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-17-random_2.0.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-random` | `2.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 20.2 KiB | [postgresql-17-random_2.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-17-random_2.0.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-random` | `2.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 22.0 KiB | [postgresql-17-random_2.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-17-random_2.0.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-random` | `2.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.5 KiB | [postgresql-17-random_2.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-17-random_2.0.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-random` | `2.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.5 KiB | [postgresql-17-random_2.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-17-random_2.0.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-random` | `2.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 21.2 KiB | [postgresql-17-random_2.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-17-random_2.0.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-random` | `2.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 21.5 KiB | [postgresql-17-random_2.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-17-random_2.0.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-random` | `2.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.3 KiB | [postgresql-17-random_2.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-17-random_2.0.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -114,22 +137,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_random_16` | `2.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 17.1 KiB | [pg_random_16-2.0.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_random_16-2.0.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_random_16` | `2.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 16.9 KiB | [pg_random_16-2.0.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_random_16-2.0.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_random_16` | `2.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 17.1 KiB | [pg_random_16-2.0.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_random_16-2.0.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_random_16` | `2.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 16.7 KiB | [pg_random_16-2.0.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_random_16-2.0.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_random_16` | `2.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 17.0 KiB | [pg_random_16-2.0.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_random_16-2.0.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_random_16` | `2.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 16.9 KiB | [pg_random_16-2.0.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_random_16-2.0.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-16-random` | `2.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.2 KiB | [postgresql-16-random_2.0.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-16-random_2.0.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-16-random` | `2.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 20.0 KiB | [postgresql-16-random_2.0.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-16-random_2.0.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-16-random` | `2.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.3 KiB | [postgresql-16-random_2.0.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-16-random_2.0.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-16-random` | `2.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 20.1 KiB | [postgresql-16-random_2.0.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-16-random_2.0.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-16-random` | `2.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.9 KiB | [postgresql-16-random_2.0.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-16-random_2.0.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-16-random` | `2.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.4 KiB | [postgresql-16-random_2.0.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-16-random_2.0.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-16-random` | `2.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.4 KiB | [postgresql-16-random_2.0.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-16-random_2.0.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-16-random` | `2.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 21.0 KiB | [postgresql-16-random_2.0.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-16-random_2.0.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-16-random` | `2.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 21.4 KiB | [postgresql-16-random_2.0.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-16-random_2.0.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-16-random` | `2.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.2 KiB | [postgresql-16-random_2.0.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-16-random_2.0.0-1PIGSTY~resolute_arm64.deb) |
+| `pg_random_16` | `2.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 27.8 KiB | [pg_random_16-2.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_random_16-2.0.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_random_16` | `2.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 27.7 KiB | [pg_random_16-2.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_random_16-2.0.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_random_16` | `2.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 28.9 KiB | [pg_random_16-2.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_random_16-2.0.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_random_16` | `2.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 28.2 KiB | [pg_random_16-2.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_random_16-2.0.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_random_16` | `2.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.6 KiB | [pg_random_16-2.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_random_16-2.0.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_random_16` | `2.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 28.5 KiB | [pg_random_16-2.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_random_16-2.0.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-random` | `2.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.3 KiB | [postgresql-16-random_2.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-16-random_2.0.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-random` | `2.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 20.1 KiB | [postgresql-16-random_2.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-16-random_2.0.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-random` | `2.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.4 KiB | [postgresql-16-random_2.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-16-random_2.0.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-random` | `2.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 20.2 KiB | [postgresql-16-random_2.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-16-random_2.0.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-random` | `2.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 22.0 KiB | [postgresql-16-random_2.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-16-random_2.0.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-random` | `2.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.5 KiB | [postgresql-16-random_2.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-16-random_2.0.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-random` | `2.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.5 KiB | [postgresql-16-random_2.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-16-random_2.0.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-random` | `2.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 21.1 KiB | [postgresql-16-random_2.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-16-random_2.0.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-random` | `2.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 21.5 KiB | [postgresql-16-random_2.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-16-random_2.0.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-random` | `2.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.3 KiB | [postgresql-16-random_2.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-16-random_2.0.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -137,45 +160,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_random_15` | `2.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 17.2 KiB | [pg_random_15-2.0.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_random_15-2.0.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_random_15` | `2.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 17.0 KiB | [pg_random_15-2.0.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_random_15-2.0.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_random_15` | `2.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 17.1 KiB | [pg_random_15-2.0.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_random_15-2.0.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_random_15` | `2.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 16.8 KiB | [pg_random_15-2.0.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_random_15-2.0.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_random_15` | `2.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 16.9 KiB | [pg_random_15-2.0.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_random_15-2.0.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_random_15` | `2.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 16.9 KiB | [pg_random_15-2.0.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_random_15-2.0.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-15-random` | `2.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.3 KiB | [postgresql-15-random_2.0.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-15-random_2.0.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-15-random` | `2.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 20.1 KiB | [postgresql-15-random_2.0.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-15-random_2.0.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-15-random` | `2.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.3 KiB | [postgresql-15-random_2.0.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-15-random_2.0.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-15-random` | `2.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 20.1 KiB | [postgresql-15-random_2.0.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-15-random_2.0.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-15-random` | `2.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.7 KiB | [postgresql-15-random_2.0.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-15-random_2.0.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-15-random` | `2.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.5 KiB | [postgresql-15-random_2.0.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-15-random_2.0.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-15-random` | `2.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.2 KiB | [postgresql-15-random_2.0.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-15-random_2.0.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-15-random` | `2.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 21.1 KiB | [postgresql-15-random_2.0.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-15-random_2.0.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-15-random` | `2.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 21.2 KiB | [postgresql-15-random_2.0.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-15-random_2.0.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-15-random` | `2.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.2 KiB | [postgresql-15-random_2.0.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-15-random_2.0.0-1PIGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_random_14` | `2.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 17.1 KiB | [pg_random_14-2.0.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_random_14-2.0.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_random_14` | `2.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 17.0 KiB | [pg_random_14-2.0.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_random_14-2.0.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_random_14` | `2.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 17.0 KiB | [pg_random_14-2.0.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_random_14-2.0.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_random_14` | `2.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 16.8 KiB | [pg_random_14-2.0.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_random_14-2.0.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_random_14` | `2.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 17.0 KiB | [pg_random_14-2.0.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_random_14-2.0.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_random_14` | `2.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 16.9 KiB | [pg_random_14-2.0.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_random_14-2.0.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-14-random` | `2.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.3 KiB | [postgresql-14-random_2.0.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-14-random_2.0.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-14-random` | `2.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 20.1 KiB | [postgresql-14-random_2.0.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-14-random_2.0.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-14-random` | `2.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.3 KiB | [postgresql-14-random_2.0.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-14-random_2.0.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-14-random` | `2.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 20.1 KiB | [postgresql-14-random_2.0.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-14-random_2.0.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-14-random` | `2.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.7 KiB | [postgresql-14-random_2.0.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-14-random_2.0.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-14-random` | `2.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.4 KiB | [postgresql-14-random_2.0.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-14-random_2.0.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-14-random` | `2.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.2 KiB | [postgresql-14-random_2.0.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-14-random_2.0.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-14-random` | `2.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 21.0 KiB | [postgresql-14-random_2.0.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-14-random_2.0.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-14-random` | `2.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 21.2 KiB | [postgresql-14-random_2.0.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-14-random_2.0.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-14-random` | `2.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.2 KiB | [postgresql-14-random_2.0.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-14-random_2.0.0-1PIGSTY~resolute_arm64.deb) |
+| `pg_random_15` | `2.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 27.8 KiB | [pg_random_15-2.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_random_15-2.0.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_random_15` | `2.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 27.8 KiB | [pg_random_15-2.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_random_15-2.0.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_random_15` | `2.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 28.8 KiB | [pg_random_15-2.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_random_15-2.0.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_random_15` | `2.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 28.3 KiB | [pg_random_15-2.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_random_15-2.0.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_random_15` | `2.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.5 KiB | [pg_random_15-2.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_random_15-2.0.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_random_15` | `2.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 28.5 KiB | [pg_random_15-2.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_random_15-2.0.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-random` | `2.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.4 KiB | [postgresql-15-random_2.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-15-random_2.0.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-random` | `2.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 20.2 KiB | [postgresql-15-random_2.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/random/postgresql-15-random_2.0.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-random` | `2.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 20.4 KiB | [postgresql-15-random_2.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-15-random_2.0.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-random` | `2.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 20.2 KiB | [postgresql-15-random_2.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/random/postgresql-15-random_2.0.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-random` | `2.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.8 KiB | [postgresql-15-random_2.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-15-random_2.0.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-random` | `2.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.6 KiB | [postgresql-15-random_2.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/random/postgresql-15-random_2.0.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-random` | `2.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.3 KiB | [postgresql-15-random_2.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-15-random_2.0.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-random` | `2.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 21.1 KiB | [postgresql-15-random_2.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/random/postgresql-15-random_2.0.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-random` | `2.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 21.3 KiB | [postgresql-15-random_2.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-15-random_2.0.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-random` | `2.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 21.3 KiB | [postgresql-15-random_2.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/random/postgresql-15-random_2.0.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -184,7 +184,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/tvondra/random" title="Repository" icon="github" subtitle="github.com/tvondra/random" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="random-2.0.0-dev.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/random-2.0.0-dev.tar.gz" title="Source file" icon="clipboard-list" subtitle="random-2.0.0-dev.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -204,14 +204,14 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_random;		# install via package name, for the active PG version
-pig install random;		# install by extension name, for the current active PG version
+pig install pg_random;		# install by package name
+pig install random;		# install by extension name
 
+pig install random -v 19;   # install for PG 19
 pig install random -v 18;   # install for PG 18
 pig install random -v 17;   # install for PG 17
 pig install random -v 16;   # install for PG 16
 pig install random -v 15;   # install for PG 15
-pig install random -v 14;   # install for PG 14
 
 ```
 

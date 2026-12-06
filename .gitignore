@@ -1,76 +1,8 @@
-# IDE
-.idea/
-*.iml
-.vscode/
-# Release artifacts (root only: a bare `dist/` pattern also swallows the
-# vendored theme's assets/third_party/bootstrap/dist/)
-/dist/
-
-reports/
-research_notes/
-
-# Binary (root only: a bare `pgext` pattern also swallows the site's
-# layouts/_partials/pgext/ directory)
-/pgext
-
-# Build artifacts
-*.o
-*.a
-*.so
-*.dylib
-*.exe
-*.dll
-*.test
-*.out
-
-# Dependencies
-/vendor/
-
-# OS
+/public/
+/resources/
+/.hugo_build.lock
+/.pgext-gen-*/
+/_vendor/
 .DS_Store
-Thumbs.db
-
-# Temp
-*.tmp
-*.swp
-*.swo
-*~
-
-# Logs
-*.log
-
-# Coverage
-*.cover
-*.coverprofile
-coverage.txt
-coverage.html
-
-tmp/
-CLAUDE.md
-AGENTS.md
-
-.claude/
-.vercel/
 .idea/
-.code/
-public/
-resources/
-.hugo_build.lock
-__pycache__/
-vars/
-
-# Cloud catalog work deferred to a separate commit
-/cloud/
-
-bin/*
-!bin/test_changelog.py
-!bin/load-stub
-!bin/dump-stub
-!bin/stub_doc.py
-!bin/test_stub_doc.py
-!bin/test_rebuild_manifest.py
-!bin/github_activity.py
-!bin/github_activity_acceptance.py
-!bin/test_github_activity.py
-
-_vendor/
+.vscode/

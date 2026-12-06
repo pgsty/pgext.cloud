@@ -3,21 +3,23 @@ title: "kafgres"
 linkTitle: "kafgres"
 description: "Kafka protocol broker embedded in PostgreSQL"
 weight: 9440
+pgext_generated: true
 categories: ["SIM"]
+packaged: true
 languages: ["Rust"]
 licenses: ["Elastic-2.0"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**kafgres**](https://github.com/RayElg/kafgres) : Kafka protocol broker embedded in PostgreSQL
+[**kafgres**](https://github.com/RayElg/kafgres) · Kafka protocol broker embedded in PostgreSQL
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **9440** | {{< badge content="kafgres" link="https://github.com/RayElg/kafgres" >}} | {{< ext "kafgres" >}} | `0.3.2` | {{< category "SIM" >}} | {{< license "Elastic-2.0" >}} | {{< language "Rust" >}} |
+| **9440** | {{< badge content="kafgres" link="https://github.com/RayElg/kafgres" >}} | {{< ext "kafgres" >}} | `0.3.3` | {{< category "SIM" >}} | {{< license "Elastic-2.0" >}} | {{< language "Rust" >}} |
 {.wide .expand}
 
 
@@ -33,54 +35,144 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.3.2` | {{< bg "18" "" "red" >}} {{< bg "17" "" "red" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "red" >}} {{< bg "14" "" "red" >}} | `kafgres` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.3.2` | {{< bg "18" "kafgres_18" "red" >}} {{< bg "17" "kafgres_17" "red" >}} {{< bg "16" "kafgres_16" "green" >}} {{< bg "15" "kafgres_15" "red" >}} {{< bg "14" "kafgres_14" "red" >}} | `kafgres_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.3.2` | {{< bg "18" "postgresql-18-kafgres" "red" >}} {{< bg "17" "postgresql-17-kafgres" "red" >}} {{< bg "16" "postgresql-16-kafgres" "green" >}} {{< bg "15" "postgresql-15-kafgres" "red" >}} {{< bg "14" "postgresql-14-kafgres" "red" >}} | `postgresql-$v-kafgres` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.3.3` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `kafgres` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.3.3` | {{< bg "19" "kafgres_19" "green" >}} {{< bg "18" "kafgres_18" "green" >}} {{< bg "17" "kafgres_17" "green" >}} {{< bg "16" "kafgres_16" "green" >}} {{< bg "15" "kafgres_15" "green" >}} | `kafgres_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.3.3` | {{< bg "19" "postgresql-19-kafgres" "green" >}} {{< bg "18" "postgresql-18-kafgres" "green" >}} {{< bg "17" "postgresql-17-kafgres" "green" >}} {{< bg "16" "postgresql-16-kafgres" "green" >}} {{< bg "15" "postgresql-15-kafgres" "green" >}} | `postgresql-$v-kafgres` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "N/A" "kafgres_18 : N/A 0" "gray" >}} | {{< bg "N/A" "kafgres_17 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.3.2" "kafgres_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "kafgres_15 : N/A 0" "gray" >}} | {{< bg "N/A" "kafgres_14 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "N/A" "kafgres_18 : N/A 0" "gray" >}} | {{< bg "N/A" "kafgres_17 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.3.2" "kafgres_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "kafgres_15 : N/A 0" "gray" >}} | {{< bg "N/A" "kafgres_14 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "N/A" "kafgres_18 : N/A 0" "gray" >}} | {{< bg "N/A" "kafgres_17 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.3.2" "kafgres_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "kafgres_15 : N/A 0" "gray" >}} | {{< bg "N/A" "kafgres_14 : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "N/A" "kafgres_18 : N/A 0" "gray" >}} | {{< bg "N/A" "kafgres_17 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.3.2" "kafgres_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "kafgres_15 : N/A 0" "gray" >}} | {{< bg "N/A" "kafgres_14 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "N/A" "kafgres_18 : N/A 0" "gray" >}} | {{< bg "N/A" "kafgres_17 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.3.2" "kafgres_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "kafgres_15 : N/A 0" "gray" >}} | {{< bg "N/A" "kafgres_14 : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "N/A" "kafgres_18 : N/A 0" "gray" >}} | {{< bg "N/A" "kafgres_17 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.3.2" "kafgres_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "kafgres_15 : N/A 0" "gray" >}} | {{< bg "N/A" "kafgres_14 : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "N/A" "postgresql-18-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-17-kafgres : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.3.2" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-kafgres : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "N/A" "postgresql-18-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-17-kafgres : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.3.2" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-kafgres : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "N/A" "postgresql-18-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-17-kafgres : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.3.2" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-kafgres : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "N/A" "postgresql-18-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-17-kafgres : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.3.2" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-kafgres : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "N/A" "postgresql-18-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-17-kafgres : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.3.2" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-kafgres : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "N/A" "postgresql-18-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-17-kafgres : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.3.2" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-kafgres : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "N/A" "postgresql-18-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-17-kafgres : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.3.2" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-kafgres : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "N/A" "postgresql-18-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-17-kafgres : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.3.2" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-kafgres : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "N/A" "postgresql-18-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-17-kafgres : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.3.2" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-kafgres : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "N/A" "postgresql-18-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-17-kafgres : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.3.2" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-kafgres : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-kafgres : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "kafgres_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.2" "kafgres_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "kafgres_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.2" "kafgres_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "kafgres_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-19-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-18-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-17-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-15-kafgres : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-19-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-18-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-17-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-15-kafgres : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-19-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-18-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-17-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-15-kafgres : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-19-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-18-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-17-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-15-kafgres : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-19-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-18-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-17-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-15-kafgres : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-19-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-18-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-17-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-15-kafgres : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-19-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-18-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-17-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-15-kafgres : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-19-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-18-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-17-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-15-kafgres : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-19-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-18-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-17-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-15-kafgres : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-19-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-18-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-17-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-16-kafgres : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.3" "postgresql-15-kafgres : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `kafgres_19` | `0.3.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.8 MiB | [kafgres_19-0.3.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/kafgres_19-0.3.3-1PGSTY.el9.x86_64.rpm) |
+| `kafgres_19` | `0.3.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.6 MiB | [kafgres_19-0.3.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/kafgres_19-0.3.3-1PGSTY.el9.aarch64.rpm) |
+| `kafgres_19` | `0.3.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.8 MiB | [kafgres_19-0.3.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/kafgres_19-0.3.3-1PGSTY.el10.x86_64.rpm) |
+| `kafgres_19` | `0.3.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.5 MiB | [kafgres_19-0.3.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/kafgres_19-0.3.3-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-kafgres` | `0.3.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.5 MiB | [postgresql-19-kafgres_0.3.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafgres/postgresql-19-kafgres_0.3.3-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-kafgres` | `0.3.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 3.0 MiB | [postgresql-19-kafgres_0.3.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafgres/postgresql-19-kafgres_0.3.3-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-kafgres` | `0.3.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.5 MiB | [postgresql-19-kafgres_0.3.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafgres/postgresql-19-kafgres_0.3.3-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-kafgres` | `0.3.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 3.0 MiB | [postgresql-19-kafgres_0.3.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafgres/postgresql-19-kafgres_0.3.3-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-kafgres` | `0.3.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.8 MiB | [postgresql-19-kafgres_0.3.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafgres/postgresql-19-kafgres_0.3.3-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-kafgres` | `0.3.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.5 MiB | [postgresql-19-kafgres_0.3.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafgres/postgresql-19-kafgres_0.3.3-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-kafgres` | `0.3.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.7 MiB | [postgresql-19-kafgres_0.3.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafgres/postgresql-19-kafgres_0.3.3-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-kafgres` | `0.3.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.5 MiB | [postgresql-19-kafgres_0.3.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafgres/postgresql-19-kafgres_0.3.3-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-kafgres` | `0.3.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.7 MiB | [postgresql-19-kafgres_0.3.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafgres/postgresql-19-kafgres_0.3.3-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-kafgres` | `0.3.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.5 MiB | [postgresql-19-kafgres_0.3.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafgres/postgresql-19-kafgres_0.3.3-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG18" value="pg18" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `kafgres_18` | `0.3.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.0 MiB | [kafgres_18-0.3.3-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/kafgres_18-0.3.3-1PGSTY.el8.x86_64.rpm) |
+| `kafgres_18` | `0.3.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 3.6 MiB | [kafgres_18-0.3.3-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/kafgres_18-0.3.3-1PGSTY.el8.aarch64.rpm) |
+| `kafgres_18` | `0.3.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.8 MiB | [kafgres_18-0.3.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/kafgres_18-0.3.3-1PGSTY.el9.x86_64.rpm) |
+| `kafgres_18` | `0.3.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.5 MiB | [kafgres_18-0.3.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/kafgres_18-0.3.3-1PGSTY.el9.aarch64.rpm) |
+| `kafgres_18` | `0.3.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.8 MiB | [kafgres_18-0.3.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/kafgres_18-0.3.3-1PGSTY.el10.x86_64.rpm) |
+| `kafgres_18` | `0.3.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.5 MiB | [kafgres_18-0.3.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/kafgres_18-0.3.3-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-kafgres` | `0.3.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.5 MiB | [postgresql-18-kafgres_0.3.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafgres/postgresql-18-kafgres_0.3.3-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-kafgres` | `0.3.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 3.0 MiB | [postgresql-18-kafgres_0.3.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafgres/postgresql-18-kafgres_0.3.3-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-kafgres` | `0.3.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.5 MiB | [postgresql-18-kafgres_0.3.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafgres/postgresql-18-kafgres_0.3.3-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-kafgres` | `0.3.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 3.0 MiB | [postgresql-18-kafgres_0.3.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafgres/postgresql-18-kafgres_0.3.3-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-kafgres` | `0.3.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.8 MiB | [postgresql-18-kafgres_0.3.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafgres/postgresql-18-kafgres_0.3.3-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-kafgres` | `0.3.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.5 MiB | [postgresql-18-kafgres_0.3.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafgres/postgresql-18-kafgres_0.3.3-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-kafgres` | `0.3.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.7 MiB | [postgresql-18-kafgres_0.3.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafgres/postgresql-18-kafgres_0.3.3-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-kafgres` | `0.3.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.5 MiB | [postgresql-18-kafgres_0.3.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafgres/postgresql-18-kafgres_0.3.3-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-kafgres` | `0.3.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.7 MiB | [postgresql-18-kafgres_0.3.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafgres/postgresql-18-kafgres_0.3.3-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-kafgres` | `0.3.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.5 MiB | [postgresql-18-kafgres_0.3.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafgres/postgresql-18-kafgres_0.3.3-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG17" value="pg17" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `kafgres_17` | `0.3.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.0 MiB | [kafgres_17-0.3.3-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/kafgres_17-0.3.3-1PGSTY.el8.x86_64.rpm) |
+| `kafgres_17` | `0.3.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 3.6 MiB | [kafgres_17-0.3.3-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/kafgres_17-0.3.3-1PGSTY.el8.aarch64.rpm) |
+| `kafgres_17` | `0.3.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.8 MiB | [kafgres_17-0.3.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/kafgres_17-0.3.3-1PGSTY.el9.x86_64.rpm) |
+| `kafgres_17` | `0.3.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.5 MiB | [kafgres_17-0.3.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/kafgres_17-0.3.3-1PGSTY.el9.aarch64.rpm) |
+| `kafgres_17` | `0.3.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.8 MiB | [kafgres_17-0.3.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/kafgres_17-0.3.3-1PGSTY.el10.x86_64.rpm) |
+| `kafgres_17` | `0.3.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.5 MiB | [kafgres_17-0.3.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/kafgres_17-0.3.3-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-kafgres` | `0.3.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.4 MiB | [postgresql-17-kafgres_0.3.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafgres/postgresql-17-kafgres_0.3.3-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-kafgres` | `0.3.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 3.0 MiB | [postgresql-17-kafgres_0.3.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafgres/postgresql-17-kafgres_0.3.3-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-kafgres` | `0.3.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.4 MiB | [postgresql-17-kafgres_0.3.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafgres/postgresql-17-kafgres_0.3.3-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-kafgres` | `0.3.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 3.0 MiB | [postgresql-17-kafgres_0.3.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafgres/postgresql-17-kafgres_0.3.3-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-kafgres` | `0.3.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.8 MiB | [postgresql-17-kafgres_0.3.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafgres/postgresql-17-kafgres_0.3.3-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-kafgres` | `0.3.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.5 MiB | [postgresql-17-kafgres_0.3.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafgres/postgresql-17-kafgres_0.3.3-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-kafgres` | `0.3.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.7 MiB | [postgresql-17-kafgres_0.3.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafgres/postgresql-17-kafgres_0.3.3-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-kafgres` | `0.3.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.5 MiB | [postgresql-17-kafgres_0.3.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafgres/postgresql-17-kafgres_0.3.3-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-kafgres` | `0.3.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.7 MiB | [postgresql-17-kafgres_0.3.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafgres/postgresql-17-kafgres_0.3.3-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-kafgres` | `0.3.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.5 MiB | [postgresql-17-kafgres_0.3.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafgres/postgresql-17-kafgres_0.3.3-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG16" value="pg16" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `kafgres_16` | `0.3.2` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.7 MiB | [kafgres_16-0.3.2-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/kafgres_16-0.3.2-1PGSTY.el8.x86_64.rpm) |
 | `kafgres_16` | `0.3.2` | [el8.aarch64](/os/el8.aarch64) | pigsty | 4.0 MiB | [kafgres_16-0.3.2-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/kafgres_16-0.3.2-1PGSTY.el8.aarch64.rpm) |
-| `kafgres_16` | `0.3.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.6 MiB | [kafgres_16-0.3.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/kafgres_16-0.3.2-1PGSTY.el9.x86_64.rpm) |
-| `kafgres_16` | `0.3.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.2 MiB | [kafgres_16-0.3.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/kafgres_16-0.3.2-1PGSTY.el9.aarch64.rpm) |
-| `kafgres_16` | `0.3.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.6 MiB | [kafgres_16-0.3.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/kafgres_16-0.3.2-1PGSTY.el10.x86_64.rpm) |
-| `kafgres_16` | `0.3.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.2 MiB | [kafgres_16-0.3.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/kafgres_16-0.3.2-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-16-kafgres` | `0.3.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.0 MiB | [postgresql-16-kafgres_0.3.2-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafgres/postgresql-16-kafgres_0.3.2-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-16-kafgres` | `0.3.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 3.4 MiB | [postgresql-16-kafgres_0.3.2-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafgres/postgresql-16-kafgres_0.3.2-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-16-kafgres` | `0.3.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.0 MiB | [postgresql-16-kafgres_0.3.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafgres/postgresql-16-kafgres_0.3.2-1PGSTY~trixie_amd64.deb) |
-| `postgresql-16-kafgres` | `0.3.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 3.4 MiB | [postgresql-16-kafgres_0.3.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafgres/postgresql-16-kafgres_0.3.2-1PGSTY~trixie_arm64.deb) |
-| `postgresql-16-kafgres` | `0.3.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 4.4 MiB | [postgresql-16-kafgres_0.3.2-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafgres/postgresql-16-kafgres_0.3.2-1PGSTY~jammy_amd64.deb) |
-| `postgresql-16-kafgres` | `0.3.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.0 MiB | [postgresql-16-kafgres_0.3.2-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafgres/postgresql-16-kafgres_0.3.2-1PGSTY~jammy_arm64.deb) |
-| `postgresql-16-kafgres` | `0.3.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 4.4 MiB | [postgresql-16-kafgres_0.3.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafgres/postgresql-16-kafgres_0.3.2-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-kafgres` | `0.3.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.9 MiB | [postgresql-16-kafgres_0.3.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafgres/postgresql-16-kafgres_0.3.2-1PGSTY~noble_arm64.deb) |
-| `postgresql-16-kafgres` | `0.3.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 4.3 MiB | [postgresql-16-kafgres_0.3.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafgres/postgresql-16-kafgres_0.3.2-1PGSTY~resolute_amd64.deb) |
-| `postgresql-16-kafgres` | `0.3.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.9 MiB | [postgresql-16-kafgres_0.3.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafgres/postgresql-16-kafgres_0.3.2-1PGSTY~resolute_arm64.deb) |
+| `kafgres_16` | `0.3.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.8 MiB | [kafgres_16-0.3.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/kafgres_16-0.3.3-1PGSTY.el9.x86_64.rpm) |
+| `kafgres_16` | `0.3.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.5 MiB | [kafgres_16-0.3.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/kafgres_16-0.3.3-1PGSTY.el9.aarch64.rpm) |
+| `kafgres_16` | `0.3.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.8 MiB | [kafgres_16-0.3.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/kafgres_16-0.3.3-1PGSTY.el10.x86_64.rpm) |
+| `kafgres_16` | `0.3.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.5 MiB | [kafgres_16-0.3.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/kafgres_16-0.3.3-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-kafgres` | `0.3.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.4 MiB | [postgresql-16-kafgres_0.3.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafgres/postgresql-16-kafgres_0.3.3-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-kafgres` | `0.3.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 3.0 MiB | [postgresql-16-kafgres_0.3.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafgres/postgresql-16-kafgres_0.3.3-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-kafgres` | `0.3.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.4 MiB | [postgresql-16-kafgres_0.3.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafgres/postgresql-16-kafgres_0.3.3-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-kafgres` | `0.3.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 3.0 MiB | [postgresql-16-kafgres_0.3.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafgres/postgresql-16-kafgres_0.3.3-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-kafgres` | `0.3.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.8 MiB | [postgresql-16-kafgres_0.3.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafgres/postgresql-16-kafgres_0.3.3-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-kafgres` | `0.3.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.5 MiB | [postgresql-16-kafgres_0.3.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafgres/postgresql-16-kafgres_0.3.3-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-kafgres` | `0.3.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.7 MiB | [postgresql-16-kafgres_0.3.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafgres/postgresql-16-kafgres_0.3.3-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-kafgres` | `0.3.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.5 MiB | [postgresql-16-kafgres_0.3.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafgres/postgresql-16-kafgres_0.3.3-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-kafgres` | `0.3.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.7 MiB | [postgresql-16-kafgres_0.3.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafgres/postgresql-16-kafgres_0.3.3-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-kafgres` | `0.3.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.5 MiB | [postgresql-16-kafgres_0.3.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafgres/postgresql-16-kafgres_0.3.3-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG15" value="pg15" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `kafgres_15` | `0.3.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.0 MiB | [kafgres_15-0.3.3-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/kafgres_15-0.3.3-1PGSTY.el8.x86_64.rpm) |
+| `kafgres_15` | `0.3.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 3.6 MiB | [kafgres_15-0.3.3-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/kafgres_15-0.3.3-1PGSTY.el8.aarch64.rpm) |
+| `kafgres_15` | `0.3.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.8 MiB | [kafgres_15-0.3.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/kafgres_15-0.3.3-1PGSTY.el9.x86_64.rpm) |
+| `kafgres_15` | `0.3.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.5 MiB | [kafgres_15-0.3.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/kafgres_15-0.3.3-1PGSTY.el9.aarch64.rpm) |
+| `kafgres_15` | `0.3.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.8 MiB | [kafgres_15-0.3.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/kafgres_15-0.3.3-1PGSTY.el10.x86_64.rpm) |
+| `kafgres_15` | `0.3.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.5 MiB | [kafgres_15-0.3.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/kafgres_15-0.3.3-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-kafgres` | `0.3.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.4 MiB | [postgresql-15-kafgres_0.3.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafgres/postgresql-15-kafgres_0.3.3-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-kafgres` | `0.3.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 3.0 MiB | [postgresql-15-kafgres_0.3.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafgres/postgresql-15-kafgres_0.3.3-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-kafgres` | `0.3.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.4 MiB | [postgresql-15-kafgres_0.3.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafgres/postgresql-15-kafgres_0.3.3-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-kafgres` | `0.3.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 3.0 MiB | [postgresql-15-kafgres_0.3.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafgres/postgresql-15-kafgres_0.3.3-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-kafgres` | `0.3.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.7 MiB | [postgresql-15-kafgres_0.3.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafgres/postgresql-15-kafgres_0.3.3-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-kafgres` | `0.3.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.5 MiB | [postgresql-15-kafgres_0.3.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafgres/postgresql-15-kafgres_0.3.3-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-kafgres` | `0.3.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.7 MiB | [postgresql-15-kafgres_0.3.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafgres/postgresql-15-kafgres_0.3.3-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-kafgres` | `0.3.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.5 MiB | [postgresql-15-kafgres_0.3.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafgres/postgresql-15-kafgres_0.3.3-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-kafgres` | `0.3.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.7 MiB | [postgresql-15-kafgres_0.3.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafgres/postgresql-15-kafgres_0.3.3-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-kafgres` | `0.3.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.5 MiB | [postgresql-15-kafgres_0.3.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafgres/postgresql-15-kafgres_0.3.3-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -89,7 +181,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/RayElg/kafgres" title="Repository" icon="github" subtitle="github.com/RayElg/kafgres" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="kafgres-0.3.2.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/kafgres-0.3.3.tar.gz" title="Source file" icon="clipboard-list" subtitle="kafgres-0.3.3.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -109,9 +201,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install kafgres;		# install via package name, for the active PG version
+pig install kafgres;		# install by package name
 
+pig install kafgres -v 19;   # install for PG 19
+pig install kafgres -v 18;   # install for PG 18
+pig install kafgres -v 17;   # install for PG 17
 pig install kafgres -v 16;   # install for PG 16
+pig install kafgres -v 15;   # install for PG 15
 
 ```
 
@@ -133,6 +229,7 @@ CREATE EXTENSION kafgres;
 
 Sources:
 
+- [Current release](https://github.com/RayElg/kafgres/releases/tag/0.3.3)
 - [extension/sql/kafgres--0.2.0--0.3.0.sql](https://github.com/RayElg/kafgres/blob/0f343916988ad0b4b99d3427bd0949e69b5686b3/extension/sql/kafgres--0.2.0--0.3.0.sql)
 - [.github/workflows/ci.yml](https://github.com/RayElg/kafgres/blob/0f343916988ad0b4b99d3427bd0949e69b5686b3/.github/workflows/ci.yml)
 - [README 0.3.2](https://github.com/RayElg/kafgres/blob/0f343916988ad0b4b99d3427bd0949e69b5686b3/README.md)
@@ -141,12 +238,13 @@ Sources:
 - [0.3.1 to 0.3.2 SQL](https://github.com/RayElg/kafgres/blob/0.3.2/extension/sql/kafgres--0.3.1--0.3.2.sql)
 - [0.3.1 to 0.3.2 changes](https://github.com/RayElg/kafgres/compare/0.3.1...0.3.2)
 
-`kafgres` embeds a Kafka protocol broker in PostgreSQL. Upstream release 0.3.2 builds and tests PostgreSQL 13–18. It needs superuser installation, shared preload and a restart. Its license is Elastic License 2.0.
+`kafgres` embeds a Kafka protocol broker in PostgreSQL. Upstream release 0.3.3 builds and tests PostgreSQL 13–18. It needs superuser installation, shared preload and a restart. Its license is Elastic License 2.0.
 
 ### Enable the broker
 
 ```ini
 shared_preload_libraries = 'kafgres'
+wal_level = logical
 kafgres.database = 'postgres'
 kafgres.bind_host = '127.0.0.1'
 kafgres.advertised_host = '127.0.0.1'
@@ -191,3 +289,7 @@ ALTER EXTENSION kafgres UPDATE TO '0.3.2';
 ```
 
 The 0.3.1-to-0.3.2 SQL script advances the extension version without changing SQL objects. When upgrading from 0.3.0, account for old transaction markers: Sarama cannot decode markers lacking an EndTransactionMarker value, and they remain until retention removes their segments. Follow the upstream guidance for the consumer start position or topic recreation.
+
+### 0.3.3 configuration
+
+The 0.3.3 release artifacts cover PostgreSQL 13–18. Its documented broker configuration requires logical WAL and a client-reachable advertised host. On builds enforcing output-plugin allowlists, add kafgres to output_plugin_libraries while preserving existing entries, then reload if the broker reports the plugin is forbidden. Shared preload still requires a restart; a configuration reload does not replace it.

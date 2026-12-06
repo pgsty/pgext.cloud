@@ -3,14 +3,16 @@ title: "pg_logicalinspect"
 linkTitle: "pg_logicalinspect"
 description: "Logical decoding components inspection"
 weight: 6890
+pgext_generated: true
 categories: ["STAT"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["CONTRIB"]
 page_width: full
 ---
 
-[**pg_logicalinspect**](https://www.postgresql.org/docs/devel/pglogicalinspect.html) : Logical decoding components inspection
+[**pg_logicalinspect**](https://www.postgresql.org/docs/devel/pglogicalinspect.html) · Logical decoding components inspection
 
 
 ## Overview
@@ -34,12 +36,12 @@ page_width: full
 
 ## Packages
 
-| **PG18** | **PG17** | **PG16** | **PG15** | **PG14** |
+| **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--------:|:--------:|:--------:|:--------:|:--------:|
-| {{< bg "1.0" "PostgreSQL 18: version 1.0" "green" >}} | {{< bg "N/A" "PostgreSQL 17: not available" "red" >}} | {{< bg "N/A" "PostgreSQL 16: not available" "red" >}} | {{< bg "N/A" "PostgreSQL 15: not available" "red" >}} | {{< bg "N/A" "PostgreSQL 14: not available" "red" >}} |
+| {{< bg "1.0" "PostgreSQL 19: version 1.0" "green" >}} | {{< bg "1.0" "PostgreSQL 18: version 1.0" "green" >}} | {{< bg "N/A" "PostgreSQL 17: not available" "red" >}} | {{< bg "N/A" "PostgreSQL 16: not available" "red" >}} | {{< bg "N/A" "PostgreSQL 15: not available" "red" >}} |
 {.wide .expand}
 
-> [!Tip] This is a built-in contrib extension ship with the PostgreSQL kernel
+> [!Tip] This contrib extension ships with PostgreSQL.
 
 
 ## Install

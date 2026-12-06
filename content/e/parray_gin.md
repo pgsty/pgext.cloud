@@ -3,14 +3,16 @@ title: "parray_gin"
 linkTitle: "parray_gin"
 description: "GIN index operator class and partial-match operators for text arrays"
 weight: 4860
+pgext_generated: true
 categories: ["FUNC"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**parray_gin**](https://github.com/theirix/parray_gin) : GIN index operator class and partial-match operators for text arrays
+[**parray_gin**](https://github.com/theirix/parray_gin) · GIN index operator class and partial-match operators for text arrays
 
 
 ## Overview
@@ -38,54 +40,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.5.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `parray_gin` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.5.0` | {{< bg "18" "parray_gin_18" "green" >}} {{< bg "17" "parray_gin_17" "green" >}} {{< bg "16" "parray_gin_16" "green" >}} {{< bg "15" "parray_gin_15" "green" >}} {{< bg "14" "parray_gin_14" "green" >}} | `parray_gin_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.5.0` | {{< bg "18" "postgresql-18-parray-gin" "green" >}} {{< bg "17" "postgresql-17-parray-gin" "green" >}} {{< bg "16" "postgresql-16-parray-gin" "green" >}} {{< bg "15" "postgresql-15-parray-gin" "green" >}} {{< bg "14" "postgresql-14-parray-gin" "green" >}} | `postgresql-$v-parray-gin` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.5.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `parray_gin` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.5.0` | {{< bg "19" "parray_gin_19" "green" >}} {{< bg "18" "parray_gin_18" "green" >}} {{< bg "17" "parray_gin_17" "green" >}} {{< bg "16" "parray_gin_16" "green" >}} {{< bg "15" "parray_gin_15" "green" >}} | `parray_gin_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.5.0` | {{< bg "19" "postgresql-19-parray-gin" "green" >}} {{< bg "18" "postgresql-18-parray-gin" "green" >}} {{< bg "17" "postgresql-17-parray-gin" "green" >}} {{< bg "16" "postgresql-16-parray-gin" "green" >}} {{< bg "15" "postgresql-15-parray-gin" "green" >}} | `postgresql-$v-parray-gin` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-14-parray-gin : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-14-parray-gin : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-14-parray-gin : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-14-parray-gin : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-14-parray-gin : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-14-parray-gin : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-14-parray-gin : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-14-parray-gin : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-14-parray-gin : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-14-parray-gin : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "parray_gin_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "parray_gin_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "parray_gin_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-19-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-18-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-17-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-16-parray-gin : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.0" "postgresql-15-parray-gin : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `parray_gin_19` | `1.5.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 41.0 KiB | [parray_gin_19-1.5.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/parray_gin_19-1.5.0-1PGSTY.el9.x86_64.rpm) |
+| `parray_gin_19` | `1.5.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 40.7 KiB | [parray_gin_19-1.5.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/parray_gin_19-1.5.0-1PGSTY.el9.aarch64.rpm) |
+| `parray_gin_19` | `1.5.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 41.3 KiB | [parray_gin_19-1.5.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/parray_gin_19-1.5.0-1PGSTY.el10.x86_64.rpm) |
+| `parray_gin_19` | `1.5.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 40.8 KiB | [parray_gin_19-1.5.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/parray_gin_19-1.5.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-parray-gin` | `1.5.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 30.5 KiB | [postgresql-19-parray-gin_1.5.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-19-parray-gin_1.5.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-parray-gin` | `1.5.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 30.4 KiB | [postgresql-19-parray-gin_1.5.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-19-parray-gin_1.5.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-parray-gin` | `1.5.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.6 KiB | [postgresql-19-parray-gin_1.5.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-19-parray-gin_1.5.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-parray-gin` | `1.5.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 30.6 KiB | [postgresql-19-parray-gin_1.5.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-19-parray-gin_1.5.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-parray-gin` | `1.5.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 32.0 KiB | [postgresql-19-parray-gin_1.5.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-19-parray-gin_1.5.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-parray-gin` | `1.5.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 31.4 KiB | [postgresql-19-parray-gin_1.5.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-19-parray-gin_1.5.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-parray-gin` | `1.5.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 31.5 KiB | [postgresql-19-parray-gin_1.5.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-19-parray-gin_1.5.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-parray-gin` | `1.5.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 31.8 KiB | [postgresql-19-parray-gin_1.5.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-19-parray-gin_1.5.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-parray-gin` | `1.5.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 31.3 KiB | [postgresql-19-parray-gin_1.5.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-19-parray-gin_1.5.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-parray-gin` | `1.5.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 31.3 KiB | [postgresql-19-parray-gin_1.5.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-19-parray-gin_1.5.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `parray_gin_18` | `1.5.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 23.8 KiB | [parray_gin_18-1.5.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/parray_gin_18-1.5.0-1PIGSTY.el8.x86_64.rpm) |
-| `parray_gin_18` | `1.5.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 23.5 KiB | [parray_gin_18-1.5.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/parray_gin_18-1.5.0-1PIGSTY.el8.aarch64.rpm) |
-| `parray_gin_18` | `1.5.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 23.0 KiB | [parray_gin_18-1.5.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/parray_gin_18-1.5.0-1PIGSTY.el9.x86_64.rpm) |
-| `parray_gin_18` | `1.5.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 22.9 KiB | [parray_gin_18-1.5.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/parray_gin_18-1.5.0-1PIGSTY.el9.aarch64.rpm) |
-| `parray_gin_18` | `1.5.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 23.4 KiB | [parray_gin_18-1.5.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/parray_gin_18-1.5.0-1PIGSTY.el10.x86_64.rpm) |
-| `parray_gin_18` | `1.5.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 23.2 KiB | [parray_gin_18-1.5.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/parray_gin_18-1.5.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-parray-gin` | `1.5.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 30.2 KiB | [postgresql-18-parray-gin_1.5.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-parray-gin` | `1.5.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 30.0 KiB | [postgresql-18-parray-gin_1.5.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-parray-gin` | `1.5.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.3 KiB | [postgresql-18-parray-gin_1.5.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-parray-gin` | `1.5.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 30.3 KiB | [postgresql-18-parray-gin_1.5.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-parray-gin` | `1.5.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 31.5 KiB | [postgresql-18-parray-gin_1.5.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-parray-gin` | `1.5.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 31.0 KiB | [postgresql-18-parray-gin_1.5.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-parray-gin` | `1.5.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 31.1 KiB | [postgresql-18-parray-gin_1.5.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-18-parray-gin` | `1.5.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 31.4 KiB | [postgresql-18-parray-gin_1.5.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-18-parray-gin` | `1.5.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 30.9 KiB | [postgresql-18-parray-gin_1.5.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-parray-gin` | `1.5.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 30.9 KiB | [postgresql-18-parray-gin_1.5.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PIGSTY~resolute_arm64.deb) |
+| `parray_gin_18` | `1.5.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 40.3 KiB | [parray_gin_18-1.5.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/parray_gin_18-1.5.0-1PGSTY.el8.x86_64.rpm) |
+| `parray_gin_18` | `1.5.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 39.9 KiB | [parray_gin_18-1.5.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/parray_gin_18-1.5.0-1PGSTY.el8.aarch64.rpm) |
+| `parray_gin_18` | `1.5.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 40.7 KiB | [parray_gin_18-1.5.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/parray_gin_18-1.5.0-1PGSTY.el9.x86_64.rpm) |
+| `parray_gin_18` | `1.5.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 40.4 KiB | [parray_gin_18-1.5.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/parray_gin_18-1.5.0-1PGSTY.el9.aarch64.rpm) |
+| `parray_gin_18` | `1.5.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 41.0 KiB | [parray_gin_18-1.5.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/parray_gin_18-1.5.0-1PGSTY.el10.x86_64.rpm) |
+| `parray_gin_18` | `1.5.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 40.5 KiB | [parray_gin_18-1.5.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/parray_gin_18-1.5.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-parray-gin` | `1.5.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 30.2 KiB | [postgresql-18-parray-gin_1.5.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-parray-gin` | `1.5.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 30.1 KiB | [postgresql-18-parray-gin_1.5.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-parray-gin` | `1.5.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.4 KiB | [postgresql-18-parray-gin_1.5.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-parray-gin` | `1.5.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 30.3 KiB | [postgresql-18-parray-gin_1.5.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-parray-gin` | `1.5.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 31.6 KiB | [postgresql-18-parray-gin_1.5.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-parray-gin` | `1.5.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 31.1 KiB | [postgresql-18-parray-gin_1.5.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-parray-gin` | `1.5.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 31.2 KiB | [postgresql-18-parray-gin_1.5.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-parray-gin` | `1.5.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 31.5 KiB | [postgresql-18-parray-gin_1.5.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-parray-gin` | `1.5.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 31.0 KiB | [postgresql-18-parray-gin_1.5.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-parray-gin` | `1.5.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 31.0 KiB | [postgresql-18-parray-gin_1.5.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-18-parray-gin_1.5.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -93,22 +116,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `parray_gin_17` | `1.5.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 23.8 KiB | [parray_gin_17-1.5.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/parray_gin_17-1.5.0-1PIGSTY.el8.x86_64.rpm) |
-| `parray_gin_17` | `1.5.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 23.6 KiB | [parray_gin_17-1.5.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/parray_gin_17-1.5.0-1PIGSTY.el8.aarch64.rpm) |
-| `parray_gin_17` | `1.5.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 23.0 KiB | [parray_gin_17-1.5.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/parray_gin_17-1.5.0-1PIGSTY.el9.x86_64.rpm) |
-| `parray_gin_17` | `1.5.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 22.9 KiB | [parray_gin_17-1.5.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/parray_gin_17-1.5.0-1PIGSTY.el9.aarch64.rpm) |
-| `parray_gin_17` | `1.5.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 23.4 KiB | [parray_gin_17-1.5.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/parray_gin_17-1.5.0-1PIGSTY.el10.x86_64.rpm) |
-| `parray_gin_17` | `1.5.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 23.2 KiB | [parray_gin_17-1.5.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/parray_gin_17-1.5.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-parray-gin` | `1.5.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 30.3 KiB | [postgresql-17-parray-gin_1.5.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-parray-gin` | `1.5.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 30.2 KiB | [postgresql-17-parray-gin_1.5.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-parray-gin` | `1.5.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.4 KiB | [postgresql-17-parray-gin_1.5.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-17-parray-gin` | `1.5.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 30.4 KiB | [postgresql-17-parray-gin_1.5.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-17-parray-gin` | `1.5.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 32.8 KiB | [postgresql-17-parray-gin_1.5.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-parray-gin` | `1.5.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 32.3 KiB | [postgresql-17-parray-gin_1.5.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-parray-gin` | `1.5.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 31.2 KiB | [postgresql-17-parray-gin_1.5.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-17-parray-gin` | `1.5.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 31.5 KiB | [postgresql-17-parray-gin_1.5.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-17-parray-gin` | `1.5.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 31.0 KiB | [postgresql-17-parray-gin_1.5.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-17-parray-gin` | `1.5.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 31.0 KiB | [postgresql-17-parray-gin_1.5.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PIGSTY~resolute_arm64.deb) |
+| `parray_gin_17` | `1.5.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 40.5 KiB | [parray_gin_17-1.5.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/parray_gin_17-1.5.0-1PGSTY.el8.x86_64.rpm) |
+| `parray_gin_17` | `1.5.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 40.0 KiB | [parray_gin_17-1.5.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/parray_gin_17-1.5.0-1PGSTY.el8.aarch64.rpm) |
+| `parray_gin_17` | `1.5.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 40.9 KiB | [parray_gin_17-1.5.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/parray_gin_17-1.5.0-1PGSTY.el9.x86_64.rpm) |
+| `parray_gin_17` | `1.5.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 40.5 KiB | [parray_gin_17-1.5.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/parray_gin_17-1.5.0-1PGSTY.el9.aarch64.rpm) |
+| `parray_gin_17` | `1.5.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 41.2 KiB | [parray_gin_17-1.5.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/parray_gin_17-1.5.0-1PGSTY.el10.x86_64.rpm) |
+| `parray_gin_17` | `1.5.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 40.6 KiB | [parray_gin_17-1.5.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/parray_gin_17-1.5.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-parray-gin` | `1.5.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 30.4 KiB | [postgresql-17-parray-gin_1.5.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-parray-gin` | `1.5.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 30.3 KiB | [postgresql-17-parray-gin_1.5.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-parray-gin` | `1.5.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.5 KiB | [postgresql-17-parray-gin_1.5.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-parray-gin` | `1.5.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 30.5 KiB | [postgresql-17-parray-gin_1.5.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-parray-gin` | `1.5.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 32.9 KiB | [postgresql-17-parray-gin_1.5.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-parray-gin` | `1.5.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 32.4 KiB | [postgresql-17-parray-gin_1.5.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-parray-gin` | `1.5.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 31.3 KiB | [postgresql-17-parray-gin_1.5.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-parray-gin` | `1.5.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 31.6 KiB | [postgresql-17-parray-gin_1.5.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-parray-gin` | `1.5.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 31.1 KiB | [postgresql-17-parray-gin_1.5.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-parray-gin` | `1.5.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 31.1 KiB | [postgresql-17-parray-gin_1.5.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-17-parray-gin_1.5.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -116,22 +139,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `parray_gin_16` | `1.5.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 23.8 KiB | [parray_gin_16-1.5.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/parray_gin_16-1.5.0-1PIGSTY.el8.x86_64.rpm) |
-| `parray_gin_16` | `1.5.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 23.6 KiB | [parray_gin_16-1.5.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/parray_gin_16-1.5.0-1PIGSTY.el8.aarch64.rpm) |
-| `parray_gin_16` | `1.5.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 23.1 KiB | [parray_gin_16-1.5.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/parray_gin_16-1.5.0-1PIGSTY.el9.x86_64.rpm) |
-| `parray_gin_16` | `1.5.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 22.9 KiB | [parray_gin_16-1.5.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/parray_gin_16-1.5.0-1PIGSTY.el9.aarch64.rpm) |
-| `parray_gin_16` | `1.5.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 23.2 KiB | [parray_gin_16-1.5.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/parray_gin_16-1.5.0-1PIGSTY.el10.x86_64.rpm) |
-| `parray_gin_16` | `1.5.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 23.2 KiB | [parray_gin_16-1.5.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/parray_gin_16-1.5.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-16-parray-gin` | `1.5.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 30.3 KiB | [postgresql-16-parray-gin_1.5.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-16-parray-gin` | `1.5.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 30.1 KiB | [postgresql-16-parray-gin_1.5.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-16-parray-gin` | `1.5.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.4 KiB | [postgresql-16-parray-gin_1.5.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-16-parray-gin` | `1.5.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 30.4 KiB | [postgresql-16-parray-gin_1.5.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-16-parray-gin` | `1.5.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 32.8 KiB | [postgresql-16-parray-gin_1.5.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-16-parray-gin` | `1.5.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 32.3 KiB | [postgresql-16-parray-gin_1.5.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-16-parray-gin` | `1.5.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 31.2 KiB | [postgresql-16-parray-gin_1.5.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-16-parray-gin` | `1.5.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 31.5 KiB | [postgresql-16-parray-gin_1.5.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-16-parray-gin` | `1.5.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 31.0 KiB | [postgresql-16-parray-gin_1.5.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-16-parray-gin` | `1.5.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 31.0 KiB | [postgresql-16-parray-gin_1.5.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PIGSTY~resolute_arm64.deb) |
+| `parray_gin_16` | `1.5.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 40.5 KiB | [parray_gin_16-1.5.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/parray_gin_16-1.5.0-1PGSTY.el8.x86_64.rpm) |
+| `parray_gin_16` | `1.5.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 40.0 KiB | [parray_gin_16-1.5.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/parray_gin_16-1.5.0-1PGSTY.el8.aarch64.rpm) |
+| `parray_gin_16` | `1.5.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 40.9 KiB | [parray_gin_16-1.5.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/parray_gin_16-1.5.0-1PGSTY.el9.x86_64.rpm) |
+| `parray_gin_16` | `1.5.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 40.5 KiB | [parray_gin_16-1.5.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/parray_gin_16-1.5.0-1PGSTY.el9.aarch64.rpm) |
+| `parray_gin_16` | `1.5.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 41.2 KiB | [parray_gin_16-1.5.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/parray_gin_16-1.5.0-1PGSTY.el10.x86_64.rpm) |
+| `parray_gin_16` | `1.5.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 40.6 KiB | [parray_gin_16-1.5.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/parray_gin_16-1.5.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-parray-gin` | `1.5.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 30.4 KiB | [postgresql-16-parray-gin_1.5.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-parray-gin` | `1.5.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 30.2 KiB | [postgresql-16-parray-gin_1.5.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-parray-gin` | `1.5.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.5 KiB | [postgresql-16-parray-gin_1.5.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-parray-gin` | `1.5.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 30.4 KiB | [postgresql-16-parray-gin_1.5.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-parray-gin` | `1.5.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 32.9 KiB | [postgresql-16-parray-gin_1.5.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-parray-gin` | `1.5.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 32.3 KiB | [postgresql-16-parray-gin_1.5.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-parray-gin` | `1.5.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 31.3 KiB | [postgresql-16-parray-gin_1.5.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-parray-gin` | `1.5.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 31.6 KiB | [postgresql-16-parray-gin_1.5.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-parray-gin` | `1.5.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 31.1 KiB | [postgresql-16-parray-gin_1.5.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-parray-gin` | `1.5.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 31.1 KiB | [postgresql-16-parray-gin_1.5.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-16-parray-gin_1.5.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -139,45 +162,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `parray_gin_15` | `1.5.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 23.8 KiB | [parray_gin_15-1.5.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/parray_gin_15-1.5.0-1PIGSTY.el8.x86_64.rpm) |
-| `parray_gin_15` | `1.5.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 23.6 KiB | [parray_gin_15-1.5.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/parray_gin_15-1.5.0-1PIGSTY.el8.aarch64.rpm) |
-| `parray_gin_15` | `1.5.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 23.8 KiB | [parray_gin_15-1.5.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/parray_gin_15-1.5.0-1PIGSTY.el9.x86_64.rpm) |
-| `parray_gin_15` | `1.5.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 23.3 KiB | [parray_gin_15-1.5.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/parray_gin_15-1.5.0-1PIGSTY.el9.aarch64.rpm) |
-| `parray_gin_15` | `1.5.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 24.0 KiB | [parray_gin_15-1.5.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/parray_gin_15-1.5.0-1PIGSTY.el10.x86_64.rpm) |
-| `parray_gin_15` | `1.5.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 23.7 KiB | [parray_gin_15-1.5.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/parray_gin_15-1.5.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-15-parray-gin` | `1.5.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 30.2 KiB | [postgresql-15-parray-gin_1.5.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-15-parray-gin` | `1.5.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 30.0 KiB | [postgresql-15-parray-gin_1.5.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-15-parray-gin` | `1.5.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.2 KiB | [postgresql-15-parray-gin_1.5.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-15-parray-gin` | `1.5.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 30.2 KiB | [postgresql-15-parray-gin_1.5.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-15-parray-gin` | `1.5.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 32.8 KiB | [postgresql-15-parray-gin_1.5.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-15-parray-gin` | `1.5.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 32.2 KiB | [postgresql-15-parray-gin_1.5.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-15-parray-gin` | `1.5.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 31.2 KiB | [postgresql-15-parray-gin_1.5.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-15-parray-gin` | `1.5.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 31.5 KiB | [postgresql-15-parray-gin_1.5.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-15-parray-gin` | `1.5.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 31.1 KiB | [postgresql-15-parray-gin_1.5.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-15-parray-gin` | `1.5.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 31.0 KiB | [postgresql-15-parray-gin_1.5.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PIGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `parray_gin_14` | `1.5.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 23.8 KiB | [parray_gin_14-1.5.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/parray_gin_14-1.5.0-1PIGSTY.el8.x86_64.rpm) |
-| `parray_gin_14` | `1.5.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 23.6 KiB | [parray_gin_14-1.5.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/parray_gin_14-1.5.0-1PIGSTY.el8.aarch64.rpm) |
-| `parray_gin_14` | `1.5.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 23.8 KiB | [parray_gin_14-1.5.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/parray_gin_14-1.5.0-1PIGSTY.el9.x86_64.rpm) |
-| `parray_gin_14` | `1.5.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 23.3 KiB | [parray_gin_14-1.5.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/parray_gin_14-1.5.0-1PIGSTY.el9.aarch64.rpm) |
-| `parray_gin_14` | `1.5.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 24.0 KiB | [parray_gin_14-1.5.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/parray_gin_14-1.5.0-1PIGSTY.el10.x86_64.rpm) |
-| `parray_gin_14` | `1.5.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 23.8 KiB | [parray_gin_14-1.5.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/parray_gin_14-1.5.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-14-parray-gin` | `1.5.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 30.1 KiB | [postgresql-14-parray-gin_1.5.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-14-parray-gin_1.5.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-14-parray-gin` | `1.5.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 29.9 KiB | [postgresql-14-parray-gin_1.5.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-14-parray-gin_1.5.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-14-parray-gin` | `1.5.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.2 KiB | [postgresql-14-parray-gin_1.5.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-14-parray-gin_1.5.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-14-parray-gin` | `1.5.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 30.1 KiB | [postgresql-14-parray-gin_1.5.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-14-parray-gin_1.5.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-14-parray-gin` | `1.5.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 32.8 KiB | [postgresql-14-parray-gin_1.5.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-14-parray-gin_1.5.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-14-parray-gin` | `1.5.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 32.2 KiB | [postgresql-14-parray-gin_1.5.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-14-parray-gin_1.5.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-14-parray-gin` | `1.5.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 31.2 KiB | [postgresql-14-parray-gin_1.5.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-14-parray-gin_1.5.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-14-parray-gin` | `1.5.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 31.5 KiB | [postgresql-14-parray-gin_1.5.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-14-parray-gin_1.5.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-14-parray-gin` | `1.5.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 31.0 KiB | [postgresql-14-parray-gin_1.5.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-14-parray-gin_1.5.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-14-parray-gin` | `1.5.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 31.0 KiB | [postgresql-14-parray-gin_1.5.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-14-parray-gin_1.5.0-1PIGSTY~resolute_arm64.deb) |
+| `parray_gin_15` | `1.5.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 40.2 KiB | [parray_gin_15-1.5.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/parray_gin_15-1.5.0-1PGSTY.el8.x86_64.rpm) |
+| `parray_gin_15` | `1.5.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 39.6 KiB | [parray_gin_15-1.5.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/parray_gin_15-1.5.0-1PGSTY.el8.aarch64.rpm) |
+| `parray_gin_15` | `1.5.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 41.0 KiB | [parray_gin_15-1.5.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/parray_gin_15-1.5.0-1PGSTY.el9.x86_64.rpm) |
+| `parray_gin_15` | `1.5.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 40.5 KiB | [parray_gin_15-1.5.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/parray_gin_15-1.5.0-1PGSTY.el9.aarch64.rpm) |
+| `parray_gin_15` | `1.5.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 41.4 KiB | [parray_gin_15-1.5.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/parray_gin_15-1.5.0-1PGSTY.el10.x86_64.rpm) |
+| `parray_gin_15` | `1.5.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 40.7 KiB | [parray_gin_15-1.5.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/parray_gin_15-1.5.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-parray-gin` | `1.5.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 30.3 KiB | [postgresql-15-parray-gin_1.5.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-parray-gin` | `1.5.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 30.1 KiB | [postgresql-15-parray-gin_1.5.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-parray-gin` | `1.5.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 30.3 KiB | [postgresql-15-parray-gin_1.5.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-parray-gin` | `1.5.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 30.2 KiB | [postgresql-15-parray-gin_1.5.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-parray-gin` | `1.5.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 32.9 KiB | [postgresql-15-parray-gin_1.5.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-parray-gin` | `1.5.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 32.3 KiB | [postgresql-15-parray-gin_1.5.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-parray-gin` | `1.5.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 31.3 KiB | [postgresql-15-parray-gin_1.5.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-parray-gin` | `1.5.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 31.6 KiB | [postgresql-15-parray-gin_1.5.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-parray-gin` | `1.5.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 31.2 KiB | [postgresql-15-parray-gin_1.5.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-parray-gin` | `1.5.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 31.1 KiB | [postgresql-15-parray-gin_1.5.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/parray-gin/postgresql-15-parray-gin_1.5.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -186,7 +186,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/theirix/parray_gin" title="Repository" icon="github" subtitle="github.com/theirix/parray_gin" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="parray_gin-1.5.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/parray_gin-1.5.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="parray_gin-1.5.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -206,13 +206,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install parray_gin;		# install via package name, for the active PG version
+pig install parray_gin;		# install by package name
 
+pig install parray_gin -v 19;   # install for PG 19
 pig install parray_gin -v 18;   # install for PG 18
 pig install parray_gin -v 17;   # install for PG 17
 pig install parray_gin -v 16;   # install for PG 16
 pig install parray_gin -v 15;   # install for PG 15
-pig install parray_gin -v 14;   # install for PG 14
 
 ```
 

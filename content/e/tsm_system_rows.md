@@ -3,14 +3,16 @@ title: "tsm_system_rows"
 linkTitle: "tsm_system_rows"
 description: "TABLESAMPLE method which accepts number of rows as a limit"
 weight: 4910
+pgext_generated: true
 categories: ["FUNC"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["CONTRIB"]
 page_width: full
 ---
 
-[**tsm_system_rows**](https://www.postgresql.org/docs/current/tsm-system-rows.html) : TABLESAMPLE method which accepts number of rows as a limit
+[**tsm_system_rows**](https://www.postgresql.org/docs/current/tsm-system-rows.html) · TABLESAMPLE method which accepts number of rows as a limit
 
 
 ## Overview
@@ -35,12 +37,12 @@ page_width: full
 
 ## Packages
 
-| **PG18** | **PG17** | **PG16** | **PG15** | **PG14** |
+| **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--------:|:--------:|:--------:|:--------:|:--------:|
-| {{< bg "1.0" "PostgreSQL 18: version 1.0" "green" >}} | {{< bg "1.0" "PostgreSQL 17: version 1.0" "green" >}} | {{< bg "1.0" "PostgreSQL 16: version 1.0" "green" >}} | {{< bg "1.0" "PostgreSQL 15: version 1.0" "green" >}} | {{< bg "1.0" "PostgreSQL 14: version 1.0" "green" >}} |
+| {{< bg "1.0" "PostgreSQL 19: version 1.0" "green" >}} | {{< bg "1.0" "PostgreSQL 18: version 1.0" "green" >}} | {{< bg "1.0" "PostgreSQL 17: version 1.0" "green" >}} | {{< bg "1.0" "PostgreSQL 16: version 1.0" "green" >}} | {{< bg "1.0" "PostgreSQL 15: version 1.0" "green" >}} |
 {.wide .expand}
 
-> [!Tip] This is a built-in contrib extension ship with the PostgreSQL kernel
+> [!Tip] This contrib extension ships with PostgreSQL.
 
 
 ## Install

@@ -3,14 +3,16 @@ title: "pg_retry"
 linkTitle: "pg_retry"
 description: "Retry SQL statements on transient errors with exponential backoff"
 weight: 4100
+pgext_generated: true
 categories: ["UTIL"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_retry**](https://github.com/Agent-Hellboy/pg_retry) : Retry SQL statements on transient errors with exponential backoff
+[**pg_retry**](https://github.com/Agent-Hellboy/pg_retry) · Retry SQL statements on transient errors with exponential backoff
 
 
 ## Overview
@@ -36,54 +38,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} {{< bg "14" "" "red" >}} | `pg_retry` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "18" "pg_retry_18" "green" >}} {{< bg "17" "pg_retry_17" "green" >}} {{< bg "16" "pg_retry_16" "red" >}} {{< bg "15" "pg_retry_15" "red" >}} {{< bg "14" "pg_retry_14" "red" >}} | `pg_retry_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "18" "postgresql-18-retry" "green" >}} {{< bg "17" "postgresql-17-retry" "green" >}} {{< bg "16" "postgresql-16-retry" "red" >}} {{< bg "15" "postgresql-15-retry" "red" >}} {{< bg "14" "postgresql-14-retry" "red" >}} | `postgresql-$v-retry` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} | `pg_retry` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "19" "pg_retry_19" "green" >}} {{< bg "18" "pg_retry_18" "green" >}} {{< bg "17" "pg_retry_17" "green" >}} {{< bg "16" "pg_retry_16" "red" >}} {{< bg "15" "pg_retry_15" "red" >}} | `pg_retry_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "19" "postgresql-19-retry" "green" >}} {{< bg "18" "postgresql-18-retry" "green" >}} {{< bg "17" "postgresql-17-retry" "green" >}} {{< bg "16" "postgresql-16-retry" "red" >}} {{< bg "15" "postgresql-15-retry" "red" >}} | `postgresql-$v-retry` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_retry_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_retry_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_retry_14 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_retry_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_retry_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_retry_14 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_retry_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_retry_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_retry_14 : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_retry_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_retry_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_retry_14 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_retry_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_retry_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_retry_14 : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_retry_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_retry_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_retry_14 : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-retry : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-retry : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-retry : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-retry : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-retry : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-retry : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-retry : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-retry : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-retry : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-retry : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_retry_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_retry_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_retry_15 : N/A 0" "gray" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_retry_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_retry_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_retry_15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_retry_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_retry_15 : N/A 0" "gray" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_retry_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_retry_15 : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_retry_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_retry_15 : N/A 0" "gray" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "pg_retry_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_retry_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_retry_15 : N/A 0" "gray" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-retry : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-retry : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-retry : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-retry : N/A 0" "gray" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_retry_19` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 28.2 KiB | [pg_retry_19-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_retry_19-1.0.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_retry_19` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 27.9 KiB | [pg_retry_19-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_retry_19-1.0.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_retry_19` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.0 KiB | [pg_retry_19-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_retry_19-1.0.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_retry_19` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 28.1 KiB | [pg_retry_19-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_retry_19-1.0.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-retry` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 19.7 KiB | [postgresql-19-retry_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-retry/postgresql-19-retry_1.0.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-retry` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 19.6 KiB | [postgresql-19-retry_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-retry/postgresql-19-retry_1.0.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-retry` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 19.7 KiB | [postgresql-19-retry_1.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-retry/postgresql-19-retry_1.0.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-retry` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 19.7 KiB | [postgresql-19-retry_1.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-retry/postgresql-19-retry_1.0.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-retry` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 20.6 KiB | [postgresql-19-retry_1.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-retry/postgresql-19-retry_1.0.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-retry` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 20.6 KiB | [postgresql-19-retry_1.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-retry/postgresql-19-retry_1.0.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-retry` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 20.6 KiB | [postgresql-19-retry_1.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-retry/postgresql-19-retry_1.0.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-retry` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.3 KiB | [postgresql-19-retry_1.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-retry/postgresql-19-retry_1.0.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-retry` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 20.8 KiB | [postgresql-19-retry_1.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-retry/postgresql-19-retry_1.0.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-retry` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 20.7 KiB | [postgresql-19-retry_1.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-retry/postgresql-19-retry_1.0.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_retry_18` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 17.4 KiB | [pg_retry_18-1.0.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_retry_18-1.0.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_retry_18` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 17.4 KiB | [pg_retry_18-1.0.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_retry_18-1.0.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_retry_18` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 17.6 KiB | [pg_retry_18-1.0.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_retry_18-1.0.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_retry_18` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 17.4 KiB | [pg_retry_18-1.0.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_retry_18-1.0.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_retry_18` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 17.6 KiB | [pg_retry_18-1.0.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_retry_18-1.0.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_retry_18` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 17.6 KiB | [pg_retry_18-1.0.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_retry_18-1.0.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-retry` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 19.6 KiB | [postgresql-18-retry_1.0.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-retry` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 19.6 KiB | [postgresql-18-retry_1.0.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-retry` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 19.6 KiB | [postgresql-18-retry_1.0.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-retry` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 19.6 KiB | [postgresql-18-retry_1.0.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-retry` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 20.5 KiB | [postgresql-18-retry_1.0.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-retry` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 20.5 KiB | [postgresql-18-retry_1.0.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-retry` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 20.5 KiB | [postgresql-18-retry_1.0.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-18-retry` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.2 KiB | [postgresql-18-retry_1.0.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-18-retry` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 20.7 KiB | [postgresql-18-retry_1.0.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-retry` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 20.6 KiB | [postgresql-18-retry_1.0.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PIGSTY~resolute_arm64.deb) |
+| `pg_retry_18` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 27.4 KiB | [pg_retry_18-1.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_retry_18-1.0.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_retry_18` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 27.4 KiB | [pg_retry_18-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_retry_18-1.0.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_retry_18` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 28.2 KiB | [pg_retry_18-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_retry_18-1.0.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_retry_18` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 27.9 KiB | [pg_retry_18-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_retry_18-1.0.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_retry_18` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 28.0 KiB | [pg_retry_18-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_retry_18-1.0.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_retry_18` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 28.2 KiB | [pg_retry_18-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_retry_18-1.0.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-retry` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 19.7 KiB | [postgresql-18-retry_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-retry` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 19.6 KiB | [postgresql-18-retry_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-retry` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 19.7 KiB | [postgresql-18-retry_1.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-retry` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 19.7 KiB | [postgresql-18-retry_1.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-retry` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 20.6 KiB | [postgresql-18-retry_1.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-retry` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 20.6 KiB | [postgresql-18-retry_1.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-retry` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 20.6 KiB | [postgresql-18-retry_1.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-retry` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.3 KiB | [postgresql-18-retry_1.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-retry` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 20.8 KiB | [postgresql-18-retry_1.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-retry` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 20.7 KiB | [postgresql-18-retry_1.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-retry/postgresql-18-retry_1.0.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -91,22 +114,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_retry_17` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 17.4 KiB | [pg_retry_17-1.0.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_retry_17-1.0.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_retry_17` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 17.4 KiB | [pg_retry_17-1.0.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_retry_17-1.0.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_retry_17` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 17.6 KiB | [pg_retry_17-1.0.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_retry_17-1.0.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_retry_17` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 17.5 KiB | [pg_retry_17-1.0.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_retry_17-1.0.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_retry_17` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 17.6 KiB | [pg_retry_17-1.0.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_retry_17-1.0.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_retry_17` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 17.6 KiB | [pg_retry_17-1.0.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_retry_17-1.0.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-retry` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 19.6 KiB | [postgresql-17-retry_1.0.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-retry` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 19.5 KiB | [postgresql-17-retry_1.0.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-retry` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 19.5 KiB | [postgresql-17-retry_1.0.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-17-retry` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 19.5 KiB | [postgresql-17-retry_1.0.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-17-retry` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.3 KiB | [postgresql-17-retry_1.0.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-retry` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.2 KiB | [postgresql-17-retry_1.0.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-retry` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 20.5 KiB | [postgresql-17-retry_1.0.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-17-retry` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.3 KiB | [postgresql-17-retry_1.0.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-17-retry` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 20.7 KiB | [postgresql-17-retry_1.0.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-17-retry` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 20.6 KiB | [postgresql-17-retry_1.0.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PIGSTY~resolute_arm64.deb) |
+| `pg_retry_17` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 27.3 KiB | [pg_retry_17-1.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_retry_17-1.0.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_retry_17` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 27.3 KiB | [pg_retry_17-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_retry_17-1.0.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_retry_17` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 28.2 KiB | [pg_retry_17-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_retry_17-1.0.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_retry_17` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 27.8 KiB | [pg_retry_17-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_retry_17-1.0.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_retry_17` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 27.9 KiB | [pg_retry_17-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_retry_17-1.0.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_retry_17` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 28.1 KiB | [pg_retry_17-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_retry_17-1.0.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-retry` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 19.6 KiB | [postgresql-17-retry_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-retry` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 19.6 KiB | [postgresql-17-retry_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-retry` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 19.6 KiB | [postgresql-17-retry_1.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-retry` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 19.6 KiB | [postgresql-17-retry_1.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-retry` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 21.4 KiB | [postgresql-17-retry_1.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-retry` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.3 KiB | [postgresql-17-retry_1.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-retry` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 20.5 KiB | [postgresql-17-retry_1.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-retry` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.2 KiB | [postgresql-17-retry_1.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-retry` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 20.8 KiB | [postgresql-17-retry_1.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-retry` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 20.7 KiB | [postgresql-17-retry_1.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-retry/postgresql-17-retry_1.0.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -115,7 +138,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/Agent-Hellboy/pg_retry" title="Repository" icon="github" subtitle="github.com/Agent-Hellboy/pg_retry" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pg_retry-1.0.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_retry-1.0.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_retry-1.0.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -135,8 +158,9 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_retry;		# install via package name, for the active PG version
+pig install pg_retry;		# install by package name
 
+pig install pg_retry -v 19;   # install for PG 19
 pig install pg_retry -v 18;   # install for PG 18
 pig install pg_retry -v 17;   # install for PG 17
 

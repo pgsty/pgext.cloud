@@ -3,14 +3,16 @@ title: "postbis"
 linkTitle: "postbis"
 description: "Adds compressed DNA, RNA, amino-acid, and aligned sequence types with casts, operators, indexes, and bioinformatics functions."
 weight: 3780
+pgext_generated: true
 categories: ["TYPE"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**postbis**](https://github.com/no0p/postbis) : Adds compressed DNA, RNA, amino-acid, and aligned sequence types with casts, operators, indexes, and bioinformatics functions.
+[**postbis**](https://github.com/no0p/postbis) · Adds compressed DNA, RNA, amino-acid, and aligned sequence types with casts, operators, indexes, and bioinformatics functions.
 
 
 ## Overview
@@ -38,54 +40,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `postbis` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0` | {{< bg "18" "postbis_18" "green" >}} {{< bg "17" "postbis_17" "green" >}} {{< bg "16" "postbis_16" "green" >}} {{< bg "15" "postbis_15" "green" >}} {{< bg "14" "postbis_14" "green" >}} | `postbis_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0` | {{< bg "18" "postgresql-18-postbis" "green" >}} {{< bg "17" "postgresql-17-postbis" "green" >}} {{< bg "16" "postgresql-16-postbis" "green" >}} {{< bg "15" "postgresql-15-postbis" "green" >}} {{< bg "14" "postgresql-14-postbis" "green" >}} | `postgresql-$v-postbis` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `postbis` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0` | {{< bg "19" "postbis_19" "green" >}} {{< bg "18" "postbis_18" "green" >}} {{< bg "17" "postbis_17" "green" >}} {{< bg "16" "postbis_16" "green" >}} {{< bg "15" "postbis_15" "green" >}} | `postbis_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0` | {{< bg "19" "postgresql-19-postbis" "green" >}} {{< bg "18" "postgresql-18-postbis" "green" >}} {{< bg "17" "postgresql-17-postbis" "green" >}} {{< bg "16" "postgresql-16-postbis" "green" >}} {{< bg "15" "postgresql-15-postbis" "green" >}} | `postgresql-$v-postbis` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.0" "postbis_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.0" "postbis_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0" "postbis_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0" "postbis_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0" "postbis_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0" "postbis_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-postbis : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-postbis : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-postbis : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-postbis : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-postbis : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-postbis : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-postbis : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-postbis : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-postbis : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-postbis : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "postbis_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0" "postbis_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "postbis_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0" "postbis_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0" "postbis_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0" "postbis_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0" "postbis_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0" "postbis_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postbis_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-postbis : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-postbis : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `postbis_19` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 168.9 KiB | [postbis_19-1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/postbis_19-1.0-1PGSTY.el9.x86_64.rpm) |
+| `postbis_19` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 166.4 KiB | [postbis_19-1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/postbis_19-1.0-1PGSTY.el9.aarch64.rpm) |
+| `postbis_19` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 170.9 KiB | [postbis_19-1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/postbis_19-1.0-1PGSTY.el10.x86_64.rpm) |
+| `postbis_19` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 167.0 KiB | [postbis_19-1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/postbis_19-1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-postbis` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 152.2 KiB | [postgresql-19-postbis_1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-19-postbis_1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-postbis` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 147.3 KiB | [postgresql-19-postbis_1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-19-postbis_1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-postbis` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 153.2 KiB | [postgresql-19-postbis_1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-19-postbis_1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-postbis` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 148.2 KiB | [postgresql-19-postbis_1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-19-postbis_1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-postbis` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 162.9 KiB | [postgresql-19-postbis_1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-19-postbis_1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-postbis` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 161.1 KiB | [postgresql-19-postbis_1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-19-postbis_1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-postbis` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 160.6 KiB | [postgresql-19-postbis_1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-19-postbis_1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-postbis` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 157.8 KiB | [postgresql-19-postbis_1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-19-postbis_1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-postbis` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 160.8 KiB | [postgresql-19-postbis_1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-19-postbis_1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-postbis` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 157.5 KiB | [postgresql-19-postbis_1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-19-postbis_1.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `postbis_18` | `1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 65.4 KiB | [postbis_18-1.0-2PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/postbis_18-1.0-2PIGSTY.el8.x86_64.rpm) |
-| `postbis_18` | `1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 61.7 KiB | [postbis_18-1.0-2PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/postbis_18-1.0-2PIGSTY.el8.aarch64.rpm) |
-| `postbis_18` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 61.8 KiB | [postbis_18-1.0-2PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/postbis_18-1.0-2PIGSTY.el9.x86_64.rpm) |
-| `postbis_18` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 59.8 KiB | [postbis_18-1.0-2PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/postbis_18-1.0-2PIGSTY.el9.aarch64.rpm) |
-| `postbis_18` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 63.6 KiB | [postbis_18-1.0-2PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/postbis_18-1.0-2PIGSTY.el10.x86_64.rpm) |
-| `postbis_18` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 60.5 KiB | [postbis_18-1.0-2PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/postbis_18-1.0-2PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-postbis` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 152.2 KiB | [postgresql-18-postbis_1.0-2PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-18-postbis_1.0-2PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-postbis` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 147.1 KiB | [postgresql-18-postbis_1.0-2PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-18-postbis_1.0-2PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-postbis` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 153.2 KiB | [postgresql-18-postbis_1.0-2PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-18-postbis_1.0-2PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-postbis` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 147.8 KiB | [postgresql-18-postbis_1.0-2PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-18-postbis_1.0-2PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-postbis` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 162.7 KiB | [postgresql-18-postbis_1.0-2PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-18-postbis_1.0-2PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-postbis` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 160.9 KiB | [postgresql-18-postbis_1.0-2PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-18-postbis_1.0-2PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-postbis` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 160.6 KiB | [postgresql-18-postbis_1.0-2PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-18-postbis_1.0-2PIGSTY~noble_amd64.deb) |
-| `postgresql-18-postbis` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 157.8 KiB | [postgresql-18-postbis_1.0-2PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-18-postbis_1.0-2PIGSTY~noble_arm64.deb) |
-| `postgresql-18-postbis` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 160.4 KiB | [postgresql-18-postbis_1.0-2PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-18-postbis_1.0-2PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-postbis` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 157.3 KiB | [postgresql-18-postbis_1.0-2PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-18-postbis_1.0-2PIGSTY~resolute_arm64.deb) |
+| `postbis_18` | `1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 166.0 KiB | [postbis_18-1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/postbis_18-1.0-1PGSTY.el8.x86_64.rpm) |
+| `postbis_18` | `1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 162.2 KiB | [postbis_18-1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/postbis_18-1.0-1PGSTY.el8.aarch64.rpm) |
+| `postbis_18` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 169.0 KiB | [postbis_18-1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/postbis_18-1.0-1PGSTY.el9.x86_64.rpm) |
+| `postbis_18` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 166.6 KiB | [postbis_18-1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/postbis_18-1.0-1PGSTY.el9.aarch64.rpm) |
+| `postbis_18` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 170.8 KiB | [postbis_18-1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/postbis_18-1.0-1PGSTY.el10.x86_64.rpm) |
+| `postbis_18` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 167.1 KiB | [postbis_18-1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/postbis_18-1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-postbis` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 152.3 KiB | [postgresql-18-postbis_1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-18-postbis_1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-postbis` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 147.2 KiB | [postgresql-18-postbis_1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-18-postbis_1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-postbis` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 153.3 KiB | [postgresql-18-postbis_1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-18-postbis_1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-postbis` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 147.9 KiB | [postgresql-18-postbis_1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-18-postbis_1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-postbis` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 162.7 KiB | [postgresql-18-postbis_1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-18-postbis_1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-postbis` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 160.9 KiB | [postgresql-18-postbis_1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-18-postbis_1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-postbis` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 160.7 KiB | [postgresql-18-postbis_1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-18-postbis_1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-postbis` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 157.8 KiB | [postgresql-18-postbis_1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-18-postbis_1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-postbis` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 160.5 KiB | [postgresql-18-postbis_1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-18-postbis_1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-postbis` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 157.4 KiB | [postgresql-18-postbis_1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-18-postbis_1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -93,22 +116,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `postbis_17` | `1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 65.4 KiB | [postbis_17-1.0-2PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/postbis_17-1.0-2PIGSTY.el8.x86_64.rpm) |
-| `postbis_17` | `1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 61.7 KiB | [postbis_17-1.0-2PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/postbis_17-1.0-2PIGSTY.el8.aarch64.rpm) |
-| `postbis_17` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 61.8 KiB | [postbis_17-1.0-2PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/postbis_17-1.0-2PIGSTY.el9.x86_64.rpm) |
-| `postbis_17` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 59.9 KiB | [postbis_17-1.0-2PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/postbis_17-1.0-2PIGSTY.el9.aarch64.rpm) |
-| `postbis_17` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 63.6 KiB | [postbis_17-1.0-2PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/postbis_17-1.0-2PIGSTY.el10.x86_64.rpm) |
-| `postbis_17` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 60.5 KiB | [postbis_17-1.0-2PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/postbis_17-1.0-2PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-postbis` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 152.1 KiB | [postgresql-17-postbis_1.0-2PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-17-postbis_1.0-2PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-postbis` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 147.2 KiB | [postgresql-17-postbis_1.0-2PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-17-postbis_1.0-2PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-postbis` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 153.1 KiB | [postgresql-17-postbis_1.0-2PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-17-postbis_1.0-2PIGSTY~trixie_amd64.deb) |
-| `postgresql-17-postbis` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 147.9 KiB | [postgresql-17-postbis_1.0-2PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-17-postbis_1.0-2PIGSTY~trixie_arm64.deb) |
-| `postgresql-17-postbis` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 168.9 KiB | [postgresql-17-postbis_1.0-2PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-17-postbis_1.0-2PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-postbis` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 167.0 KiB | [postgresql-17-postbis_1.0-2PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-17-postbis_1.0-2PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-postbis` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 160.6 KiB | [postgresql-17-postbis_1.0-2PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-17-postbis_1.0-2PIGSTY~noble_amd64.deb) |
-| `postgresql-17-postbis` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 157.8 KiB | [postgresql-17-postbis_1.0-2PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-17-postbis_1.0-2PIGSTY~noble_arm64.deb) |
-| `postgresql-17-postbis` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 160.4 KiB | [postgresql-17-postbis_1.0-2PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-17-postbis_1.0-2PIGSTY~resolute_amd64.deb) |
-| `postgresql-17-postbis` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 157.2 KiB | [postgresql-17-postbis_1.0-2PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-17-postbis_1.0-2PIGSTY~resolute_arm64.deb) |
+| `postbis_17` | `1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 166.0 KiB | [postbis_17-1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/postbis_17-1.0-1PGSTY.el8.x86_64.rpm) |
+| `postbis_17` | `1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 162.1 KiB | [postbis_17-1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/postbis_17-1.0-1PGSTY.el8.aarch64.rpm) |
+| `postbis_17` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 169.0 KiB | [postbis_17-1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/postbis_17-1.0-1PGSTY.el9.x86_64.rpm) |
+| `postbis_17` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 166.6 KiB | [postbis_17-1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/postbis_17-1.0-1PGSTY.el9.aarch64.rpm) |
+| `postbis_17` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 170.9 KiB | [postbis_17-1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/postbis_17-1.0-1PGSTY.el10.x86_64.rpm) |
+| `postbis_17` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 167.1 KiB | [postbis_17-1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/postbis_17-1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-postbis` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 152.2 KiB | [postgresql-17-postbis_1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-17-postbis_1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-postbis` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 147.3 KiB | [postgresql-17-postbis_1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-17-postbis_1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-postbis` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 153.2 KiB | [postgresql-17-postbis_1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-17-postbis_1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-postbis` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 147.9 KiB | [postgresql-17-postbis_1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-17-postbis_1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-postbis` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 169.0 KiB | [postgresql-17-postbis_1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-17-postbis_1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-postbis` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 167.0 KiB | [postgresql-17-postbis_1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-17-postbis_1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-postbis` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 160.7 KiB | [postgresql-17-postbis_1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-17-postbis_1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-postbis` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 157.9 KiB | [postgresql-17-postbis_1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-17-postbis_1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-postbis` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 160.5 KiB | [postgresql-17-postbis_1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-17-postbis_1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-postbis` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 157.3 KiB | [postgresql-17-postbis_1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-17-postbis_1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -116,22 +139,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `postbis_16` | `1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 65.4 KiB | [postbis_16-1.0-2PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/postbis_16-1.0-2PIGSTY.el8.x86_64.rpm) |
-| `postbis_16` | `1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 61.7 KiB | [postbis_16-1.0-2PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/postbis_16-1.0-2PIGSTY.el8.aarch64.rpm) |
-| `postbis_16` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 61.8 KiB | [postbis_16-1.0-2PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/postbis_16-1.0-2PIGSTY.el9.x86_64.rpm) |
-| `postbis_16` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 59.9 KiB | [postbis_16-1.0-2PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/postbis_16-1.0-2PIGSTY.el9.aarch64.rpm) |
-| `postbis_16` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 63.6 KiB | [postbis_16-1.0-2PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/postbis_16-1.0-2PIGSTY.el10.x86_64.rpm) |
-| `postbis_16` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 60.5 KiB | [postbis_16-1.0-2PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/postbis_16-1.0-2PIGSTY.el10.aarch64.rpm) |
-| `postgresql-16-postbis` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 152.1 KiB | [postgresql-16-postbis_1.0-2PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-16-postbis_1.0-2PIGSTY~bookworm_amd64.deb) |
-| `postgresql-16-postbis` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 147.2 KiB | [postgresql-16-postbis_1.0-2PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-16-postbis_1.0-2PIGSTY~bookworm_arm64.deb) |
-| `postgresql-16-postbis` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 153.2 KiB | [postgresql-16-postbis_1.0-2PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-16-postbis_1.0-2PIGSTY~trixie_amd64.deb) |
-| `postgresql-16-postbis` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 148.0 KiB | [postgresql-16-postbis_1.0-2PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-16-postbis_1.0-2PIGSTY~trixie_arm64.deb) |
-| `postgresql-16-postbis` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 169.0 KiB | [postgresql-16-postbis_1.0-2PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-16-postbis_1.0-2PIGSTY~jammy_amd64.deb) |
-| `postgresql-16-postbis` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 166.9 KiB | [postgresql-16-postbis_1.0-2PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-16-postbis_1.0-2PIGSTY~jammy_arm64.deb) |
-| `postgresql-16-postbis` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 160.6 KiB | [postgresql-16-postbis_1.0-2PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-16-postbis_1.0-2PIGSTY~noble_amd64.deb) |
-| `postgresql-16-postbis` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 157.8 KiB | [postgresql-16-postbis_1.0-2PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-16-postbis_1.0-2PIGSTY~noble_arm64.deb) |
-| `postgresql-16-postbis` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 160.3 KiB | [postgresql-16-postbis_1.0-2PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-16-postbis_1.0-2PIGSTY~resolute_amd64.deb) |
-| `postgresql-16-postbis` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 157.2 KiB | [postgresql-16-postbis_1.0-2PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-16-postbis_1.0-2PIGSTY~resolute_arm64.deb) |
+| `postbis_16` | `1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 166.0 KiB | [postbis_16-1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/postbis_16-1.0-1PGSTY.el8.x86_64.rpm) |
+| `postbis_16` | `1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 162.1 KiB | [postbis_16-1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/postbis_16-1.0-1PGSTY.el8.aarch64.rpm) |
+| `postbis_16` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 169.0 KiB | [postbis_16-1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/postbis_16-1.0-1PGSTY.el9.x86_64.rpm) |
+| `postbis_16` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 166.6 KiB | [postbis_16-1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/postbis_16-1.0-1PGSTY.el9.aarch64.rpm) |
+| `postbis_16` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 170.9 KiB | [postbis_16-1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/postbis_16-1.0-1PGSTY.el10.x86_64.rpm) |
+| `postbis_16` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 167.1 KiB | [postbis_16-1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/postbis_16-1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-postbis` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 152.3 KiB | [postgresql-16-postbis_1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-16-postbis_1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-postbis` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 147.2 KiB | [postgresql-16-postbis_1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-16-postbis_1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-postbis` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 153.3 KiB | [postgresql-16-postbis_1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-16-postbis_1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-postbis` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 148.1 KiB | [postgresql-16-postbis_1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-16-postbis_1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-postbis` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 169.0 KiB | [postgresql-16-postbis_1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-16-postbis_1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-postbis` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 167.0 KiB | [postgresql-16-postbis_1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-16-postbis_1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-postbis` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 160.6 KiB | [postgresql-16-postbis_1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-16-postbis_1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-postbis` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 157.8 KiB | [postgresql-16-postbis_1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-16-postbis_1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-postbis` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 160.4 KiB | [postgresql-16-postbis_1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-16-postbis_1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-postbis` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 157.3 KiB | [postgresql-16-postbis_1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-16-postbis_1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -139,45 +162,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `postbis_15` | `1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 66.4 KiB | [postbis_15-1.0-2PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/postbis_15-1.0-2PIGSTY.el8.x86_64.rpm) |
-| `postbis_15` | `1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 62.4 KiB | [postbis_15-1.0-2PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/postbis_15-1.0-2PIGSTY.el8.aarch64.rpm) |
-| `postbis_15` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 63.3 KiB | [postbis_15-1.0-2PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/postbis_15-1.0-2PIGSTY.el9.x86_64.rpm) |
-| `postbis_15` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 61.3 KiB | [postbis_15-1.0-2PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/postbis_15-1.0-2PIGSTY.el9.aarch64.rpm) |
-| `postbis_15` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 64.9 KiB | [postbis_15-1.0-2PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/postbis_15-1.0-2PIGSTY.el10.x86_64.rpm) |
-| `postbis_15` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 61.5 KiB | [postbis_15-1.0-2PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/postbis_15-1.0-2PIGSTY.el10.aarch64.rpm) |
-| `postgresql-15-postbis` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 153.6 KiB | [postgresql-15-postbis_1.0-2PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-15-postbis_1.0-2PIGSTY~bookworm_amd64.deb) |
-| `postgresql-15-postbis` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 148.4 KiB | [postgresql-15-postbis_1.0-2PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-15-postbis_1.0-2PIGSTY~bookworm_arm64.deb) |
-| `postgresql-15-postbis` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 154.6 KiB | [postgresql-15-postbis_1.0-2PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-15-postbis_1.0-2PIGSTY~trixie_amd64.deb) |
-| `postgresql-15-postbis` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 149.1 KiB | [postgresql-15-postbis_1.0-2PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-15-postbis_1.0-2PIGSTY~trixie_arm64.deb) |
-| `postgresql-15-postbis` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 170.6 KiB | [postgresql-15-postbis_1.0-2PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-15-postbis_1.0-2PIGSTY~jammy_amd64.deb) |
-| `postgresql-15-postbis` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 168.0 KiB | [postgresql-15-postbis_1.0-2PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-15-postbis_1.0-2PIGSTY~jammy_arm64.deb) |
-| `postgresql-15-postbis` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 161.3 KiB | [postgresql-15-postbis_1.0-2PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-15-postbis_1.0-2PIGSTY~noble_amd64.deb) |
-| `postgresql-15-postbis` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 158.6 KiB | [postgresql-15-postbis_1.0-2PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-15-postbis_1.0-2PIGSTY~noble_arm64.deb) |
-| `postgresql-15-postbis` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 161.7 KiB | [postgresql-15-postbis_1.0-2PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-15-postbis_1.0-2PIGSTY~resolute_amd64.deb) |
-| `postgresql-15-postbis` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 158.2 KiB | [postgresql-15-postbis_1.0-2PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-15-postbis_1.0-2PIGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `postbis_14` | `1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 66.4 KiB | [postbis_14-1.0-2PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/postbis_14-1.0-2PIGSTY.el8.x86_64.rpm) |
-| `postbis_14` | `1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 62.5 KiB | [postbis_14-1.0-2PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/postbis_14-1.0-2PIGSTY.el8.aarch64.rpm) |
-| `postbis_14` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 63.7 KiB | [postbis_14-1.0-2PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/postbis_14-1.0-2PIGSTY.el9.x86_64.rpm) |
-| `postbis_14` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 61.4 KiB | [postbis_14-1.0-2PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/postbis_14-1.0-2PIGSTY.el9.aarch64.rpm) |
-| `postbis_14` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 64.5 KiB | [postbis_14-1.0-2PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/postbis_14-1.0-2PIGSTY.el10.x86_64.rpm) |
-| `postbis_14` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 61.7 KiB | [postbis_14-1.0-2PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/postbis_14-1.0-2PIGSTY.el10.aarch64.rpm) |
-| `postgresql-14-postbis` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 153.7 KiB | [postgresql-14-postbis_1.0-2PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-14-postbis_1.0-2PIGSTY~bookworm_amd64.deb) |
-| `postgresql-14-postbis` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 148.3 KiB | [postgresql-14-postbis_1.0-2PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-14-postbis_1.0-2PIGSTY~bookworm_arm64.deb) |
-| `postgresql-14-postbis` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 154.5 KiB | [postgresql-14-postbis_1.0-2PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-14-postbis_1.0-2PIGSTY~trixie_amd64.deb) |
-| `postgresql-14-postbis` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 149.2 KiB | [postgresql-14-postbis_1.0-2PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-14-postbis_1.0-2PIGSTY~trixie_arm64.deb) |
-| `postgresql-14-postbis` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 170.5 KiB | [postgresql-14-postbis_1.0-2PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-14-postbis_1.0-2PIGSTY~jammy_amd64.deb) |
-| `postgresql-14-postbis` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 168.0 KiB | [postgresql-14-postbis_1.0-2PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-14-postbis_1.0-2PIGSTY~jammy_arm64.deb) |
-| `postgresql-14-postbis` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 161.3 KiB | [postgresql-14-postbis_1.0-2PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-14-postbis_1.0-2PIGSTY~noble_amd64.deb) |
-| `postgresql-14-postbis` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 158.6 KiB | [postgresql-14-postbis_1.0-2PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-14-postbis_1.0-2PIGSTY~noble_arm64.deb) |
-| `postgresql-14-postbis` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 161.7 KiB | [postgresql-14-postbis_1.0-2PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-14-postbis_1.0-2PIGSTY~resolute_amd64.deb) |
-| `postgresql-14-postbis` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 158.2 KiB | [postgresql-14-postbis_1.0-2PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-14-postbis_1.0-2PIGSTY~resolute_arm64.deb) |
+| `postbis_15` | `1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 166.9 KiB | [postbis_15-1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/postbis_15-1.0-1PGSTY.el8.x86_64.rpm) |
+| `postbis_15` | `1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 162.6 KiB | [postbis_15-1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/postbis_15-1.0-1PGSTY.el8.aarch64.rpm) |
+| `postbis_15` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 170.3 KiB | [postbis_15-1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/postbis_15-1.0-1PGSTY.el9.x86_64.rpm) |
+| `postbis_15` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 168.0 KiB | [postbis_15-1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/postbis_15-1.0-1PGSTY.el9.aarch64.rpm) |
+| `postbis_15` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 171.9 KiB | [postbis_15-1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/postbis_15-1.0-1PGSTY.el10.x86_64.rpm) |
+| `postbis_15` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 168.0 KiB | [postbis_15-1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/postbis_15-1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-postbis` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 153.6 KiB | [postgresql-15-postbis_1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-15-postbis_1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-postbis` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 148.4 KiB | [postgresql-15-postbis_1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postbis/postgresql-15-postbis_1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-postbis` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 154.6 KiB | [postgresql-15-postbis_1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-15-postbis_1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-postbis` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 149.2 KiB | [postgresql-15-postbis_1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/postbis/postgresql-15-postbis_1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-postbis` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 170.6 KiB | [postgresql-15-postbis_1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-15-postbis_1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-postbis` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 168.1 KiB | [postgresql-15-postbis_1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postbis/postgresql-15-postbis_1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-postbis` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 161.4 KiB | [postgresql-15-postbis_1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-15-postbis_1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-postbis` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 158.6 KiB | [postgresql-15-postbis_1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postbis/postgresql-15-postbis_1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-postbis` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 161.8 KiB | [postgresql-15-postbis_1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-15-postbis_1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-postbis` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 158.3 KiB | [postgresql-15-postbis_1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/postbis/postgresql-15-postbis_1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -186,7 +186,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/no0p/postbis" title="Repository" icon="github" subtitle="github.com/no0p/postbis" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="postbis-1.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/postbis-1.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="postbis-1.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -206,13 +206,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install postbis;		# install via package name, for the active PG version
+pig install postbis;		# install by package name
 
+pig install postbis -v 19;   # install for PG 19
 pig install postbis -v 18;   # install for PG 18
 pig install postbis -v 17;   # install for PG 17
 pig install postbis -v 16;   # install for PG 16
 pig install postbis -v 15;   # install for PG 15
-pig install postbis -v 14;   # install for PG 14
 
 ```
 

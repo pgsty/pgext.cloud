@@ -16,7 +16,7 @@ Link to an extension page, labelled `extension / package` when they differ.
   {{- partial "pgext/badge.html" (dict
     "content" $label
     "color" "gray"
-    "link" (printf "/e/%s" $ext)
+    "link" (printf "/e/%s/" (lower $ext))
     "title" $title
     "mono" true
     "class" "pgx-b--nowrap"

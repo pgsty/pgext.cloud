@@ -3,14 +3,16 @@ title: "pg_warren"
 linkTitle: "pg_warren"
 description: "Versioned graph traversal and computation over PostgreSQL tables"
 weight: 2645
+pgext_generated: true
 categories: ["FEAT"]
+packaged: true
 languages: ["Rust"]
 licenses: ["Apache-2.0"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_warren**](https://github.com/ExaDev/pg_warren) : Versioned graph traversal and computation over PostgreSQL tables
+[**pg_warren**](https://github.com/ExaDev/pg_warren) · Versioned graph traversal and computation over PostgreSQL tables
 
 
 ## Overview
@@ -38,54 +40,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.8.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "red" >}} | `pg_warren` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.8.0` | {{< bg "18" "pg_warren_18" "green" >}} {{< bg "17" "pg_warren_17" "green" >}} {{< bg "16" "pg_warren_16" "green" >}} {{< bg "15" "pg_warren_15" "green" >}} {{< bg "14" "pg_warren_14" "red" >}} | `pg_warren_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.8.0` | {{< bg "18" "postgresql-18-pg-warren" "green" >}} {{< bg "17" "postgresql-17-pg-warren" "green" >}} {{< bg "16" "postgresql-16-pg-warren" "green" >}} {{< bg "15" "postgresql-15-pg-warren" "green" >}} {{< bg "14" "postgresql-14-pg-warren" "red" >}} | `postgresql-$v-pg-warren` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.8.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_warren` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.8.0` | {{< bg "19" "pg_warren_19" "green" >}} {{< bg "18" "pg_warren_18" "green" >}} {{< bg "17" "pg_warren_17" "green" >}} {{< bg "16" "pg_warren_16" "green" >}} {{< bg "15" "pg_warren_15" "green" >}} | `pg_warren_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.8.0` | {{< bg "19" "postgresql-19-pg-warren" "green" >}} {{< bg "18" "postgresql-18-pg-warren" "green" >}} {{< bg "17" "postgresql-17-pg-warren" "green" >}} {{< bg "16" "postgresql-16-pg-warren" "green" >}} {{< bg "15" "postgresql-15-pg-warren" "green" >}} | `postgresql-$v-pg-warren` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_15 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_warren_14 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_15 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_warren_14 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_15 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_warren_14 : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_15 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_warren_14 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_15 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_warren_14 : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_15 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_warren_14 : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-14-pg-warren : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-14-pg-warren : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-14-pg-warren : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-14-pg-warren : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-14-pg-warren : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-14-pg-warren : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-14-pg-warren : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-14-pg-warren : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-14-pg-warren : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-14-pg-warren : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_warren_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_warren_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "pg_warren_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-19-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-19-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-19-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-19-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-19-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-19-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-19-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-19-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-19-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-19-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-18-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-17-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-16-pg-warren : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.8.0" "postgresql-15-pg-warren : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_warren_19` | `0.8.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.8 MiB | [pg_warren_19-0.8.0-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_warren_19-0.8.0-2PGSTY.el9.x86_64.rpm) |
+| `pg_warren_19` | `0.8.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 2.6 MiB | [pg_warren_19-0.8.0-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_warren_19-0.8.0-2PGSTY.el9.aarch64.rpm) |
+| `pg_warren_19` | `0.8.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.8 MiB | [pg_warren_19-0.8.0-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_warren_19-0.8.0-2PGSTY.el10.x86_64.rpm) |
+| `pg_warren_19` | `0.8.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 2.6 MiB | [pg_warren_19-0.8.0-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_warren_19-0.8.0-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-pg-warren` | `0.8.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.1 MiB | [postgresql-19-pg-warren_0.8.0-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-warren/postgresql-19-pg-warren_0.8.0-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-pg-warren` | `0.8.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.7 MiB | [postgresql-19-pg-warren_0.8.0-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-warren/postgresql-19-pg-warren_0.8.0-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-pg-warren` | `0.8.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.1 MiB | [postgresql-19-pg-warren_0.8.0-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-warren/postgresql-19-pg-warren_0.8.0-2PGSTY~trixie_amd64.deb) |
+| `postgresql-19-pg-warren` | `0.8.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.7 MiB | [postgresql-19-pg-warren_0.8.0-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-warren/postgresql-19-pg-warren_0.8.0-2PGSTY~trixie_arm64.deb) |
+| `postgresql-19-pg-warren` | `0.8.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.2 MiB | [postgresql-19-pg-warren_0.8.0-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-warren/postgresql-19-pg-warren_0.8.0-2PGSTY~jammy_amd64.deb) |
+| `postgresql-19-pg-warren` | `0.8.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.0 MiB | [postgresql-19-pg-warren_0.8.0-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-warren/postgresql-19-pg-warren_0.8.0-2PGSTY~jammy_arm64.deb) |
+| `postgresql-19-pg-warren` | `0.8.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.2 MiB | [postgresql-19-pg-warren_0.8.0-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-warren/postgresql-19-pg-warren_0.8.0-2PGSTY~noble_amd64.deb) |
+| `postgresql-19-pg-warren` | `0.8.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.0 MiB | [postgresql-19-pg-warren_0.8.0-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-warren/postgresql-19-pg-warren_0.8.0-2PGSTY~noble_arm64.deb) |
+| `postgresql-19-pg-warren` | `0.8.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 2.2 MiB | [postgresql-19-pg-warren_0.8.0-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-warren/postgresql-19-pg-warren_0.8.0-2PGSTY~resolute_amd64.deb) |
+| `postgresql-19-pg-warren` | `0.8.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.0 MiB | [postgresql-19-pg-warren_0.8.0-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-warren/postgresql-19-pg-warren_0.8.0-2PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_warren_18` | `0.8.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 3.0 MiB | [pg_warren_18-0.8.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_warren_18-0.8.0-1PGSTY.el8.x86_64.rpm) |
 | `pg_warren_18` | `0.8.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 2.4 MiB | [pg_warren_18-0.8.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_warren_18-0.8.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_warren_18` | `0.8.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.9 MiB | [pg_warren_18-0.8.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_warren_18-0.8.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_warren_18` | `0.8.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 2.6 MiB | [pg_warren_18-0.8.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_warren_18-0.8.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_warren_18` | `0.8.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.9 MiB | [pg_warren_18-0.8.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_warren_18-0.8.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_warren_18` | `0.8.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 2.6 MiB | [pg_warren_18-0.8.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_warren_18-0.8.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pg-warren` | `0.8.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.6 MiB | [postgresql-18-pg-warren_0.8.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pg-warren` | `0.8.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.1 MiB | [postgresql-18-pg-warren_0.8.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pg-warren` | `0.8.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.6 MiB | [postgresql-18-pg-warren_0.8.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-pg-warren` | `0.8.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.1 MiB | [postgresql-18-pg-warren_0.8.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-pg-warren` | `0.8.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.8 MiB | [postgresql-18-pg-warren_0.8.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-pg-warren` | `0.8.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.5 MiB | [postgresql-18-pg-warren_0.8.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-pg-warren` | `0.8.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.8 MiB | [postgresql-18-pg-warren_0.8.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-pg-warren` | `0.8.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.4 MiB | [postgresql-18-pg-warren_0.8.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-pg-warren` | `0.8.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 2.8 MiB | [postgresql-18-pg-warren_0.8.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-pg-warren` | `0.8.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.4 MiB | [postgresql-18-pg-warren_0.8.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-1PGSTY~resolute_arm64.deb) |
+| `pg_warren_18` | `0.8.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.8 MiB | [pg_warren_18-0.8.0-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_warren_18-0.8.0-2PGSTY.el9.x86_64.rpm) |
+| `pg_warren_18` | `0.8.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 2.6 MiB | [pg_warren_18-0.8.0-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_warren_18-0.8.0-2PGSTY.el9.aarch64.rpm) |
+| `pg_warren_18` | `0.8.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.8 MiB | [pg_warren_18-0.8.0-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_warren_18-0.8.0-2PGSTY.el10.x86_64.rpm) |
+| `pg_warren_18` | `0.8.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 2.6 MiB | [pg_warren_18-0.8.0-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_warren_18-0.8.0-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-pg-warren` | `0.8.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.1 MiB | [postgresql-18-pg-warren_0.8.0-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-pg-warren` | `0.8.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.7 MiB | [postgresql-18-pg-warren_0.8.0-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pg-warren` | `0.8.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.1 MiB | [postgresql-18-pg-warren_0.8.0-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-2PGSTY~trixie_amd64.deb) |
+| `postgresql-18-pg-warren` | `0.8.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.7 MiB | [postgresql-18-pg-warren_0.8.0-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-2PGSTY~trixie_arm64.deb) |
+| `postgresql-18-pg-warren` | `0.8.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.2 MiB | [postgresql-18-pg-warren_0.8.0-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-2PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pg-warren` | `0.8.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.0 MiB | [postgresql-18-pg-warren_0.8.0-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-2PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pg-warren` | `0.8.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.2 MiB | [postgresql-18-pg-warren_0.8.0-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-2PGSTY~noble_amd64.deb) |
+| `postgresql-18-pg-warren` | `0.8.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.0 MiB | [postgresql-18-pg-warren_0.8.0-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-2PGSTY~noble_arm64.deb) |
+| `postgresql-18-pg-warren` | `0.8.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 2.2 MiB | [postgresql-18-pg-warren_0.8.0-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-2PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pg-warren` | `0.8.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.0 MiB | [postgresql-18-pg-warren_0.8.0-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-warren/postgresql-18-pg-warren_0.8.0-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -95,20 +118,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_warren_17` | `0.8.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 3.0 MiB | [pg_warren_17-0.8.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_warren_17-0.8.0-1PGSTY.el8.x86_64.rpm) |
 | `pg_warren_17` | `0.8.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 2.4 MiB | [pg_warren_17-0.8.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_warren_17-0.8.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_warren_17` | `0.8.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.9 MiB | [pg_warren_17-0.8.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_warren_17-0.8.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_warren_17` | `0.8.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 2.6 MiB | [pg_warren_17-0.8.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_warren_17-0.8.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_warren_17` | `0.8.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.9 MiB | [pg_warren_17-0.8.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_warren_17-0.8.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_warren_17` | `0.8.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 2.6 MiB | [pg_warren_17-0.8.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_warren_17-0.8.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pg-warren` | `0.8.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.6 MiB | [postgresql-17-pg-warren_0.8.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pg-warren` | `0.8.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.1 MiB | [postgresql-17-pg-warren_0.8.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pg-warren` | `0.8.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.6 MiB | [postgresql-17-pg-warren_0.8.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-pg-warren` | `0.8.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.1 MiB | [postgresql-17-pg-warren_0.8.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-pg-warren` | `0.8.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.8 MiB | [postgresql-17-pg-warren_0.8.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-pg-warren` | `0.8.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.5 MiB | [postgresql-17-pg-warren_0.8.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-pg-warren` | `0.8.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.8 MiB | [postgresql-17-pg-warren_0.8.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-pg-warren` | `0.8.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.4 MiB | [postgresql-17-pg-warren_0.8.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-pg-warren` | `0.8.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 2.8 MiB | [postgresql-17-pg-warren_0.8.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-pg-warren` | `0.8.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.4 MiB | [postgresql-17-pg-warren_0.8.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-1PGSTY~resolute_arm64.deb) |
+| `pg_warren_17` | `0.8.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.8 MiB | [pg_warren_17-0.8.0-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_warren_17-0.8.0-2PGSTY.el9.x86_64.rpm) |
+| `pg_warren_17` | `0.8.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 2.6 MiB | [pg_warren_17-0.8.0-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_warren_17-0.8.0-2PGSTY.el9.aarch64.rpm) |
+| `pg_warren_17` | `0.8.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.8 MiB | [pg_warren_17-0.8.0-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_warren_17-0.8.0-2PGSTY.el10.x86_64.rpm) |
+| `pg_warren_17` | `0.8.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 2.6 MiB | [pg_warren_17-0.8.0-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_warren_17-0.8.0-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-pg-warren` | `0.8.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.1 MiB | [postgresql-17-pg-warren_0.8.0-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-pg-warren` | `0.8.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.7 MiB | [postgresql-17-pg-warren_0.8.0-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-pg-warren` | `0.8.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.1 MiB | [postgresql-17-pg-warren_0.8.0-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-2PGSTY~trixie_amd64.deb) |
+| `postgresql-17-pg-warren` | `0.8.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.7 MiB | [postgresql-17-pg-warren_0.8.0-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-2PGSTY~trixie_arm64.deb) |
+| `postgresql-17-pg-warren` | `0.8.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.2 MiB | [postgresql-17-pg-warren_0.8.0-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-2PGSTY~jammy_amd64.deb) |
+| `postgresql-17-pg-warren` | `0.8.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.0 MiB | [postgresql-17-pg-warren_0.8.0-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-2PGSTY~jammy_arm64.deb) |
+| `postgresql-17-pg-warren` | `0.8.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.2 MiB | [postgresql-17-pg-warren_0.8.0-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-2PGSTY~noble_amd64.deb) |
+| `postgresql-17-pg-warren` | `0.8.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.0 MiB | [postgresql-17-pg-warren_0.8.0-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-2PGSTY~noble_arm64.deb) |
+| `postgresql-17-pg-warren` | `0.8.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 2.2 MiB | [postgresql-17-pg-warren_0.8.0-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-2PGSTY~resolute_amd64.deb) |
+| `postgresql-17-pg-warren` | `0.8.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.0 MiB | [postgresql-17-pg-warren_0.8.0-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-warren/postgresql-17-pg-warren_0.8.0-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -118,20 +141,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_warren_16` | `0.8.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 3.0 MiB | [pg_warren_16-0.8.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_warren_16-0.8.0-1PGSTY.el8.x86_64.rpm) |
 | `pg_warren_16` | `0.8.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 2.4 MiB | [pg_warren_16-0.8.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_warren_16-0.8.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_warren_16` | `0.8.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.9 MiB | [pg_warren_16-0.8.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_warren_16-0.8.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_warren_16` | `0.8.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 2.6 MiB | [pg_warren_16-0.8.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_warren_16-0.8.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_warren_16` | `0.8.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.9 MiB | [pg_warren_16-0.8.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_warren_16-0.8.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_warren_16` | `0.8.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 2.6 MiB | [pg_warren_16-0.8.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_warren_16-0.8.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-16-pg-warren` | `0.8.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.6 MiB | [postgresql-16-pg-warren_0.8.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-16-pg-warren` | `0.8.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.1 MiB | [postgresql-16-pg-warren_0.8.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-16-pg-warren` | `0.8.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.6 MiB | [postgresql-16-pg-warren_0.8.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-16-pg-warren` | `0.8.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.1 MiB | [postgresql-16-pg-warren_0.8.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-16-pg-warren` | `0.8.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.8 MiB | [postgresql-16-pg-warren_0.8.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-16-pg-warren` | `0.8.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.5 MiB | [postgresql-16-pg-warren_0.8.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-16-pg-warren` | `0.8.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.8 MiB | [postgresql-16-pg-warren_0.8.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-pg-warren` | `0.8.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.4 MiB | [postgresql-16-pg-warren_0.8.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-16-pg-warren` | `0.8.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 2.8 MiB | [postgresql-16-pg-warren_0.8.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-16-pg-warren` | `0.8.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.4 MiB | [postgresql-16-pg-warren_0.8.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-1PGSTY~resolute_arm64.deb) |
+| `pg_warren_16` | `0.8.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.8 MiB | [pg_warren_16-0.8.0-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_warren_16-0.8.0-2PGSTY.el9.x86_64.rpm) |
+| `pg_warren_16` | `0.8.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 2.6 MiB | [pg_warren_16-0.8.0-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_warren_16-0.8.0-2PGSTY.el9.aarch64.rpm) |
+| `pg_warren_16` | `0.8.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.8 MiB | [pg_warren_16-0.8.0-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_warren_16-0.8.0-2PGSTY.el10.x86_64.rpm) |
+| `pg_warren_16` | `0.8.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 2.6 MiB | [pg_warren_16-0.8.0-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_warren_16-0.8.0-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-pg-warren` | `0.8.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.1 MiB | [postgresql-16-pg-warren_0.8.0-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-pg-warren` | `0.8.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.7 MiB | [postgresql-16-pg-warren_0.8.0-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-pg-warren` | `0.8.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.1 MiB | [postgresql-16-pg-warren_0.8.0-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-2PGSTY~trixie_amd64.deb) |
+| `postgresql-16-pg-warren` | `0.8.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.7 MiB | [postgresql-16-pg-warren_0.8.0-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-2PGSTY~trixie_arm64.deb) |
+| `postgresql-16-pg-warren` | `0.8.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.2 MiB | [postgresql-16-pg-warren_0.8.0-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-2PGSTY~jammy_amd64.deb) |
+| `postgresql-16-pg-warren` | `0.8.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.0 MiB | [postgresql-16-pg-warren_0.8.0-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-2PGSTY~jammy_arm64.deb) |
+| `postgresql-16-pg-warren` | `0.8.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.2 MiB | [postgresql-16-pg-warren_0.8.0-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-2PGSTY~noble_amd64.deb) |
+| `postgresql-16-pg-warren` | `0.8.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.0 MiB | [postgresql-16-pg-warren_0.8.0-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-2PGSTY~noble_arm64.deb) |
+| `postgresql-16-pg-warren` | `0.8.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 2.2 MiB | [postgresql-16-pg-warren_0.8.0-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-2PGSTY~resolute_amd64.deb) |
+| `postgresql-16-pg-warren` | `0.8.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.0 MiB | [postgresql-16-pg-warren_0.8.0-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-warren/postgresql-16-pg-warren_0.8.0-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -141,20 +164,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_warren_15` | `0.8.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 3.0 MiB | [pg_warren_15-0.8.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_warren_15-0.8.0-1PGSTY.el8.x86_64.rpm) |
 | `pg_warren_15` | `0.8.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 2.4 MiB | [pg_warren_15-0.8.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_warren_15-0.8.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_warren_15` | `0.8.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.9 MiB | [pg_warren_15-0.8.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_warren_15-0.8.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_warren_15` | `0.8.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 2.6 MiB | [pg_warren_15-0.8.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_warren_15-0.8.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_warren_15` | `0.8.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.9 MiB | [pg_warren_15-0.8.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_warren_15-0.8.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_warren_15` | `0.8.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 2.6 MiB | [pg_warren_15-0.8.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_warren_15-0.8.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-15-pg-warren` | `0.8.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.6 MiB | [postgresql-15-pg-warren_0.8.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-15-pg-warren` | `0.8.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.1 MiB | [postgresql-15-pg-warren_0.8.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-15-pg-warren` | `0.8.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.6 MiB | [postgresql-15-pg-warren_0.8.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-15-pg-warren` | `0.8.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.1 MiB | [postgresql-15-pg-warren_0.8.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-15-pg-warren` | `0.8.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.8 MiB | [postgresql-15-pg-warren_0.8.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-15-pg-warren` | `0.8.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.5 MiB | [postgresql-15-pg-warren_0.8.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-15-pg-warren` | `0.8.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.8 MiB | [postgresql-15-pg-warren_0.8.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-15-pg-warren` | `0.8.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.4 MiB | [postgresql-15-pg-warren_0.8.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-15-pg-warren` | `0.8.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 2.8 MiB | [postgresql-15-pg-warren_0.8.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-15-pg-warren` | `0.8.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.4 MiB | [postgresql-15-pg-warren_0.8.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-1PGSTY~resolute_arm64.deb) |
+| `pg_warren_15` | `0.8.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.8 MiB | [pg_warren_15-0.8.0-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_warren_15-0.8.0-2PGSTY.el9.x86_64.rpm) |
+| `pg_warren_15` | `0.8.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 2.5 MiB | [pg_warren_15-0.8.0-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_warren_15-0.8.0-2PGSTY.el9.aarch64.rpm) |
+| `pg_warren_15` | `0.8.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.8 MiB | [pg_warren_15-0.8.0-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_warren_15-0.8.0-2PGSTY.el10.x86_64.rpm) |
+| `pg_warren_15` | `0.8.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 2.5 MiB | [pg_warren_15-0.8.0-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_warren_15-0.8.0-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-pg-warren` | `0.8.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.1 MiB | [postgresql-15-pg-warren_0.8.0-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-pg-warren` | `0.8.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.7 MiB | [postgresql-15-pg-warren_0.8.0-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-pg-warren` | `0.8.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.1 MiB | [postgresql-15-pg-warren_0.8.0-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-2PGSTY~trixie_amd64.deb) |
+| `postgresql-15-pg-warren` | `0.8.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.7 MiB | [postgresql-15-pg-warren_0.8.0-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-2PGSTY~trixie_arm64.deb) |
+| `postgresql-15-pg-warren` | `0.8.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.2 MiB | [postgresql-15-pg-warren_0.8.0-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-2PGSTY~jammy_amd64.deb) |
+| `postgresql-15-pg-warren` | `0.8.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.0 MiB | [postgresql-15-pg-warren_0.8.0-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-2PGSTY~jammy_arm64.deb) |
+| `postgresql-15-pg-warren` | `0.8.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.2 MiB | [postgresql-15-pg-warren_0.8.0-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-2PGSTY~noble_amd64.deb) |
+| `postgresql-15-pg-warren` | `0.8.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.0 MiB | [postgresql-15-pg-warren_0.8.0-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-2PGSTY~noble_arm64.deb) |
+| `postgresql-15-pg-warren` | `0.8.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 2.2 MiB | [postgresql-15-pg-warren_0.8.0-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-2PGSTY~resolute_amd64.deb) |
+| `postgresql-15-pg-warren` | `0.8.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.0 MiB | [postgresql-15-pg-warren_0.8.0-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-warren/postgresql-15-pg-warren_0.8.0-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -163,7 +186,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/ExaDev/pg_warren" title="Repository" icon="github" subtitle="github.com/ExaDev/pg_warren" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pg_warren-0.8.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_warren-0.8.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_warren-0.8.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -183,8 +206,9 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_warren;		# install via package name, for the active PG version
+pig install pg_warren;		# install by package name
 
+pig install pg_warren -v 19;   # install for PG 19
 pig install pg_warren -v 18;   # install for PG 18
 pig install pg_warren -v 17;   # install for PG 17
 pig install pg_warren -v 16;   # install for PG 16

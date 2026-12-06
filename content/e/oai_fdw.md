@@ -3,14 +3,16 @@ title: "oai_fdw"
 linkTitle: "oai_fdw"
 description: "Read-only OAI-PMH foreign data wrapper for metadata harvesting over HTTP/HTTPS."
 weight: 8770
+pgext_generated: true
 categories: ["FDW"]
+packaged: true
 languages: ["C"]
 licenses: ["MIT"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**oai_fdw**](https://github.com/jimjonesbr/oai_fdw) : Read-only OAI-PMH foreign data wrapper for metadata harvesting over HTTP/HTTPS.
+[**oai_fdw**](https://github.com/jimjonesbr/oai_fdw) · Read-only OAI-PMH foreign data wrapper for metadata harvesting over HTTP/HTTPS.
 
 
 ## Overview
@@ -38,46 +40,67 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.16` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `oai_fdw` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.16.0` | {{< bg "18" "oai_fdw_18" "green" >}} {{< bg "17" "oai_fdw_17" "green" >}} {{< bg "16" "oai_fdw_16" "green" >}} {{< bg "15" "oai_fdw_15" "green" >}} {{< bg "14" "oai_fdw_14" "green" >}} | `oai_fdw_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.16.0` | {{< bg "18" "postgresql-18-oai-fdw" "green" >}} {{< bg "17" "postgresql-17-oai-fdw" "green" >}} {{< bg "16" "postgresql-16-oai-fdw" "green" >}} {{< bg "15" "postgresql-15-oai-fdw" "green" >}} {{< bg "14" "postgresql-14-oai-fdw" "green" >}} | `postgresql-$v-oai-fdw` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.16` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `oai_fdw` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.16.0` | {{< bg "19" "oai_fdw_19" "green" >}} {{< bg "18" "oai_fdw_18" "green" >}} {{< bg "17" "oai_fdw_17" "green" >}} {{< bg "16" "oai_fdw_16" "green" >}} {{< bg "15" "oai_fdw_15" "green" >}} | `oai_fdw_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.16.0` | {{< bg "19" "postgresql-19-oai-fdw" "green" >}} {{< bg "18" "postgresql-18-oai-fdw" "green" >}} {{< bg "17" "postgresql-17-oai-fdw" "green" >}} {{< bg "16" "postgresql-16-oai-fdw" "green" >}} {{< bg "15" "postgresql-15-oai-fdw" "green" >}} | `postgresql-$v-oai-fdw` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-14-oai-fdw : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-14-oai-fdw : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-14-oai-fdw : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-14-oai-fdw : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-14-oai-fdw : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-14-oai-fdw : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-14-oai-fdw : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-14-oai-fdw : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-14-oai-fdw : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-14-oai-fdw : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "oai_fdw_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "oai_fdw_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "oai_fdw_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-19-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-19-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-19-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-19-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-19-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-19-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-19-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-19-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-19-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-19-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-18-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-17-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-16-oai-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.16.0" "postgresql-15-oai-fdw : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `oai_fdw_19` | `1.16.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 117.6 KiB | [oai_fdw_19-1.16.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/oai_fdw_19-1.16.0-1PGSTY.el9.x86_64.rpm) |
+| `oai_fdw_19` | `1.16.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 116.0 KiB | [oai_fdw_19-1.16.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/oai_fdw_19-1.16.0-1PGSTY.el9.aarch64.rpm) |
+| `oai_fdw_19` | `1.16.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 117.9 KiB | [oai_fdw_19-1.16.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/oai_fdw_19-1.16.0-1PGSTY.el10.x86_64.rpm) |
+| `oai_fdw_19` | `1.16.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 116.1 KiB | [oai_fdw_19-1.16.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/oai_fdw_19-1.16.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-oai-fdw` | `1.16.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 107.7 KiB | [postgresql-19-oai-fdw_1.16.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/oai-fdw/postgresql-19-oai-fdw_1.16.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-oai-fdw` | `1.16.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 105.1 KiB | [postgresql-19-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/oai-fdw/postgresql-19-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-oai-fdw` | `1.16.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 107.6 KiB | [postgresql-19-oai-fdw_1.16.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/oai-fdw/postgresql-19-oai-fdw_1.16.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-oai-fdw` | `1.16.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 104.7 KiB | [postgresql-19-oai-fdw_1.16.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/oai-fdw/postgresql-19-oai-fdw_1.16.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-oai-fdw` | `1.16.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 116.2 KiB | [postgresql-19-oai-fdw_1.16.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/o/oai-fdw/postgresql-19-oai-fdw_1.16.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-oai-fdw` | `1.16.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 114.6 KiB | [postgresql-19-oai-fdw_1.16.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/o/oai-fdw/postgresql-19-oai-fdw_1.16.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-oai-fdw` | `1.16.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 111.1 KiB | [postgresql-19-oai-fdw_1.16.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/o/oai-fdw/postgresql-19-oai-fdw_1.16.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-oai-fdw` | `1.16.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 109.5 KiB | [postgresql-19-oai-fdw_1.16.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/o/oai-fdw/postgresql-19-oai-fdw_1.16.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-oai-fdw` | `1.16.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 109.1 KiB | [postgresql-19-oai-fdw_1.16.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/o/oai-fdw/postgresql-19-oai-fdw_1.16.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-oai-fdw` | `1.16.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 108.1 KiB | [postgresql-19-oai-fdw_1.16.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/o/oai-fdw/postgresql-19-oai-fdw_1.16.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `oai_fdw_18` | `1.16.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 115.9 KiB | [oai_fdw_18-1.16.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/oai_fdw_18-1.16.0-1PGSTY.el8.x86_64.rpm) |
-| `oai_fdw_18` | `1.16.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 113.5 KiB | [oai_fdw_18-1.16.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/oai_fdw_18-1.16.0-1PGSTY.el8.aarch64.rpm) |
-| `oai_fdw_18` | `1.16.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 117.5 KiB | [oai_fdw_18-1.16.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/oai_fdw_18-1.16.0-1PGSTY.el9.x86_64.rpm) |
-| `oai_fdw_18` | `1.16.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 115.8 KiB | [oai_fdw_18-1.16.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/oai_fdw_18-1.16.0-1PGSTY.el9.aarch64.rpm) |
+| `oai_fdw_18` | `1.16.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 113.6 KiB | [oai_fdw_18-1.16.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/oai_fdw_18-1.16.0-1PGSTY.el8.aarch64.rpm) |
+| `oai_fdw_18` | `1.16.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 117.6 KiB | [oai_fdw_18-1.16.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/oai_fdw_18-1.16.0-1PGSTY.el9.x86_64.rpm) |
+| `oai_fdw_18` | `1.16.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 115.9 KiB | [oai_fdw_18-1.16.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/oai_fdw_18-1.16.0-1PGSTY.el9.aarch64.rpm) |
 | `oai_fdw_18` | `1.16.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 117.9 KiB | [oai_fdw_18-1.16.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/oai_fdw_18-1.16.0-1PGSTY.el10.x86_64.rpm) |
 | `oai_fdw_18` | `1.16.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 116.1 KiB | [oai_fdw_18-1.16.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/oai_fdw_18-1.16.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-oai-fdw` | `1.16.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 107.5 KiB | [postgresql-18-oai-fdw_1.16.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/oai-fdw/postgresql-18-oai-fdw_1.16.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-oai-fdw` | `1.16.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 105.1 KiB | [postgresql-18-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/oai-fdw/postgresql-18-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-oai-fdw` | `1.16.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 107.6 KiB | [postgresql-18-oai-fdw_1.16.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/oai-fdw/postgresql-18-oai-fdw_1.16.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-oai-fdw` | `1.16.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 105.0 KiB | [postgresql-18-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/oai-fdw/postgresql-18-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-18-oai-fdw` | `1.16.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 107.6 KiB | [postgresql-18-oai-fdw_1.16.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/oai-fdw/postgresql-18-oai-fdw_1.16.0-1PGSTY~trixie_amd64.deb) |
 | `postgresql-18-oai-fdw` | `1.16.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 104.8 KiB | [postgresql-18-oai-fdw_1.16.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/oai-fdw/postgresql-18-oai-fdw_1.16.0-1PGSTY~trixie_arm64.deb) |
 | `postgresql-18-oai-fdw` | `1.16.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 116.1 KiB | [postgresql-18-oai-fdw_1.16.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/o/oai-fdw/postgresql-18-oai-fdw_1.16.0-1PGSTY~jammy_amd64.deb) |
@@ -94,13 +117,13 @@ page_width: full
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `oai_fdw_17` | `1.16.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 115.8 KiB | [oai_fdw_17-1.16.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/oai_fdw_17-1.16.0-1PGSTY.el8.x86_64.rpm) |
-| `oai_fdw_17` | `1.16.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 113.3 KiB | [oai_fdw_17-1.16.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/oai_fdw_17-1.16.0-1PGSTY.el8.aarch64.rpm) |
+| `oai_fdw_17` | `1.16.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 113.4 KiB | [oai_fdw_17-1.16.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/oai_fdw_17-1.16.0-1PGSTY.el8.aarch64.rpm) |
 | `oai_fdw_17` | `1.16.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 117.5 KiB | [oai_fdw_17-1.16.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/oai_fdw_17-1.16.0-1PGSTY.el9.x86_64.rpm) |
-| `oai_fdw_17` | `1.16.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 115.7 KiB | [oai_fdw_17-1.16.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/oai_fdw_17-1.16.0-1PGSTY.el9.aarch64.rpm) |
+| `oai_fdw_17` | `1.16.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 115.8 KiB | [oai_fdw_17-1.16.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/oai_fdw_17-1.16.0-1PGSTY.el9.aarch64.rpm) |
 | `oai_fdw_17` | `1.16.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 117.9 KiB | [oai_fdw_17-1.16.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/oai_fdw_17-1.16.0-1PGSTY.el10.x86_64.rpm) |
 | `oai_fdw_17` | `1.16.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 116.1 KiB | [oai_fdw_17-1.16.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/oai_fdw_17-1.16.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-oai-fdw` | `1.16.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 107.3 KiB | [postgresql-17-oai-fdw_1.16.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/oai-fdw/postgresql-17-oai-fdw_1.16.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-oai-fdw` | `1.16.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 105.0 KiB | [postgresql-17-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/oai-fdw/postgresql-17-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-oai-fdw` | `1.16.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 107.4 KiB | [postgresql-17-oai-fdw_1.16.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/oai-fdw/postgresql-17-oai-fdw_1.16.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-oai-fdw` | `1.16.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 104.9 KiB | [postgresql-17-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/oai-fdw/postgresql-17-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-17-oai-fdw` | `1.16.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 107.5 KiB | [postgresql-17-oai-fdw_1.16.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/oai-fdw/postgresql-17-oai-fdw_1.16.0-1PGSTY~trixie_amd64.deb) |
 | `postgresql-17-oai-fdw` | `1.16.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 104.6 KiB | [postgresql-17-oai-fdw_1.16.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/oai-fdw/postgresql-17-oai-fdw_1.16.0-1PGSTY~trixie_arm64.deb) |
 | `postgresql-17-oai-fdw` | `1.16.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 125.6 KiB | [postgresql-17-oai-fdw_1.16.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/o/oai-fdw/postgresql-17-oai-fdw_1.16.0-1PGSTY~jammy_amd64.deb) |
@@ -117,19 +140,19 @@ page_width: full
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `oai_fdw_16` | `1.16.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 115.7 KiB | [oai_fdw_16-1.16.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/oai_fdw_16-1.16.0-1PGSTY.el8.x86_64.rpm) |
-| `oai_fdw_16` | `1.16.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 113.3 KiB | [oai_fdw_16-1.16.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/oai_fdw_16-1.16.0-1PGSTY.el8.aarch64.rpm) |
-| `oai_fdw_16` | `1.16.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 117.4 KiB | [oai_fdw_16-1.16.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/oai_fdw_16-1.16.0-1PGSTY.el9.x86_64.rpm) |
-| `oai_fdw_16` | `1.16.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 115.8 KiB | [oai_fdw_16-1.16.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/oai_fdw_16-1.16.0-1PGSTY.el9.aarch64.rpm) |
+| `oai_fdw_16` | `1.16.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 113.5 KiB | [oai_fdw_16-1.16.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/oai_fdw_16-1.16.0-1PGSTY.el8.aarch64.rpm) |
+| `oai_fdw_16` | `1.16.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 117.5 KiB | [oai_fdw_16-1.16.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/oai_fdw_16-1.16.0-1PGSTY.el9.x86_64.rpm) |
+| `oai_fdw_16` | `1.16.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 115.9 KiB | [oai_fdw_16-1.16.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/oai_fdw_16-1.16.0-1PGSTY.el9.aarch64.rpm) |
 | `oai_fdw_16` | `1.16.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 117.9 KiB | [oai_fdw_16-1.16.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/oai_fdw_16-1.16.0-1PGSTY.el10.x86_64.rpm) |
 | `oai_fdw_16` | `1.16.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 116.0 KiB | [oai_fdw_16-1.16.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/oai_fdw_16-1.16.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-16-oai-fdw` | `1.16.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 107.5 KiB | [postgresql-16-oai-fdw_1.16.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/oai-fdw/postgresql-16-oai-fdw_1.16.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-16-oai-fdw` | `1.16.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 105.0 KiB | [postgresql-16-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/oai-fdw/postgresql-16-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-oai-fdw` | `1.16.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 107.4 KiB | [postgresql-16-oai-fdw_1.16.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/oai-fdw/postgresql-16-oai-fdw_1.16.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-oai-fdw` | `1.16.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 105.1 KiB | [postgresql-16-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/oai-fdw/postgresql-16-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-16-oai-fdw` | `1.16.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 107.7 KiB | [postgresql-16-oai-fdw_1.16.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/oai-fdw/postgresql-16-oai-fdw_1.16.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-16-oai-fdw` | `1.16.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 104.7 KiB | [postgresql-16-oai-fdw_1.16.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/oai-fdw/postgresql-16-oai-fdw_1.16.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-oai-fdw` | `1.16.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 104.8 KiB | [postgresql-16-oai-fdw_1.16.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/oai-fdw/postgresql-16-oai-fdw_1.16.0-1PGSTY~trixie_arm64.deb) |
 | `postgresql-16-oai-fdw` | `1.16.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 125.4 KiB | [postgresql-16-oai-fdw_1.16.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/o/oai-fdw/postgresql-16-oai-fdw_1.16.0-1PGSTY~jammy_amd64.deb) |
 | `postgresql-16-oai-fdw` | `1.16.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 123.5 KiB | [postgresql-16-oai-fdw_1.16.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/o/oai-fdw/postgresql-16-oai-fdw_1.16.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-16-oai-fdw` | `1.16.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 111.0 KiB | [postgresql-16-oai-fdw_1.16.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/o/oai-fdw/postgresql-16-oai-fdw_1.16.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-oai-fdw` | `1.16.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 111.9 KiB | [postgresql-16-oai-fdw_1.16.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/o/oai-fdw/postgresql-16-oai-fdw_1.16.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-oai-fdw` | `1.16.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 111.1 KiB | [postgresql-16-oai-fdw_1.16.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/o/oai-fdw/postgresql-16-oai-fdw_1.16.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-oai-fdw` | `1.16.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 109.3 KiB | [postgresql-16-oai-fdw_1.16.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/o/oai-fdw/postgresql-16-oai-fdw_1.16.0-1PGSTY~noble_arm64.deb) |
 | `postgresql-16-oai-fdw` | `1.16.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 109.1 KiB | [postgresql-16-oai-fdw_1.16.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/o/oai-fdw/postgresql-16-oai-fdw_1.16.0-1PGSTY~resolute_amd64.deb) |
 | `postgresql-16-oai-fdw` | `1.16.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 108.0 KiB | [postgresql-16-oai-fdw_1.16.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/o/oai-fdw/postgresql-16-oai-fdw_1.16.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
@@ -140,14 +163,14 @@ page_width: full
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `oai_fdw_15` | `1.16.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 115.7 KiB | [oai_fdw_15-1.16.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/oai_fdw_15-1.16.0-1PGSTY.el8.x86_64.rpm) |
-| `oai_fdw_15` | `1.16.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 113.3 KiB | [oai_fdw_15-1.16.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/oai_fdw_15-1.16.0-1PGSTY.el8.aarch64.rpm) |
-| `oai_fdw_15` | `1.16.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 117.4 KiB | [oai_fdw_15-1.16.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/oai_fdw_15-1.16.0-1PGSTY.el9.x86_64.rpm) |
-| `oai_fdw_15` | `1.16.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 115.8 KiB | [oai_fdw_15-1.16.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/oai_fdw_15-1.16.0-1PGSTY.el9.aarch64.rpm) |
+| `oai_fdw_15` | `1.16.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 113.4 KiB | [oai_fdw_15-1.16.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/oai_fdw_15-1.16.0-1PGSTY.el8.aarch64.rpm) |
+| `oai_fdw_15` | `1.16.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 117.5 KiB | [oai_fdw_15-1.16.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/oai_fdw_15-1.16.0-1PGSTY.el9.x86_64.rpm) |
+| `oai_fdw_15` | `1.16.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 115.9 KiB | [oai_fdw_15-1.16.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/oai_fdw_15-1.16.0-1PGSTY.el9.aarch64.rpm) |
 | `oai_fdw_15` | `1.16.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 117.8 KiB | [oai_fdw_15-1.16.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/oai_fdw_15-1.16.0-1PGSTY.el10.x86_64.rpm) |
-| `oai_fdw_15` | `1.16.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 116.1 KiB | [oai_fdw_15-1.16.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/oai_fdw_15-1.16.0-1PGSTY.el10.aarch64.rpm) |
+| `oai_fdw_15` | `1.16.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 116.2 KiB | [oai_fdw_15-1.16.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/oai_fdw_15-1.16.0-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-15-oai-fdw` | `1.16.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 107.5 KiB | [postgresql-15-oai-fdw_1.16.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/oai-fdw/postgresql-15-oai-fdw_1.16.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-15-oai-fdw` | `1.16.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 116.0 KiB | [postgresql-15-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/oai-fdw/postgresql-15-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-15-oai-fdw` | `1.16.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 107.6 KiB | [postgresql-15-oai-fdw_1.16.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/oai-fdw/postgresql-15-oai-fdw_1.16.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-oai-fdw` | `1.16.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 105.1 KiB | [postgresql-15-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/oai-fdw/postgresql-15-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-oai-fdw` | `1.16.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 107.9 KiB | [postgresql-15-oai-fdw_1.16.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/oai-fdw/postgresql-15-oai-fdw_1.16.0-1PGSTY~trixie_amd64.deb) |
 | `postgresql-15-oai-fdw` | `1.16.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 104.8 KiB | [postgresql-15-oai-fdw_1.16.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/oai-fdw/postgresql-15-oai-fdw_1.16.0-1PGSTY~trixie_arm64.deb) |
 | `postgresql-15-oai-fdw` | `1.16.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 125.3 KiB | [postgresql-15-oai-fdw_1.16.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/o/oai-fdw/postgresql-15-oai-fdw_1.16.0-1PGSTY~jammy_amd64.deb) |
 | `postgresql-15-oai-fdw` | `1.16.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 123.6 KiB | [postgresql-15-oai-fdw_1.16.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/o/oai-fdw/postgresql-15-oai-fdw_1.16.0-1PGSTY~jammy_arm64.deb) |
@@ -157,36 +180,13 @@ page_width: full
 | `postgresql-15-oai-fdw` | `1.16.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 108.0 KiB | [postgresql-15-oai-fdw_1.16.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/o/oai-fdw/postgresql-15-oai-fdw_1.16.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `oai_fdw_14` | `1.16.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 115.7 KiB | [oai_fdw_14-1.16.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/oai_fdw_14-1.16.0-1PGSTY.el8.x86_64.rpm) |
-| `oai_fdw_14` | `1.16.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 113.3 KiB | [oai_fdw_14-1.16.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/oai_fdw_14-1.16.0-1PGSTY.el8.aarch64.rpm) |
-| `oai_fdw_14` | `1.16.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 117.4 KiB | [oai_fdw_14-1.16.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/oai_fdw_14-1.16.0-1PGSTY.el9.x86_64.rpm) |
-| `oai_fdw_14` | `1.16.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 115.8 KiB | [oai_fdw_14-1.16.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/oai_fdw_14-1.16.0-1PGSTY.el9.aarch64.rpm) |
-| `oai_fdw_14` | `1.16.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 117.8 KiB | [oai_fdw_14-1.16.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/oai_fdw_14-1.16.0-1PGSTY.el10.x86_64.rpm) |
-| `oai_fdw_14` | `1.16.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 116.3 KiB | [oai_fdw_14-1.16.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/oai_fdw_14-1.16.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-14-oai-fdw` | `1.16.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 107.6 KiB | [postgresql-14-oai-fdw_1.16.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/oai-fdw/postgresql-14-oai-fdw_1.16.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-14-oai-fdw` | `1.16.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 105.0 KiB | [postgresql-14-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/oai-fdw/postgresql-14-oai-fdw_1.16.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-14-oai-fdw` | `1.16.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 107.6 KiB | [postgresql-14-oai-fdw_1.16.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/oai-fdw/postgresql-14-oai-fdw_1.16.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-14-oai-fdw` | `1.16.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 104.9 KiB | [postgresql-14-oai-fdw_1.16.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/oai-fdw/postgresql-14-oai-fdw_1.16.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-14-oai-fdw` | `1.16.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 125.3 KiB | [postgresql-14-oai-fdw_1.16.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/o/oai-fdw/postgresql-14-oai-fdw_1.16.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-14-oai-fdw` | `1.16.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 123.5 KiB | [postgresql-14-oai-fdw_1.16.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/o/oai-fdw/postgresql-14-oai-fdw_1.16.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-14-oai-fdw` | `1.16.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 111.1 KiB | [postgresql-14-oai-fdw_1.16.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/o/oai-fdw/postgresql-14-oai-fdw_1.16.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-14-oai-fdw` | `1.16.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 109.4 KiB | [postgresql-14-oai-fdw_1.16.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/o/oai-fdw/postgresql-14-oai-fdw_1.16.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-14-oai-fdw` | `1.16.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 109.0 KiB | [postgresql-14-oai-fdw_1.16.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/o/oai-fdw/postgresql-14-oai-fdw_1.16.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-14-oai-fdw` | `1.16.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 107.9 KiB | [postgresql-14-oai-fdw_1.16.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/o/oai-fdw/postgresql-14-oai-fdw_1.16.0-1PGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
 {{< /tab >}}{{< /tabs >}}
 
 ## Source
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/jimjonesbr/oai_fdw" title="Repository" icon="github" subtitle="github.com/jimjonesbr/oai_fdw" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="oai_fdw-1.16.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/oai_fdw-1.16.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="oai_fdw-1.16.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -206,13 +206,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install oai_fdw;		# install via package name, for the active PG version
+pig install oai_fdw;		# install by package name
 
+pig install oai_fdw -v 19;   # install for PG 19
 pig install oai_fdw -v 18;   # install for PG 18
 pig install oai_fdw -v 17;   # install for PG 17
 pig install oai_fdw -v 16;   # install for PG 16
 pig install oai_fdw -v 15;   # install for PG 15
-pig install oai_fdw -v 14;   # install for PG 14
 
 ```
 

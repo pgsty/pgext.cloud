@@ -3,14 +3,16 @@ title: "pg_durable"
 linkTitle: "pg_durable"
 description: "SQL-native durable orchestrations for PostgreSQL"
 weight: 2870
+pgext_generated: true
 categories: ["FEAT"]
+packaged: true
 languages: ["Rust"]
 licenses: ["PostgreSQL"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_durable**](https://github.com/microsoft/pg_durable) : SQL-native durable orchestrations for PostgreSQL
+[**pg_durable**](https://github.com/microsoft/pg_durable) · SQL-native durable orchestrations for PostgreSQL
 
 
 ## Overview
@@ -32,61 +34,82 @@ page_width: full
 |    **Schemas**    | `pg_catalog` `df` `_duroxide` |
 |   **See Also**    | {{< ext "pg_task" >}} {{< ext "pgmq" >}} {{< ext "pg_background" >}} {{< ext "ulak" >}} {{< ext "pgmb" >}} {{< ext "pg_later" >}} {{< ext "pg_dispatch" >}} {{< ext "pg_retry" >}} {{< ext "fsm_core" >}} {{< ext "pglock" >}} |
 
-> [!Note] Preview; preload; superuser worker; fresh schema _duroxide, <=0.2.2 upgrades keep duroxide; upstream PG17-18, pkg PG14-18.
+> [!Note] Preview. Preload starts a superuser worker. New installs use _duroxide. Upgrades from 0.2.2 or earlier keep duroxide.
 
 
 ## Packages
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.2.9` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pg_durable` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.2.9` | {{< bg "18" "pg_durable_18" "green" >}} {{< bg "17" "pg_durable_17" "green" >}} {{< bg "16" "pg_durable_16" "green" >}} {{< bg "15" "pg_durable_15" "green" >}} {{< bg "14" "pg_durable_14" "green" >}} | `pg_durable_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.2.9` | {{< bg "18" "postgresql-18-pg-durable" "green" >}} {{< bg "17" "postgresql-17-pg-durable" "green" >}} {{< bg "16" "postgresql-16-pg-durable" "green" >}} {{< bg "15" "postgresql-15-pg-durable" "green" >}} {{< bg "14" "postgresql-14-pg-durable" "green" >}} | `postgresql-$v-pg-durable` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.2.9` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_durable` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.2.9` | {{< bg "19" "pg_durable_19" "green" >}} {{< bg "18" "pg_durable_18" "green" >}} {{< bg "17" "pg_durable_17" "green" >}} {{< bg "16" "pg_durable_16" "green" >}} {{< bg "15" "pg_durable_15" "green" >}} | `pg_durable_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.2.9` | {{< bg "19" "postgresql-19-pg-durable" "green" >}} {{< bg "18" "postgresql-18-pg-durable" "green" >}} {{< bg "17" "postgresql-17-pg-durable" "green" >}} {{< bg "16" "postgresql-16-pg-durable" "green" >}} {{< bg "15" "postgresql-15-pg-durable" "green" >}} | `postgresql-$v-pg-durable` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-14-pg-durable : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-14-pg-durable : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-14-pg-durable : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-14-pg-durable : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-14-pg-durable : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-14-pg-durable : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-14-pg-durable : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-14-pg-durable : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-14-pg-durable : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-14-pg-durable : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_durable_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_durable_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "pg_durable_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-19-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-19-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-19-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-19-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-19-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-19-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-19-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-19-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-19-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-19-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-18-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-17-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-16-pg-durable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.9" "postgresql-15-pg-durable : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_durable_19` | `0.2.9` | [el9.x86_64](/os/el9.x86_64) | pigsty | 6.9 MiB | [pg_durable_19-0.2.9-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_durable_19-0.2.9-2PGSTY.el9.x86_64.rpm) |
+| `pg_durable_19` | `0.2.9` | [el9.aarch64](/os/el9.aarch64) | pigsty | 6.5 MiB | [pg_durable_19-0.2.9-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_durable_19-0.2.9-2PGSTY.el9.aarch64.rpm) |
+| `pg_durable_19` | `0.2.9` | [el10.x86_64](/os/el10.x86_64) | pigsty | 6.9 MiB | [pg_durable_19-0.2.9-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_durable_19-0.2.9-2PGSTY.el10.x86_64.rpm) |
+| `pg_durable_19` | `0.2.9` | [el10.aarch64](/os/el10.aarch64) | pigsty | 6.5 MiB | [pg_durable_19-0.2.9-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_durable_19-0.2.9-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-pg-durable` | `0.2.9` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.7 MiB | [postgresql-19-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-pg-durable` | `0.2.9` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.1 MiB | [postgresql-19-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-pg-durable` | `0.2.9` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.7 MiB | [postgresql-19-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb) |
+| `postgresql-19-pg-durable` | `0.2.9` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.1 MiB | [postgresql-19-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb) |
+| `postgresql-19-pg-durable` | `0.2.9` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.1 MiB | [postgresql-19-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb) |
+| `postgresql-19-pg-durable` | `0.2.9` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.8 MiB | [postgresql-19-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb) |
+| `postgresql-19-pg-durable` | `0.2.9` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.1 MiB | [postgresql-19-pg-durable_0.2.9-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~noble_amd64.deb) |
+| `postgresql-19-pg-durable` | `0.2.9` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.8 MiB | [postgresql-19-pg-durable_0.2.9-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~noble_arm64.deb) |
+| `postgresql-19-pg-durable` | `0.2.9` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.1 MiB | [postgresql-19-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb) |
+| `postgresql-19-pg-durable` | `0.2.9` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.7 MiB | [postgresql-19-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-19-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_durable_18` | `0.2.9` | [el8.x86_64](/os/el8.x86_64) | pigsty | 5.9 MiB | [pg_durable_18-0.2.9-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_durable_18-0.2.9-1PGSTY.el8.x86_64.rpm) |
 | `pg_durable_18` | `0.2.9` | [el8.aarch64](/os/el8.aarch64) | pigsty | 5.1 MiB | [pg_durable_18-0.2.9-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_durable_18-0.2.9-1PGSTY.el8.aarch64.rpm) |
-| `pg_durable_18` | `0.2.9` | [el9.x86_64](/os/el9.x86_64) | pigsty | 5.7 MiB | [pg_durable_18-0.2.9-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_durable_18-0.2.9-1PGSTY.el9.x86_64.rpm) |
-| `pg_durable_18` | `0.2.9` | [el9.aarch64](/os/el9.aarch64) | pigsty | 5.4 MiB | [pg_durable_18-0.2.9-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_durable_18-0.2.9-1PGSTY.el9.aarch64.rpm) |
-| `pg_durable_18` | `0.2.9` | [el10.x86_64](/os/el10.x86_64) | pigsty | 5.7 MiB | [pg_durable_18-0.2.9-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_durable_18-0.2.9-1PGSTY.el10.x86_64.rpm) |
-| `pg_durable_18` | `0.2.9` | [el10.aarch64](/os/el10.aarch64) | pigsty | 5.4 MiB | [pg_durable_18-0.2.9-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_durable_18-0.2.9-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pg-durable` | `0.2.9` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.8 MiB | [postgresql-18-pg-durable_0.2.9-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pg-durable` | `0.2.9` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.1 MiB | [postgresql-18-pg-durable_0.2.9-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pg-durable` | `0.2.9` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.8 MiB | [postgresql-18-pg-durable_0.2.9-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-pg-durable` | `0.2.9` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.2 MiB | [postgresql-18-pg-durable_0.2.9-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-pg-durable` | `0.2.9` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.3 MiB | [postgresql-18-pg-durable_0.2.9-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-pg-durable` | `0.2.9` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.9 MiB | [postgresql-18-pg-durable_0.2.9-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-pg-durable` | `0.2.9` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.3 MiB | [postgresql-18-pg-durable_0.2.9-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-pg-durable` | `0.2.9` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.9 MiB | [postgresql-18-pg-durable_0.2.9-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-pg-durable` | `0.2.9` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.2 MiB | [postgresql-18-pg-durable_0.2.9-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-pg-durable` | `0.2.9` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.8 MiB | [postgresql-18-pg-durable_0.2.9-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-1PGSTY~resolute_arm64.deb) |
+| `pg_durable_18` | `0.2.9` | [el9.x86_64](/os/el9.x86_64) | pigsty | 6.9 MiB | [pg_durable_18-0.2.9-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_durable_18-0.2.9-2PGSTY.el9.x86_64.rpm) |
+| `pg_durable_18` | `0.2.9` | [el9.aarch64](/os/el9.aarch64) | pigsty | 6.5 MiB | [pg_durable_18-0.2.9-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_durable_18-0.2.9-2PGSTY.el9.aarch64.rpm) |
+| `pg_durable_18` | `0.2.9` | [el10.x86_64](/os/el10.x86_64) | pigsty | 6.9 MiB | [pg_durable_18-0.2.9-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_durable_18-0.2.9-2PGSTY.el10.x86_64.rpm) |
+| `pg_durable_18` | `0.2.9` | [el10.aarch64](/os/el10.aarch64) | pigsty | 6.5 MiB | [pg_durable_18-0.2.9-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_durable_18-0.2.9-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-pg-durable` | `0.2.9` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.7 MiB | [postgresql-18-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-pg-durable` | `0.2.9` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.1 MiB | [postgresql-18-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pg-durable` | `0.2.9` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.7 MiB | [postgresql-18-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb) |
+| `postgresql-18-pg-durable` | `0.2.9` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.1 MiB | [postgresql-18-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb) |
+| `postgresql-18-pg-durable` | `0.2.9` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.1 MiB | [postgresql-18-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pg-durable` | `0.2.9` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.8 MiB | [postgresql-18-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pg-durable` | `0.2.9` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.1 MiB | [postgresql-18-pg-durable_0.2.9-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~noble_amd64.deb) |
+| `postgresql-18-pg-durable` | `0.2.9` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.8 MiB | [postgresql-18-pg-durable_0.2.9-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~noble_arm64.deb) |
+| `postgresql-18-pg-durable` | `0.2.9` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.1 MiB | [postgresql-18-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pg-durable` | `0.2.9` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.7 MiB | [postgresql-18-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-18-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -96,20 +119,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_durable_17` | `0.2.9` | [el8.x86_64](/os/el8.x86_64) | pigsty | 5.9 MiB | [pg_durable_17-0.2.9-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_durable_17-0.2.9-1PGSTY.el8.x86_64.rpm) |
 | `pg_durable_17` | `0.2.9` | [el8.aarch64](/os/el8.aarch64) | pigsty | 5.1 MiB | [pg_durable_17-0.2.9-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_durable_17-0.2.9-1PGSTY.el8.aarch64.rpm) |
-| `pg_durable_17` | `0.2.9` | [el9.x86_64](/os/el9.x86_64) | pigsty | 5.7 MiB | [pg_durable_17-0.2.9-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_durable_17-0.2.9-1PGSTY.el9.x86_64.rpm) |
-| `pg_durable_17` | `0.2.9` | [el9.aarch64](/os/el9.aarch64) | pigsty | 5.4 MiB | [pg_durable_17-0.2.9-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_durable_17-0.2.9-1PGSTY.el9.aarch64.rpm) |
-| `pg_durable_17` | `0.2.9` | [el10.x86_64](/os/el10.x86_64) | pigsty | 5.7 MiB | [pg_durable_17-0.2.9-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_durable_17-0.2.9-1PGSTY.el10.x86_64.rpm) |
-| `pg_durable_17` | `0.2.9` | [el10.aarch64](/os/el10.aarch64) | pigsty | 5.4 MiB | [pg_durable_17-0.2.9-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_durable_17-0.2.9-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pg-durable` | `0.2.9` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.8 MiB | [postgresql-17-pg-durable_0.2.9-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pg-durable` | `0.2.9` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.1 MiB | [postgresql-17-pg-durable_0.2.9-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pg-durable` | `0.2.9` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.8 MiB | [postgresql-17-pg-durable_0.2.9-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-pg-durable` | `0.2.9` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.1 MiB | [postgresql-17-pg-durable_0.2.9-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-pg-durable` | `0.2.9` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.3 MiB | [postgresql-17-pg-durable_0.2.9-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-pg-durable` | `0.2.9` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.9 MiB | [postgresql-17-pg-durable_0.2.9-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-pg-durable` | `0.2.9` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.3 MiB | [postgresql-17-pg-durable_0.2.9-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-pg-durable` | `0.2.9` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.9 MiB | [postgresql-17-pg-durable_0.2.9-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-pg-durable` | `0.2.9` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.2 MiB | [postgresql-17-pg-durable_0.2.9-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-pg-durable` | `0.2.9` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.8 MiB | [postgresql-17-pg-durable_0.2.9-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-1PGSTY~resolute_arm64.deb) |
+| `pg_durable_17` | `0.2.9` | [el9.x86_64](/os/el9.x86_64) | pigsty | 6.9 MiB | [pg_durable_17-0.2.9-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_durable_17-0.2.9-2PGSTY.el9.x86_64.rpm) |
+| `pg_durable_17` | `0.2.9` | [el9.aarch64](/os/el9.aarch64) | pigsty | 6.5 MiB | [pg_durable_17-0.2.9-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_durable_17-0.2.9-2PGSTY.el9.aarch64.rpm) |
+| `pg_durable_17` | `0.2.9` | [el10.x86_64](/os/el10.x86_64) | pigsty | 6.9 MiB | [pg_durable_17-0.2.9-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_durable_17-0.2.9-2PGSTY.el10.x86_64.rpm) |
+| `pg_durable_17` | `0.2.9` | [el10.aarch64](/os/el10.aarch64) | pigsty | 6.5 MiB | [pg_durable_17-0.2.9-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_durable_17-0.2.9-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-pg-durable` | `0.2.9` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.7 MiB | [postgresql-17-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-pg-durable` | `0.2.9` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.1 MiB | [postgresql-17-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-pg-durable` | `0.2.9` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.7 MiB | [postgresql-17-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb) |
+| `postgresql-17-pg-durable` | `0.2.9` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.1 MiB | [postgresql-17-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb) |
+| `postgresql-17-pg-durable` | `0.2.9` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.1 MiB | [postgresql-17-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb) |
+| `postgresql-17-pg-durable` | `0.2.9` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.8 MiB | [postgresql-17-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb) |
+| `postgresql-17-pg-durable` | `0.2.9` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.1 MiB | [postgresql-17-pg-durable_0.2.9-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~noble_amd64.deb) |
+| `postgresql-17-pg-durable` | `0.2.9` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.8 MiB | [postgresql-17-pg-durable_0.2.9-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~noble_arm64.deb) |
+| `postgresql-17-pg-durable` | `0.2.9` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.1 MiB | [postgresql-17-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb) |
+| `postgresql-17-pg-durable` | `0.2.9` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.7 MiB | [postgresql-17-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-17-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -119,20 +142,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_durable_16` | `0.2.9` | [el8.x86_64](/os/el8.x86_64) | pigsty | 5.9 MiB | [pg_durable_16-0.2.9-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_durable_16-0.2.9-1PGSTY.el8.x86_64.rpm) |
 | `pg_durable_16` | `0.2.9` | [el8.aarch64](/os/el8.aarch64) | pigsty | 5.1 MiB | [pg_durable_16-0.2.9-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_durable_16-0.2.9-1PGSTY.el8.aarch64.rpm) |
-| `pg_durable_16` | `0.2.9` | [el9.x86_64](/os/el9.x86_64) | pigsty | 5.7 MiB | [pg_durable_16-0.2.9-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_durable_16-0.2.9-1PGSTY.el9.x86_64.rpm) |
-| `pg_durable_16` | `0.2.9` | [el9.aarch64](/os/el9.aarch64) | pigsty | 5.4 MiB | [pg_durable_16-0.2.9-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_durable_16-0.2.9-1PGSTY.el9.aarch64.rpm) |
-| `pg_durable_16` | `0.2.9` | [el10.x86_64](/os/el10.x86_64) | pigsty | 5.7 MiB | [pg_durable_16-0.2.9-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_durable_16-0.2.9-1PGSTY.el10.x86_64.rpm) |
-| `pg_durable_16` | `0.2.9` | [el10.aarch64](/os/el10.aarch64) | pigsty | 5.3 MiB | [pg_durable_16-0.2.9-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_durable_16-0.2.9-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-16-pg-durable` | `0.2.9` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.8 MiB | [postgresql-16-pg-durable_0.2.9-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-16-pg-durable` | `0.2.9` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.1 MiB | [postgresql-16-pg-durable_0.2.9-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-16-pg-durable` | `0.2.9` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.8 MiB | [postgresql-16-pg-durable_0.2.9-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~trixie_amd64.deb) |
-| `postgresql-16-pg-durable` | `0.2.9` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.1 MiB | [postgresql-16-pg-durable_0.2.9-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~trixie_arm64.deb) |
-| `postgresql-16-pg-durable` | `0.2.9` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.3 MiB | [postgresql-16-pg-durable_0.2.9-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~jammy_amd64.deb) |
-| `postgresql-16-pg-durable` | `0.2.9` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.9 MiB | [postgresql-16-pg-durable_0.2.9-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~jammy_arm64.deb) |
-| `postgresql-16-pg-durable` | `0.2.9` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.2 MiB | [postgresql-16-pg-durable_0.2.9-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-pg-durable` | `0.2.9` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.9 MiB | [postgresql-16-pg-durable_0.2.9-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~noble_arm64.deb) |
-| `postgresql-16-pg-durable` | `0.2.9` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.2 MiB | [postgresql-16-pg-durable_0.2.9-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~resolute_amd64.deb) |
-| `postgresql-16-pg-durable` | `0.2.9` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.8 MiB | [postgresql-16-pg-durable_0.2.9-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-1PGSTY~resolute_arm64.deb) |
+| `pg_durable_16` | `0.2.9` | [el9.x86_64](/os/el9.x86_64) | pigsty | 6.8 MiB | [pg_durable_16-0.2.9-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_durable_16-0.2.9-2PGSTY.el9.x86_64.rpm) |
+| `pg_durable_16` | `0.2.9` | [el9.aarch64](/os/el9.aarch64) | pigsty | 6.5 MiB | [pg_durable_16-0.2.9-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_durable_16-0.2.9-2PGSTY.el9.aarch64.rpm) |
+| `pg_durable_16` | `0.2.9` | [el10.x86_64](/os/el10.x86_64) | pigsty | 6.8 MiB | [pg_durable_16-0.2.9-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_durable_16-0.2.9-2PGSTY.el10.x86_64.rpm) |
+| `pg_durable_16` | `0.2.9` | [el10.aarch64](/os/el10.aarch64) | pigsty | 6.5 MiB | [pg_durable_16-0.2.9-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_durable_16-0.2.9-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-pg-durable` | `0.2.9` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.7 MiB | [postgresql-16-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-pg-durable` | `0.2.9` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.1 MiB | [postgresql-16-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-pg-durable` | `0.2.9` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.7 MiB | [postgresql-16-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb) |
+| `postgresql-16-pg-durable` | `0.2.9` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.1 MiB | [postgresql-16-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb) |
+| `postgresql-16-pg-durable` | `0.2.9` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.1 MiB | [postgresql-16-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb) |
+| `postgresql-16-pg-durable` | `0.2.9` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.8 MiB | [postgresql-16-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb) |
+| `postgresql-16-pg-durable` | `0.2.9` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.1 MiB | [postgresql-16-pg-durable_0.2.9-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~noble_amd64.deb) |
+| `postgresql-16-pg-durable` | `0.2.9` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.8 MiB | [postgresql-16-pg-durable_0.2.9-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~noble_arm64.deb) |
+| `postgresql-16-pg-durable` | `0.2.9` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.1 MiB | [postgresql-16-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb) |
+| `postgresql-16-pg-durable` | `0.2.9` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.7 MiB | [postgresql-16-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-16-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -142,43 +165,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_durable_15` | `0.2.9` | [el8.x86_64](/os/el8.x86_64) | pigsty | 5.9 MiB | [pg_durable_15-0.2.9-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_durable_15-0.2.9-1PGSTY.el8.x86_64.rpm) |
 | `pg_durable_15` | `0.2.9` | [el8.aarch64](/os/el8.aarch64) | pigsty | 5.1 MiB | [pg_durable_15-0.2.9-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_durable_15-0.2.9-1PGSTY.el8.aarch64.rpm) |
-| `pg_durable_15` | `0.2.9` | [el9.x86_64](/os/el9.x86_64) | pigsty | 5.7 MiB | [pg_durable_15-0.2.9-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_durable_15-0.2.9-1PGSTY.el9.x86_64.rpm) |
-| `pg_durable_15` | `0.2.9` | [el9.aarch64](/os/el9.aarch64) | pigsty | 5.4 MiB | [pg_durable_15-0.2.9-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_durable_15-0.2.9-1PGSTY.el9.aarch64.rpm) |
-| `pg_durable_15` | `0.2.9` | [el10.x86_64](/os/el10.x86_64) | pigsty | 5.7 MiB | [pg_durable_15-0.2.9-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_durable_15-0.2.9-1PGSTY.el10.x86_64.rpm) |
-| `pg_durable_15` | `0.2.9` | [el10.aarch64](/os/el10.aarch64) | pigsty | 5.3 MiB | [pg_durable_15-0.2.9-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_durable_15-0.2.9-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-15-pg-durable` | `0.2.9` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.8 MiB | [postgresql-15-pg-durable_0.2.9-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-15-pg-durable` | `0.2.9` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.1 MiB | [postgresql-15-pg-durable_0.2.9-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-15-pg-durable` | `0.2.9` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.8 MiB | [postgresql-15-pg-durable_0.2.9-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~trixie_amd64.deb) |
-| `postgresql-15-pg-durable` | `0.2.9` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.1 MiB | [postgresql-15-pg-durable_0.2.9-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~trixie_arm64.deb) |
-| `postgresql-15-pg-durable` | `0.2.9` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.3 MiB | [postgresql-15-pg-durable_0.2.9-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~jammy_amd64.deb) |
-| `postgresql-15-pg-durable` | `0.2.9` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.9 MiB | [postgresql-15-pg-durable_0.2.9-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~jammy_arm64.deb) |
-| `postgresql-15-pg-durable` | `0.2.9` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.2 MiB | [postgresql-15-pg-durable_0.2.9-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~noble_amd64.deb) |
-| `postgresql-15-pg-durable` | `0.2.9` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.9 MiB | [postgresql-15-pg-durable_0.2.9-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~noble_arm64.deb) |
-| `postgresql-15-pg-durable` | `0.2.9` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.2 MiB | [postgresql-15-pg-durable_0.2.9-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~resolute_amd64.deb) |
-| `postgresql-15-pg-durable` | `0.2.9` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.8 MiB | [postgresql-15-pg-durable_0.2.9-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-1PGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_durable_14` | `0.2.9` | [el8.x86_64](/os/el8.x86_64) | pigsty | 5.9 MiB | [pg_durable_14-0.2.9-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_durable_14-0.2.9-1PGSTY.el8.x86_64.rpm) |
-| `pg_durable_14` | `0.2.9` | [el8.aarch64](/os/el8.aarch64) | pigsty | 5.1 MiB | [pg_durable_14-0.2.9-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_durable_14-0.2.9-1PGSTY.el8.aarch64.rpm) |
-| `pg_durable_14` | `0.2.9` | [el9.x86_64](/os/el9.x86_64) | pigsty | 5.7 MiB | [pg_durable_14-0.2.9-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_durable_14-0.2.9-1PGSTY.el9.x86_64.rpm) |
-| `pg_durable_14` | `0.2.9` | [el9.aarch64](/os/el9.aarch64) | pigsty | 5.4 MiB | [pg_durable_14-0.2.9-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_durable_14-0.2.9-1PGSTY.el9.aarch64.rpm) |
-| `pg_durable_14` | `0.2.9` | [el10.x86_64](/os/el10.x86_64) | pigsty | 5.7 MiB | [pg_durable_14-0.2.9-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_durable_14-0.2.9-1PGSTY.el10.x86_64.rpm) |
-| `pg_durable_14` | `0.2.9` | [el10.aarch64](/os/el10.aarch64) | pigsty | 5.3 MiB | [pg_durable_14-0.2.9-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_durable_14-0.2.9-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-14-pg-durable` | `0.2.9` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.9 MiB | [postgresql-14-pg-durable_0.2.9-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-14-pg-durable_0.2.9-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-14-pg-durable` | `0.2.9` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.2 MiB | [postgresql-14-pg-durable_0.2.9-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-14-pg-durable_0.2.9-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-14-pg-durable` | `0.2.9` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.9 MiB | [postgresql-14-pg-durable_0.2.9-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-14-pg-durable_0.2.9-1PGSTY~trixie_amd64.deb) |
-| `postgresql-14-pg-durable` | `0.2.9` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.2 MiB | [postgresql-14-pg-durable_0.2.9-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-14-pg-durable_0.2.9-1PGSTY~trixie_arm64.deb) |
-| `postgresql-14-pg-durable` | `0.2.9` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.3 MiB | [postgresql-14-pg-durable_0.2.9-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-14-pg-durable_0.2.9-1PGSTY~jammy_amd64.deb) |
-| `postgresql-14-pg-durable` | `0.2.9` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.9 MiB | [postgresql-14-pg-durable_0.2.9-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-14-pg-durable_0.2.9-1PGSTY~jammy_arm64.deb) |
-| `postgresql-14-pg-durable` | `0.2.9` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.3 MiB | [postgresql-14-pg-durable_0.2.9-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-14-pg-durable_0.2.9-1PGSTY~noble_amd64.deb) |
-| `postgresql-14-pg-durable` | `0.2.9` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.9 MiB | [postgresql-14-pg-durable_0.2.9-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-14-pg-durable_0.2.9-1PGSTY~noble_arm64.deb) |
-| `postgresql-14-pg-durable` | `0.2.9` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.3 MiB | [postgresql-14-pg-durable_0.2.9-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-14-pg-durable_0.2.9-1PGSTY~resolute_amd64.deb) |
-| `postgresql-14-pg-durable` | `0.2.9` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.9 MiB | [postgresql-14-pg-durable_0.2.9-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-14-pg-durable_0.2.9-1PGSTY~resolute_arm64.deb) |
+| `pg_durable_15` | `0.2.9` | [el9.x86_64](/os/el9.x86_64) | pigsty | 6.8 MiB | [pg_durable_15-0.2.9-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_durable_15-0.2.9-2PGSTY.el9.x86_64.rpm) |
+| `pg_durable_15` | `0.2.9` | [el9.aarch64](/os/el9.aarch64) | pigsty | 6.5 MiB | [pg_durable_15-0.2.9-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_durable_15-0.2.9-2PGSTY.el9.aarch64.rpm) |
+| `pg_durable_15` | `0.2.9` | [el10.x86_64](/os/el10.x86_64) | pigsty | 6.8 MiB | [pg_durable_15-0.2.9-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_durable_15-0.2.9-2PGSTY.el10.x86_64.rpm) |
+| `pg_durable_15` | `0.2.9` | [el10.aarch64](/os/el10.aarch64) | pigsty | 6.5 MiB | [pg_durable_15-0.2.9-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_durable_15-0.2.9-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-pg-durable` | `0.2.9` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.7 MiB | [postgresql-15-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-pg-durable` | `0.2.9` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.1 MiB | [postgresql-15-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-pg-durable` | `0.2.9` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.7 MiB | [postgresql-15-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~trixie_amd64.deb) |
+| `postgresql-15-pg-durable` | `0.2.9` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.1 MiB | [postgresql-15-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~trixie_arm64.deb) |
+| `postgresql-15-pg-durable` | `0.2.9` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.1 MiB | [postgresql-15-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~jammy_amd64.deb) |
+| `postgresql-15-pg-durable` | `0.2.9` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.8 MiB | [postgresql-15-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~jammy_arm64.deb) |
+| `postgresql-15-pg-durable` | `0.2.9` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.1 MiB | [postgresql-15-pg-durable_0.2.9-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~noble_amd64.deb) |
+| `postgresql-15-pg-durable` | `0.2.9` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.8 MiB | [postgresql-15-pg-durable_0.2.9-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~noble_arm64.deb) |
+| `postgresql-15-pg-durable` | `0.2.9` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.1 MiB | [postgresql-15-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~resolute_amd64.deb) |
+| `postgresql-15-pg-durable` | `0.2.9` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.7 MiB | [postgresql-15-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-durable/postgresql-15-pg-durable_0.2.9-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -187,7 +187,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/microsoft/pg_durable" title="Repository" icon="github" subtitle="github.com/microsoft/pg_durable" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pg_durable-0.2.9.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_durable-0.2.9.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_durable-0.2.9.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -207,13 +207,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_durable;		# install via package name, for the active PG version
+pig install pg_durable;		# install by package name
 
+pig install pg_durable -v 19;   # install for PG 19
 pig install pg_durable -v 18;   # install for PG 18
 pig install pg_durable -v 17;   # install for PG 17
 pig install pg_durable -v 16;   # install for PG 16
 pig install pg_durable -v 15;   # install for PG 15
-pig install pg_durable -v 14;   # install for PG 14
 
 ```
 

@@ -22,8 +22,8 @@ your distribution used to be an afternoon's work per extension.
 ## What it provides
 
 {{< cards cols=3 >}}
-{{< card link="/list" title="Catalog" icon="clipboard-list" subtitle="2,733 catalogued extensions, indexed by category, language and licence" />}}
-{{< card link="/repo" title="Repository" icon="warehouse" subtitle="625 packaged extensions, built as signed RPM and DEB across 16 Linux targets" />}}
+{{< card link="/list" title="Catalog" icon="clipboard-list" subtitle="Extension guides indexed by category, language and licence" />}}
+{{< card link="/repo" title="Repository" icon="warehouse" subtitle="Signed RPM and DEB packages by distribution and architecture" />}}
 {{< card link="/pig" title="Package manager" icon="cash" subtitle="One CLI that installs the kernel and its extensions by canonical name" />}}
 {{< /cards >}}
 
@@ -56,7 +56,8 @@ PGEXT.CLOUD is maintained by [**PGSTY**](https://github.com/pgsty) /
 | GitHub repository | What it holds |
 |:------------------|:--------------|
 | [github.com/pgsty](https://github.com/pgsty) | The **PGSTY** organization |
-| [github.com/pgsty/pgext](https://github.com/pgsty/pgext) | This site, the extension metadata, and the tooling that generates both |
+| [github.com/pgsty/pgext](https://github.com/pgsty/pgext) | Extension metadata, usage sources, and the catalog CLI |
+| [github.com/pgsty/pgext.cloud](https://github.com/pgsty/pgext.cloud) | Hugo sources for this static site |
 | [github.com/pgsty/pigsty](https://github.com/pgsty/pigsty) | The PostgreSQL distribution built on top of it |
 | [github.com/pgsty/pig](https://github.com/pgsty/pig) | The `pig` package manager |
 | [github.com/pgsty/rpm](https://github.com/pgsty/rpm) | RPM build specifications |
@@ -67,7 +68,6 @@ PGEXT.CLOUD is maintained by [**PGSTY**](https://github.com/pgsty) /
 
 The most useful contribution is a correction. If an extension is missing, a
 version is stale, a licence is wrong, or a package fails to install, open an
-issue on [pgsty/pgext](https://github.com/pgsty/pgext/issues) — a large share
-of the 625 packaged extensions arrived exactly that way.
+issue on [pgsty/pgext](https://github.com/pgsty/pgext/issues).
 
 Further reading: [***PostgreSQL is eating the Database World***](https://medium.com/@fengruohang/postgres-is-eating-the-database-world-157c204dcfc4).

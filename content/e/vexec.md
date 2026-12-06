@@ -1,0 +1,51 @@
+---
+title: "vexec"
+linkTitle: "vexec"
+description: "Vectorized query planning and execution on PostgreSQL 19 hooks"
+weight: 102171
+pgext_generated: true
+categories: ["FEAT"]
+languages: ["C"]
+licenses: ["Apache-2.0"]
+page_width: full
+---
+
+[**pg_vexec**](https://github.com/igor-suhorukov/pg_vexec) · Vectorized query planning and execution on PostgreSQL 19 hooks
+
+
+## Overview
+
+|    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
+|:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
+| **102171** | {{< badge content="vexec" link="https://github.com/igor-suhorukov/pg_vexec" >}} | {{< ext "vexec" "pg_vexec" >}} | `1.0` | {{< category "FEAT" >}} | {{< license "Apache-2.0" >}} | {{< language "C" >}} |
+{.wide .expand}
+
+PostgreSQL · 19
+
+
+## Usage
+
+Sources:
+
+- [README.md](https://github.com/igor-suhorukov/pg_vexec/blob/32f5700ac8393b57be24459bfcb8373410ea97b6/README.md)
+- [modules/vexec/vexec--1.0.sql](https://github.com/igor-suhorukov/pg_vexec/blob/32f5700ac8393b57be24459bfcb8373410ea97b6/modules/vexec/vexec--1.0.sql)
+- [modules/vexec/vexec.control](https://github.com/igor-suhorukov/pg_vexec/blob/32f5700ac8393b57be24459bfcb8373410ea97b6/modules/vexec/vexec.control)
+
+`vexec` plans and executes batches inside PostgreSQL 19. It can use the PostgreSQL planner or the separately installed ORCA integration. Unsupported expressions fall back to PostgreSQL evaluation; the Cloudberry storage and interconnect integrations have additional fork-specific requirements.
+
+### Core Workflow
+
+```ini
+shared_preload_libraries = 'vexec'
+vexec.mode = auto
+```
+
+```sql
+EXPLAIN (VEXEC) SELECT count(*) FROM pg_catalog.pg_class;
+```
+
+### Operational Boundaries
+
+Append the library to the existing preload list and restart. `vexec.mode` defaults to off; auto uses the cost model and force selects supported vector paths more aggressively. Creating the SQL extension as a superuser is optional for ordinary vector execution, but supplies `vexec.sources`, `vexec.sinks`, `vexec.type_layouts`, `vexec.kernels`, `vexec.kernel_packs`, `vexec.declared_calls` and `vexec.ingest_stream`. The last function is required for Flight bulk ingestion.
+
+This early source release targets PostgreSQL 19. Compare results and plans with mode off before adoption. ORCA requires the compatible gp_orca module; PAX, ao_column and distributed execution require the separate Cloudberry port. These optional integrations are not supplied by installing the base extension.

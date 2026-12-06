@@ -3,14 +3,16 @@ title: "pg_relation_sql"
 linkTitle: "pg_relation_sql"
 description: "Generate inlinable SQL functions for navigating PostgreSQL foreign-key relations"
 weight: 4220
+pgext_generated: true
 categories: ["UTIL"]
+packaged: true
 languages: ["PLpgSQL"]
 licenses: ["PostgreSQL"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_relation_sql**](https://github.com/asmgit/pg_relation_sql) : Generate inlinable SQL functions for navigating PostgreSQL foreign-key relations
+[**pg_relation_sql**](https://github.com/asmgit/pg_relation_sql) · Generate inlinable SQL functions for navigating PostgreSQL foreign-key relations
 
 
 ## Overview
@@ -38,40 +40,61 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.2.2` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pg_relation_sql` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.2.2` | {{< bg "18" "pg_relation_sql_18" "green" >}} {{< bg "17" "pg_relation_sql_17" "green" >}} {{< bg "16" "pg_relation_sql_16" "green" >}} {{< bg "15" "pg_relation_sql_15" "green" >}} {{< bg "14" "pg_relation_sql_14" "green" >}} | `pg_relation_sql_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.2.2` | {{< bg "18" "postgresql-18-pg-relation-sql" "green" >}} {{< bg "17" "postgresql-17-pg-relation-sql" "green" >}} {{< bg "16" "postgresql-16-pg-relation-sql" "green" >}} {{< bg "15" "postgresql-15-pg-relation-sql" "green" >}} {{< bg "14" "postgresql-14-pg-relation-sql" "green" >}} | `postgresql-$v-pg-relation-sql` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.2.2` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_relation_sql` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.2.2` | {{< bg "19" "pg_relation_sql_19" "green" >}} {{< bg "18" "pg_relation_sql_18" "green" >}} {{< bg "17" "pg_relation_sql_17" "green" >}} {{< bg "16" "pg_relation_sql_16" "green" >}} {{< bg "15" "pg_relation_sql_15" "green" >}} | `pg_relation_sql_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.2.2` | {{< bg "19" "postgresql-19-pg-relation-sql" "green" >}} {{< bg "18" "postgresql-18-pg-relation-sql" "green" >}} {{< bg "17" "postgresql-17-pg-relation-sql" "green" >}} {{< bg "16" "postgresql-16-pg-relation-sql" "green" >}} {{< bg "15" "postgresql-15-pg-relation-sql" "green" >}} | `postgresql-$v-pg-relation-sql` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-14-pg-relation-sql : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-14-pg-relation-sql : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-14-pg-relation-sql : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-14-pg-relation-sql : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-14-pg-relation-sql : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-14-pg-relation-sql : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-14-pg-relation-sql : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-14-pg-relation-sql : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-14-pg-relation-sql : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-14-pg-relation-sql : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_relation_sql_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_relation_sql_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "pg_relation_sql_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-19-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-19-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-19-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-19-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-19-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-19-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-19-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-19-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-19-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-19-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-18-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-17-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-16-pg-relation-sql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.2" "postgresql-15-pg-relation-sql : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_relation_sql_19` | `0.2.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 18.8 KiB | [pg_relation_sql_19-0.2.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_relation_sql_19-0.2.2-1PGSTY.el9.noarch.rpm) |
+| `pg_relation_sql_19` | `0.2.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 18.8 KiB | [pg_relation_sql_19-0.2.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_relation_sql_19-0.2.2-1PGSTY.el9.noarch.rpm) |
+| `pg_relation_sql_19` | `0.2.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.0 KiB | [pg_relation_sql_19-0.2.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_relation_sql_19-0.2.2-1PGSTY.el10.noarch.rpm) |
+| `pg_relation_sql_19` | `0.2.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 19.0 KiB | [pg_relation_sql_19-0.2.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_relation_sql_19-0.2.2-1PGSTY.el10.noarch.rpm) |
+| `postgresql-19-pg-relation-sql` | `0.2.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 14.1 KiB | [postgresql-19-pg-relation-sql_0.2.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-relation-sql/postgresql-19-pg-relation-sql_0.2.2-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-pg-relation-sql` | `0.2.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 14.1 KiB | [postgresql-19-pg-relation-sql_0.2.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-relation-sql/postgresql-19-pg-relation-sql_0.2.2-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-pg-relation-sql` | `0.2.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 14.1 KiB | [postgresql-19-pg-relation-sql_0.2.2-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-relation-sql/postgresql-19-pg-relation-sql_0.2.2-1PGSTY~trixie_all.deb) |
+| `postgresql-19-pg-relation-sql` | `0.2.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 14.1 KiB | [postgresql-19-pg-relation-sql_0.2.2-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-relation-sql/postgresql-19-pg-relation-sql_0.2.2-1PGSTY~trixie_all.deb) |
+| `postgresql-19-pg-relation-sql` | `0.2.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 14.3 KiB | [postgresql-19-pg-relation-sql_0.2.2-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-relation-sql/postgresql-19-pg-relation-sql_0.2.2-1PGSTY~jammy_all.deb) |
+| `postgresql-19-pg-relation-sql` | `0.2.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 14.3 KiB | [postgresql-19-pg-relation-sql_0.2.2-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-relation-sql/postgresql-19-pg-relation-sql_0.2.2-1PGSTY~jammy_all.deb) |
+| `postgresql-19-pg-relation-sql` | `0.2.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 14.3 KiB | [postgresql-19-pg-relation-sql_0.2.2-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-relation-sql/postgresql-19-pg-relation-sql_0.2.2-1PGSTY~noble_all.deb) |
+| `postgresql-19-pg-relation-sql` | `0.2.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 14.3 KiB | [postgresql-19-pg-relation-sql_0.2.2-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-relation-sql/postgresql-19-pg-relation-sql_0.2.2-1PGSTY~noble_all.deb) |
+| `postgresql-19-pg-relation-sql` | `0.2.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 14.3 KiB | [postgresql-19-pg-relation-sql_0.2.2-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-relation-sql/postgresql-19-pg-relation-sql_0.2.2-1PGSTY~resolute_all.deb) |
+| `postgresql-19-pg-relation-sql` | `0.2.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.3 KiB | [postgresql-19-pg-relation-sql_0.2.2-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-relation-sql/postgresql-19-pg-relation-sql_0.2.2-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_relation_sql_18` | `0.2.2` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.0 KiB | [pg_relation_sql_18-0.2.2-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_relation_sql_18-0.2.2-1PGSTY.el8.noarch.rpm) |
-| `pg_relation_sql_18` | `0.2.2` | [el8.aarch64](/os/el8.aarch64) | pigsty | 18.9 KiB | [pg_relation_sql_18-0.2.2-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_relation_sql_18-0.2.2-1PGSTY.el8.noarch.rpm) |
+| `pg_relation_sql_18` | `0.2.2` | [el8.aarch64](/os/el8.aarch64) | pigsty | 19.0 KiB | [pg_relation_sql_18-0.2.2-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_relation_sql_18-0.2.2-1PGSTY.el8.noarch.rpm) |
 | `pg_relation_sql_18` | `0.2.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 18.8 KiB | [pg_relation_sql_18-0.2.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_relation_sql_18-0.2.2-1PGSTY.el9.noarch.rpm) |
 | `pg_relation_sql_18` | `0.2.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 18.8 KiB | [pg_relation_sql_18-0.2.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_relation_sql_18-0.2.2-1PGSTY.el9.noarch.rpm) |
 | `pg_relation_sql_18` | `0.2.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.0 KiB | [pg_relation_sql_18-0.2.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_relation_sql_18-0.2.2-1PGSTY.el10.noarch.rpm) |
@@ -94,7 +117,7 @@ page_width: full
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_relation_sql_17` | `0.2.2` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.0 KiB | [pg_relation_sql_17-0.2.2-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_relation_sql_17-0.2.2-1PGSTY.el8.noarch.rpm) |
-| `pg_relation_sql_17` | `0.2.2` | [el8.aarch64](/os/el8.aarch64) | pigsty | 18.9 KiB | [pg_relation_sql_17-0.2.2-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_relation_sql_17-0.2.2-1PGSTY.el8.noarch.rpm) |
+| `pg_relation_sql_17` | `0.2.2` | [el8.aarch64](/os/el8.aarch64) | pigsty | 19.0 KiB | [pg_relation_sql_17-0.2.2-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_relation_sql_17-0.2.2-1PGSTY.el8.noarch.rpm) |
 | `pg_relation_sql_17` | `0.2.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 18.8 KiB | [pg_relation_sql_17-0.2.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_relation_sql_17-0.2.2-1PGSTY.el9.noarch.rpm) |
 | `pg_relation_sql_17` | `0.2.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 18.8 KiB | [pg_relation_sql_17-0.2.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_relation_sql_17-0.2.2-1PGSTY.el9.noarch.rpm) |
 | `pg_relation_sql_17` | `0.2.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.0 KiB | [pg_relation_sql_17-0.2.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_relation_sql_17-0.2.2-1PGSTY.el10.noarch.rpm) |
@@ -117,7 +140,7 @@ page_width: full
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_relation_sql_16` | `0.2.2` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.0 KiB | [pg_relation_sql_16-0.2.2-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_relation_sql_16-0.2.2-1PGSTY.el8.noarch.rpm) |
-| `pg_relation_sql_16` | `0.2.2` | [el8.aarch64](/os/el8.aarch64) | pigsty | 18.9 KiB | [pg_relation_sql_16-0.2.2-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_relation_sql_16-0.2.2-1PGSTY.el8.noarch.rpm) |
+| `pg_relation_sql_16` | `0.2.2` | [el8.aarch64](/os/el8.aarch64) | pigsty | 19.0 KiB | [pg_relation_sql_16-0.2.2-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_relation_sql_16-0.2.2-1PGSTY.el8.noarch.rpm) |
 | `pg_relation_sql_16` | `0.2.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 18.8 KiB | [pg_relation_sql_16-0.2.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_relation_sql_16-0.2.2-1PGSTY.el9.noarch.rpm) |
 | `pg_relation_sql_16` | `0.2.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 18.8 KiB | [pg_relation_sql_16-0.2.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_relation_sql_16-0.2.2-1PGSTY.el9.noarch.rpm) |
 | `pg_relation_sql_16` | `0.2.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.0 KiB | [pg_relation_sql_16-0.2.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_relation_sql_16-0.2.2-1PGSTY.el10.noarch.rpm) |
@@ -140,7 +163,7 @@ page_width: full
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_relation_sql_15` | `0.2.2` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.0 KiB | [pg_relation_sql_15-0.2.2-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_relation_sql_15-0.2.2-1PGSTY.el8.noarch.rpm) |
-| `pg_relation_sql_15` | `0.2.2` | [el8.aarch64](/os/el8.aarch64) | pigsty | 18.9 KiB | [pg_relation_sql_15-0.2.2-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_relation_sql_15-0.2.2-1PGSTY.el8.noarch.rpm) |
+| `pg_relation_sql_15` | `0.2.2` | [el8.aarch64](/os/el8.aarch64) | pigsty | 19.0 KiB | [pg_relation_sql_15-0.2.2-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_relation_sql_15-0.2.2-1PGSTY.el8.noarch.rpm) |
 | `pg_relation_sql_15` | `0.2.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 18.8 KiB | [pg_relation_sql_15-0.2.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_relation_sql_15-0.2.2-1PGSTY.el9.noarch.rpm) |
 | `pg_relation_sql_15` | `0.2.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 18.8 KiB | [pg_relation_sql_15-0.2.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_relation_sql_15-0.2.2-1PGSTY.el9.noarch.rpm) |
 | `pg_relation_sql_15` | `0.2.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.0 KiB | [pg_relation_sql_15-0.2.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_relation_sql_15-0.2.2-1PGSTY.el10.noarch.rpm) |
@@ -157,36 +180,13 @@ page_width: full
 | `postgresql-15-pg-relation-sql` | `0.2.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.3 KiB | [postgresql-15-pg-relation-sql_0.2.2-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-relation-sql/postgresql-15-pg-relation-sql_0.2.2-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_relation_sql_14` | `0.2.2` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.0 KiB | [pg_relation_sql_14-0.2.2-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_relation_sql_14-0.2.2-1PGSTY.el8.noarch.rpm) |
-| `pg_relation_sql_14` | `0.2.2` | [el8.aarch64](/os/el8.aarch64) | pigsty | 18.9 KiB | [pg_relation_sql_14-0.2.2-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_relation_sql_14-0.2.2-1PGSTY.el8.noarch.rpm) |
-| `pg_relation_sql_14` | `0.2.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 18.8 KiB | [pg_relation_sql_14-0.2.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_relation_sql_14-0.2.2-1PGSTY.el9.noarch.rpm) |
-| `pg_relation_sql_14` | `0.2.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 18.8 KiB | [pg_relation_sql_14-0.2.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_relation_sql_14-0.2.2-1PGSTY.el9.noarch.rpm) |
-| `pg_relation_sql_14` | `0.2.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.0 KiB | [pg_relation_sql_14-0.2.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_relation_sql_14-0.2.2-1PGSTY.el10.noarch.rpm) |
-| `pg_relation_sql_14` | `0.2.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 19.0 KiB | [pg_relation_sql_14-0.2.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_relation_sql_14-0.2.2-1PGSTY.el10.noarch.rpm) |
-| `postgresql-14-pg-relation-sql` | `0.2.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 14.1 KiB | [postgresql-14-pg-relation-sql_0.2.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-relation-sql/postgresql-14-pg-relation-sql_0.2.2-1PGSTY~bookworm_all.deb) |
-| `postgresql-14-pg-relation-sql` | `0.2.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 14.1 KiB | [postgresql-14-pg-relation-sql_0.2.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-relation-sql/postgresql-14-pg-relation-sql_0.2.2-1PGSTY~bookworm_all.deb) |
-| `postgresql-14-pg-relation-sql` | `0.2.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 14.1 KiB | [postgresql-14-pg-relation-sql_0.2.2-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-relation-sql/postgresql-14-pg-relation-sql_0.2.2-1PGSTY~trixie_all.deb) |
-| `postgresql-14-pg-relation-sql` | `0.2.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 14.1 KiB | [postgresql-14-pg-relation-sql_0.2.2-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-relation-sql/postgresql-14-pg-relation-sql_0.2.2-1PGSTY~trixie_all.deb) |
-| `postgresql-14-pg-relation-sql` | `0.2.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 14.3 KiB | [postgresql-14-pg-relation-sql_0.2.2-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-relation-sql/postgresql-14-pg-relation-sql_0.2.2-1PGSTY~jammy_all.deb) |
-| `postgresql-14-pg-relation-sql` | `0.2.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 14.3 KiB | [postgresql-14-pg-relation-sql_0.2.2-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-relation-sql/postgresql-14-pg-relation-sql_0.2.2-1PGSTY~jammy_all.deb) |
-| `postgresql-14-pg-relation-sql` | `0.2.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 14.3 KiB | [postgresql-14-pg-relation-sql_0.2.2-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-relation-sql/postgresql-14-pg-relation-sql_0.2.2-1PGSTY~noble_all.deb) |
-| `postgresql-14-pg-relation-sql` | `0.2.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 14.3 KiB | [postgresql-14-pg-relation-sql_0.2.2-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-relation-sql/postgresql-14-pg-relation-sql_0.2.2-1PGSTY~noble_all.deb) |
-| `postgresql-14-pg-relation-sql` | `0.2.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 14.3 KiB | [postgresql-14-pg-relation-sql_0.2.2-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-relation-sql/postgresql-14-pg-relation-sql_0.2.2-1PGSTY~resolute_all.deb) |
-| `postgresql-14-pg-relation-sql` | `0.2.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.3 KiB | [postgresql-14-pg-relation-sql_0.2.2-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-relation-sql/postgresql-14-pg-relation-sql_0.2.2-1PGSTY~resolute_all.deb) |
-{.downloads .wide .expand}
-
 {{< /tab >}}{{< /tabs >}}
 
 ## Source
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/asmgit/pg_relation_sql" title="Repository" icon="github" subtitle="github.com/asmgit/pg_relation_sql" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pg_relation_sql-0.2.2.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_relation_sql-0.2.2.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_relation_sql-0.2.2.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -206,13 +206,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_relation_sql;		# install via package name, for the active PG version
+pig install pg_relation_sql;		# install by package name
 
+pig install pg_relation_sql -v 19;   # install for PG 19
 pig install pg_relation_sql -v 18;   # install for PG 18
 pig install pg_relation_sql -v 17;   # install for PG 17
 pig install pg_relation_sql -v 16;   # install for PG 16
 pig install pg_relation_sql -v 15;   # install for PG 15
-pig install pg_relation_sql -v 14;   # install for PG 14
 
 ```
 
@@ -282,4 +282,4 @@ For each foreign key, the lookup function follows the referenced row and the rev
 - The generated bodies use `SELECT *`, so column-level `SELECT` grants do not combine cleanly with them. Row-level security continues to apply.
 - Put relation functions in `FROM` for plan-sensitive queries. Attribute notation in a select list becomes a `ProjectSet`, and `NOT EXISTS (SELECT FROM relation_function(row))` can remain a correlated probe instead of becoming the equivalent anti-join.
 - Queries depend on generated functions just as they depend on views. Run `relation_sql('sync')` in the migration path when not using the event trigger.
-- Upstream requires PostgreSQL 11 or later; Pigsty packages cover PostgreSQL 14–18.
+- Upstream requires PostgreSQL 11 or later; Pigsty packages cover PostgreSQL 15–19.

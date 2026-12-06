@@ -3,14 +3,16 @@ title: "pg_isok"
 linkTitle: "pg_isok"
 description: "Query-based data integrity management and soft alerting for PostgreSQL"
 weight: 4340
+pgext_generated: true
 categories: ["UTIL"]
+packaged: true
 languages: ["SQL"]
 licenses: ["AGPL-3.0"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_isok**](https://codeberg.org/kop/pg_isok) : Query-based data integrity management and soft alerting for PostgreSQL
+[**pg_isok**](https://codeberg.org/kop/pg_isok) · Query-based data integrity management and soft alerting for PostgreSQL
 
 
 ## Overview
@@ -38,54 +40,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.4.1` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pg_isok` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.4.1` | {{< bg "18" "pg_isok_18" "green" >}} {{< bg "17" "pg_isok_17" "green" >}} {{< bg "16" "pg_isok_16" "green" >}} {{< bg "15" "pg_isok_15" "green" >}} {{< bg "14" "pg_isok_14" "green" >}} | `pg_isok_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.4.1` | {{< bg "18" "postgresql-18-pg-isok" "green" >}} {{< bg "17" "postgresql-17-pg-isok" "green" >}} {{< bg "16" "postgresql-16-pg-isok" "green" >}} {{< bg "15" "postgresql-15-pg-isok" "green" >}} {{< bg "14" "postgresql-14-pg-isok" "green" >}} | `postgresql-$v-pg-isok` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.4.1` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_isok` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.4.1` | {{< bg "19" "pg_isok_19" "green" >}} {{< bg "18" "pg_isok_18" "green" >}} {{< bg "17" "pg_isok_17" "green" >}} {{< bg "16" "pg_isok_16" "green" >}} {{< bg "15" "pg_isok_15" "green" >}} | `pg_isok_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.4.1` | {{< bg "19" "postgresql-19-pg-isok" "green" >}} {{< bg "18" "postgresql-18-pg-isok" "green" >}} {{< bg "17" "postgresql-17-pg-isok" "green" >}} {{< bg "16" "postgresql-16-pg-isok" "green" >}} {{< bg "15" "postgresql-15-pg-isok" "green" >}} | `postgresql-$v-pg-isok` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-14-pg-isok : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-14-pg-isok : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-14-pg-isok : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-14-pg-isok : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-14-pg-isok : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-14-pg-isok : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-14-pg-isok : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-14-pg-isok : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-14-pg-isok : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-14-pg-isok : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_isok_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_isok_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "pg_isok_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-19-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-19-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-19-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-19-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-19-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-19-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-19-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-19-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-19-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-19-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-18-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-17-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-16-pg-isok : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.1" "postgresql-15-pg-isok : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_isok_19` | `1.4.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 60.5 KiB | [pg_isok_19-1.4.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_isok_19-1.4.1-1PGSTY.el9.noarch.rpm) |
+| `pg_isok_19` | `1.4.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 60.5 KiB | [pg_isok_19-1.4.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_isok_19-1.4.1-1PGSTY.el9.noarch.rpm) |
+| `pg_isok_19` | `1.4.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 60.7 KiB | [pg_isok_19-1.4.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_isok_19-1.4.1-1PGSTY.el10.noarch.rpm) |
+| `pg_isok_19` | `1.4.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 60.7 KiB | [pg_isok_19-1.4.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_isok_19-1.4.1-1PGSTY.el10.noarch.rpm) |
+| `postgresql-19-pg-isok` | `1.4.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 56.8 KiB | [postgresql-19-pg-isok_1.4.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-19-pg-isok_1.4.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-pg-isok` | `1.4.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 56.8 KiB | [postgresql-19-pg-isok_1.4.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-19-pg-isok_1.4.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-pg-isok` | `1.4.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 56.8 KiB | [postgresql-19-pg-isok_1.4.1-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-19-pg-isok_1.4.1-1PGSTY~trixie_all.deb) |
+| `postgresql-19-pg-isok` | `1.4.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 56.8 KiB | [postgresql-19-pg-isok_1.4.1-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-19-pg-isok_1.4.1-1PGSTY~trixie_all.deb) |
+| `postgresql-19-pg-isok` | `1.4.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 57.0 KiB | [postgresql-19-pg-isok_1.4.1-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-19-pg-isok_1.4.1-1PGSTY~jammy_all.deb) |
+| `postgresql-19-pg-isok` | `1.4.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 57.0 KiB | [postgresql-19-pg-isok_1.4.1-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-19-pg-isok_1.4.1-1PGSTY~jammy_all.deb) |
+| `postgresql-19-pg-isok` | `1.4.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 56.9 KiB | [postgresql-19-pg-isok_1.4.1-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-19-pg-isok_1.4.1-1PGSTY~noble_all.deb) |
+| `postgresql-19-pg-isok` | `1.4.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 56.9 KiB | [postgresql-19-pg-isok_1.4.1-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-19-pg-isok_1.4.1-1PGSTY~noble_all.deb) |
+| `postgresql-19-pg-isok` | `1.4.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 56.9 KiB | [postgresql-19-pg-isok_1.4.1-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-19-pg-isok_1.4.1-1PGSTY~resolute_all.deb) |
+| `postgresql-19-pg-isok` | `1.4.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 56.9 KiB | [postgresql-19-pg-isok_1.4.1-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-19-pg-isok_1.4.1-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_isok_18` | `1.4.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 63.7 KiB | [pg_isok_18-1.4.1-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_isok_18-1.4.1-1PIGSTY.el8.x86_64.rpm) |
-| `pg_isok_18` | `1.4.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 63.6 KiB | [pg_isok_18-1.4.1-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_isok_18-1.4.1-1PIGSTY.el8.aarch64.rpm) |
-| `pg_isok_18` | `1.4.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 60.6 KiB | [pg_isok_18-1.4.1-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_isok_18-1.4.1-1PIGSTY.el9.x86_64.rpm) |
-| `pg_isok_18` | `1.4.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 60.6 KiB | [pg_isok_18-1.4.1-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_isok_18-1.4.1-1PIGSTY.el9.aarch64.rpm) |
-| `pg_isok_18` | `1.4.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 60.7 KiB | [pg_isok_18-1.4.1-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_isok_18-1.4.1-1PIGSTY.el10.x86_64.rpm) |
-| `pg_isok_18` | `1.4.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 60.7 KiB | [pg_isok_18-1.4.1-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_isok_18-1.4.1-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pg-isok` | `1.4.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 56.8 KiB | [postgresql-18-pg-isok_1.4.1-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pg-isok` | `1.4.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 56.8 KiB | [postgresql-18-pg-isok_1.4.1-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pg-isok` | `1.4.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 56.8 KiB | [postgresql-18-pg-isok_1.4.1-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-pg-isok` | `1.4.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 56.8 KiB | [postgresql-18-pg-isok_1.4.1-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-pg-isok` | `1.4.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 57.0 KiB | [postgresql-18-pg-isok_1.4.1-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-pg-isok` | `1.4.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 57.0 KiB | [postgresql-18-pg-isok_1.4.1-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-pg-isok` | `1.4.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 56.9 KiB | [postgresql-18-pg-isok_1.4.1-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PIGSTY~noble_amd64.deb) |
-| `postgresql-18-pg-isok` | `1.4.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 56.9 KiB | [postgresql-18-pg-isok_1.4.1-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PIGSTY~noble_arm64.deb) |
-| `postgresql-18-pg-isok` | `1.4.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 56.9 KiB | [postgresql-18-pg-isok_1.4.1-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-pg-isok` | `1.4.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 56.9 KiB | [postgresql-18-pg-isok_1.4.1-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PIGSTY~resolute_arm64.deb) |
+| `pg_isok_18` | `1.4.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 63.6 KiB | [pg_isok_18-1.4.1-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_isok_18-1.4.1-1PGSTY.el8.noarch.rpm) |
+| `pg_isok_18` | `1.4.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 63.6 KiB | [pg_isok_18-1.4.1-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_isok_18-1.4.1-1PGSTY.el8.noarch.rpm) |
+| `pg_isok_18` | `1.4.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 60.5 KiB | [pg_isok_18-1.4.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_isok_18-1.4.1-1PGSTY.el9.noarch.rpm) |
+| `pg_isok_18` | `1.4.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 60.5 KiB | [pg_isok_18-1.4.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_isok_18-1.4.1-1PGSTY.el9.noarch.rpm) |
+| `pg_isok_18` | `1.4.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 60.7 KiB | [pg_isok_18-1.4.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_isok_18-1.4.1-1PGSTY.el10.noarch.rpm) |
+| `pg_isok_18` | `1.4.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 60.7 KiB | [pg_isok_18-1.4.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_isok_18-1.4.1-1PGSTY.el10.noarch.rpm) |
+| `postgresql-18-pg-isok` | `1.4.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 56.8 KiB | [postgresql-18-pg-isok_1.4.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-pg-isok` | `1.4.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 56.8 KiB | [postgresql-18-pg-isok_1.4.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-pg-isok` | `1.4.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 56.8 KiB | [postgresql-18-pg-isok_1.4.1-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PGSTY~trixie_all.deb) |
+| `postgresql-18-pg-isok` | `1.4.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 56.8 KiB | [postgresql-18-pg-isok_1.4.1-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PGSTY~trixie_all.deb) |
+| `postgresql-18-pg-isok` | `1.4.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 57.0 KiB | [postgresql-18-pg-isok_1.4.1-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PGSTY~jammy_all.deb) |
+| `postgresql-18-pg-isok` | `1.4.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 57.0 KiB | [postgresql-18-pg-isok_1.4.1-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PGSTY~jammy_all.deb) |
+| `postgresql-18-pg-isok` | `1.4.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 56.9 KiB | [postgresql-18-pg-isok_1.4.1-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PGSTY~noble_all.deb) |
+| `postgresql-18-pg-isok` | `1.4.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 56.9 KiB | [postgresql-18-pg-isok_1.4.1-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PGSTY~noble_all.deb) |
+| `postgresql-18-pg-isok` | `1.4.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 56.9 KiB | [postgresql-18-pg-isok_1.4.1-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PGSTY~resolute_all.deb) |
+| `postgresql-18-pg-isok` | `1.4.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 56.9 KiB | [postgresql-18-pg-isok_1.4.1-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-18-pg-isok_1.4.1-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -93,22 +116,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_isok_17` | `1.4.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 63.7 KiB | [pg_isok_17-1.4.1-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_isok_17-1.4.1-1PIGSTY.el8.x86_64.rpm) |
-| `pg_isok_17` | `1.4.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 63.6 KiB | [pg_isok_17-1.4.1-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_isok_17-1.4.1-1PIGSTY.el8.aarch64.rpm) |
-| `pg_isok_17` | `1.4.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 60.6 KiB | [pg_isok_17-1.4.1-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_isok_17-1.4.1-1PIGSTY.el9.x86_64.rpm) |
-| `pg_isok_17` | `1.4.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 60.6 KiB | [pg_isok_17-1.4.1-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_isok_17-1.4.1-1PIGSTY.el9.aarch64.rpm) |
-| `pg_isok_17` | `1.4.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 60.7 KiB | [pg_isok_17-1.4.1-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_isok_17-1.4.1-1PIGSTY.el10.x86_64.rpm) |
-| `pg_isok_17` | `1.4.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 60.7 KiB | [pg_isok_17-1.4.1-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_isok_17-1.4.1-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pg-isok` | `1.4.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 56.8 KiB | [postgresql-17-pg-isok_1.4.1-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pg-isok` | `1.4.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 56.8 KiB | [postgresql-17-pg-isok_1.4.1-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pg-isok` | `1.4.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 56.8 KiB | [postgresql-17-pg-isok_1.4.1-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-17-pg-isok` | `1.4.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 56.8 KiB | [postgresql-17-pg-isok_1.4.1-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-17-pg-isok` | `1.4.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 57.0 KiB | [postgresql-17-pg-isok_1.4.1-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-pg-isok` | `1.4.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 57.0 KiB | [postgresql-17-pg-isok_1.4.1-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-pg-isok` | `1.4.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 56.9 KiB | [postgresql-17-pg-isok_1.4.1-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PIGSTY~noble_amd64.deb) |
-| `postgresql-17-pg-isok` | `1.4.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 56.9 KiB | [postgresql-17-pg-isok_1.4.1-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PIGSTY~noble_arm64.deb) |
-| `postgresql-17-pg-isok` | `1.4.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 56.9 KiB | [postgresql-17-pg-isok_1.4.1-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-17-pg-isok` | `1.4.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 56.9 KiB | [postgresql-17-pg-isok_1.4.1-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PIGSTY~resolute_arm64.deb) |
+| `pg_isok_17` | `1.4.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 63.6 KiB | [pg_isok_17-1.4.1-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_isok_17-1.4.1-1PGSTY.el8.noarch.rpm) |
+| `pg_isok_17` | `1.4.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 63.6 KiB | [pg_isok_17-1.4.1-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_isok_17-1.4.1-1PGSTY.el8.noarch.rpm) |
+| `pg_isok_17` | `1.4.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 60.5 KiB | [pg_isok_17-1.4.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_isok_17-1.4.1-1PGSTY.el9.noarch.rpm) |
+| `pg_isok_17` | `1.4.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 60.5 KiB | [pg_isok_17-1.4.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_isok_17-1.4.1-1PGSTY.el9.noarch.rpm) |
+| `pg_isok_17` | `1.4.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 60.7 KiB | [pg_isok_17-1.4.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_isok_17-1.4.1-1PGSTY.el10.noarch.rpm) |
+| `pg_isok_17` | `1.4.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 60.7 KiB | [pg_isok_17-1.4.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_isok_17-1.4.1-1PGSTY.el10.noarch.rpm) |
+| `postgresql-17-pg-isok` | `1.4.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 56.8 KiB | [postgresql-17-pg-isok_1.4.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-pg-isok` | `1.4.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 56.8 KiB | [postgresql-17-pg-isok_1.4.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-pg-isok` | `1.4.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 56.8 KiB | [postgresql-17-pg-isok_1.4.1-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PGSTY~trixie_all.deb) |
+| `postgresql-17-pg-isok` | `1.4.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 56.8 KiB | [postgresql-17-pg-isok_1.4.1-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PGSTY~trixie_all.deb) |
+| `postgresql-17-pg-isok` | `1.4.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 57.0 KiB | [postgresql-17-pg-isok_1.4.1-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PGSTY~jammy_all.deb) |
+| `postgresql-17-pg-isok` | `1.4.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 57.0 KiB | [postgresql-17-pg-isok_1.4.1-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PGSTY~jammy_all.deb) |
+| `postgresql-17-pg-isok` | `1.4.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 56.9 KiB | [postgresql-17-pg-isok_1.4.1-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PGSTY~noble_all.deb) |
+| `postgresql-17-pg-isok` | `1.4.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 56.9 KiB | [postgresql-17-pg-isok_1.4.1-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PGSTY~noble_all.deb) |
+| `postgresql-17-pg-isok` | `1.4.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 56.9 KiB | [postgresql-17-pg-isok_1.4.1-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PGSTY~resolute_all.deb) |
+| `postgresql-17-pg-isok` | `1.4.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 56.9 KiB | [postgresql-17-pg-isok_1.4.1-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-17-pg-isok_1.4.1-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -116,22 +139,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_isok_16` | `1.4.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 63.7 KiB | [pg_isok_16-1.4.1-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_isok_16-1.4.1-1PIGSTY.el8.x86_64.rpm) |
-| `pg_isok_16` | `1.4.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 63.6 KiB | [pg_isok_16-1.4.1-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_isok_16-1.4.1-1PIGSTY.el8.aarch64.rpm) |
-| `pg_isok_16` | `1.4.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 60.6 KiB | [pg_isok_16-1.4.1-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_isok_16-1.4.1-1PIGSTY.el9.x86_64.rpm) |
-| `pg_isok_16` | `1.4.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 60.6 KiB | [pg_isok_16-1.4.1-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_isok_16-1.4.1-1PIGSTY.el9.aarch64.rpm) |
-| `pg_isok_16` | `1.4.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 60.7 KiB | [pg_isok_16-1.4.1-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_isok_16-1.4.1-1PIGSTY.el10.x86_64.rpm) |
-| `pg_isok_16` | `1.4.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 60.7 KiB | [pg_isok_16-1.4.1-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_isok_16-1.4.1-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-16-pg-isok` | `1.4.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 56.8 KiB | [postgresql-16-pg-isok_1.4.1-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-16-pg-isok` | `1.4.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 56.8 KiB | [postgresql-16-pg-isok_1.4.1-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-16-pg-isok` | `1.4.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 56.8 KiB | [postgresql-16-pg-isok_1.4.1-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-16-pg-isok` | `1.4.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 56.8 KiB | [postgresql-16-pg-isok_1.4.1-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-16-pg-isok` | `1.4.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 57.0 KiB | [postgresql-16-pg-isok_1.4.1-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-16-pg-isok` | `1.4.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 57.0 KiB | [postgresql-16-pg-isok_1.4.1-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-16-pg-isok` | `1.4.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 56.9 KiB | [postgresql-16-pg-isok_1.4.1-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PIGSTY~noble_amd64.deb) |
-| `postgresql-16-pg-isok` | `1.4.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 56.9 KiB | [postgresql-16-pg-isok_1.4.1-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PIGSTY~noble_arm64.deb) |
-| `postgresql-16-pg-isok` | `1.4.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 56.9 KiB | [postgresql-16-pg-isok_1.4.1-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-16-pg-isok` | `1.4.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 56.9 KiB | [postgresql-16-pg-isok_1.4.1-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PIGSTY~resolute_arm64.deb) |
+| `pg_isok_16` | `1.4.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 63.6 KiB | [pg_isok_16-1.4.1-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_isok_16-1.4.1-1PGSTY.el8.noarch.rpm) |
+| `pg_isok_16` | `1.4.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 63.6 KiB | [pg_isok_16-1.4.1-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_isok_16-1.4.1-1PGSTY.el8.noarch.rpm) |
+| `pg_isok_16` | `1.4.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 60.5 KiB | [pg_isok_16-1.4.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_isok_16-1.4.1-1PGSTY.el9.noarch.rpm) |
+| `pg_isok_16` | `1.4.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 60.5 KiB | [pg_isok_16-1.4.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_isok_16-1.4.1-1PGSTY.el9.noarch.rpm) |
+| `pg_isok_16` | `1.4.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 60.7 KiB | [pg_isok_16-1.4.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_isok_16-1.4.1-1PGSTY.el10.noarch.rpm) |
+| `pg_isok_16` | `1.4.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 60.7 KiB | [pg_isok_16-1.4.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_isok_16-1.4.1-1PGSTY.el10.noarch.rpm) |
+| `postgresql-16-pg-isok` | `1.4.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 56.8 KiB | [postgresql-16-pg-isok_1.4.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-pg-isok` | `1.4.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 56.8 KiB | [postgresql-16-pg-isok_1.4.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-pg-isok` | `1.4.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 56.8 KiB | [postgresql-16-pg-isok_1.4.1-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PGSTY~trixie_all.deb) |
+| `postgresql-16-pg-isok` | `1.4.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 56.8 KiB | [postgresql-16-pg-isok_1.4.1-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PGSTY~trixie_all.deb) |
+| `postgresql-16-pg-isok` | `1.4.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 57.0 KiB | [postgresql-16-pg-isok_1.4.1-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PGSTY~jammy_all.deb) |
+| `postgresql-16-pg-isok` | `1.4.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 57.0 KiB | [postgresql-16-pg-isok_1.4.1-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PGSTY~jammy_all.deb) |
+| `postgresql-16-pg-isok` | `1.4.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 56.9 KiB | [postgresql-16-pg-isok_1.4.1-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PGSTY~noble_all.deb) |
+| `postgresql-16-pg-isok` | `1.4.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 56.9 KiB | [postgresql-16-pg-isok_1.4.1-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PGSTY~noble_all.deb) |
+| `postgresql-16-pg-isok` | `1.4.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 56.9 KiB | [postgresql-16-pg-isok_1.4.1-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PGSTY~resolute_all.deb) |
+| `postgresql-16-pg-isok` | `1.4.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 56.9 KiB | [postgresql-16-pg-isok_1.4.1-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-16-pg-isok_1.4.1-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -139,45 +162,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_isok_15` | `1.4.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 63.7 KiB | [pg_isok_15-1.4.1-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_isok_15-1.4.1-1PIGSTY.el8.x86_64.rpm) |
-| `pg_isok_15` | `1.4.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 63.6 KiB | [pg_isok_15-1.4.1-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_isok_15-1.4.1-1PIGSTY.el8.aarch64.rpm) |
-| `pg_isok_15` | `1.4.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 60.6 KiB | [pg_isok_15-1.4.1-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_isok_15-1.4.1-1PIGSTY.el9.x86_64.rpm) |
-| `pg_isok_15` | `1.4.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 60.6 KiB | [pg_isok_15-1.4.1-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_isok_15-1.4.1-1PIGSTY.el9.aarch64.rpm) |
-| `pg_isok_15` | `1.4.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 60.7 KiB | [pg_isok_15-1.4.1-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_isok_15-1.4.1-1PIGSTY.el10.x86_64.rpm) |
-| `pg_isok_15` | `1.4.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 60.7 KiB | [pg_isok_15-1.4.1-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_isok_15-1.4.1-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-15-pg-isok` | `1.4.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 56.8 KiB | [postgresql-15-pg-isok_1.4.1-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-15-pg-isok` | `1.4.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 56.8 KiB | [postgresql-15-pg-isok_1.4.1-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-15-pg-isok` | `1.4.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 56.8 KiB | [postgresql-15-pg-isok_1.4.1-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-15-pg-isok` | `1.4.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 56.8 KiB | [postgresql-15-pg-isok_1.4.1-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-15-pg-isok` | `1.4.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 57.0 KiB | [postgresql-15-pg-isok_1.4.1-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-15-pg-isok` | `1.4.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 57.0 KiB | [postgresql-15-pg-isok_1.4.1-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-15-pg-isok` | `1.4.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 56.9 KiB | [postgresql-15-pg-isok_1.4.1-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PIGSTY~noble_amd64.deb) |
-| `postgresql-15-pg-isok` | `1.4.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 56.9 KiB | [postgresql-15-pg-isok_1.4.1-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PIGSTY~noble_arm64.deb) |
-| `postgresql-15-pg-isok` | `1.4.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 56.9 KiB | [postgresql-15-pg-isok_1.4.1-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-15-pg-isok` | `1.4.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 56.9 KiB | [postgresql-15-pg-isok_1.4.1-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PIGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_isok_14` | `1.4.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 63.7 KiB | [pg_isok_14-1.4.1-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_isok_14-1.4.1-1PIGSTY.el8.x86_64.rpm) |
-| `pg_isok_14` | `1.4.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 63.6 KiB | [pg_isok_14-1.4.1-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_isok_14-1.4.1-1PIGSTY.el8.aarch64.rpm) |
-| `pg_isok_14` | `1.4.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 60.6 KiB | [pg_isok_14-1.4.1-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_isok_14-1.4.1-1PIGSTY.el9.x86_64.rpm) |
-| `pg_isok_14` | `1.4.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 60.6 KiB | [pg_isok_14-1.4.1-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_isok_14-1.4.1-1PIGSTY.el9.aarch64.rpm) |
-| `pg_isok_14` | `1.4.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 60.7 KiB | [pg_isok_14-1.4.1-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_isok_14-1.4.1-1PIGSTY.el10.x86_64.rpm) |
-| `pg_isok_14` | `1.4.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 60.7 KiB | [pg_isok_14-1.4.1-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_isok_14-1.4.1-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-14-pg-isok` | `1.4.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 56.8 KiB | [postgresql-14-pg-isok_1.4.1-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-14-pg-isok_1.4.1-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-14-pg-isok` | `1.4.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 56.8 KiB | [postgresql-14-pg-isok_1.4.1-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-14-pg-isok_1.4.1-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-14-pg-isok` | `1.4.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 56.8 KiB | [postgresql-14-pg-isok_1.4.1-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-14-pg-isok_1.4.1-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-14-pg-isok` | `1.4.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 56.8 KiB | [postgresql-14-pg-isok_1.4.1-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-14-pg-isok_1.4.1-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-14-pg-isok` | `1.4.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 57.0 KiB | [postgresql-14-pg-isok_1.4.1-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-14-pg-isok_1.4.1-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-14-pg-isok` | `1.4.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 57.0 KiB | [postgresql-14-pg-isok_1.4.1-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-14-pg-isok_1.4.1-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-14-pg-isok` | `1.4.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 56.9 KiB | [postgresql-14-pg-isok_1.4.1-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-14-pg-isok_1.4.1-1PIGSTY~noble_amd64.deb) |
-| `postgresql-14-pg-isok` | `1.4.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 56.9 KiB | [postgresql-14-pg-isok_1.4.1-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-14-pg-isok_1.4.1-1PIGSTY~noble_arm64.deb) |
-| `postgresql-14-pg-isok` | `1.4.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 56.9 KiB | [postgresql-14-pg-isok_1.4.1-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-14-pg-isok_1.4.1-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-14-pg-isok` | `1.4.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 56.9 KiB | [postgresql-14-pg-isok_1.4.1-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-14-pg-isok_1.4.1-1PIGSTY~resolute_arm64.deb) |
+| `pg_isok_15` | `1.4.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 63.6 KiB | [pg_isok_15-1.4.1-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_isok_15-1.4.1-1PGSTY.el8.noarch.rpm) |
+| `pg_isok_15` | `1.4.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 63.6 KiB | [pg_isok_15-1.4.1-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_isok_15-1.4.1-1PGSTY.el8.noarch.rpm) |
+| `pg_isok_15` | `1.4.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 60.5 KiB | [pg_isok_15-1.4.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_isok_15-1.4.1-1PGSTY.el9.noarch.rpm) |
+| `pg_isok_15` | `1.4.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 60.5 KiB | [pg_isok_15-1.4.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_isok_15-1.4.1-1PGSTY.el9.noarch.rpm) |
+| `pg_isok_15` | `1.4.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 60.7 KiB | [pg_isok_15-1.4.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_isok_15-1.4.1-1PGSTY.el10.noarch.rpm) |
+| `pg_isok_15` | `1.4.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 60.7 KiB | [pg_isok_15-1.4.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_isok_15-1.4.1-1PGSTY.el10.noarch.rpm) |
+| `postgresql-15-pg-isok` | `1.4.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 56.8 KiB | [postgresql-15-pg-isok_1.4.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-15-pg-isok` | `1.4.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 56.8 KiB | [postgresql-15-pg-isok_1.4.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-15-pg-isok` | `1.4.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 56.8 KiB | [postgresql-15-pg-isok_1.4.1-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PGSTY~trixie_all.deb) |
+| `postgresql-15-pg-isok` | `1.4.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 56.8 KiB | [postgresql-15-pg-isok_1.4.1-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PGSTY~trixie_all.deb) |
+| `postgresql-15-pg-isok` | `1.4.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 57.0 KiB | [postgresql-15-pg-isok_1.4.1-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PGSTY~jammy_all.deb) |
+| `postgresql-15-pg-isok` | `1.4.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 57.0 KiB | [postgresql-15-pg-isok_1.4.1-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PGSTY~jammy_all.deb) |
+| `postgresql-15-pg-isok` | `1.4.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 56.9 KiB | [postgresql-15-pg-isok_1.4.1-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PGSTY~noble_all.deb) |
+| `postgresql-15-pg-isok` | `1.4.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 56.9 KiB | [postgresql-15-pg-isok_1.4.1-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PGSTY~noble_all.deb) |
+| `postgresql-15-pg-isok` | `1.4.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 56.9 KiB | [postgresql-15-pg-isok_1.4.1-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PGSTY~resolute_all.deb) |
+| `postgresql-15-pg-isok` | `1.4.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 56.9 KiB | [postgresql-15-pg-isok_1.4.1-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-isok/postgresql-15-pg-isok_1.4.1-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -186,7 +186,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://codeberg.org/kop/pg_isok" title="Repository" icon="link" subtitle="codeberg.org/kop/pg_isok" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pg_isok-1.4.1.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_isok-1.4.1.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_isok-1.4.1.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -206,13 +206,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_isok;		# install via package name, for the active PG version
+pig install pg_isok;		# install by package name
 
+pig install pg_isok -v 19;   # install for PG 19
 pig install pg_isok -v 18;   # install for PG 18
 pig install pg_isok -v 17;   # install for PG 17
 pig install pg_isok -v 16;   # install for PG 16
 pig install pg_isok -v 15;   # install for PG 15
-pig install pg_isok -v 14;   # install for PG 14
 
 ```
 

@@ -3,14 +3,16 @@ title: "cryptint"
 linkTitle: "cryptint"
 description: "Encryption functions for int and bigint values"
 weight: 4450
+pgext_generated: true
 categories: ["UTIL"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**cryptint**](https://github.com/dverite/cryptint) : Encryption functions for int and bigint values
+[**cryptint**](https://github.com/dverite/cryptint) · Encryption functions for int and bigint values
 
 
 ## Overview
@@ -36,54 +38,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `cryptint` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "18" "cryptint_18" "green" >}} {{< bg "17" "cryptint_17" "green" >}} {{< bg "16" "cryptint_16" "green" >}} {{< bg "15" "cryptint_15" "green" >}} {{< bg "14" "cryptint_14" "green" >}} | `cryptint_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "18" "postgresql-18-cryptint" "green" >}} {{< bg "17" "postgresql-17-cryptint" "green" >}} {{< bg "16" "postgresql-16-cryptint" "green" >}} {{< bg "15" "postgresql-15-cryptint" "green" >}} {{< bg "14" "postgresql-14-cryptint" "green" >}} | `postgresql-$v-cryptint` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `cryptint` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "19" "cryptint_19" "green" >}} {{< bg "18" "cryptint_18" "green" >}} {{< bg "17" "cryptint_17" "green" >}} {{< bg "16" "cryptint_16" "green" >}} {{< bg "15" "cryptint_15" "green" >}} | `cryptint_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "19" "postgresql-19-cryptint" "green" >}} {{< bg "18" "postgresql-18-cryptint" "green" >}} {{< bg "17" "postgresql-17-cryptint" "green" >}} {{< bg "16" "postgresql-16-cryptint" "green" >}} {{< bg "15" "postgresql-15-cryptint" "green" >}} | `postgresql-$v-cryptint` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-cryptint : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-cryptint : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-cryptint : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-cryptint : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-cryptint : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-cryptint : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-cryptint : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-cryptint : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-cryptint : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-cryptint : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "cryptint_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "cryptint_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "cryptint_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-cryptint : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-cryptint : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `cryptint_19` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 21.9 KiB | [cryptint_19-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cryptint_19-1.0.0-1PGSTY.el9.x86_64.rpm) |
+| `cryptint_19` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 21.8 KiB | [cryptint_19-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cryptint_19-1.0.0-1PGSTY.el9.aarch64.rpm) |
+| `cryptint_19` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 21.7 KiB | [cryptint_19-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cryptint_19-1.0.0-1PGSTY.el10.x86_64.rpm) |
+| `cryptint_19` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 21.9 KiB | [cryptint_19-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cryptint_19-1.0.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-cryptint` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 13.4 KiB | [postgresql-19-cryptint_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-19-cryptint_1.0.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-cryptint` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 13.6 KiB | [postgresql-19-cryptint_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-19-cryptint_1.0.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-cryptint` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 13.4 KiB | [postgresql-19-cryptint_1.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-19-cryptint_1.0.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-cryptint` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 13.6 KiB | [postgresql-19-cryptint_1.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-19-cryptint_1.0.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-cryptint` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 13.8 KiB | [postgresql-19-cryptint_1.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-19-cryptint_1.0.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-cryptint` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 13.8 KiB | [postgresql-19-cryptint_1.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-19-cryptint_1.0.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-cryptint` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.8 KiB | [postgresql-19-cryptint_1.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-19-cryptint_1.0.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-cryptint` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 14.0 KiB | [postgresql-19-cryptint_1.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-19-cryptint_1.0.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-cryptint` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 14.0 KiB | [postgresql-19-cryptint_1.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-19-cryptint_1.0.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-cryptint` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.1 KiB | [postgresql-19-cryptint_1.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-19-cryptint_1.0.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `cryptint_18` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 14.0 KiB | [cryptint_18-1.0.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cryptint_18-1.0.0-1PIGSTY.el8.x86_64.rpm) |
-| `cryptint_18` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 14.2 KiB | [cryptint_18-1.0.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cryptint_18-1.0.0-1PIGSTY.el8.aarch64.rpm) |
-| `cryptint_18` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 13.6 KiB | [cryptint_18-1.0.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cryptint_18-1.0.0-1PIGSTY.el9.x86_64.rpm) |
-| `cryptint_18` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 13.6 KiB | [cryptint_18-1.0.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cryptint_18-1.0.0-1PIGSTY.el9.aarch64.rpm) |
-| `cryptint_18` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 13.6 KiB | [cryptint_18-1.0.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cryptint_18-1.0.0-1PIGSTY.el10.x86_64.rpm) |
-| `cryptint_18` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 13.7 KiB | [cryptint_18-1.0.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cryptint_18-1.0.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-cryptint` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 13.2 KiB | [postgresql-18-cryptint_1.0.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-cryptint` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 13.5 KiB | [postgresql-18-cryptint_1.0.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-cryptint` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 13.2 KiB | [postgresql-18-cryptint_1.0.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-cryptint` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 13.5 KiB | [postgresql-18-cryptint_1.0.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-cryptint` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 13.6 KiB | [postgresql-18-cryptint_1.0.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-cryptint` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 13.6 KiB | [postgresql-18-cryptint_1.0.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-cryptint` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.7 KiB | [postgresql-18-cryptint_1.0.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-18-cryptint` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 13.8 KiB | [postgresql-18-cryptint_1.0.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-18-cryptint` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 13.8 KiB | [postgresql-18-cryptint_1.0.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-cryptint` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 13.9 KiB | [postgresql-18-cryptint_1.0.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PIGSTY~resolute_arm64.deb) |
+| `cryptint_18` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 21.4 KiB | [cryptint_18-1.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cryptint_18-1.0.0-1PGSTY.el8.x86_64.rpm) |
+| `cryptint_18` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 21.8 KiB | [cryptint_18-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cryptint_18-1.0.0-1PGSTY.el8.aarch64.rpm) |
+| `cryptint_18` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 21.8 KiB | [cryptint_18-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cryptint_18-1.0.0-1PGSTY.el9.x86_64.rpm) |
+| `cryptint_18` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 21.7 KiB | [cryptint_18-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cryptint_18-1.0.0-1PGSTY.el9.aarch64.rpm) |
+| `cryptint_18` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 21.6 KiB | [cryptint_18-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cryptint_18-1.0.0-1PGSTY.el10.x86_64.rpm) |
+| `cryptint_18` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 21.8 KiB | [cryptint_18-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cryptint_18-1.0.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-cryptint` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 13.3 KiB | [postgresql-18-cryptint_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-cryptint` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 13.6 KiB | [postgresql-18-cryptint_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-cryptint` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 13.3 KiB | [postgresql-18-cryptint_1.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-cryptint` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 13.6 KiB | [postgresql-18-cryptint_1.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-cryptint` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 13.7 KiB | [postgresql-18-cryptint_1.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-cryptint` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 13.7 KiB | [postgresql-18-cryptint_1.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-cryptint` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.8 KiB | [postgresql-18-cryptint_1.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-cryptint` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 13.9 KiB | [postgresql-18-cryptint_1.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-cryptint` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 13.9 KiB | [postgresql-18-cryptint_1.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-cryptint` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.0 KiB | [postgresql-18-cryptint_1.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-18-cryptint_1.0.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -91,22 +114,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `cryptint_17` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 14.0 KiB | [cryptint_17-1.0.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cryptint_17-1.0.0-1PIGSTY.el8.x86_64.rpm) |
-| `cryptint_17` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 14.2 KiB | [cryptint_17-1.0.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cryptint_17-1.0.0-1PIGSTY.el8.aarch64.rpm) |
-| `cryptint_17` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 13.6 KiB | [cryptint_17-1.0.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cryptint_17-1.0.0-1PIGSTY.el9.x86_64.rpm) |
-| `cryptint_17` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 13.6 KiB | [cryptint_17-1.0.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cryptint_17-1.0.0-1PIGSTY.el9.aarch64.rpm) |
-| `cryptint_17` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 13.6 KiB | [cryptint_17-1.0.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cryptint_17-1.0.0-1PIGSTY.el10.x86_64.rpm) |
-| `cryptint_17` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 13.7 KiB | [cryptint_17-1.0.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cryptint_17-1.0.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-cryptint` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 13.2 KiB | [postgresql-17-cryptint_1.0.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-cryptint` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 13.4 KiB | [postgresql-17-cryptint_1.0.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-cryptint` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 13.2 KiB | [postgresql-17-cryptint_1.0.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-17-cryptint` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 13.4 KiB | [postgresql-17-cryptint_1.0.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-17-cryptint` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 13.8 KiB | [postgresql-17-cryptint_1.0.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-cryptint` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 13.9 KiB | [postgresql-17-cryptint_1.0.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-cryptint` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.7 KiB | [postgresql-17-cryptint_1.0.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-17-cryptint` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 13.8 KiB | [postgresql-17-cryptint_1.0.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-17-cryptint` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 13.8 KiB | [postgresql-17-cryptint_1.0.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-17-cryptint` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 13.9 KiB | [postgresql-17-cryptint_1.0.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PIGSTY~resolute_arm64.deb) |
+| `cryptint_17` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 21.4 KiB | [cryptint_17-1.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cryptint_17-1.0.0-1PGSTY.el8.x86_64.rpm) |
+| `cryptint_17` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 21.8 KiB | [cryptint_17-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cryptint_17-1.0.0-1PGSTY.el8.aarch64.rpm) |
+| `cryptint_17` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 21.8 KiB | [cryptint_17-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cryptint_17-1.0.0-1PGSTY.el9.x86_64.rpm) |
+| `cryptint_17` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 21.7 KiB | [cryptint_17-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cryptint_17-1.0.0-1PGSTY.el9.aarch64.rpm) |
+| `cryptint_17` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 21.6 KiB | [cryptint_17-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cryptint_17-1.0.0-1PGSTY.el10.x86_64.rpm) |
+| `cryptint_17` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 21.8 KiB | [cryptint_17-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cryptint_17-1.0.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-cryptint` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 13.3 KiB | [postgresql-17-cryptint_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-cryptint` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 13.5 KiB | [postgresql-17-cryptint_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-cryptint` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 13.3 KiB | [postgresql-17-cryptint_1.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-cryptint` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 13.5 KiB | [postgresql-17-cryptint_1.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-cryptint` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 13.9 KiB | [postgresql-17-cryptint_1.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-cryptint` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 14.0 KiB | [postgresql-17-cryptint_1.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-cryptint` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.8 KiB | [postgresql-17-cryptint_1.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-cryptint` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 13.9 KiB | [postgresql-17-cryptint_1.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-cryptint` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 13.9 KiB | [postgresql-17-cryptint_1.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-cryptint` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.0 KiB | [postgresql-17-cryptint_1.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-17-cryptint_1.0.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -114,22 +137,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `cryptint_16` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 14.0 KiB | [cryptint_16-1.0.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cryptint_16-1.0.0-1PIGSTY.el8.x86_64.rpm) |
-| `cryptint_16` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 14.2 KiB | [cryptint_16-1.0.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cryptint_16-1.0.0-1PIGSTY.el8.aarch64.rpm) |
-| `cryptint_16` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 13.6 KiB | [cryptint_16-1.0.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cryptint_16-1.0.0-1PIGSTY.el9.x86_64.rpm) |
-| `cryptint_16` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 13.6 KiB | [cryptint_16-1.0.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cryptint_16-1.0.0-1PIGSTY.el9.aarch64.rpm) |
-| `cryptint_16` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 13.6 KiB | [cryptint_16-1.0.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cryptint_16-1.0.0-1PIGSTY.el10.x86_64.rpm) |
-| `cryptint_16` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 13.7 KiB | [cryptint_16-1.0.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cryptint_16-1.0.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-16-cryptint` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 13.2 KiB | [postgresql-16-cryptint_1.0.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-16-cryptint` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 13.4 KiB | [postgresql-16-cryptint_1.0.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-16-cryptint` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 13.2 KiB | [postgresql-16-cryptint_1.0.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-16-cryptint` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 13.5 KiB | [postgresql-16-cryptint_1.0.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-16-cryptint` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 13.8 KiB | [postgresql-16-cryptint_1.0.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-16-cryptint` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 13.9 KiB | [postgresql-16-cryptint_1.0.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-16-cryptint` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.7 KiB | [postgresql-16-cryptint_1.0.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-16-cryptint` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 13.8 KiB | [postgresql-16-cryptint_1.0.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-16-cryptint` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 13.8 KiB | [postgresql-16-cryptint_1.0.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-16-cryptint` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 13.9 KiB | [postgresql-16-cryptint_1.0.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PIGSTY~resolute_arm64.deb) |
+| `cryptint_16` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 21.4 KiB | [cryptint_16-1.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cryptint_16-1.0.0-1PGSTY.el8.x86_64.rpm) |
+| `cryptint_16` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 21.8 KiB | [cryptint_16-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cryptint_16-1.0.0-1PGSTY.el8.aarch64.rpm) |
+| `cryptint_16` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 21.8 KiB | [cryptint_16-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cryptint_16-1.0.0-1PGSTY.el9.x86_64.rpm) |
+| `cryptint_16` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 21.7 KiB | [cryptint_16-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cryptint_16-1.0.0-1PGSTY.el9.aarch64.rpm) |
+| `cryptint_16` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 21.6 KiB | [cryptint_16-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cryptint_16-1.0.0-1PGSTY.el10.x86_64.rpm) |
+| `cryptint_16` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 21.8 KiB | [cryptint_16-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cryptint_16-1.0.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-cryptint` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 13.3 KiB | [postgresql-16-cryptint_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-cryptint` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 13.5 KiB | [postgresql-16-cryptint_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-cryptint` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 13.3 KiB | [postgresql-16-cryptint_1.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-cryptint` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 13.5 KiB | [postgresql-16-cryptint_1.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-cryptint` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 13.9 KiB | [postgresql-16-cryptint_1.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-cryptint` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 14.0 KiB | [postgresql-16-cryptint_1.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-cryptint` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.8 KiB | [postgresql-16-cryptint_1.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-cryptint` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 13.9 KiB | [postgresql-16-cryptint_1.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-cryptint` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 13.9 KiB | [postgresql-16-cryptint_1.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-cryptint` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.0 KiB | [postgresql-16-cryptint_1.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-16-cryptint_1.0.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -137,45 +160,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `cryptint_15` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 14.0 KiB | [cryptint_15-1.0.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cryptint_15-1.0.0-1PIGSTY.el8.x86_64.rpm) |
-| `cryptint_15` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 14.3 KiB | [cryptint_15-1.0.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cryptint_15-1.0.0-1PIGSTY.el8.aarch64.rpm) |
-| `cryptint_15` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 13.8 KiB | [cryptint_15-1.0.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cryptint_15-1.0.0-1PIGSTY.el9.x86_64.rpm) |
-| `cryptint_15` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 13.9 KiB | [cryptint_15-1.0.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cryptint_15-1.0.0-1PIGSTY.el9.aarch64.rpm) |
-| `cryptint_15` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 13.8 KiB | [cryptint_15-1.0.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cryptint_15-1.0.0-1PIGSTY.el10.x86_64.rpm) |
-| `cryptint_15` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 14.0 KiB | [cryptint_15-1.0.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cryptint_15-1.0.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-15-cryptint` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 13.3 KiB | [postgresql-15-cryptint_1.0.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-15-cryptint` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 13.5 KiB | [postgresql-15-cryptint_1.0.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-15-cryptint` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 13.3 KiB | [postgresql-15-cryptint_1.0.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-15-cryptint` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 13.5 KiB | [postgresql-15-cryptint_1.0.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-15-cryptint` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 13.9 KiB | [postgresql-15-cryptint_1.0.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-15-cryptint` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 14.1 KiB | [postgresql-15-cryptint_1.0.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-15-cryptint` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.8 KiB | [postgresql-15-cryptint_1.0.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-15-cryptint` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 14.0 KiB | [postgresql-15-cryptint_1.0.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-15-cryptint` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 13.9 KiB | [postgresql-15-cryptint_1.0.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-15-cryptint` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.1 KiB | [postgresql-15-cryptint_1.0.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PIGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `cryptint_14` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 14.0 KiB | [cryptint_14-1.0.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cryptint_14-1.0.0-1PIGSTY.el8.x86_64.rpm) |
-| `cryptint_14` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 14.3 KiB | [cryptint_14-1.0.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cryptint_14-1.0.0-1PIGSTY.el8.aarch64.rpm) |
-| `cryptint_14` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 13.8 KiB | [cryptint_14-1.0.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cryptint_14-1.0.0-1PIGSTY.el9.x86_64.rpm) |
-| `cryptint_14` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 13.9 KiB | [cryptint_14-1.0.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cryptint_14-1.0.0-1PIGSTY.el9.aarch64.rpm) |
-| `cryptint_14` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 13.8 KiB | [cryptint_14-1.0.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cryptint_14-1.0.0-1PIGSTY.el10.x86_64.rpm) |
-| `cryptint_14` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 14.0 KiB | [cryptint_14-1.0.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cryptint_14-1.0.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-14-cryptint` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 13.2 KiB | [postgresql-14-cryptint_1.0.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-14-cryptint_1.0.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-14-cryptint` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 13.5 KiB | [postgresql-14-cryptint_1.0.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-14-cryptint_1.0.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-14-cryptint` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 13.2 KiB | [postgresql-14-cryptint_1.0.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-14-cryptint_1.0.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-14-cryptint` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 13.5 KiB | [postgresql-14-cryptint_1.0.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-14-cryptint_1.0.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-14-cryptint` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 13.9 KiB | [postgresql-14-cryptint_1.0.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-14-cryptint_1.0.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-14-cryptint` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 14.0 KiB | [postgresql-14-cryptint_1.0.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-14-cryptint_1.0.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-14-cryptint` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.8 KiB | [postgresql-14-cryptint_1.0.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-14-cryptint_1.0.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-14-cryptint` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 14.0 KiB | [postgresql-14-cryptint_1.0.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-14-cryptint_1.0.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-14-cryptint` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 13.9 KiB | [postgresql-14-cryptint_1.0.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-14-cryptint_1.0.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-14-cryptint` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.1 KiB | [postgresql-14-cryptint_1.0.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-14-cryptint_1.0.0-1PIGSTY~resolute_arm64.deb) |
+| `cryptint_15` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 21.5 KiB | [cryptint_15-1.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/cryptint_15-1.0.0-1PGSTY.el8.x86_64.rpm) |
+| `cryptint_15` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 21.9 KiB | [cryptint_15-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/cryptint_15-1.0.0-1PGSTY.el8.aarch64.rpm) |
+| `cryptint_15` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 22.0 KiB | [cryptint_15-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/cryptint_15-1.0.0-1PGSTY.el9.x86_64.rpm) |
+| `cryptint_15` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 22.0 KiB | [cryptint_15-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/cryptint_15-1.0.0-1PGSTY.el9.aarch64.rpm) |
+| `cryptint_15` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 21.9 KiB | [cryptint_15-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/cryptint_15-1.0.0-1PGSTY.el10.x86_64.rpm) |
+| `cryptint_15` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 22.1 KiB | [cryptint_15-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/cryptint_15-1.0.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-cryptint` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 13.4 KiB | [postgresql-15-cryptint_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-cryptint` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 13.6 KiB | [postgresql-15-cryptint_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-cryptint` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 13.3 KiB | [postgresql-15-cryptint_1.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-cryptint` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 13.6 KiB | [postgresql-15-cryptint_1.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-cryptint` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 14.0 KiB | [postgresql-15-cryptint_1.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-cryptint` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 14.2 KiB | [postgresql-15-cryptint_1.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-cryptint` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 13.9 KiB | [postgresql-15-cryptint_1.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-cryptint` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 14.1 KiB | [postgresql-15-cryptint_1.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-cryptint` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 14.1 KiB | [postgresql-15-cryptint_1.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-cryptint` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.2 KiB | [postgresql-15-cryptint_1.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/cryptint/postgresql-15-cryptint_1.0.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -184,7 +184,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/dverite/cryptint" title="Repository" icon="github" subtitle="github.com/dverite/cryptint" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="cryptint-1.0.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/cryptint-1.0.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="cryptint-1.0.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -204,13 +204,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install cryptint;		# install via package name, for the active PG version
+pig install cryptint;		# install by package name
 
+pig install cryptint -v 19;   # install for PG 19
 pig install cryptint -v 18;   # install for PG 18
 pig install cryptint -v 17;   # install for PG 17
 pig install cryptint -v 16;   # install for PG 16
 pig install cryptint -v 15;   # install for PG 15
-pig install cryptint -v 14;   # install for PG 14
 
 ```
 

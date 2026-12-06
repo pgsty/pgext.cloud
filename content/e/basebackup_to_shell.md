@@ -3,14 +3,16 @@ title: "basebackup_to_shell"
 linkTitle: "basebackup_to_shell"
 description: "adds a custom basebackup target called shell"
 weight: 5950
+pgext_generated: true
 categories: ["ADMIN"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["CONTRIB"]
 page_width: full
 ---
 
-[**basebackup_to_shell**](https://www.postgresql.org/docs/current/basebackup-to-shell.html) : adds a custom basebackup target called shell
+[**basebackup_to_shell**](https://www.postgresql.org/docs/current/basebackup-to-shell.html) · adds a custom basebackup target called shell
 
 
 ## Overview
@@ -34,12 +36,12 @@ page_width: full
 
 ## Packages
 
-| **PG18** | **PG17** | **PG16** | **PG15** | **PG14** |
+| **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--------:|:--------:|:--------:|:--------:|:--------:|
-| {{< bg "-" "PostgreSQL 18: version -" "green" >}} | {{< bg "-" "PostgreSQL 17: version -" "green" >}} | {{< bg "-" "PostgreSQL 16: version -" "green" >}} | {{< bg "-" "PostgreSQL 15: version -" "green" >}} | {{< bg "N/A" "PostgreSQL 14: not available" "red" >}} |
+| {{< bg "-" "PostgreSQL 19: version -" "green" >}} | {{< bg "-" "PostgreSQL 18: version -" "green" >}} | {{< bg "-" "PostgreSQL 17: version -" "green" >}} | {{< bg "-" "PostgreSQL 16: version -" "green" >}} | {{< bg "-" "PostgreSQL 15: version -" "green" >}} |
 {.wide .expand}
 
-> [!Tip] This is a built-in contrib extension ship with the PostgreSQL kernel
+> [!Tip] This contrib extension ships with PostgreSQL.
 
 
 ## Install

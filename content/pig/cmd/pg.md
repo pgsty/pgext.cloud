@@ -54,7 +54,7 @@ create an empty directory with the correct ownership before running `pg init`.
 | Command | Alias | Description | Notes |
 |:--------|:------|:------------|:------|
 | `pg tune` | `tuning` | Generate PostgreSQL tuning parameters | Auto-detects hardware and supports structured output |
-{.full-width}
+{.full-width .wide}
 
 **Instance Fork**:
 
@@ -66,7 +66,7 @@ create an empty directory with the correct ownership before running `pg init`.
 | `pg fork start` | | Start an existing fork | Supports managed names or unmanaged `--dst-data` directories |
 | `pg fork stop` | | Stop an existing fork | Supports shutdown mode |
 | `pg fork rm` | `remove, delete` | Remove a fork | Running forks require `--stop` |
-{.full-width}
+{.full-width .wide .expand}
 
 **Log Tools**:
 
@@ -112,7 +112,7 @@ These options apply to all `pig pg` subcommands:
 | `--version` | `-v` | auto-detect | PostgreSQL major version |
 | `--data` | `-D` | `/pg/data` for instance operations | Data directory path |
 | `--dbsu` | `-U` | `postgres` | PostgreSQL operating-system user; `$PIG_DBSU` overrides the default |
-{.full-width}
+{.full-width .wide}
 
 Use `pig pg svc ...` to control the `postgres` systemd unit. Use the instance commands
 (`start`, `stop`, and so on) to operate on `-D` with `pg_ctl`, defaulting to `/pg/data`.
@@ -176,7 +176,7 @@ pig pg init -- --waldir=/wal      # Pass extra args to initdb
 | `--no-data-checksums` | `-K` | false | Disable data checksums |
 | `--force` | `-f` | false | Remove an initialized directory and initialize it again |
 | `--yes` | `-y` | false | Skip overwrite confirmation when used with `--force` |
-{.full-width}
+{.full-width .wide}
 
 ### pg start
 
@@ -643,7 +643,7 @@ pig pg fork init dev --plan           # Show execution plan only
 | `--timeout` | `-t` | 60 | Startup wait timeout in seconds |
 | `--yes` | `-y` | false | Skip confirmation prompt |
 | `--plan` | | false | Show execution plan only |
-{.full-width}
+{.full-width .wide .expand}
 
 **Management Commands:**
 

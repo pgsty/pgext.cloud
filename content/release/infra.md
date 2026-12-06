@@ -6,8 +6,139 @@ weight: 400
 
 Check [Infra Repo](/repo/infra) for usage instructions.
 
-## 2026-11-09
+## 2026-12-05 {.update date="2026-12-05"}
 
+| Name | Indexed | Built | Comment |
+| --- | --- | --- | --- |
+| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.50.0) | 0.49.1 | 0.50.0 |  |
+| [barn](https://github.com/pgsty/barn/releases/tag/v1.5.0) | 1.4.0 | 1.5.0 |  |
+| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/main/binary-amd64/Packages.gz) | 2.1.333-1 | 2.1.337-1 |  |
+| [cloudflared](https://github.com/cloudflare/cloudflared/releases/tag/2026.12.0) | 2026.11.2 | 2026.12.0 |  |
+| [code](https://update.code.visualstudio.com/api/releases/stable) | 1.148.0 | 1.149.0 |  |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.174.0) | 0.172.0 | 0.174.0 |  |
+| [crush](https://github.com/charmbracelet/crush/releases/tag/v0.105.0) | 0.104.0 | 0.105.0 |  |
+| [dblab](https://github.com/danvergara/dblab/releases/tag/v0.55.3) | 0.55.2 | 0.55.3 |  |
+| [grafana-plugins](https://grafana.com/api/plugins/marcusolsson-json-datasource) | 13.3.1 | 13.3.2 | Noarch, JSON datasource 1.4.6 |
+| [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_6.0) | 5.6 | 6.0 | PG 19.0. New package names ivorysql-6 (DEB) and ivorysql6 (RPM) |
+| [k3s](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1) | 1.37.2+k3s1 | 1.37.3+k3s1 |  |
+| [k3s-images](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1) | 1.37.2+k3s1 | 1.37.3+k3s1 | Requires the matching K3s build |
+| [kafka-exporter](https://github.com/danielqsj/kafka_exporter/releases/tag/v1.12.0) | 1.11.0 | 1.12.0 |  |
+| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.19.0) | 1.18.0 | 1.19.0 | Built from source for glibc ≥ 2.28 |
+| [nginx-exporter](https://github.com/nginx/nginx-prometheus-exporter/releases/tag/v1.5.4) | 1.5.3 | 1.5.4 |  |
+| [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest/releases/tag/v4.2.0) | 4.1.0 | 4.2.0 |  |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.291) | 1.4.284 | 1.4.291 |  |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.8.0) | 1.7.0 | 1.8.0 |  |
+| [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.7) | 16.6 | 16.7 |  |
+| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.3) | 1.2.1 | 1.2.3 | Held pending SELv2 redistribution authorization |
+| [uv](https://github.com/astral-sh/uv/releases/tag/0.13.13) | 0.13.10 | 0.13.13 |  |
+{.wide .expand}
+
+## 2026-12-01 {.update date="2026-12-01"}
+
+| Name                                                                                                            | Old           | New           | Comment                                                                             |
+|-----------------------------------------------------------------------------------------------------------------|---------------|---------------|-------------------------------------------------------------------------------------|
+| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.49.1)                                        | 0.47.0        | 0.49.1        |                                                                                     |
+| [alertmanager](https://github.com/prometheus/alertmanager/releases/tag/v0.35.1)                                 | 0.35.0        | 0.35.1        |                                                                                     |
+| [barn](https://github.com/pgsty/barn/releases/tag/v1.4.0)                                                       | 1.2.0         | 1.4.0         | Upgrade Barn before refreshing the Rocky 10 and Ubuntu 26.04 catalog                |
+| [cargo-pgrx-0194](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.19.4)                             | —             | 0.19.4        | PG13–19, rebuild extensions for CVE-2026-6460                                       |
+| [cargo-pgrx-0195](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.19.5)                             | —             | 0.19.5        | PG13–19, Rust 1.96+                                                                 |
+| [cargo-pgrx-0200](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.20.0)                             | —             | 0.20.0        | PG15–19, rebuild extensions for CVE-2026-6460                                       |
+| [cargo-pgrx-0201](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.20.1)                             | —             | 0.20.1        | PG15–19, Rust 1.99.1+                                                               |
+| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/main/binary-amd64/Packages.gz)    | 2.1.322       | 2.1.333-1     |                                                                                     |
+| [cloudflared](https://github.com/cloudflare/cloudflared/releases/tag/2026.11.2)                                 | 2026.10.7     | 2026.11.2     |                                                                                     |
+| [code](https://code.visualstudio.com/updates)                                                                   | 1.146.0       | 1.148.0       | arm64 socket filtering needs `apply-seccomp`                                        |
+| [code-server](https://github.com/coder/code-server/releases/tag/v4.146.0)                                       | 4.145.2       | 4.146.0       | arm64 socket filtering needs `apply-seccomp`                                        |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.172.0)                                             | 0.167.2       | 0.172.0       |                                                                                     |
+| [crush](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)                                           | 0.100.0       | 0.104.0       |                                                                                     |
+| [duckdb](https://github.com/duckdb/duckdb/releases/tag/v2.0.1)                                                  | 2.0.0         | 2.0.1         |                                                                                     |
+| [etcd](https://github.com/etcd-io/etcd/releases/tag/v3.7.4)                                                     | 3.7.3         | 3.7.4         |                                                                                     |
+| [garage](https://git.deuxfleurs.fr/Deuxfleurs/garage/releases/tag/v2.6.0)                                       | 2.5.0         | 2.6.0         |                                                                                     |
+| [grafana](https://grafana.com/grafana/download/13.3.2)                                                          | 13.3.1        | 13.3.2        |                                                                                     |
+| [grafana-infinity-ds](https://github.com/grafana/grafana-infinity-datasource/releases/tag/v4.1.8)               | 4.1.6         | 4.1.8         |                                                                                     |
+| [grafana-plugins](https://grafana.com/grafana/plugins/marcusolsson-json-datasource/)                            | 13.3.0        | 13.3.1        | JSON datasource 1.4.5                                                               |
+| [grafana-victorialogs-ds](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/tag/v0.35.0)      | 0.34.0        | 0.35.0        | VictoriaLogs ≥ 1.54.0                                                               |
+| [grafana-victoriametrics-ds](https://github.com/VictoriaMetrics/victoriametrics-datasource/releases/tag/v1.0.3) | 1.0.1         | 1.0.3         |                                                                                     |
+| [headscale](https://github.com/juanfont/headscale/releases/tag/v0.29.8)                                         | 0.29.7        | 0.29.8        | Tailscale client ≥ 1.80.0                                                           |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.171.0)                                                  | 0.169.0       | 0.171.0       |                                                                                     |
+| [logcli](https://github.com/grafana/loki/releases/tag/v3.7.11)                                                  | 3.7.9         | 3.7.11        |                                                                                     |
+| [loki](https://github.com/grafana/loki/releases/tag/v3.7.11)                                                    | 3.7.9         | 3.7.11        |                                                                                     |
+| [loki-canary](https://github.com/grafana/loki/releases/tag/v3.7.11)                                             | 3.7.9         | 3.7.11        |                                                                                     |
+| [maddy](https://github.com/foxcpp/maddy/releases/tag/v0.9.8)                                                    | 0.9.7         | 0.9.8         |                                                                                     |
+| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.18.0)                                   | 1.16.0        | 1.18.0        | glibc 2.28+                                                                         |
+| [mongodb-exporter](https://github.com/percona/mongodb_exporter/releases/tag/v0.55.0)                            | 0.54.0        | 0.55.0        |                                                                                     |
+| [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.4.23)                                                   | 3.4.20        | 3.4.23        |                                                                                     |
+| [node-exporter](https://github.com/prometheus/node_exporter/releases/tag/v1.13.1)                               | 1.12.1        | 1.13.1        |                                                                                     |
+| [nodejs](https://nodejs.org/dist/v26.14.0/)                                                                     | 26.13.1       | 26.14.0       | RPM epoch 2                                                                         |
+| [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest/releases/tag/v4.1.0)                                      | 3.21.0        | 4.1.0         | Login and authorization changed, amd64 needs x86-64-v2                              |
+| [openbao](https://github.com/openbao/openbao/releases/tag/v2.7.3)                                               | 2.7.2         | 2.7.3         |                                                                                     |
+| [opencode](https://github.com/anomalyco/opencode/releases/tag/v1.19.6)                                          | 1.19.5-2PGSTY | 1.19.6-1PGSTY |                                                                                     |
+| [opentofu](https://github.com/opentofu/opentofu/releases/tag/v1.13.11)                                          | 1.13.9        | 1.13.11       | Package `tofu`, fixes GO-2026-6859                                                  |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.284)                                              | —             | 1.4.284       | Official DEBs and RPMs                                                              |
+| [pgbot](https://github.com/pgrundev/pgbot/releases/tag/v0.11.1)                                                 | 0.9.0         | 0.11.1        |                                                                                     |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.8.0)                                                     | 1.7.1         | 1.8.0         | Use `pgext repo` on build hosts                                                     |
+| [pgschema](https://github.com/pgplex/pgschema/releases/tag/v1.15.0)                                             | 1.14.1        | 1.15.0        |                                                                                     |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.7.0)                                     | 1.5.2         | 1.7.0         |                                                                                     |
+| [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.6)                                          | 16.5          | 16.6          |                                                                                     |
+| [redis-exporter](https://github.com/oliver006/redis_exporter/releases/tag/v1.99.0)                              | 1.97.0        | 1.99.0        |                                                                                     |
+| [restic](https://github.com/restic/restic/releases/tag/v0.20.0)                                                 | 0.19.1        | 0.20.0        |                                                                                     |
+| [rust-toolchain](https://static.rust-lang.org/dist/2026-11-27/channel-rust-stable.toml)                         | 1.99.1        | 1.100.1       | glibc ≥ 2.17                                                                        |
+| [rustfs](https://github.com/rustfs/rustfs/releases/tag/1.0.7)                                                   | 1.0.5         | 1.0.7         |                                                                                     |
+| [sabiql](https://github.com/riii111/sabiql/releases/tag/v3.3.0)                                                 | 3.0.3         | 3.3.0         | glibc ≥ 2.39                                                                        |
+| [sealos](https://github.com/labring/sealos/releases/tag/v5.0.1)                                                 | 5.1.1         | 5.0.1-2PGSTY  | Apache-2.0 pin, manual downgrade                                                    |
+| [seaweedfs](https://github.com/seaweedfs/seaweedfs/releases/tag/4.56)                                           | 4.53          | 4.56          | Packaged as 4.56.0                                                                  |
+| [sow](https://github.com/pgsty/sow/releases/tag/v0.9.0)                                                         | 0.7.1         | 0.9.0         | Finish interrupted GC on 0.7.1. Use `--strict` for validation                       |
+| [sql-studio](https://github.com/frectonz/sql-studio/releases/tag/0.1.54)                                        | 0.1.53        | 0.1.54        |                                                                                     |
+| [sqlcmd](https://github.com/microsoft/go-sqlcmd/releases/tag/v1.11.0)                                           | 1.10.0        | 1.11.0        |                                                                                     |
+| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.1)                                        | 1.1.0         | 1.2.1         | 1.2.2 held pending SELv2 redistribution authorization                               |
+| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.13)                                              | —             | 0.1.13        | glibc 2.34+ (optional helpers 2.39+)                                                |
+| [tailcat](https://github.com/tailscale/tailcat/releases/tag/v0.8.0)                                             | 0.7.0         | 0.8.0         |                                                                                     |
+| [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle/releases/tag/0.18.0)                                   | 0.17.9        | 0.18.0        | Upgrade replicas from 0.17.6+ first. Minimum client 0.16.4                          |
+| [timescaledb-tools](https://github.com/timescale/timescaledb-parallel-copy/releases/tag/v0.14.1)                | 0.19.1-1PGSTY | 0.19.1-3PGSTY | parallel-copy 0.13.2 → 0.14.1                                                       |
+| [uv](https://github.com/astral-sh/uv/releases/tag/0.13.10)                                                      | 0.13.7        | 0.13.10       |                                                                                     |
+| [vector](https://vector.dev/releases/0.63.0/)                                                                   | 0.61.0        | 0.63.0        | VRL metric fields and Kubernetes CA handling changed. MongoDB source needs 4.4+     |
+| [victoria-logs](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.55.0)                           | 1.53.0        | 1.55.0        |                                                                                     |
+| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0)                    | 1.156.0       | 1.157.0       | Includes cluster and vmutils. `vmctl vm-native` needs `--vm-native-filter-time-end` |
+| [vlagent](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.55.0)                                 | 1.53.0        | 1.55.0        |                                                                                     |
+| [vlogscli](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.55.0)                                | 1.53.0        | 1.55.0        |                                                                                     |
+{.wide .expand}
+
+## 2026-11-12 {.update date="2026-11-12"}
+| Name                                                                                                      | Old                | New                | Comment                                                       |
+|-----------------------------------------------------------------------------------------------------------|--------------------|--------------------|---------------------------------------------------------------|
+| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.47.0)                                  | 0.46.1             | 0.47.0             |                                                               |
+| [alertmanager](https://github.com/prometheus/alertmanager/releases/tag/v0.35.0)                           | 0.34.1             | 0.35.0             |                                                               |
+| [barn](https://github.com/pgsty/barn/releases/tag/v1.2.0)                                                 | 1.1.0              | 1.2.0              |                                                               |
+| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/main/binary-amd64/Packages) | 2.1.319            | 2.1.322            | Official package. Migrate existing `claude` installs manually |
+| [code](https://update.code.visualstudio.com/api/update/linux-deb-x64/stable/latest)                       | 1.145.2            | 1.146.0            |                                                               |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.167.2)                                       | 0.167.0            | 0.167.2            | Full runtime with `bwrap`                                     |
+| [dblab](https://github.com/danvergara/dblab/releases/tag/v0.55.2)                                         | 0.55.1             | 0.55.2             |                                                               |
+| [golang](https://go.dev/dl/?mode=json)                                                                    | 1.27.3             | 1.27.4             |                                                               |
+| [grafana](https://github.com/grafana/grafana/releases/tag/v13.3.1)                                        | 13.3.0             | 13.3.1             |                                                               |
+| [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_5.6)                                | 5.4                | 5.6                | PG 18.6. DEB `ivorysql-5`, RPM `ivorysql5`                    |
+| [mcli](https://github.com/pgsty/mc/releases/tag/RELEASE.2026-11-12T00-00-00Z)                             | 20261109000000.0.0 | 20261112000000.0.0 |                                                               |
+| [nodejs](https://nodejs.org/dist/index.json)                                                              | 24.22.1            | 26.13.1            | Node 26 LTS, RPM epoch 2, npm global prefix `/usr/local`      |
+| [opencode](https://github.com/anomalyco/opencode/releases/tag/v1.19.5)                                    | 1.19.5-1PGSTY      | 1.19.5-2PGSTY      | Packaging revision only                                       |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.256)                                        | —                  | 1.4.256            | Official DEBs and RPMs verified, pending import               |
+| [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.6.1)                                   | 1.6.0              | 1.6.1              |                                                               |
+| [pg-hardstorage](https://github.com/cybertec-postgresql/pg_hardstorage/releases/tag/v1.7.0)               | 1.6.0              | 1.7.0              |                                                               |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.7.1)                                               | 1.6.0              | 1.7.1              |                                                               |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.5.2)                               | —                  | 1.5.2              | First indexed with full runtime                               |
+| [pig](https://github.com/pgsty/pig/releases/tag/v1.11.0)                                                  | 1.10.4             | 1.11.0             | Pigsty 4.6.0 support, 625 extensions in the catalog           |
+| [rainfrog](https://github.com/achristmascarl/rainfrog/releases/tag/v0.4.7)                                | 0.4.6              | 0.4.7              |                                                               |
+| [rustfs](https://github.com/rustfs/rustfs/releases/tag/1.0.5)                                             | 1.0.4              | 1.0.5              |                                                               |
+| [sabiql](https://github.com/riii111/sabiql/releases/tag/v3.0.3)                                           | 3.0.2              | 3.0.3              |                                                               |
+| [sealos](https://github.com/labring/sealos/releases/tag/v5.1.1)                                           | 5.0.1              | 5.1.1              | Sustainable Use License in source, Apache 2.0 in RPM          |
+| [silo](https://github.com/pgsty/silo/releases/tag/RELEASE.2026-11-12T00-00-00Z)                           | 20261026000000.0.0 | 20261112000000.0.0 | Embeds Console 2.7.2                                          |
+| [silo-console](https://github.com/pgsty/silo-console/releases/tag/v2.7.2)                                 | 2.7.0              | 2.7.2              | Matches SILO 20261112                                         |
+| [sow](https://github.com/pgsty/sow/releases/tag/v0.7.1)                                                   | 0.7.0              | 0.7.1              |                                                               |
+| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.1.0)                                  | 1.0.3              | 1.1.0              |                                                               |
+| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.9)                                         | —                  | 0.1.9              | Built, pending import. RPM uses the official DEB payload      |
+| [timescaledb-tools](https://github.com/timescale/timescaledb-tune/releases/tag/v0.19.1)                   | 0.19.0             | 0.19.1             | tune 0.19.1, parallel-copy 0.13.2                             |
+| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.156.0)              | 1.155.0            | 1.156.0            | Updates victoria-metrics-cluster and vmutils                  |
+| [xray](https://github.com/XTLS/Xray-core/releases/tag/v26.11.9)                                           | 26.10.31           | 26.11.9            |                                                               |
+{.wide .expand}
+
+## 2026-11-09 {.update date="2026-11-09"}
 | Name                           | Old                | New                | Comment                               |
 |--------------------------------|--------------------|--------------------|---------------------------------------|
 | barn                           | 1.0.0              | 1.1.0              | Upstream native packages              |
@@ -36,8 +167,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 | Zig                            | 0.15.2             | 0.17.1             | Download only; Linux amd64/arm64      |
 {.wide .expand}
 
-## 2026-11-06
-
+## 2026-11-06 {.update date="2026-11-06"}
 | Name                       | Old     | New     | Comment                    |
 | :------------------------- | :------ | :------ | :------------------------- |
 | barn                       | 0.9.3   | 1.0.0   | First stable release       |
@@ -65,8 +195,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 | uv                         | 0.13.6  | 0.13.7  |                            |
 | victoria-traces            | 0.12.1  | 0.13.0  | gRPC TLS now opt-in        |
 
-## 2026-11-01
-
+## 2026-11-01 {.update date="2026-11-01"}
 | Name                | Old       | New       | Comment                   |
 | :------------------ | :-------- | :-------- | :------------------------ |
 | alertmanager        | 0.34.1    | 0.34.2    |                           |
@@ -91,8 +220,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 | vector              | 0.60.0    | 0.61.0    |                           |
 | xray                | 26.10.21  | 26.10.31  |                           |
 
-## 2026-10-27
-
+## 2026-10-27 {.update date="2026-10-27"}
 | Name                     | Old                | New                | Comment                             |
 |:-------------------------|:-------------------|:-------------------|:------------------------------------|
 | silo                     | 20261018000000.0.0 | 20261026000000.0.0 | S3 object storage                   |
@@ -156,8 +284,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-10-19
-
+## 2026-10-19 {.update date="2026-10-19"}
 | Name                    | Old                | New                | Comment                                                                                                                              |
 |:------------------------|:-------------------|:-------------------|:-------------------------------------------------------------------------------------------------------------------------------------|
 | barn                    | —                  | 0.9.0              | New; upstream prerelease; native DEB/RPM for both architectures; imported locally; repository RPM copies signed                      |
@@ -177,8 +304,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-10-16
-
+## 2026-10-16 {.update date="2026-10-16"}
 | Name                    | Old           | New           | Comment                                                                                                                  |
 |:------------------------|:--------------|:--------------|:-------------------------------------------------------------------------------------------------------------------------|
 | claude                  | 2.1.296       | 2.1.301       | Official checksums and actual Linux binary versions verified for both architectures; imported locally                    |
@@ -206,8 +332,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-10-11
-
+## 2026-10-11 {.update date="2026-10-11"}
 | Name                | Old      | New       | Comment                                         |
 |:--------------------|:---------|:----------|:------------------------------------------------|
 | agentsview          | 0.44.0   | 0.45.0    | Both architectures; imported locally            |
@@ -236,8 +361,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-10-05
-
+## 2026-10-05 {.update date="2026-10-05"}
 Local build batch: 22 recipes upgraded, producing 96 RPM/DEB artifacts for 24 packages. All downloads used the port 8888 Xray proxy; MCP Toolbox was built from source for both architectures with CGO enabled. All 96 artifacts were imported into the local `repo/apt/infra` and `repo/yum/infra` repositories, with Pigsty RPM/metadata signatures and dual-architecture APT/DNF client verification. Vendor byte preservation below refers to the cached/build artifacts; repository RPM copies are signed separately. Online upload has not been performed.
 
 | Name            | Old     | New     | Comment                                                                                                                              |
@@ -269,8 +393,7 @@ Local build batch: 22 recipes upgraded, producing 96 RPM/DEB artifacts for 24 pa
 
 
 
-## 2026-09-29
-
+## 2026-09-29 {.update date="2026-09-29"}
 Local build batch: 26 recipes upgraded and cargo-pgrx-0193 added, producing 116 RPM/DEB artifacts for 29 packages. Downloads used the port 8888 Xray proxy. MCP Toolbox is handled separately. This entry does not imply publication to the live repository.
 
 | Name             | Old      | New      | Comment                                                                                    |
@@ -307,8 +430,7 @@ Local build batch: 26 recipes upgraded and cargo-pgrx-0193 added, producing 116 
 
 
 
-## 2026-09-19
-
+## 2026-09-19 {.update date="2026-09-19"}
 Local build batch; all downloads used the port 8118 proxy. This entry does not imply publication to the live repository.
 
 | Name                       | Old                | New                | Comment                                                                                       |
@@ -364,8 +486,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-09-01
-
+## 2026-09-01 {.update date="2026-09-01"}
 | Name             | Old                               | New                | Comment                                                      |
 |:-----------------|:----------------------------------|:-------------------|:-------------------------------------------------------------|
 | claude           | 2.1.241                           | 2.1.252            | Official manifest verified through proxy; dual-arch built    |
@@ -403,8 +524,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-08-30
-
+## 2026-08-30 {.update date="2026-08-30"}
 | Name    | Old | New                               | Comment                                                                   |
 |:--------|:----|:----------------------------------|:--------------------------------------------------------------------------|
 | tailcat | -   | 0.0.0-20260830010511-7c2a6ea60429 | Untagged source and offline vendor pinned; dual-arch static RPM/DEB built |
@@ -413,8 +533,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-08-24
-
+## 2026-08-24 {.update date="2026-08-24"}
 | Name                | Old        | New        | Comment                                                    |
 |:--------------------|:-----------|:-----------|:-----------------------------------------------------------|
 | agentsview          | 0.40.1     | 0.41.1     | Verified release assets; dual-arch RPM/DEB built           |
@@ -456,8 +575,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-08-12
-
+## 2026-08-12 {.update date="2026-08-12"}
 | Name                | Old     | New     | Comment                                                       |
 |:--------------------|:--------|:--------|:--------------------------------------------------------------|
 | claude              | 2.1.226 | 2.1.227 | Official manifest verified via proxy; dual-arch RPM/DEB built |
@@ -476,8 +594,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-08-08
-
+## 2026-08-08 {.update date="2026-08-08"}
 | Name                    | Old                  | New            | Comment                                                   |
 |:------------------------|:---------------------|:---------------|:----------------------------------------------------------|
 | claude                  | 2.1.223              | 2.1.226        | Official manifest verified via proxy; dual-arch built     |
@@ -532,8 +649,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-07-30
-
+## 2026-07-30 {.update date="2026-07-30"}
 | Name            | Old           | New           | Comment                                        |
 |:----------------|:--------------|:--------------|:-----------------------------------------------|
 | agentsview      | 0.38.1        | 0.39.0        |                                                |
@@ -566,8 +682,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-07-23
-
+## 2026-07-23 {.update date="2026-07-23"}
 | Name                    | Old     | New     | Comment |
 |:------------------------|:--------|:--------|:--------|
 | claude                  | 2.1.215 | 2.1.218 |         |
@@ -590,8 +705,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-07-20
-
+## 2026-07-20 {.update date="2026-07-20"}
 | Name                     | Old      | New       | Comment                                                              |
 |:-------------------------|:---------|:----------|:---------------------------------------------------------------------|
 | pg-exporter              | 1.3.0    | 1.4.0     | Repackaged from the upstream Linux tarball                           |
@@ -621,8 +735,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-07-16
-
+## 2026-07-16 {.update date="2026-07-16"}
 | Name           | Old      | New      | Comment                                        |
 |:---------------|:---------|:---------|:-----------------------------------------------|
 | jmx-exporter   | -        | 1.6.0    | New noarch package                             |
@@ -652,8 +765,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-07-10
-
+## 2026-07-10 {.update date="2026-07-10"}
 | Name        | Old      | New      | Comment                                        |
 |:------------|:---------|:---------|:-----------------------------------------------|
 | prometheus  | 3.13.0   | 3.13.1   |                                                |
@@ -671,8 +783,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-07-08
-
+## 2026-07-08 {.update date="2026-07-08"}
 | Name                       | Old     | New     | Comment |
 |:---------------------------|:--------|:--------|:--------|
 | pg-hardstorage             | -       | 1.0.8   |         |
@@ -705,8 +816,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-07-04
-
+## 2026-07-04 {.update date="2026-07-04"}
 | Name                       | Old            | New            | Comment |
 |:---------------------------|:---------------|:---------------|:--------|
 | prometheus                 | 3.12.0         | 3.13.0         |         |
@@ -736,8 +846,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-07-01
-
+## 2026-07-01 {.update date="2026-07-01"}
 | Name                     | Old      | New      | Comment |
 |:-------------------------|:---------|:---------|:--------|
 | agentsview               | 0.32.1   | 0.34.5   |         |
@@ -782,8 +891,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-06-12
-
+## 2026-06-12 {.update date="2026-06-12"}
 | Name                       | Old      | New      | Comment                                        |
 |:---------------------------|:---------|:---------|:-----------------------------------------------|
 | prometheus                 | 3.11.3   | 3.12.0   |                                                |
@@ -835,8 +943,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-05-11
-
+## 2026-05-11 {.update date="2026-05-11"}
 | Name                     | Old      | New      | Comment                                        |
 |:-------------------------|:---------|:---------|:-----------------------------------------------|
 | victoria-metrics         | 1.142.0  | 1.143.0  |                                                |
@@ -869,8 +976,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-05-01
-
+## 2026-05-01 {.update date="2026-05-01"}
 | Name                     | Old            | New      | Comment                                    |
 |:-------------------------|:---------------|:---------|:-------------------------------------------|
 | prometheus               | 3.11.2         | 3.11.3   |                                            |
@@ -902,8 +1008,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-04-25
-
+## 2026-04-25 {.update date="2026-04-25"}
 | Name                | Old     | New     | Comment                                    |
 |:--------------------|:--------|:--------|:-------------------------------------------|
 | grafana             | 13.0.0  | 13.0.1  | direct-download metadata refresh           |
@@ -924,8 +1029,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-04-19
-
+## 2026-04-19 {.update date="2026-04-19"}
 | Name                       | Old             | New            | Comment                                                 |
 |:---------------------------|:----------------|:---------------|:--------------------------------------------------------|
 | victoria-logs              | 1.49.0          | 1.50.0         |                                                         |
@@ -954,8 +1058,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-04-14
-
+## 2026-04-14 {.update date="2026-04-14"}
 | Name                       | Old            | New             | Comment                                      |
 |:---------------------------|:---------------|:----------------|:---------------------------------------------|
 | prometheus                 | 3.10.0         | 3.11.2          |                                              |
@@ -1008,8 +1111,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-03-21
-
+## 2026-03-21 {.update date="2026-03-21"}
 | Name                     | Old            | New            | Comment |
 |:-------------------------|:---------------|:---------------|:--------|
 | grafana                  | 12.4.0         | 12.4.1         |         |
@@ -1062,8 +1164,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-03-05
-
+## 2026-03-05 {.update date="2026-03-05"}
 | Name                     | Old            | New            | Comment |
 |:-------------------------|:---------------|:---------------|:--------|
 | asciinema                | 3.1.0          | 3.2.0          |         |
@@ -1088,8 +1189,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-02-26
-
+## 2026-02-26 {.update date="2026-02-26"}
 | Name                       | Old     | New     | Comment |
 |:---------------------------|:--------|:--------|:--------|
 | grafana                    | 12.3.3  | 12.4.0  |         |
@@ -1118,8 +1218,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-02-22
-
+## 2026-02-22 {.update date="2026-02-22"}
 | Name                     | Old     | New     | Comment |
 |:-------------------------|:--------|:--------|:--------|
 | victoria-metrics         | 1.135.0 | 1.136.0 |         |
@@ -1135,8 +1234,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-02-18
-
+## 2026-02-18 {.update date="2026-02-18"}
 | Name                       | Old            | New            | Comment |
 |:---------------------------|:---------------|:---------------|:--------|
 | grafana                    | 12.3.2         | 12.3.3         |         |
@@ -1164,8 +1262,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-02-12
-
+## 2026-02-12 {.update date="2026-02-12"}
 | Name                | Old     | New     | Comment |
 |:--------------------|:--------|:--------|:--------|
 | alertmanager        | 0.31.0  | 0.31.1  |         |
@@ -1179,8 +1276,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-02-08
-
+## 2026-02-08 {.update date="2026-02-08"}
 | Name                       | Old            | New            | Comment |
 |:---------------------------|:---------------|:---------------|:--------|
 | alertmanager               | 0.30.1         | 0.31.0         |         |
@@ -1224,8 +1320,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-01-25
-
+## 2026-01-25 {.update date="2026-01-25"}
 | Name                       | Old     | New      | Comment |
 |:---------------------------|:--------|:---------|:--------|
 | alertmanager               | 0.30.0  | 0.30.1   |         |
@@ -1247,8 +1342,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-01-16
-
+## 2026-01-16 {.update date="2026-01-16"}
 | Name                       | Old      | New      | Comment |
 |:---------------------------|:---------|:---------|:--------|
 | prometheus                 | 3.8.1    | 3.9.1    |         |
@@ -1277,8 +1371,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2026-01-08
-
+## 2026-01-08 {.update date="2026-01-08"}
 | Name          | Old    | New     | Comment                   |
 |:--------------|:-------|:--------|:--------------------------|
 | code          | -      | 1.107.0 | new                       |
@@ -1296,8 +1389,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2025-12-25
-
+## 2025-12-25 {.update date="2025-12-25"}
 | Name                | Old    | New    | Comment            |
 |:--------------------|:-------|:-------|:-------------------|
 | pig                 | 0.8.0  | 0.9.0  | routine update     |
@@ -1317,8 +1409,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2025-12-16
-
+## 2025-12-16 {.update date="2025-12-16"}
 | Name              | Old            | New            | Comment  |
 |:------------------|:---------------|:---------------|:---------|
 | victoria-metrics  | 1.131.0        | 1.132.0        |          |
@@ -1336,8 +1427,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2025-12-04
-
+## 2025-12-04 {.update date="2025-12-04"}
 | Name                    | Old     | New       | Comment |
 |:------------------------|:--------|:----------|:--------|
 | rustfs                  | -       | 1.0.0-a71 | new     |
@@ -1358,8 +1448,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2025-11-20
-
+## 2025-11-20 {.update date="2025-11-20"}
 | Name                       | Old     | New     | Comment        |
 |:---------------------------|:--------|:--------|:---------------|
 | pgschema                   | -       | 1.4.2   | new            |
@@ -1386,8 +1475,7 @@ Local build batch; all downloads used the port 8118 proxy. This entry does not i
 
 
 
-## 2025-11-08
-
+## 2025-11-08 {.update date="2025-11-08"}
 MinIO no longer provider binary packages, pigsty will take over it since this release.
 
 | Name                       |   Old   |   New   | Comment |
@@ -1416,8 +1504,7 @@ MinIO no longer provider binary packages, pigsty will take over it since this re
 
 
 
-## 2025-10-18
-
+## 2025-10-18 {.update date="2025-10-18"}
 | Name                       |      Old       |      New       | Comment |
 |:---------------------------|:--------------:|:--------------:|:--------|
 | prometheus                 |     3.5.0      |     3.6.0      |         |
@@ -1445,8 +1532,7 @@ MinIO no longer provider binary packages, pigsty will take over it since this re
 
 
 
-## 2025-08-15
-
+## 2025-08-15 {.update date="2025-08-15"}
 | Name                       |   Old   |   New   | Comment |
 |:---------------------------|:-------:|:-------:|:--------|
 | grafana                    | 12.0.0  | 12.1.0  |         |
@@ -1469,8 +1555,7 @@ MinIO no longer provider binary packages, pigsty will take over it since this re
 
 
 
-## 2025-07-24
-
+## 2025-07-24 {.update date="2025-07-24"}
 | Name     | Old |         New          | Comment                    |
 |:---------|:---:|:--------------------:|:---------------------------|
 | FerretDB |  -  |        2.4.0         | work with documentdb 1.105 |
@@ -1483,8 +1568,7 @@ MinIO no longer provider binary packages, pigsty will take over it since this re
 
 
 
-## 2025-07-16
-
+## 2025-07-16 {.update date="2025-07-16"}
 | Name                       |   Old   |   New   | Comment                      |
 |:---------------------------|:-------:|:-------:|:-----------------------------|
 | genai-toolbox              |  0.8.0  |  0.9.0  | MCP toolbox for various DBMS |
@@ -1504,8 +1588,7 @@ MinIO no longer provider binary packages, pigsty will take over it since this re
 
 
 
-## 2025-07-04
-
+## 2025-07-04 {.update date="2025-07-04"}
 | Name                       |   Old   |   New   | Comment |
 |:---------------------------|:-------:|:-------:|:--------|
 | prometheus                 |  3.4.1  |  3.4.2  | -       |
@@ -1530,8 +1613,7 @@ MinIO no longer provider binary packages, pigsty will take over it since this re
 
 
 
-## 2025-06-01
-
+## 2025-06-01 {.update date="2025-06-01"}
 | Name                    | Old |   New   | Comment |
 |:------------------------|:---:|:-------:|:--------|
 | grafana                 |  -  | 12.0.1  | -       |
@@ -1548,8 +1630,7 @@ MinIO no longer provider binary packages, pigsty will take over it since this re
 
 
 
-## 2025-05-22
-
+## 2025-05-22 {.update date="2025-05-22"}
 | Name                       | Old |      New       | Comment                         |
 |:---------------------------|:---:|:--------------:|:--------------------------------|
 | dblab                      |  -  |     0.32.0     | -                               |
@@ -1580,8 +1661,7 @@ MinIO no longer provider binary packages, pigsty will take over it since this re
 
 
 
-## 2025-04-23
-
+## 2025-04-23 {.update date="2025-04-23"}
 | Name                | Old |      New       | Comment |
 |:--------------------|:---:|:--------------:|:--------|
 | mtail               |  -  |     3.0.8      | new     |
@@ -1603,8 +1683,7 @@ MinIO no longer provider binary packages, pigsty will take over it since this re
 
 
 
-## 2025-04-05
-
+## 2025-04-05 {.update date="2025-04-05"}
 | Name             | Old |      New       | Comment |
 |:-----------------|:---:|:--------------:|:--------|
 | pig              |  -  |     0.3.4      | -       |
@@ -1625,8 +1704,7 @@ MinIO no longer provider binary packages, pigsty will take over it since this re
 
 
 
-## 2025-03-23
-
+## 2025-03-23 {.update date="2025-03-23"}
 | Name                | Old |  New   | Comment |
 |:--------------------|:---:|:------:|:--------|
 | etcd                |  -  | 3.5.20 | -       |
@@ -1638,8 +1716,7 @@ MinIO no longer provider binary packages, pigsty will take over it since this re
 
 
 
-## 2025-03-17
-
+## 2025-03-17 {.update date="2025-03-17"}
 | Name                       | Old |   New   | Comment |
 |:---------------------------|:---:|:-------:|:--------|
 | kafka                      |  -  |  4.0.0  | -       |
@@ -1670,8 +1747,7 @@ MinIO no longer provider binary packages, pigsty will take over it since this re
 
 
 
-## 2025-02-12
-
+## 2025-02-12 {.update date="2025-02-12"}
 | Name                |      Old       |      New       | Comment |
 |:--------------------|:--------------:|:--------------:|:--------|
 | pushgateway         |     1.10.0     |     1.11.0     | -       |
@@ -1697,8 +1773,7 @@ MinIO no longer provider binary packages, pigsty will take over it since this re
 
 
 
-## 2024-11-19
-
+## 2024-11-19 {.update date="2024-11-19"}
 | Name                |   Old   |   New   | Comment |
 |:--------------------|:-------:|:-------:|:--------|
 | Prometheus          | 2.54.0  |  3.0.0  | -       |

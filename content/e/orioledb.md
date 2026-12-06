@@ -3,21 +3,23 @@ title: "orioledb"
 linkTitle: "orioledb"
 description: "OrioleDB, the next generation transactional engine"
 weight: 2910
+pgext_generated: true
 categories: ["FEAT"]
+packaged: true
 languages: ["C"]
-licenses: ["Apache-2.0 OR PostgreSQL"]
+licenses: ["PostgreSQL"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**orioledb**](https://github.com/orioledb/orioledb) : OrioleDB, the next generation transactional engine
+[**orioledb**](https://github.com/orioledb/orioledb) · OrioleDB, the next generation transactional engine
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **2910** | {{< badge content="orioledb" link="https://github.com/orioledb/orioledb" >}} | {{< ext "orioledb" >}} | `1.10` | {{< category "FEAT" >}} | {{< license "Apache-2.0 OR PostgreSQL" >}} | {{< language "C" >}} |
+| **2910** | {{< badge content="orioledb" link="https://github.com/orioledb/orioledb" >}} | {{< ext "orioledb" >}} | `1.10` | {{< category "FEAT" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 
@@ -38,30 +40,30 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.10` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "red" >}} {{< bg "14" "" "red" >}} | `orioledb` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.10.2` | {{< bg "18" "orioledb-18" "green" >}} {{< bg "17" "orioledb-17" "green" >}} {{< bg "16" "orioledb-16" "green" >}} {{< bg "15" "orioledb-15" "red" >}} {{< bg "14" "orioledb-14" "red" >}} | `orioledb-$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.10.1` | {{< bg "18" "orioledb-18" "green" >}} {{< bg "17" "orioledb-17" "green" >}} {{< bg "16" "orioledb-16" "green" >}} {{< bg "15" "orioledb-15" "red" >}} {{< bg "14" "orioledb-14" "red" >}} | `orioledb-$v` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.10` | {{< bg "19" "" "red" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "red" >}} | `orioledb` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.10.3` | {{< bg "19" "orioledb-19" "red" >}} {{< bg "18" "orioledb-18" "green" >}} {{< bg "17" "orioledb-17" "green" >}} {{< bg "16" "orioledb-16" "green" >}} {{< bg "15" "orioledb-15" "red" >}} | `orioledb-$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.10.3` | {{< bg "19" "orioledb-19" "red" >}} {{< bg "18" "orioledb-18" "green" >}} {{< bg "17" "orioledb-17" "green" >}} {{< bg "16" "orioledb-16" "green" >}} {{< bg "15" "orioledb-15" "red" >}} | `orioledb-$v` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} | {{< bg "N/A" "orioledb-14 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} | {{< bg "N/A" "orioledb-14 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} | {{< bg "N/A" "orioledb-14 : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} | {{< bg "N/A" "orioledb-14 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} | {{< bg "N/A" "orioledb-14 : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} | {{< bg "N/A" "orioledb-14 : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} | {{< bg "N/A" "orioledb-14 : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} | {{< bg "N/A" "orioledb-14 : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} | {{< bg "N/A" "orioledb-14 : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} | {{< bg "N/A" "orioledb-14 : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} | {{< bg "N/A" "orioledb-14 : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} | {{< bg "N/A" "orioledb-14 : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} | {{< bg "N/A" "orioledb-14 : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} | {{< bg "N/A" "orioledb-14 : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} | {{< bg "N/A" "orioledb-14 : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} | {{< bg "N/A" "orioledb-14 : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "orioledb-19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "orioledb-19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "N/A" "orioledb-19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "N/A" "orioledb-19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "N/A" "orioledb-19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "N/A" "orioledb-19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "N/A" "orioledb-19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "N/A" "orioledb-19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "N/A" "orioledb-19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "N/A" "orioledb-19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "N/A" "orioledb-19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "N/A" "orioledb-19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "N/A" "orioledb-19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "N/A" "orioledb-19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "N/A" "orioledb-19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "N/A" "orioledb-19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.10.3" "orioledb-16 : AVAIL 1" "green" >}} | {{< bg "N/A" "orioledb-15 : N/A 0" "gray" >}} |
 {.matrix .wide .expand}
 
 
@@ -140,7 +142,10 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/orioledb/orioledb" title="Repository" icon="github" subtitle="github.com/orioledb/orioledb" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="orioledb-1.10.2.tar.gz postgres-patches16_50.tar.gz postgres-patches17_23.tar.gz postgres-patches18_4.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/orioledb-1.10.3.tar.gz" title="Source file" icon="clipboard-list" subtitle="orioledb-1.10.3.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/postgres-patches16_50.tar.gz" title="Source file" icon="clipboard-list" subtitle="postgres-patches16_50.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/postgres-patches17_23.tar.gz" title="Source file" icon="clipboard-list" subtitle="postgres-patches17_23.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/postgres-patches18_4.tar.gz" title="Source file" icon="clipboard-list" subtitle="postgres-patches18_4.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -160,7 +165,7 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install orioledb;		# install via package name, for the active PG version
+pig install orioledb;		# install by package name
 
 pig install orioledb -v 18;   # install for PG 18
 pig install orioledb -v 17;   # install for PG 17

@@ -6,7 +6,7 @@ weight: 200
 
 Check [PGSQL Repo](/repo/pgsql) to learn how to use the PGSQL YUM repo.
 
-## 2026-12-05
+## 2026-12-05 {.update date="2026-12-05"}
 
 Rocky Linux 8, 9 and 10 on both architectures. EL8 provides stock PostgreSQL through PG18. The new PG19 IvorySQL kernel is independent. pg_lake and pg_stat_ch require EL9 or later.
 
@@ -28,8 +28,520 @@ Rocky Linux 8, 9 and 10 on both architectures. EL8 provides stock PostgreSQL thr
 | pg_lake | 3.7.3 | 3.7.4 | PG16–19. Installs eight SQL extensions and pgduck_server. Existing 3.7.3 Parquet files remain readable. |
 {.wide .expand}
 
-## 2026-11-10
+## 2026-12-02 {.update date="2026-12-02"}
 
+Rocky Linux 8, 9 and 10 on both architectures. EL8 covers through PG18.
+
+| Name | Old | New | Comment |
+| :--- | :---: | :---: | :--- |
+| pg_cardano | 1.2.0 | 1.2.1 | PG15–19. In-place SQL upgrade verified. |
+| pgx_ulid | 0.2.3 | 0.3.0 | PG15–19. Upstream provides no SQL update path from 0.2.3. |
+| pg_nanotime | 0.3.0 | 0.4.0 | PG17–19. Preserves nanoseconds across package upgrade. |
+| pldebugger | 1.10 | 1.11 | PG19 gap builds. PG15–18 continue to use PGDG. |
+| pg_strict | 1.0.5 | 1.1.0 | PG15–19. Upstream provides no SQL update path from 1.0.5. |
+| groonga | 16.1.5 | 16.1.8 | Built with Arrow 25.0.1 and the MeCab tokenizer. |
+| pgroonga | 4.1.0 | 4.1.0 | Rebuilt against Groonga 16.1.8. Release 5 on EL9 and 3 on EL8/10. |
+| ivorysql-18-contrib | 5.6 | 5.6 | Rebuilt embedded PGroonga 4.0.9 against Groonga 16.1.8. Release 2 on EL8 and 3 on EL9/10. |
+| haproxy | 3.4.8 | 3.4.9 | Fixed an HTTP/3 worker crash and HTTP/2 backend connection leaks. QUIC listeners on OpenSSL compatibility builds require `limited-quic` in the `global` section. |
+{.wide .expand}
+
+## 2026-11-28 {.update date="2026-11-28"}
+Built on Rocky Linux 9.9 and 10.3 for x86_64 and aarch64. PG-Strom supports x86_64 only. Babelfish also covers EL8 on both architectures. On EL8, remove TLS 1.2 cipher names from `ssl_tls13_ciphers` before restarting.
+
+| Name | Old | New | Comment |
+| :--- | :---: | :---: | :--- |
+| babelfish-18 | 6.2.0-1PGSTY | 6.2.0-2PGSTY | TDS accepts the default PostgreSQL 18 TLS groups and applies separate TLS 1.2 and 1.3 cipher settings. |
+| ivorysql-18-contrib | 5.6-1PGSTY | 5.6-2PGSTY | PostGIS raster now links to GDAL 3.13. |
+| pg_strom | 6.1-1PGSTY | 6.1-2PGSTY | PG15–18, x86_64. Installation uses the NVIDIA CUDA and Apache Arrow repositories for CUDA 13.1 and Arrow 23. |
+| pg_variables | - | 1.2.5-2PGSTY | Added PG19. All four upstream regression tests passed. |
+| pgbson | 2.2.0-1PGSTY | 2.2.0-2PGSTY | PG15–18. The postgresbson RPM links to libbson 1 on EL9 and libbson 2 on EL10. |
+| pgedge-17 | 17.12-2PGSTY | 17.12-3PGSTY | Provides the previous lolor_17, snowflake_17 and spock_17 package names. |
+| pgelog | 1.0.2-1PGSTY | 1.0.2-2PGSTY | Rebuilt the PG19 noarch package with pg_variables_19 available. |
+{.wide .expand}
+
+Both architectures of EL9 and EL10 dropped `duckdb_fdw_14`, `rdkit_14`, `pg_later_13`, and `pg_schedoc_13` because of missing dependencies. EL10 also dropped `postgresbson_14` on both architectures and `pg_strom_14` on x86_64.
+
+These five extensions cover x86_64 and aarch64 on EL8.10 (PG15–18) and EL9.9 and EL10.3 (PG15–19), subject to the ranges below.
+
+| Name | Old | New | Comment |
+| :--- | :---: | :---: | :--- |
+| iban | - | 1.2.0 | PG15–18. International Bank Account Number type with checksum validation. |
+| pg_plan_guard | - | 1.1.12 | PG19. Tracks query plan drift using pg_plan_advice. |
+| pg_promise_guard | - | 0.2.11 | PG15–19. Checks database constraints and other declared guarantees. |
+| pgq_node | - | 3.5 | PG15–19. The node package depends on the PGDG pgq RPM for the same PostgreSQL major. |
+| postcode | - | 2.1.1 | PG15–19. UK postcode type with prefix searches and indexing. |
+{.wide .expand}
+
+## 2026-11-27 {.update date="2026-11-27"}
+| Name | Old | New | Comment |
+| :--- | :---: | :---: | :--- |
+| pg_agent_gate | 0.4.3 | 0.4.4 | PG18–19 |
+| pg_grammar_guard | 0.4.9 | 0.4.10 | PG15–19 |
+| pg_lake | 3.7.1 | 3.7.3 | PG16–19 |
+| pg_later | 0.4.0 | 0.5.0 | PG15–19 |
+| pg_living_assertions | 0.5.10 | 0.5.11 | PG15–19 |
+| pg_parquet | 0.6.1 | 0.6.2 | PG15–19 |
+| pg_render | 0.1.3 | 0.1.4 | PG15–19 |
+| pg_tzf | 0.3.1 | 0.4.0 | PG15–19 |
+| pg_uint128 | 1.3.0 | 1.4.0 | PG15–19 |
+| pgs3 | 0.1.1 | 0.1.2 | PG17–19 |
+| preprepare | 0.9 | 0.10 | PG15–19, EL9/10 |
+| rdkit | 202609.2 | 202609.3 | PG15–18 |
+| timescaledb_toolkit | 1.28.0 | 1.29.0 | PG16–19 |
+| valkey | 9.2.0 | 9.2.1 | Standalone service |
+
+## 2026-11-26 {.update date="2026-11-26"}
+| Name | Old | New | Comment |
+| :--- | :---: | :---: | :--- |
+| jev | 0.2.1 | 0.2.1 | +PG18 on EL8, EL9 and EL10 (both architectures) |
+
+## 2026-11-25 {.update date="2026-11-25"}
+| Name                      |              Old               |      New       | Comment                             |
+| :------------------------ | :----------------------------: | :------------: | :---------------------------------- |
+| acdat                     |             0.1.1              |     0.1.1      | +PG19                               |
+| address_standardizer      |             3.7.0              |     3.7.0      | +PG19, PGDG                         |
+| addressing_dictionary     |              1.1               |      1.1       | +PG19                               |
+| age                       |            1.8.0-1             |    1.8.0-2     | PG18, bitcode in main               |
+| aggs_for_arrays           |             1.3.3              |     1.3.3      | +PG19                               |
+| aggs_for_vecs             |             1.4.1              |     1.4.1      | PG19 numeric arithmetic             |
+| argm                      |             1.1.1              |     1.1.1      | +PG19                               |
+| asn1oid                   |             1.6-2              |     1.6-3      | +PG19, bitcode in main              |
+| aws_s3                    |             0.0.1              |     0.0.1      | +PG19                               |
+| block_copy_command        |            0.1.5-1             |    0.1.5-4     | pgrx 0.20.1                         |
+| cat_tools                 |             0.4.0              |     0.4.0      | +PG19                               |
+| cgal54                    |             5.4.2              |     5.4.2      | EL8 recipe target retired           |
+| chkpass                   |              1.0               |      1.0       | +PG19                               |
+| citus                     |             14.3.0             |     14.3.0     | PG16–18, checksum changed           |
+| codesystem                |             0.2.1              |     0.2.1      | PG19 C11 build                      |
+| colnames                  |             1.7.1              |     1.7.1      | +PG19                               |
+| column_encrypt            |              4.0               |      4.0       | +PG19                               |
+| containerd.io             |            2.4.2-3             |    2.4.2-4     |                                     |
+| count_distinct            |             3.0.2              |     3.0.2      | +PG19, PGDG                         |
+| credcheck                 |              6.0               |      6.0       | +PG19, PGDG                         |
+| cri-dockerd               |             0.3.14             |     0.3.26     | x86_64, EL8 update, EL9 added       |
+| cron_utils                |             0.1.0              |     0.1.0      | +PG19                               |
+| cryptint                  |             1.0.0              |     1.0.0      | +PG19                               |
+| currency                  |             0.0.6              |    0.0.6-2     | pg_currency, same Git snapshot      |
+| data_historization        |             1.1.0              |     1.1.0      | +PG19                               |
+| datasketches              |             1.7.0              |     1.7.0      | +PG19, C++14 build                  |
+| db2fce                    |             0.0.17             |     0.0.17     | +PG19                               |
+| db_migrator               |             1.0.0              |     1.0.0      | +PG19                               |
+| dbt2                      |             0.62.0             |     0.62.0     | PG17–19 recipe, EL from PGDG        |
+| ddl_historization         |             1.0.0              |    1.0.0-2     | +PG19, same Git snapshot            |
+| ddlx                      |              0.31              |      0.32      | +PG19, omit internal triggers       |
+| ddsketch                  |             1.0.1              |     1.0.1      | +PG19                               |
+| decoder_raw               |              1.0               |    1.0.0-1     | +PG19, same decoder snapshot        |
+| decoderbufs               |             3.7.0              |     3.7.1      | PG19 plugin registration required   |
+| docker-buildx-plugin      |             0.38.1             |     0.39.1     |                                     |
+| docker-ce                 |             29.9.2             |     29.9.3     |                                     |
+| docker-ce-cli             |             29.9.2             |     29.9.3     |                                     |
+| docker-ce-rootless-extras |             29.9.2             |     29.9.3     |                                     |
+| docker-compose-plugin     |             5.7.0              |     5.7.2      |                                     |
+| documentdb                |              1.0               |      1.2       | PG16–19, PG15 extension only        |
+| duckdb_fdw                |            2.0.2-1             |    2.0.2-2     | PG15–19, DuckDB 2.0.1               |
+| edtf_postgres             |             1.3.2              |     2.0.0      | PG15–19, date bounds changed        |
+| emaj                      |             5.0.1              |     5.0.1      | +PG19, PGDG                         |
+| encsearch                 |            0.1.1-1             |    0.1.1-2     | pgrx 0.20.1                         |
+| etcd_fdw                  |             0.0.1              |     0.0.1      | pgrx 0.20.1                         |
+| external_file             |              1.2               |      1.2       | +PG19                               |
+| fbsql                     |             0.1.0              |     0.1.0      | PG16–19                             |
+| firebird_fdw              |             1.4.2              |     1.4.2      | +PG19                               |
+| first_last_agg            |             0.1.4              |     0.1.4      | +PG19                               |
+| floatfile                 |             1.3.1              |     1.3.1      | +PG19                               |
+| floatvec                  |             1.1.1              |     1.1.1      | +PG19                               |
+| fsm_core                  |             1.1.0              |     1.2.0      | +PG19, requires pg_cron             |
+| gdal38                    |             3.8.5              |     3.8.5      | EL8 recipe target retired           |
+| geoip                     |             0.4.0              |    0.4.0-2     | +PG19, same Git snapshot            |
+| graphblas                 |             10.5.2             |     10.5.3     | LAGraph and OneSparse dependency    |
+| h3                        |             4.5.0              |     4.5.0      | PG17–19                             |
+| haproxy                   |             3.4.7              |     3.4.8      |                                     |
+| hashtypes                 |             0.1.5              |     0.1.5      | PG19 varlena API                    |
+| hdr_histogram             |             1.0.0              |     1.0.0      | +PG19                               |
+| hunspell_*                |              1.0               |      1.0       | +PG19, 10 dictionaries              |
+| hydra                     |            1.1.2-1             |    1.1.2-2     | PG15–16, bitcode in main            |
+| icu_ext                   |             1.11.0             |     1.11.0     | +PG19, PGDG                         |
+| imgsmlr                   |              1.0               |    1.0.0-1     | +PG19, same Git snapshot            |
+| index_advisor             |             0.2.1              |     0.2.1      | +PG19                               |
+| is_jsonb_valid            |             0.1.4              |     0.1.4      | +PG19                               |
+| istore                    |             0.1.12             |     0.1.12     | +PG19                               |
+| jdbc_fdw                  |             0.5.0              |     0.5.0      | PG19 compat patch                   |
+| jev                       |             0.2.1              |     0.2.1      | PG15–17, +PG19                      |
+| jsonschema                |            0.1.11-1            |    0.1.11-2    | pgrx 0.20.1                         |
+| kafgres                   |             0.3.2              |     0.3.3      | PG15–19, PG19 logical decoding      |
+| kafka_fdw                 |             0.0.3              |    0.0.3-3     | PG19 tuplestore, same snapshot      |
+| keepalived                |            2.4.3-1             |    2.4.3-3     | EL9.9/10.3, PGDG rev 3              |
+| lagraph                   |             1.2.2              |     1.2.2      | Rebuilt with GraphBLAS 10.5.3       |
+| lead                      |            1.0.6-1             |    1.0.6-2     | PG17–19, PG19 planner hook          |
+| libduckdb                 |             1.5.5              |     1.5.6      | Held for upstream debug symbols     |
+| libpgfeutils15            |             15.19              |     15.20      | Update frontend static library      |
+| libpgfeutils16            |             16.15              |     16.16      | Update frontend static library      |
+| libpgfeutils17            |             17.11              |     17.12      | Update frontend static library      |
+| libpgfeutils18            |              18.6              |      18.7      | Update frontend static library      |
+| libx509pq                 |              1.3               |      1.3       | +PG19                               |
+| log_fdw                   |              1.5               |      1.5       | +PG19                               |
+| logical_ddl               |             0.1.0              |     0.1.0      | PG19 compat patch                   |
+| login_hook                |              1.9               |      1.9       | +PG19                               |
+| lolor                     |             1.2.3              |     1.2.3      | Rebuilt for pgEdge 15–18            |
+| lower_quantile            |             1.0.3              |     1.0.3      | +PG19                               |
+| macavity                  |             0.2.0              |     0.2.1      | PG19 server headers                 |
+| md5hash                   |             1.0.1              |     1.0.1      | +PG19                               |
+| mimeo                     |             1.5.1              |     1.5.1      | +PG19                               |
+| mobilitydb                |             1.3.1              |     1.3.2      | +PG19, geometry checks              |
+| mongo_fdw                 |             5.5.3              |     5.5.3      | +PG19, libmongoc 2, legacy EJSON    |
+| nginx                     |             1.31.8             |    1.31.10     | Mainline                            |
+| nginx-module-acme         |          1.31.8+0.4.1          | 1.31.10+0.4.2  | Matches NGINX build                 |
+| nominatim_fdw             |              2.3               |      2.3       | +PG19, PGDG                         |
+| numeral                   |             1.3-6              |     1.3-7      | +PG19, bitcode in main              |
+| oai_fdw                   |             1.16.0             |     1.16.0     | +PG19                               |
+| omni_*                    | 20250120 / 20250507 / 20251108 |    20260212    | PG15–18, PG19 deparser pending      |
+| omnisketch                |             1.0.2              |     1.0.2      | PG19 server headers                 |
+| onesparse                 |             1.0.0              |     1.0.0      | GraphBLAS 10.5.3, LAGraph 1.2.2     |
+| online_advisor            |              1.0               |      1.0       | PG15–18, PG19 deferred              |
+| openhalodb-18             |              18.6              |     18.6.1     | Recipe only, aux_mysql 1.9          |
+| openhalodb-19             |               -                |     19.0.0     | aux_mysql 2.0 on EL9/10             |
+| pagevis                   |              0.1               |      0.1       | +PG19                               |
+| parray_gin                |             1.5.0              |     1.5.0      | +PG19                               |
+| passwordcheck_cracklib    |             3.2.1              |     3.2.1      | +PG19                               |
+| passwordpolicy            |             2.0.6              |     2.0.6      | +PG19, PGDG                         |
+| pdu                       |           3.0.25.12            |  3.0.25.12-2   | PG15–18 CLI, same snapshot          |
+| percona-telemetry-agent   |             1.0.3              |       -        | Withdrawn                           |
+| periods                   |             1.2.3              |     1.2.3      | +PG19                               |
+| permuteseq                |             1.2.2              |     1.2.2      | PG19 tuple headers                  |
+| pg4ml                     |              2.0               |      2.0       | +PG19                               |
+| pg_accumulator            |             1.2.0              |     1.2.0      | +PG19                               |
+| pg_acl                    |             1.0.4              |     1.0.4      | +PG19                               |
+| pg_adhoc                  |              19.0              |      19.0      | PG18–19 tools, PG19 static libs     |
+| pg_agent_gate             |             0.4.1              |     0.4.3      | PG18–19, pgrx 0.20.1                |
+| pg_ai_query               |             0.1.1              |     0.1.1      | EL9/10 PG19 build fix               |
+| pg_anon                   |            3.3.2-1             |    3.3.2-2     | PG15–19, trust anon for masking     |
+| pg_arraymath              |              1.1               |    1.1.0-1     | +PG19, same Git snapshot            |
+| pg_ash                    |              1.5               |      1.5       | PG19 recipe, PG14–18 at 1.2         |
+| pg_auditor                |              0.3               |    0.3.0-1     | +PG19, same Git snapshot            |
+| pg_auth_mon               |              5.0               |      5.0       | +PG19, PGDG                         |
+| pg_background             |             2.0.4              |     2.0.5      | +PG19, PGDG, pre-PID exits          |
+| pg_base36                 |             1.1.1              |     1.1.1      | +PG19                               |
+| pg_base58                 |            0.0.1-2             |    0.0.1-5     | pgrx 0.20.1                         |
+| pg_base62                 |             0.0.1              |     0.0.1      | +PG19                               |
+| pg_bestmatch              |            0.0.2-1             |    0.0.2-4     | pgrx 0.20.1                         |
+| pg_bigm                   |              1.2               |      1.2       | PG15–19, Nov 18 release, PGDG       |
+| pg_bikram_sambat          |             0.1.0              |     0.1.0      | +PG19                               |
+| pg_biscuit                |             3.1.0              |     3.1.1      | PG16–19, upstream SQL files         |
+| pg_bulkload               |             3.1.23             |     3.1.23     | PG15–18, PG19 deferred              |
+| pg_byteamagic             |             0.2.4              |     0.2.4      | +PG19                               |
+| pg_bzip                   |             1.0.0              |     1.0.0      | PG19 varlena headers                |
+| pg_cardano                |            1.2.0-1             |    1.2.0-4     | pgrx 0.20.1                         |
+| pg_cheat_funcs            |              1.0               |      1.0       | PG15–18, PG19 deferred              |
+| pg_checksums              |              1.4               |      1.4       | +PG19, PGDG                         |
+| pg_circuit                |             0.1.0              |     0.1.0      | PG16–18, checksum changed           |
+| pg_cjk_parser             |             0.1.0              |     0.1.0      | PG15–18, PG19 deferred              |
+| pg_clickhouse             |             0.11.1             |     0.11.1     | +PG19                               |
+| pg_column_tetris          |             0.1.0              |     0.1.0      | +PG19                               |
+| pg_command_fw             |            0.1.0-1             |    0.1.0-4     | pgrx 0.20.1                         |
+| pg_convert                |            0.1.0-1             |    0.1.0-4     | pgrx 0.20.1                         |
+| pg_cooldown               |              0.1               |      0.1       | +PG19                               |
+| pg_country                |             0.0.4              |     0.0.4      | +PG19                               |
+| pg_crash                  |              0.3               |      0.3       | +PG19                               |
+| pg_csv                    |             1.0.2              |     1.0.2      | +PG19, PGDG                         |
+| pg_curl                   |             2.5.0              |     2.5.0      | +PG19                               |
+| pg_datasentinel           |              1.0               |      1.0       | PG15–18, PG19 tests failed          |
+| pg_dbms_metadata          |             1.0.0              |     1.1.0      | PG15/18/19, PGDG, enum/overload DDL |
+| pg_describe               |             1.0.0              |     1.0.0      | PG19 tuplestore API                 |
+| pg_dirtyread              |              2.8               |      2.8       | +PG19                               |
+| pg_disorder               |             0.1.0              |     0.1.0      | PG19 compat patch                   |
+| pg_dispatch               |             0.1.5              |     0.1.5      | EL9/10 both arches +PG19            |
+| pg_drop_events            |             0.1.0              |     0.1.0      | +PG19                               |
+| pg_duckdb                 |             1.2.0              |     1.2.2      | DuckDB 2.0.1, SQL from 1.2.1        |
+| pg_ducklake               |            1.0.3-1             |    1.0.3-2     | PG15–18, source build fix           |
+| pg_durable                |            0.2.9-1             |    0.2.9-2     | pgrx 0.20.1                         |
+| pg_duration               |             1.0.2              |     1.0.2      | PG17–19                             |
+| pg_ecdsa                  |              1.0               |      1.0       | +PG19                               |
+| pg_emailaddr              |              0-3               |      0-4       | +PG19, bitcode in main              |
+| pg_enigma                 |            0.5.0-1             |    0.5.0-4     | pgrx 0.20.1                         |
+| pg_envvar                 |             1.0.1              |     1.0.1      | +PG19                               |
+| pg_eviltransform          |             0.0.7              |     0.0.9      | PG15–19, pgrx 0.20.1                |
+| pg_explain_ui             |            0.0.2-4             |    0.0.2-5     | pgrx 0.20.1                         |
+| pg_extra_time             |             2.1.0              |     2.1.0      | +PG19, PGDG                         |
+| pg_fact_loader            |               -                |     2.0.1      | EL9/10 PG15–19 noarch gap fill      |
+| pg_failover_slots         |             1.2.1              |     1.2.1      | PG15–18, PG19 failover timed out    |
+| pg_filedump               |              19.0              |      19.0      | Both arches, checksum changed       |
+| pg_financial              |             1.0.1              |     1.0.1      | +PG19                               |
+| pg_fio                    |              1.0               |      1.0       | +PG19                               |
+| pg_flight_recorder        |             2.32.1             |     2.32.1     | +PG19                               |
+| pg_fsql                   |             1.1.0              |     1.1.0      | +PG19                               |
+| pg_fts                    |             1.16.0             |     1.18.1     | Fix broad BM25 Boolean filters      |
+| pg_geohash                |             1.0-4              |     1.0-5      | +PG19, bitcode in main              |
+| pg_grammar_guard          |             0.4.9              |     0.4.9      | +PG19                               |
+| pg_graphql                |            1.6.3-1             |    1.6.3-2     | pgrx 0.20.1                         |
+| pg_gzip                   |             1.1.1              |     1.1.1      | +PG19, PGDG                         |
+| pg_hashids                |              1.3               |      1.3       | +PG19                               |
+| pg_hashlib                |              1.1               |      1.1       | +PG19                               |
+| pg_html5_email_address    |             1.2.3              |     1.2.3      | +PG19                               |
+| pg_http                   |             1.7.2              |     1.7.2      | +PG19, PGDG                         |
+| pg_icu_parser             |             1.0.0              |     1.0.0      | +PG19                               |
+| pg_idkit                  |            0.4.0-1             |    0.4.0-4     | pgrx 0.20.1                         |
+| pg_improv                 |            0.14.0-1            |     0.15.0     | Upstream PG19 support               |
+| pg_incremental            |             1.6.1              |     1.6.1      | PG16–19                             |
+| pg_integrity_checksums    |             2.2.0              |     2.9.2      | XML and index checksums may change  |
+| pg_isok                   |             1.4.1              |     1.4.1      | +PG19                               |
+| pg_ivm                    |              1.17              |      1.17      | +PG19, PGDG                         |
+| pg_jieba                  |             2.0.1              |     2.0.1      | +PG19                               |
+| pg_json_diff              |              1.0               |      1.0       | +PG19                               |
+| pg_jsonschema             |             0.3.4              |     0.3.4      | pgrx 0.20.1                         |
+| pg_kazsearch              |            2.3.0-1             |    2.3.0-2     | PG16–19, pgrx 0.20.1                |
+| pg_kpart                  |              1.0               |      1.0       | PG19 planner hook                   |
+| pg_kv                     |            0.1.0-1             |    0.1.0-2     | pgrx 0.20.1                         |
+| pg_lake                   |             3.6.0              |     3.7.1      | PG16–19, 8 extensions at SQL 3.7    |
+| pg_later                  |            0.4.0-1             |    0.4.0-5     | pgrx 0.20.1                         |
+| pg_lease                  |             0.1.0              |     0.1.0      | +PG19                               |
+| pg_lexo                   |            0.6.1-1             |    0.6.1-2     | PG16–19, pgrx 0.20.1                |
+| pg_lion                   |             0.3.0              |     0.3.0      | PG16–19                             |
+| pg_liquid                 |             0.1.7              |     0.1.7      | +PG19                               |
+| pg_living_assertions      |             0.5.10             |     0.5.10     | +PG19                               |
+| pg_local_cache            |             3.1.0              |     3.1.0      | PG19 compat patch                   |
+| pg_math                   |             1.1.0              |     1.1.0      | +PG19                               |
+| pg_mentat                 |             1.20.0             |     1.22.0     | pgrx 0.20.1                         |
+| pg_meta                   |             0.4.0              |     0.4.0      | +PG19                               |
+| pg_mockable               |             1.1.0              |     1.1.0      | +PG19                               |
+| pg_money                  |            0.3.0-1             |    0.3.0-2     | pgrx 0.20.1                         |
+| pg_mooncake               |             0.3.0              |     0.3.4      | pg_duckdb ≥ 1.2.1, scanner 0.0.5    |
+| pg_nanotime               |             0.3.0              |     0.3.0      | PG19 tuple headers                  |
+| pg_net                    |         0.20.5 / 0.9.2         | 0.20.5 / 0.9.2 | +PG19, EL9 0.9.2, EL10 0.20.5       |
+| pg_noset                  |             0.3.0              |     0.3.0      | +PG19                               |
+| pg_oidc_validator_rust    |            0.1.0-2             |    0.1.0-3     | PG18–19, pgrx 0.20.1                |
+| pg_opencc                 |             0.1.0              |     0.1.0      | +PG19                               |
+| pg_orca                   |             1.0.0              |     1.1.0      | PG18–19, Xerces and optimizer fixes |
+| pg_orphaned               |              1.0               |    1.0.0-1     | +PG19, same Git snapshot            |
+| pg_parquet                |             0.5.1              |     0.6.1      | pgrx 0.20.1                         |
+| pg_partman                |             5.5.0              |     5.5.1      | +PG19, partition lock waits         |
+| pg_pathcheck              |             0.9.1              |     0.9.1      | PG17–18, PGSTY release tag          |
+| pg_permissions            |             1.4.1              |      1.6       | +PG19, PUBLIC privileges            |
+| pg_pinyin                 |             0.0.8              |     0.0.9      | pgrx 0.20.1                         |
+| pg_plan_filter            |             1.0.0              |     1.0.0      | PG19 planner hook                   |
+| pg_policy                 |             0.1.0              |     0.1.0      | +PG19                               |
+| pg_polyline               |            0.0.1-1             |    0.0.1-5     | pgrx 0.20.1                         |
+| pg_prefix                 |             1.2.11             |     1.2.11     | +PG19, PGDG                         |
+| pg_profile                |              4.16              |      4.16      | +PG19, PGDG                         |
+| pg_projection             |             1.0.0              |     1.0.0      | +PG19                               |
+| pg_protobuf               |              1.0               |      1.0       | +PG19                               |
+| pg_qos                    |             1.1.0              |     1.1.0      | PG19 compat patch                   |
+| pg_query_rewrite          |             0.0.5              |     0.0.5      | PG15–18, PG19 deferred              |
+| pg_random                 |             2.0.0              |     2.0.0      | +PG19                               |
+| pg_rational               |             0.0.3              |     0.0.3      | +PG19                               |
+| pg_readme                 |             0.7.1              |     0.7.1      | +PG19, PGDG                         |
+| pg_readonly               |             1.0.6              |     1.0.6      | +PG19, PGDG                         |
+| pg_redis_pubsub           |             0.0.1              |     0.0.1      | +PG19                               |
+| pg_regresql               |             2.1.0              |     2.2.1      | PG15–19, stats restore, PG19 hook   |
+| pg_relation_sql           |             0.2.2              |     0.2.2      | +PG19                               |
+| pg_relusage               |             1.0.2              |     1.0.2      | +PG19                               |
+| pg_render                 |            0.1.3-1             |    0.1.3-4     | pgrx 0.20.1                         |
+| pg_retry                  |             1.0.0              |     1.0.0      | PG17–19                             |
+| pg_rewrite                |              2.2               |      2.2       | +PG19, PGDG                         |
+| pg_roaringbitmap          |             1.3.0              |     1.3.0      | +PG19, PGDG                         |
+| pg_roast                  |              1.0               |      1.0       | +PG19                               |
+| pg_rrf                    |            0.0.3-1             |    0.0.3-4     | pgrx 0.20.1                         |
+| pg_rrule                  |             0.3.0              |     0.3.0      | +PG19                               |
+| pg_rusage                 |              1.0               |      1.0       | +PG19                               |
+| pg_savior                 |             0.1.0              |     0.1.0      | PG19 compat patch                   |
+| pg_schedoc                |             0.0.2              |    0.0.2-2     | +PG19, same Git snapshot            |
+| pg_search                 |             0.26.6             |     0.27.1     | PG15–18, OpenBLAS                   |
+| pg_semver                 |             0.42.0             |     0.43.0     | +PG19, PGDG, precheck SemVer        |
+| pg_session_jwt            |            0.5.0-1             |    0.5.0-3     | pgrx 0.20.1                         |
+| pg_similarity             |              1.0               |      1.0       | PG19 8-bit types                    |
+| pg_slug_gen               |             1.0.0              |     1.0.0      | +PG19                               |
+| pg_smtp_client            |            0.2.1-1             |    0.2.1-4     | pgrx 0.20.1                         |
+| pg_snakeoil               |              1.4               |      1.4       | +PG19, PGDG                         |
+| pg_sorted_heap            |             0.14.0             |     0.14.0     | PG16–18, PG19 deferred              |
+| pg_sqlog                  |              1.7               |    1.7.0-1     | +PG19, same Git snapshot            |
+| pg_stat_backtrace         |             1.0.0              |     1.0.0      | +PG19                               |
+| pg_stat_ch                |             0.4.0              |     0.4.2      | PG16–19, static lib debug info      |
+| pg_stat_monitor           |             2.4.0              |     2.4.1      | PG18–19 gaps, on-demand plans       |
+| pg_stat_plans             |             2.1.1              |     2.1.1      | PG16–19                             |
+| pg_stat_tcpinfo           |              1.1               |      1.1       | +PG19, PGDG                         |
+| pg_statecharts            |             0.1.0              |     0.2.0      | PG16–19, with pg_statecharts_dev    |
+| pg_statement_rollback     |              1.6               |      1.6       | PG19 compat patch                   |
+| pg_statkit                |            1.1.0-1             |    1.1.0-2     | pgrx 0.20.1                         |
+| pg_statvfs                |              1.0               |      1.0       | +PG19                               |
+| pg_statviz                |             1.2.1              |     1.2.1      | +PG19                               |
+| pg_stl                    |             1.0.0              |     1.0.0      | PG19 tuple headers                  |
+| pg_store_plans            |              1.10              |      1.10      | PG15–18, PG19 deferred              |
+| pg_strict                 |            1.0.5-1             |    1.0.5-4     | pgrx 0.20.1                         |
+| pg_strom                  |              3.5               |      6.1       | EL9/10 x86_64 PG15–18, PG14 at 3.5  |
+| pg_summarize              |            0.0.1-6             |    0.0.1-7     | pgrx 0.20.1                         |
+| pg_synonym                |             1.0.0              |     1.0.0      | +PG19                               |
+| pg_table_range            |            0.1.2-1             |    0.1.2-2     | PG16–19, pgrx 0.20.1                |
+| pg_task                   |             3.0.0              |     3.0.0      | +PG19                               |
+| pg_text_semver            |             1.2.1              |     1.2.1      | +PG19                               |
+| pg_textsearch             |             1.5.1              |     1.5.1      | PG19 limits headers                 |
+| pg_tiktoken               |             0.0.1              |    0.0.1-6     | pgrx 0.20.1, same snapshot          |
+| pg_tiktoken_c             |              1.1               |      1.1       | +PG19                               |
+| pg_timeseries             |             0.2.1              |     0.2.1      | +PG19                               |
+| pg_tle                    |             1.5.3              |     1.5.3      | +PG19, PGDG                         |
+| pg_tokenizer              |             1.1.0              |     1.3.0      | Faster cache, native tsvector       |
+| pg_tracing                |             0.1.3              |     0.1.3      | PG15–18, PG19 deferred              |
+| pg_track_optimizer        |             0.9.2              |     0.9.2      | PG17–18, PG19 deferred              |
+| pg_tre                    |             4.6.2              |     4.6.6      | Fix missing index matches           |
+| pg_trickle                |           0.108.3-1            |   0.108.3-2    | PG18–19, pgrx 0.20.1                |
+| pg_try_cast               |             1.0.0              |     1.0.0      | PG16–19                             |
+| pg_ttl_index              |             3.0.0              |     3.0.0      | +PG19                               |
+| pg_turbovec               |             2.15.0             |     2.16.4     | Fix index transactions and recovery |
+| pg_typeid                 |            0.4.1-1             |    0.4.1-2     | pgrx 0.20.1                         |
+| pg_tzf                    |            0.3.1-1             |    0.3.1-2     | pgrx 0.20.1                         |
+| pg_uint128                |             1.2.0              |     1.3.0      | +PG19, fix commutators              |
+| pg_upless                 |             0.0.3              |     0.0.3      | +PG19                               |
+| pg_uri                    |           1.20251029           |   1.20251029   | +PG19, PGDG                         |
+| pg_utl_smtp               |              2.0               |      2.0       | +PG19, PGDG                         |
+| pg_uuid_v8                |             1.1.0              |     1.1.0      | +PG19                               |
+| pg_variables              |            1.2.5-1             |    1.2.5-2     | PG15–18, record copy and EL8 fixes  |
+| pg_vault                  |             0.3.2              |     0.3.2      | +PG19                               |
+| pg_vault_tde              |             1.7.2              |     1.7.2      | EL9/10, checksum changed            |
+| pg_vectorize              |            0.27.1-1            |    0.27.1-2    | pgrx 0.20.1                         |
+| pg_vectorsearch           |             0.1.0              |     0.2.0      | PG18–19, unversioned library        |
+| pg_wait_sampling          |             1.1.11             |     1.1.11     | +PG19, PGDG                         |
+| pg_warren                 |            0.8.0-1             |    0.8.0-2     | pgrx 0.20.1                         |
+| pg_weighted_statistics    |             1.0.0              |     1.0.0      | +PG19                               |
+| pg_when                   |             0.1.10             |     0.1.11     | pgrx 0.20.1                         |
+| pg_xenophile              |             0.8.3              |     0.8.3      | +PG19                               |
+| pg_xxhash                 |             0.0.1              |     0.0.1      | +PG19                               |
+| pg_zstd                   |             1.1.2              |     1.1.2      | +PG19                               |
+| pgactive                  |             2.1.9              |     2.1.10     | +PG19, needs Nov PG fixes           |
+| pgaudit                   |         1.6.3 / 1.7.1          |     1.7.2      | PG14 retired, PGDG on PG16–19       |
+| pgautofailover            |              2.2               |      2.2       | PG18, PG19 deferred                 |
+| pgbson                    |             2.2.0              |     2.2.0      | +PG19, PGDG                         |
+| pgcalendar                |             1.1.0              |     1.1.0      | EL9/10 both arches +PG19            |
+| pgclone                   |             4.4.2              |     4.10.0     | +PG19, restart PG before SQL update |
+| pgcollection              |             2.1.3              |     2.1.3      | +PG19                               |
+| pgcopydb                  |              0.18              |      0.18      | +PG19, static frontend libs         |
+| pgcozy                    |              1.0               |      1.0       | +PG19                               |
+| pgcryptokey               |              0.85              |      0.85      | +PG19                               |
+| pgdd                      |            0.6.1-1             |    0.6.1-4     | pgrx 0.20.1                         |
+| pgdog                     |             0.1.63             |     0.1.66     | PostgreSQL connection pooler        |
+| pgedge-15                 |             15.19              |    15.20-2     | Spock 5.0.15, LLVM JIT              |
+| pgedge-16                 |             16.15              |    16.16-2     | Spock 5.0.15, LLVM JIT              |
+| pgedge-17                 |             17.11              |    17.12-2     | Spock 5.0.15, LLVM JIT              |
+| pgedge-18                 |              18.6              |     18.7-2     | Spock 5.0.15, LLVM JIT              |
+| pgelog                    |             1.0.2              |     1.0.2      | EL9/10 both arches +PG19            |
+| pgexporter_ext            |             0.2.5              |     0.2.5      | +PG19, PGDG                         |
+| pgextwlist                |              1.20              |      1.20      | +PG19, PGDG                         |
+| pgfaceting                |             0.2.0              |     0.2.0      | +PG19, PGDG                         |
+| pgfincore                 |             1.4.0              |     1.4.0      | +PG19, PGDG                         |
+| pggraph                   |            1.2.1-1             |    1.2.1-2     | pgrx 0.20.1                         |
+| pghydro                   |              6.6               |     6.6-3      | +PG19, source tag v.7.1             |
+| pgjq                      |             0.1.0              |     0.1.0      | PG15–17, PG19 deferred              |
+| pgjwt                     |             0.2.0              |     0.2.0      | +PG19                               |
+| pgl_ddl_deploy            |             2.2.1              |     2.2.1      | +PG19, PGDG                         |
+| pglinter                  |            2.0.0-1             |    2.0.0-3     | pgrx 0.20.1                         |
+| pglite_fusion             |             0.0.7              |     0.0.8      | pgrx 0.20.1                         |
+| pglock                    |             1.0.0              |     1.0.0      | EL9/10 both arches +PG19            |
+| pglogical_ticker          |             1.4.1              |     1.4.1      | PG15–17, +PG19                      |
+| pgmb                      |             1.0.0              |     1.0.0      | +PG19                               |
+| pgmemcache                |             2.3.0              |     2.3.0      | PG15/19 recipe, EL from PGDG        |
+| pgmemento                 |             0.7.4              |     0.7.4      | +PG19                               |
+| pgmeminfo                 |             1.0.1              |     1.0.1      | +PG19                               |
+| pgml                      |             2.10.0             |     2.10.0     | Drop PG14, keep PG15–17             |
+| pgmnemo                   |             0.21.0             |     0.21.0     | PG17–19                             |
+| pgmonitor                 |             2.2.0              |     2.2.0      | +PG19                               |
+| pgmp                      |             1.0.6              |     1.0.6      | +PG19                               |
+| pgmq                      |             1.13.1             |     1.13.2     | +PG19, PGDG                         |
+| pgmqtt                    |            0.5.1-1             |    0.5.1-2     | pgrx 0.20.1                         |
+| pgnodemx                  |             2.0.1              |     2.0.1      | PG19 tuplestore API                 |
+| pgpcre                    |           0.20190509           |   0.20190509   | EL9 +PG19, PCRE1                    |
+| pgpdf                     |             0.1.0              |     0.1.0      | PG19 Datum pointers                 |
+| pgproto                   |             0.5.0              |     0.5.0      | +PG19                               |
+| pgq                       |             3.5.2              |     3.5.2      | +PG19, PGDG                         |
+| pgqr                      |              1.0               |      1.0       | +PG19                               |
+| pgrdf                     |            0.6.40-1            |     0.6.41     | Deduplicate triples on reload       |
+| pgroonga                  |             4.1.0              |     4.1.0      | +PG19                               |
+| pgs3                      |            0.1.1-1             |    0.1.1-2     | PG17–19, pgrx 0.20.1                |
+| pgsentinel                |             1.5.2              |     1.5.2      | +PG19, PGDG                         |
+| pgsmcrypto                |            0.1.1-1             |    0.1.1-4     | pgrx 0.20.1                         |
+| pgsodium                  |             3.1.11             |     3.1.11     | +PG19, PGDG                         |
+| pgsparql                  |              1.0               |      1.0       | +PG19                               |
+| pgsphere                  |             1.5.2              |     1.5.2      | +PG19                               |
+| pgspider_ext              |             1.3.0              |     1.3.0      | PG19 compat patch                   |
+| pgsql_tweaks              |             1.1.0              |     1.1.0      | +PG19, PGDG                         |
+| pgsqlmock                 |             1.0.1              |     1.0.1      | +PG19                               |
+| pgtde-18                  |              18.6              |      18.7      | Percona 18.7.1, pg_tde 2.2.2        |
+| pgtde-18-contrib          |              18.6              |      18.7      | pgvector, wal2json, set_user        |
+| pgtde-19                  |               -                |      19.0      | Percona 19.0.1, pg_tde 2.3.0        |
+| pgtde-19-contrib          |               -                |      19.0      | PostGIS 3.7.0, address and TIGER    |
+| pgtelemetry               |              1.7               |      1.7       | +PG19                               |
+| pgtt                      |              4.6               |      4.6       | +PG19, PGDG                         |
+| pguint                    |           1.20260630           |   1.20260630   | +PG19                               |
+| pgunit                    |              7.10              |      7.10      | +PG19, PGDG                         |
+| pgvector                  |             0.8.7              |     0.8.7      | +PG19, PGDG                         |
+| pgvectorscale             |             0.9.1              |     0.9.1      | Drop PG14, keep PG15–18             |
+| pgwasm                    |            0.1.0-1             |    0.1.0-2     | pgrx 0.20.1                         |
+| pgx_ulid                  |            0.2.3-1             |    0.2.3-4     | pgrx 0.20.1                         |
+| pgxicor                   |             0.1.1              |     0.1.1      | PG19 compat patch                   |
+| pldebugger                |              1.10              |      1.10      | PG19 compat patch                   |
+| pljs                      |             1.0.5              |     1.0.5      | PG15–18, PG19 deferred              |
+| pllua                     |             2.0.12             |     2.0.12     | PG15–18, PG19 deferred              |
+| plpgsql_check             |            2.10.16             |     2.11.0     | +PG19, PGDG                         |
+| plphp                     |              2.6               |      2.6       | EL9/10 +PG19, PHP embed ≥ 8.1       |
+| plproxy                   |             2.12.0             |     2.12.0     | +PG19, PGDG                         |
+| plprql                    |            18.0.2-1            |    18.0.2-2    | pgrx 0.20.1                         |
+| plr                       |            8.4.8.10            |    8.4.8.11    | +PG19, PGDG                         |
+| plruby                    |             2.5.0              |     2.5.0      | PG15–18, PG19 deferred              |
+| plv8                      |            3.2.5-1             |    3.2.5-2     | PG15–19, V8 debug symbols           |
+| plx                       |             2.0.1              |     3.1.0      | PG15–19, Lua and C# dialects        |
+| pointcloud                |             1.2.5              |     1.2.5      | PG19 compat patch                   |
+| PolarDB                   |            17.9.1.0            |       -        | Retired on EL8–10                   |
+| polardb-17                |           17.11.1.0            |   17.12.1.0    | PostgreSQL 17.12 kernel             |
+| postbis                   |              1.0               |      1.0       | +PG19                               |
+| postgis_tiger_geocoder    |             2025.2             |     2025.2     | PG16–19                             |
+| powa                      |             5.3.0              |     5.3.0      | +PG19, PGDG                         |
+| preprepare                |             0.9-2              |     0.9-3      | +PG19, bitcode in main              |
+| proj96                    |             9.6.2              |     9.6.2      | EL8 recipe target retired           |
+| provsql                   |             1.13.1             |     1.14.0     | +PG19 provenance queries            |
+| psql_bm25s                |             0.4.14             |     0.4.14     | PG19 compat patch                   |
+| q3c                       |             2.0.6              |     2.0.6      | +PG19, PGDG                         |
+| qdgc                      |             0.1.0              |     0.1.0      | PG15–19, PGXN SQL release           |
+| quantile                  |             1.1.8              |     1.1.8      | +PG19                               |
+| rdf_fdw                   |             3.1.0              |     3.1.0      | +PG19                               |
+| rdkit                     |            202609.2            |    202609.2    | PG15–18 cartridge                   |
+| re2                       |             0.4.1              |     0.4.1      | PG16–19                             |
+| redis                     |             7.2.17             |     7.2.17     | Server and dev checksums changed    |
+| redis_fdw                 |              2.0               |    2.0.0-1     | +PG19, same Git snapshot            |
+| repmgr                    |             5.5.1              |     5.5.1      | PG19 C11 build                      |
+| rum                       |             1.3.15             |     1.3.15     | PG19 compat patch                   |
+| safeupdate                |              1.7               |      1.7       | +PG19, PGDG                         |
+| scws                      |             1.2.3              |     1.2.3      | PGSTY release tag                   |
+| sequential_uuids          |             1.0.3              |     1.0.3      | +PG19                               |
+| session_variable          |              3.6               |      3.6       | +PG19                               |
+| shacrypt                  |              1.1               |      1.1       | +PG19                               |
+| smlar                     |             1.0-2              |     1.0-3      | +PG19, bitcode in main              |
+| snowflake                 |             2.6.0              |     2.6.1      | pgEdge 15–18                        |
+| spat                      |            0.1.0a4             | 0.1.0-a5PGSTY  | PG17, SQL 0.1.0a5, sorts below a4   |
+| spock                     |             5.0.13             |     5.0.15     | Bundled with pgEdge 15–18           |
+| sqlite_fdw                |             2.5.0              |     2.5.0      | PG19 compat patch                   |
+| sslutils                  |             1.4.1              |     1.4.2      | PG15–19, SQL and privilege fixes    |
+| stannum                   |            0.1.0-1             |    0.1.0-2     | PG17–18, pgrx 0.20.1                |
+| storage_engine            |             2.4.0              |     2.4.0      | +PG19                               |
+| supautils                 |             4.0.0              |     4.0.1      | +PG19                               |
+| system_stats              |              4.1               |      4.1       | +PG19, PGDG                         |
+| table_log                 |             0.6.4              |     0.6.4      | +PG19                               |
+| table_version             |             1.11.1             |     1.11.1     | +PG19, noarch scripts               |
+| temporal_tables           |             1.2.2              |     1.2.2      | PG19 hash allocator                 |
+| textsearch_intl           |             1.0.1              |     1.0.1      | +PG19                               |
+| timescaledb               |             2.31.0             |     2.32.1     | PG16.16+/17.12+/18.7+, PG19 pending |
+| timescaledb_toolkit       |             1.27.0             |     1.28.0     | PG16–19, pgrx 0.20.1                |
+| timestamp9                |             1.4.0              |     1.4.0      | +PG19, PGDG                         |
+| toastinfo                 |              1.7               |      1.7       | +PG19                               |
+| topn                      |             2.7.1              |     2.7.1      | +PG19, PGDG                         |
+| ulak                      |             0.2.0              |     0.3.0      | PG19 numeric, EL8 curl fallback     |
+| url_encode                |             1.2.5              |     1.2.5      | +PG19                               |
+| valkey                    |             9.1.3              |     9.2.0      | Coexists with Redis 7.2             |
+| vasco                     |             0.1.0              |     0.1.0      | PG19 tuple headers                  |
+| vchord                    |             1.3.0              |     1.5.0      | EL8 stays on 1.3.0                  |
+| vchord_bm25               |             1.1.0              |     1.3.0      | Preserve format-4 indexes           |
+| vgram                     |              1.0               |      1.0       | PG19 compat patch                   |
+| wal2mongo                 |             1.0.7              |     1.0.7      | PG19 compat patch                   |
+| wrappers                  |            0.6.4-1             |    0.6.4-2     | PG15–19, x86_64 CityHash fix        |
+| zhparser                  |              2.3               |      2.3       | PG19 catcache headers               |
+{.package-changelog .wide .expand}
+
+
+## 2026-11-10 {.update date="2026-11-10"}
 | Name                   | Old          | New          | Comment                                         |
 | :--------------------- | :----------- | :----------- | :---------------------------------------------- |
 | documentdb             | 1.0-1PGSTY   | 1.0-2PGSTY   | PG15-18; PostGIS 3.7                            |
@@ -53,8 +565,7 @@ Rocky Linux 8, 9 and 10 on both architectures. EL8 provides stock PostgreSQL thr
 | vchord_bm25            | 1.0.0        | 1.1.0        | PG14-18; native tsvector                        |
 {.wide .expand}
 
-## 2026-11-06
-
+## 2026-11-06 {.update date="2026-11-06"}
 | Name                      | Old                           | New                           | Comment                                                                          |
 | :------------------------ | :---------------------------- | :---------------------------- | :------------------------------------------------------------------------------- |
 | address_standardizer      | -                             | 3.7.0-1PGSTY                  | EL8 gap fill; standalone; SQL 3.7; includes data_us; no PostGIS dependency       |
@@ -136,8 +647,7 @@ Rocky Linux 8, 9 and 10 on both architectures. EL8 provides stock PostgreSQL thr
 | zlog                      | 1.2.18                        | 1.2.20                        | Rebuilds PolarStore and PolarDB                                                  |
 {.wide .expand}
 
-## 2026-10-29
-
+## 2026-10-29 {.update date="2026-10-29"}
 | Name                   | Old           | New          | Comment                                                |
 |:-----------------------|:--------------|:-------------|:-------------------------------------------------------|
 | credcheck              | 4.7           | 6.0          | PG14-18; EL8 security supplement                       |
@@ -155,8 +665,7 @@ Rocky Linux 8, 9 and 10 on both architectures. EL8 provides stock PostgreSQL thr
 
 
 
-## 2026-10-24
-
+## 2026-10-24 {.update date="2026-10-24"}
 | Name                    | Old              | New              | Comment                                                       |
 |:------------------------|:-----------------|:-----------------|:--------------------------------------------------------------|
 | citus                   | 14.2.0           | 14.3.0           | PG16-18; includes citus_columnar                              |
@@ -202,8 +711,7 @@ Rocky Linux 8, 9 and 10 on both architectures. EL8 provides stock PostgreSQL thr
 
 
 
-## 2026-10-15
-
+## 2026-10-15 {.update date="2026-10-15"}
 | Name                    | Old              | New                  | Comment                                                                            |
 |:------------------------|:-----------------|:---------------------|:-----------------------------------------------------------------------------------|
 | groonga                 | 16.1.3-1.el9     | 16.1.3-1.el9.PGSTY.1 | EL9, both architectures; includes libs/devel; fixes simdjson ABI; imported locally |
@@ -229,8 +737,7 @@ Rocky Linux 8, 9 and 10 on both architectures. EL8 provides stock PostgreSQL thr
 
 
 
-## 2026-10-11
-
+## 2026-10-11 {.update date="2026-10-11"}
 | Name                    | Old             | New             | Comment                                                                 |
 |:------------------------|:----------------|:----------------|:------------------------------------------------------------------------|
 | arrow                   | 22.0.0          | 25.0.1          | Includes compute/devel; ABI 2500; imported locally                      |
@@ -257,8 +764,7 @@ Rocky Linux 8, 9 and 10 on both architectures. EL8 provides stock PostgreSQL thr
 
 
 
-## 2026-10-06
-
+## 2026-10-06 {.update date="2026-10-06"}
 | Name                   | Old                 | New          | Comment                                                                                                           |
 |:-----------------------|:--------------------|:-------------|:------------------------------------------------------------------------------------------------------------------|
 | acdat                  | 0.1.1               | 0.1.1        | PG14-18; First full production packaging of an existing extension; 80 main packages                               |
@@ -340,8 +846,7 @@ Rocky Linux 8, 9 and 10 on both architectures. EL8 provides stock PostgreSQL thr
 
 
 
-## 2026-09-24
-
+## 2026-09-24 {.update date="2026-09-24"}
 | Name                 | Old    | New     | Comment                                |
 |:---------------------|:-------|:--------|:---------------------------------------|
 | biscuit              | 3.0.0  | 3.1.0   | PG16-18                                |
@@ -381,8 +886,7 @@ Rocky Linux 8, 9 and 10 on both architectures. EL8 provides stock PostgreSQL thr
 
 
 
-## 2026-08-14
-
+## 2026-08-14 {.update date="2026-08-14"}
 This batch adds `pg_relation_sql`, upgrades `pg_oidc_validator` and `pg_when`, and rebuilds existing packages after correcting license metadata. `pg_relation_sql` is standalone SQL and does not support `CREATE EXTENSION`.
 
 | Name              | Old   | New    | Comment                                                                  |
@@ -406,8 +910,7 @@ This batch adds `pg_relation_sql`, upgrades `pg_oidc_validator` and `pg_when`, a
 
 
 
-## 2026-08-12
-
+## 2026-08-12 {.update date="2026-08-12"}
 | Name           | Old               | New              | Comment                                                     |
 |:---------------|:------------------|:-----------------|:------------------------------------------------------------|
 | biscuit        | 2.4.3             | 3.0.0            | PG16-18; 2.x indexes require REINDEX                        |
@@ -443,8 +946,7 @@ This batch adds `pg_relation_sql`, upgrades `pg_oidc_validator` and `pg_when`, a
 
 
 
-## 2026-07-30
-
+## 2026-07-30 {.update date="2026-07-30"}
 | Extension        | Old        | New        | Comment                                                           |
 |:-----------------|:-----------|:-----------|:------------------------------------------------------------------|
 | emaj             | -          | 5.0.0      | Renamed to `e-maj`; Provides/Obsoletes `emaj`; r2                 |
@@ -474,8 +976,7 @@ This batch adds `pg_relation_sql`, upgrades `pg_oidc_validator` and `pg_when`, a
 
 
 
-## 2026-07-24
-
+## 2026-07-24 {.update date="2026-07-24"}
 This batch records extension changes from 2026-07-07 through 2026-07-24: new extensions, version upgrades, Rust/pgrx rebuilds, and package-matrix gap repairs. Rows with unchanged versions record packaging or coverage changes; package or SQL-version differences are called out where they matter.
 
 | Extension               | Old      | New      | Comment                                               |
@@ -647,8 +1148,7 @@ This batch records extension changes from 2026-07-07 through 2026-07-24: new ext
 
 
 
-## 2026-07-07
-
+## 2026-07-07 {.update date="2026-07-07"}
 | Package           | Old        | New        | Comment             |
 |:------------------|:-----------|:-----------|:--------------------|
 | polardb-17        | -          | 17.10.1.0  | PG 17               |
@@ -672,8 +1172,7 @@ This batch records extension changes from 2026-07-07 through 2026-07-24: new ext
 
 
 
-## 2026-07-01
-
+## 2026-07-01 {.update date="2026-07-01"}
 | Package       | Old      | New     | Comment                               |
 |:--------------|:---------|:--------|:--------------------------------------|
 | timescaledb   | 2.28.0   | 2.28.2  | PG 15-18                              |
@@ -690,8 +1189,7 @@ This batch records extension changes from 2026-07-07 through 2026-07-24: new ext
 
 
 
-## 2026-06-18
-
+## 2026-06-18 {.update date="2026-06-18"}
 Updated Rust extension pgrx version to 0.18.1.
 
 | Package             | Old        | New        | Comment                               |
@@ -730,8 +1228,7 @@ Updated Rust extension pgrx version to 0.18.1.
 
 
 
-## 2026-06-12
-
+## 2026-06-12 {.update date="2026-06-12"}
 Added most Ubuntu 26.04 Resolute core extension packages.
 
 | Package        | Old    | New    | Comment                          |
@@ -767,8 +1264,7 @@ Added most Ubuntu 26.04 Resolute core extension packages.
 
 
 
-## 2026-05-15
-
+## 2026-05-15 {.update date="2026-05-15"}
 | Package        | Old    | New    | Comment                                        |
 |:---------------|:-------|:-------|:-----------------------------------------------|
 | psql_bm25s     | -      | 0.4.13 | new BM25 lexical retrieval extension, PG 17-18 |
@@ -783,8 +1279,7 @@ Added most Ubuntu 26.04 Resolute core extension packages.
 
 
 
-## 2026-05-01
-
+## 2026-05-01 {.update date="2026-05-01"}
 | Package          | Old    | New    | Comment                                                     |
 |:-----------------|:-------|:-------|:------------------------------------------------------------|
 | pg_pathcheck     | -      | 0.9.1  | new, PG 17-18, requires preload                             |
@@ -804,8 +1299,7 @@ Added most Ubuntu 26.04 Resolute core extension packages.
 
 
 
-## 2026-04-25
-
+## 2026-04-25 {.update date="2026-04-25"}
 | Package        | Old    | New    | Comment                       |
 |:---------------|:-------|:-------|:------------------------------|
 | documentdb     | 0.109  | 0.110  | bump to upstream, PG 15-18    |
@@ -825,8 +1319,7 @@ Added most Ubuntu 26.04 Resolute core extension packages.
 
 
 
-## 2026-04-19
-
+## 2026-04-19 {.update date="2026-04-19"}
 | Package           | Old    | New     | Comment                                           |
 |:------------------|:-------|:--------|:--------------------------------------------------|
 | cloudberry        | 2.0.0  | 2.1.0-2 | bump to 2.1.0, release 2 fixes initdb errno issue |
@@ -850,8 +1343,7 @@ Added most Ubuntu 26.04 Resolute core extension packages.
 
 
 
-## 2026-04-14
-
+## 2026-04-14 {.update date="2026-04-14"}
 | Package            | Old    | New      | Comment                              |
 |:-------------------|:-------|:---------|:-------------------------------------|
 | block_copy_command | -      | 0.1.5    | new, PG 14-18, pgrx 0.17.0           |
@@ -914,8 +1406,7 @@ Added most Ubuntu 26.04 Resolute core extension packages.
 
 
 
-## 2026-03-21
-
+## 2026-03-21 {.update date="2026-03-21"}
 | Package            | Old     | New       | Comment  |
 |:-------------------|:--------|:----------|:---------|
 | pg_search          | 0.21.12 | 0.22.2    |          |
@@ -931,8 +1422,7 @@ Added most Ubuntu 26.04 Resolute core extension packages.
 
 
 
-## 2026-03-05
-
+## 2026-03-05 {.update date="2026-03-05"}
 Drop PG 13 support for all extensions
 
 | Package          | Old    | New     | Comment                              |
@@ -949,8 +1439,7 @@ Drop PG 13 support for all extensions
 
 
 
-## 2026-02-27
-
+## 2026-02-27 {.update date="2026-02-27"}
 | Package           | Old      | New      | Comment                              |
 |:------------------|:---------|:---------|:-------------------------------------|
 | timescaledb       | 2.25.0   | 2.25.1   |                                      |
@@ -974,8 +1463,7 @@ Drop PG 13 support for all extensions
 
 
 
-## 2026-02-12
-
+## 2026-02-12 {.update date="2026-02-12"}
 | Name               | Old          | New          | Comment                      |
 |:-------------------|:-------------|:-------------|:-----------------------------|
 | timescaledb        | 2.24.0       | 2.25.0       |                              |
@@ -1012,8 +1500,7 @@ Drop PG 13 support for all extensions
 
 
 
-## 2026-01-25
-
+## 2026-01-25 {.update date="2026-01-25"}
 | Name          | Old            | New            | Comment                 |
 |:--------------|:---------------|:---------------|:------------------------|
 | age           | 1.6.0          | 1.7.0          | PG 18 only              |
@@ -1026,8 +1513,7 @@ Drop PG 13 support for all extensions
 
 
 
-## 2026-01-16
-
+## 2026-01-16 {.update date="2026-01-16"}
 | Name                    | Old    | New    | Comment               |
 |:------------------------|:-------|:-------|:----------------------|
 | etcd_fdw                |        | 0.0.0  | new                   |
@@ -1055,8 +1541,7 @@ Drop PG 13 support for all extensions
 
 
 
-## 2025-12-25
-
+## 2025-12-25 {.update date="2025-12-25"}
 | Name          | Old    | New    | Comment |
 |:--------------|:-------|:-------|:--------|
 | pg_duckdb     | 1.1.0  | 1.1.1  |         |
@@ -1069,8 +1554,7 @@ Drop PG 13 support for all extensions
 
 
 
-## 2025-12-16
-
+## 2025-12-16 {.update date="2025-12-16"}
 | Name                                                          | Old     | New     | Comment          |
 |:--------------------------------------------------------------|:--------|:--------|:-----------------|
 | [pg_textsearch](https://github.com/timescale/pg_textsearch)   | -       | 0.1.0   | new              |
@@ -1093,8 +1577,7 @@ Drop PG 13 support for all extensions
 
 
 
-## 2025-12-04
-
+## 2025-12-04 {.update date="2025-12-04"}
 | Name    | Old | New | Comment  |
 |:--------|:----|:----|:---------|
 | synchdb | -   | 1.3 | EL9 only |
@@ -1103,8 +1586,7 @@ Drop PG 13 support for all extensions
 
 
 
-## 2025-11-20
-
+## 2025-11-20 {.update date="2025-11-20"}
 | Name                   | Old    | New    | Comment                    |
 |:-----------------------|:-------|:-------|:---------------------------|
 | vchord                 | 0.5.3  | 1.0.0  |                            |
@@ -1131,8 +1613,7 @@ Drop PG 13 support for all extensions
 
 
 
-## 2025-11-10
-
+## 2025-11-10 {.update date="2025-11-10"}
 Add PostgreSQL 18 support for almost all extensions
 
 | Name                  | Old        | New        | Comment |
@@ -1296,8 +1777,7 @@ Add PostgreSQL 18 support for almost all extensions
 
 
 
-## 2025-09-04
-
+## 2025-09-04 {.update date="2025-09-04"}
 |    Name     |   Old   |   New   |        Comment         |
 |:-----------:|:-------:|:-------:|:----------------------:|
 | timesacledb | 2.21.1  | 2.22.0  |                        |
@@ -1330,8 +1810,7 @@ Add PostgreSQL 18 support for almost all extensions
 
 
 
-## 2025-07-24
-
+## 2025-07-24 {.update date="2025-07-24"}
 |         Name          |    Old     |         New         |            Comment            |
 |:---------------------:|:----------:|:-------------------:|:-----------------------------:|
 |       OrioleDB        | beta11 1.4 |     beta12 1.5      |   work with oriolepg 17.11    |
@@ -1340,17 +1819,16 @@ Add PostgreSQL 18 support for almost all extensions
 |      timescaledb      |   2.20.0   |       2.21.1        |                               |
 |       supautils       |   2.9.2    |       2.10.0        |     `.so` location change     |
 |         plv8          |   3.2.3    |        3.2.4        |                               |
-| postgresql_anonymizer |   3.1.1    | 2.3.0 (pgrx 0.14.3) |                               |
-|       wrappers        |   0.5.0    | 0.5.3 (pgrx 0.14.3) |      pgrx version change      |
-|     pgvectorscale     |   0.7.1    | 0.8.0 (pgrx 0.12.9) |                               |
-|       pg_search       |   0.15.8   |  0.17.0 (download)  |  fix el icu dependency issue  |
+| postgresql_anonymizer |   2.1.1    |        2.3.0        |          pgrx 0.14.3          |
+|       wrappers        |   0.5.0    |        0.5.3        |          pgrx 0.14.3          |
+|     pgvectorscale     |   0.7.1    |        0.8.0        |          pgrx 0.12.9          |
+|       pg_search       |   0.15.8   |        0.17.0       | Downloaded package, fixes EL ICU dependency |
 {.wide .expand}
 
 
 
 
-## 2025-06-24
-
+## 2025-06-24 {.update date="2025-06-24"}
 |    Name     |   Old   |                                  New                                   |      Comment      |
 |:-----------:|:-------:|:----------------------------------------------------------------------:|:-----------------:|
 |    citus    | 13.0.3  |                                 13.1.0                                 |                   |
@@ -1363,8 +1841,7 @@ Add PostgreSQL 18 support for almost all extensions
 
 
 
-## 2025-05-26
-
+## 2025-05-26 {.update date="2025-05-26"}
 |      Name       |   Old    |                           New                           | Comment |
 |:---------------:|:--------:|:-------------------------------------------------------:|:-------:|
 |      pgdd       |  0.5.0   |     [0.6.0](https://github.com/rustprooflabs/pgdd)      |         |
@@ -1379,8 +1856,7 @@ Add PostgreSQL 18 support for almost all extensions
 
 
 
-## 2025-05-22
-
+## 2025-05-22 {.update date="2025-05-22"}
 |     Name     | Old |                                          New                                           | Comment |
 |:------------:|:---:|:--------------------------------------------------------------------------------------:|:-------:|
 |  openhalodb  |  -  |                       [14.10](https://github.com/pgsty/openHalo)                       |         |
@@ -1397,8 +1873,7 @@ Add PostgreSQL 18 support for almost all extensions
 
 
 
-## 2025-05-07
-
+## 2025-05-07 {.update date="2025-05-07"}
 |        Name         | Old |                                               New                                                | Comment |
 |:-------------------:|:---:|:------------------------------------------------------------------------------------------------:|:-------:|
 |      omnigres       |  -  | [20250507](https://github.com/omnigres/omnigres/commit/413feff21f9f7310023d8cfd92b83f2a251b1aa4) |         |
@@ -1426,8 +1901,7 @@ Add PostgreSQL 18 support for almost all extensions
 
 
 
-## 2025-03-20
-
+## 2025-03-20 {.update date="2025-03-20"}
 |       Name        |  Old  |  New   | Comment |
 |:-----------------:|:-----:|:------:|:-------:|
 |    timescaledb    |   -   | 2.19.0 |         |
@@ -1458,24 +1932,23 @@ Add PostgreSQL 18 support for almost all extensions
 
 
 
-## 2024-10-16
-
+## 2024-10-16 {.update date="2024-10-16"}
 |      Name       | Old |     New      | Comment |
 |:---------------:|:---:|:------------:|:-------:|
 |  pg_timeseries  |  -  |    0.1.6     |         |
 |      pgmq       |  -  |    1.4.4     |         |
-|   pg_protobuf   |  -  |    16 17     |         |
+|   pg_protobuf   |  -  |     1.0      | Added PG16 and PG17 support |
 |    pg_uuidv7    |  -  |     1.6      |         |
-|   pg_readonly   |  -  |    latest    |         |
+|   pg_readonly   |  -  |      -       | Original entry records only “latest” |
 |      pgddl      |  -  |     0.28     |         |
-|  pg_safeupdate  |  -  |    latest    |         |
+|  pg_safeupdate  |  -  |      -       | Original entry records only “latest” |
 | pg_stat_monitor |  -  |     2.1      |         |
 |   pg_profile    |  -  |     4.7      |         |
 |  system_stats   |  -  |     3.2      |         |
 |   pg_auth_mon   |  -  |     3.0      |         |
 |   login_hook    |  -  |     1.6      |         |
 |    logerrors    |  -  |    2.1.3     |         |
-|   pg-orphaned   |  -  |    latest    |         |
+|   pg-orphaned   |  -  |      -       | Original entry records only “latest” |
 |    pgnodemx     |  -  |     1.7      |         |
-|    sslutils     |  -  | 1.4 (+16,17) |         |
+|    sslutils     |  -  |     1.4      | Added PG16 and PG17 support |
 {.wide .expand}

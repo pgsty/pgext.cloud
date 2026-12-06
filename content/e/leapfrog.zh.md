@@ -1,0 +1,81 @@
+---
+title: "leapfrog"
+linkTitle: "leapfrog"
+description: "通过 PostgreSQL 规划器钩子实现 B-tree 索引有序交集"
+weight: 102271
+pgext_generated: true
+categories: ["FEAT"]
+languages: ["C"]
+licenses: ["PostgreSQL"]
+page_width: full
+---
+
+[**leapfrog**](https://github.com/ibrohim238/postgresql-leapfrog) · 通过 PostgreSQL 规划器钩子实现 B-tree 索引有序交集
+
+
+## 概览
+
+| ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
+|:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
+| **102271** | {{< badge content="leapfrog" link="https://github.com/ibrohim238/postgresql-leapfrog" >}} | {{< ext "leapfrog" >}} | `0.0.5` | {{< category "FEAT" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
+{.wide .expand}
+
+PostgreSQL · 18
+
+
+## 用法
+
+来源：
+
+- [官方 README](https://github.com/ibrohim238/postgresql-leapfrog/blob/396a078047e1bcbc9337532f6d90210dd70a121e/README.md)
+- [控制文件](https://github.com/ibrohim238/postgresql-leapfrog/blob/396a078047e1bcbc9337532f6d90210dd70a121e/leapfrog.control)
+- [扩展 SQL](https://github.com/ibrohim238/postgresql-leapfrog/blob/396a078047e1bcbc9337532f6d90210dd70a121e/leapfrog--0.0.5.sql)
+
+`leapfrog` 0.0.5 是面向 PostgreSQL 18 的实验性规划器扩展。它将普通 B-tree 索引组合为有序交集，使符合条件、带排序与条数限制的过滤查询可以减少专用索引。其他 PostgreSQL 大版本不受支持。
+
+### 启用与检查
+
+由超级用户安装 SQL 辅助函数，并在规划查询的会话中加载动态库：
+
+```sql
+CREATE EXTENSION leapfrog;
+LOAD 'leapfrog';
+SELECT leapfrog_version(), leapfrog_is_loaded();
+
+CREATE TABLE orders (
+    id bigint PRIMARY KEY,
+    customer_id bigint NOT NULL,
+    product_id bigint NOT NULL
+);
+CREATE INDEX ON orders (customer_id, id);
+CREATE INDEX ON orders (product_id, id);
+ANALYZE orders;
+EXPLAIN
+SELECT * FROM orders
+WHERE customer_id = 100 AND product_id = 200
+ORDER BY id DESC LIMIT 100;
+```
+
+当估算成本有利时，规划器可能选择 `Custom Scan (Index Merge Intersect)`。空的演示表通常仍使用原生计划。外侧索引以排序列结尾，索引前导列必须具备等值条件。每个附加索引都必须提供独立的等值约束或部分索引谓词。
+
+### 加载与设置
+
+`CREATE EXTENSION` 注册 SQL 辅助函数；之后每个新会话仍需加载动态库。`LOAD 'leapfrog'` 只作用于当前会话。管理员可以通过 `session_preload_libraries` 为新会话预加载，或通过 `shared_preload_libraries` 为所有后端预加载，后者需要重启服务器。
+
+| 设置 | 默认值 | 用途 |
+| --- | --- | --- |
+| `leapfrog.enabled` | on | 提供自定义执行路径 |
+| `leapfrog.force` | off | 为诊断优先选择符合条件的自定义路径 |
+| `leapfrog.max_indexes` | 4 | 每次交集的最大索引流数量，范围为 2 至 16 |
+| `leapfrog.min_indexes` | 2 | 开发者使用的最小索引流数量控制 |
+| `leapfrog.skip_after` | 64 | 初始前跳阈值，0 禁用前跳 |
+
+`leapfrog.force` 可能选出更慢的计划。修改默认值前应检查实际执行计划与耗时。普通规划器仍保留其他执行路径。
+
+### 限制与维护
+
+排序列可使用 B-tree 运算符族中的类型，也允许空值。各索引流的排序规则及空值位置须与请求的顺序相容。支持 nbtree v4 的升序和降序索引。等值前缀不支持范围、列表或表达式索引列。
+
+重复键的 TID 分组受 `work_mem` 限制，超出限制的分组退回逐行条件检查。未结束的扫描可能持续固定索引页，从而延迟清理。该扩展不创建应用数据表，也不会替换现有索引。
+
+`DROP EXTENSION` 不会卸载已进入后端的动态库。可通过 `SET leapfrog.enabled = off` 禁用其规划器行为，并在替换动态库后重新连接会话。应使用正规安装或软件包替换流程；原地覆盖已加载的动态库文件可能导致使用它的进程崩溃。

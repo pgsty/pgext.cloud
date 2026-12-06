@@ -38,7 +38,8 @@
   };
 
   var DB = null;
-  var state = { q: '', cat: '', repo: '', lang: '', lic: '', pg: '', scope: '', sort: 'stars', view: 'cards' };
+  var defaults = { q: '', cat: '', repo: '', lang: '', lic: '', pg: '', scope: '', sort: 'stars', view: 'cards' };
+  var state = {};
   var shown = PAGE;
   var matched = [];
 
@@ -172,7 +173,7 @@
     var lg = r[LANG] >= 0 ? DB.langs[r[LANG]] : '';
     var repo = r[REPO] >= 0 ? DB.repos[r[REPO]] : '';
     var packaged = !!(r[FLAGS] & F_PACKAGED);
-    var href = packaged ? extBase + encodeURIComponent(r[NAME]) + '/' : ('https://' + r[URL]);
+    var href = extBase + encodeURIComponent(r[NAME].toLowerCase()) + '/';
     var stars = compact(r[STARS]);
 
     var tags = [];
@@ -182,7 +183,7 @@
     if (repo) tags.push(tag(repo, 'repo', repo, langURL('/repos/' + repo.toLowerCase() + '/')));
 
     return '<li class="pgx-card' + (packaged ? ' is-packaged' : '') + '"' + segStyle('cat', cat) + '>'
-      + '<a class="pgx-card-cover" href="' + esc(href) + '"' + (packaged ? '' : ' target="_blank" rel="noopener"') + ' aria-label="' + esc(r[NAME]) + '"></a>'
+      + '<a class="pgx-card-cover" href="' + esc(href) + '" aria-label="' + esc(r[NAME]) + '"></a>'
       + '<div class="pgx-card-head"><span class="pgx-card-name">' + esc(r[NAME]) + '</span>'
       + (stars ? '<span class="pgx-card-stars">★ ' + stars + '</span>' : '') + '</div>'
       + '<div class="pgx-card-sub">' + (r[PKG] ? '<span>' + esc(r[PKG]) + '</span>' : '')
@@ -197,7 +198,7 @@
     var lic = r[LIC] >= 0 ? DB.lics[r[LIC]] : '';
     var lg = r[LANG] >= 0 ? DB.langs[r[LANG]] : '';
     var packaged = !!(r[FLAGS] & F_PACKAGED);
-    var href = packaged ? extBase + encodeURIComponent(r[NAME]) + '/' : ('https://' + r[URL]);
+    var href = extBase + encodeURIComponent(r[NAME].toLowerCase()) + '/';
     // An unpackaged extension has no verified major-version support recorded,
     // which is a different statement from "supported nowhere".
     var pgs = pgList(r[PGMASK]);
@@ -209,7 +210,7 @@
         }).join('');
 
     return '<tr>'
-      + '<td class="r-name"><a href="' + esc(href) + '"' + (packaged ? '' : ' target="_blank" rel="noopener"') + '>' + esc(r[NAME]) + '</a></td>'
+      + '<td class="r-name"><a href="' + esc(href) + '">' + esc(r[NAME]) + '</a></td>'
       + '<td class="r-cat"' + segStyle('cat', cat) + '>' + esc(cat) + '</td>'
       + '<td class="r-mono">' + esc(r[VER]) + '</td>'
       + '<td class="r-pg"><span class="pgx-vers">' + strip + '</span></td>'
@@ -220,7 +221,8 @@
   }
 
   function slug(v) {
-    return String(v).toLowerCase().replace(/[^a-z0-9+]+/g, '-').replace(/^-+|-+$/g, '');
+    if (v === "C#") return "csharp";
+    return String(v).toLowerCase().replace(/[^a-z0-9.+]+/g, '-').replace(/^-+|-+$/g, '');
   }
 
   function langURL(path) {
@@ -323,17 +325,17 @@
 
   /* ------------------------------------------------------------ url state */
 
-  function readURL() {
+  function readURL(enteredQuery) {
     var p = new URLSearchParams(location.search);
-    ['q', 'cat', 'repo', 'lang', 'lic', 'pg', 'scope', 'sort', 'view'].forEach(function (k) {
-      var v = p.get(k);
-      if (v != null) state[k] = v;
+    Object.keys(defaults).forEach(function (k) {
+      state[k] = p.get(k) || defaults[k];
     });
+    if (enteredQuery) state.q = enteredQuery;
     if (el.q) el.q.value = state.q;
     if (el.sort) el.sort.value = state.sort;
   }
 
-  function writeURL(replace) {
+  function writeURL() {
     var p = new URLSearchParams();
     ['q', 'cat', 'repo', 'lang', 'lic', 'pg', 'scope'].forEach(function (k) {
       if (state[k]) p.set(k, state[k]);
@@ -341,14 +343,14 @@
     if (state.sort !== 'stars') p.set('sort', state.sort);
     if (state.view !== 'cards') p.set('view', state.view);
     var url = location.pathname + (p.toString() ? '?' + p : '');
-    history[replace ? 'replaceState' : 'pushState'](null, '', url);
+    history.replaceState(null, '', url);
   }
 
-  function update(replace) {
+  function update(syncURL) {
     run();
     paint();
     syncFacetButtons();
-    writeURL(replace !== false);
+    if (syncURL !== false) writeURL();
   }
 
   /* ----------------------------------------------------------------- boot */
@@ -391,28 +393,35 @@
     });
 
     // `/` focuses the console, the way it does on the dynamic catalogue —
-    // but never while the reader is already typing somewhere else.
+    // captured before OINK's command palette handles `/` so only one search
+    // surface reacts, while Cmd/Ctrl+K, `\`, and the navbar trigger still open
+    // the site-wide palette. Never steal `/` from inputs or open dialogs.
     document.addEventListener('keydown', function (e) {
-      if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey || e.defaultPrevented) return;
+      if (document.querySelector('dialog[open], [role="dialog"]:not([hidden])')) return;
       var a = document.activeElement;
-      if (a && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA' || a.isContentEditable)) return;
+      if (a && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA' || a.tagName === 'SELECT' || a.isContentEditable)) return;
       e.preventDefault();
       el.q.focus();
       el.q.select();
-    });
+    }, true);
 
     window.addEventListener('popstate', function () { readURL(); update(false); });
   }
 
+  // Apply deep links before waiting for the index. The visible form can
+  // already contain a query typed as the script or catalog was loading.
+  readURL(el.q.value);
   fetch(root.getAttribute('data-pgx-catalog'), { credentials: 'same-origin' })
     .then(function (r) { return r.json(); })
     .then(function (payload) {
       DB = payload;
-      root.classList.add('is-live');
       buildFacets();
-      readURL();
+      state.q = el.q.value.trim();
+      state.sort = el.sort.value || defaults.sort;
       bind();
-      update(true);
+      update();
+      root.classList.add('is-live');
     })
     .catch(function () {
       // The server-rendered category grid stays; the console simply does not

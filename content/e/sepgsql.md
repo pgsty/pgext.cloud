@@ -3,14 +3,16 @@ title: "sepgsql"
 linkTitle: "sepgsql"
 description: "label-based mandatory access control (MAC) based on SELinux security policy."
 weight: 7960
+pgext_generated: true
 categories: ["SEC"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["CONTRIB"]
 page_width: full
 ---
 
-[**sepgsql**](https://www.postgresql.org/docs/current/sepgsql.html) : label-based mandatory access control (MAC) based on SELinux security policy.
+[**sepgsql**](https://www.postgresql.org/docs/current/sepgsql.html) · label-based mandatory access control (MAC) based on SELinux security policy.
 
 
 ## Overview
@@ -34,12 +36,12 @@ page_width: full
 
 ## Packages
 
-| **PG18** | **PG17** | **PG16** | **PG15** | **PG14** |
+| **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:--------:|:--------:|:--------:|:--------:|:--------:|
-| {{< bg "-" "PostgreSQL 18: version -" "green" >}} | {{< bg "-" "PostgreSQL 17: version -" "green" >}} | {{< bg "-" "PostgreSQL 16: version -" "green" >}} | {{< bg "-" "PostgreSQL 15: version -" "green" >}} | {{< bg "-" "PostgreSQL 14: version -" "green" >}} |
+| {{< bg "-" "PostgreSQL 19: version -" "green" >}} | {{< bg "-" "PostgreSQL 18: version -" "green" >}} | {{< bg "-" "PostgreSQL 17: version -" "green" >}} | {{< bg "-" "PostgreSQL 16: version -" "green" >}} | {{< bg "-" "PostgreSQL 15: version -" "green" >}} |
 {.wide .expand}
 
-> [!Tip] This is a built-in contrib extension ship with the PostgreSQL kernel
+> [!Tip] This contrib extension ships with PostgreSQL.
 
 
 ## Install

@@ -16,19 +16,19 @@ weight: 200
 
 | Language | Count | Description |
 |:-------:|:-----:|:--------------|
-| {{< language "C" >}} | 437 | The traditional PostgreSQL extension language |
-| {{< language "SQL" >}} | 84 | Pure SQL extensions and functions |
+| {{< language "C" >}} | 440 | The traditional PostgreSQL extension language |
+| {{< language "SQL" >}} | 86 | Pure SQL extensions and functions |
 | {{< language "Rust" >}} | 70 | Extensions written in Rust with the pgrx framework |
-| {{< language "C++" >}} | 17 | Extensions leveraging C++ features and libraries |
+| {{< language "C++" >}} | 18 | Extensions leveraging C++ features and libraries |
 | {{< language "Data" >}} | 10 | Data-only extensions |
-| {{< language "PLpgSQL" >}} | 4 | Extensions written in PLpgSQL |
+| {{< language "PLpgSQL" >}} | 5 | Extensions written in PLpgSQL |
 | {{< language "Python" >}} | 2 | Extensions written in Python |
 | {{< language "Java" >}} | 1 | Extensions running on JVM |
 
 
 ## C
 
-{{< language "C" >}} {{< badge content="437 Extensions" color="gray" icon="cube" >}}
+{{< language "C" >}} {{< badge content="440 Extensions" color="gray" icon="cube" >}}
 
 The traditional PostgreSQL extension language
 
@@ -157,6 +157,8 @@ The traditional PostgreSQL extension language
 | 2977 | {{< alias "omni_worker" "omnigres" >}} | Generalized worker pool |
 | 2978 | {{< alias "omni_xml" "omnigres" >}} | XML toolkit |
 | 2979 | {{< alias "omni_yaml" "omnigres" >}} | YAML toolkit |
+| 2988 | {{< alias "pg_plan_advice" >}} | Describe, reproduce, and constrain query plans with plan advice |
+| 2989 | {{< alias "pg_stash_advice" >}} | Store and automatically apply plan advice by query ID |
 | 2990 | {{< alias "bloom" >}} | bloom access method - signature file based index |
 | 3000 | {{< alias "pg_tle" >}} | Trusted Language Extensions for PostgreSQL |
 | 3011 | {{< alias "pljs" >}} | PL/JS trusted procedural language |
@@ -216,6 +218,7 @@ The traditional PostgreSQL extension language
 | 3790 | {{< alias "ip4r" >}} | IPv4/v6 and IPv4/v6 range index type for PostgreSQL |
 | 3800 | {{< alias "uri" "pg_uri" >}} | URI Data type for PostgreSQL |
 | 3810 | {{< alias "emailaddr" "pg_emailaddr" >}} | Email address type for PostgreSQL |
+| 3815 | {{< alias "postcode" >}} | UK and international postal code types with validation and indexed prefix search |
 | 3820 | {{< alias "acl" "pg_acl" >}} | ACL Data type |
 | 3850 | {{< alias "pg_duration" >}} | data type for representing durations |
 | 3860 | {{< alias "pg_bikram_sambat" >}} | Bikram Sambat date type and AD/BS conversion functions |
@@ -475,7 +478,7 @@ The traditional PostgreSQL extension language
 
 ## SQL
 
-{{< language "SQL" >}} {{< badge content="84 Extensions" color="gray" icon="cube" >}}
+{{< language "SQL" >}} {{< badge content="86 Extensions" color="gray" icon="cube" >}}
 
 Pure SQL extensions and functions
 
@@ -502,6 +505,7 @@ Pure SQL extensions and functions
 | 1950 | {{< alias "pgmnemo" >}} | Single-plan multimodal agent memory for PostgreSQL |
 | 2270 | {{< alias "addressing_dictionary" >}} | Address-aware text search dictionaries and configurations |
 | 2500 | {{< alias "pg_fkpart" >}} | Table partitioning by foreign key utility |
+| 2655 | {{< alias "pgq_node" >}} | Node registration and watermark tracking for cascaded PgQ queues |
 | 2660 | {{< alias "pgmq" >}} | A lightweight message queue. Like AWS SQS and RSMQ but on Postgres. |
 | 2670 | {{< alias "pgmb" >}} | A simple PostgreSQL Message Broker system |
 | 2690 | {{< alias "fsm_core" >}} | Finite state machine toolkit for PostgreSQL |
@@ -539,6 +543,7 @@ Pure SQL extensions and functions
 | 5280 | {{< alias "pg_column_tetris" >}} | Enforce optimal column alignment to minimize row padding |
 | 5290 | {{< alias "cat_tools" >}} | Tools for interfacing with the PostgreSQL catalog |
 | 5300 | {{< alias "pg_living_assertions" >}} | Executable SQL checks with verdict dates and assertion history |
+| 5310 | {{< alias "pg_promise_guard" >}} | Detect unenforced constraints, invalid indexes and disabled triggers in the PostgreSQL catalogs |
 | 5850 | {{< alias "pg_drop_events" >}} | logs transaction ids of drop table, drop column, drop materialized view statements |
 | 5870 | {{< alias "pgelog" >}} | Extended logging via pseudo-autonomous transactions |
 | 6000 | {{< alias "pg_profile" >}} | PostgreSQL load profile repository and report builder |
@@ -609,7 +614,7 @@ Extensions written in Rust with the pgrx framework
 | 2740 | {{< alias "pg_graphql" >}} | Add in-database GraphQL support |
 | 2750 | {{< alias "pg_jsonschema" >}} | PostgreSQL extension providing JSON Schema validation |
 | 2760 | {{< alias "jsonschema" >}} | JSON Schema validation functions for PostgreSQL |
-| 2860 | {{< alias "pg_trickle" >}} | Streaming tables and differential view maintenance for PostgreSQL 18 |
+| 2860 | {{< alias "pg_trickle" >}} | Streaming tables and differential view maintenance for PostgreSQL |
 | 2870 | {{< alias "pg_durable" >}} | SQL-native durable orchestrations for PostgreSQL |
 | 2895 | {{< alias "pg_kv" >}} | Shared-memory key/value cache, token-bucket rate limits and sorted sets. |
 | 2920 | {{< alias "pg_cardano" >}} | A suite of Cardano-related tools |
@@ -636,7 +641,7 @@ Extensions written in Rust with the pgrx framework
 | 7070 | {{< alias "anon" "pg_anon" >}} | PostgreSQL Anonymizer (anon) extension |
 | 7080 | {{< alias "pgsmcrypto" >}} | PostgreSQL SM Algorithm Extension |
 | 7090 | {{< alias "pg_enigma" >}} | Encrypted postgres data type |
-| 7180 | {{< alias "oidc_validator" "pg_oidc_validator_rust" >}} | PostgreSQL 18 OIDC bearer-token validator plugin written in Rust |
+| 7180 | {{< alias "oidc_validator" "pg_oidc_validator_rust" >}} | OIDC bearer-token validator for PostgreSQL OAuth authentication |
 | 7400 | {{< alias "pg_command_fw" >}} | DDL and utility command firewall for PostgreSQL |
 | 7440 | {{< alias "block_copy_command" >}} | Block COPY commands via a configurable ProcessUtility hook |
 | 7470 | {{< alias "pg_agent_gate" >}} | SQL proposal, verification and execution gate with human approval for agent roles. |
@@ -649,7 +654,7 @@ Extensions written in Rust with the pgrx framework
 
 ## C++
 
-{{< language "C++" >}} {{< badge content="17 Extensions" color="gray" icon="cube" >}}
+{{< language "C++" >}} {{< badge content="18 Extensions" color="gray" icon="cube" >}}
 
 Extensions leveraging C++ features and libraries
 
@@ -665,6 +670,7 @@ Extensions leveraging C++ features and libraries
 | 2900 | {{< alias "provsql" >}} | Semiring provenance and probability management for PostgreSQL |
 | 2930 | {{< alias "rdkit" >}} | Cheminformatics functionality for PostgreSQL. |
 | 3010 | {{< alias "plv8" >}} | PL/JavaScript (v8) trusted procedural language |
+| 3685 | {{< alias "iban" >}} | International Bank Account Number type with format and checksum validation |
 | 3830 | {{< alias "debversion" >}} | Debian version number data type |
 | 4160 | {{< alias "pg_json_diff" >}} | JSONB diff, JSON Patch, and JSON Merge Patch functions |
 | 4245 | {{< alias "re2" >}} | ClickHouse-compatible regex functions using RE2 |
@@ -696,7 +702,7 @@ Data-only extensions
 
 ## PLpgSQL
 
-{{< language "PLpgSQL" >}} {{< badge content="4 Extensions" color="gray" icon="cube" >}}
+{{< language "PLpgSQL" >}} {{< badge content="5 Extensions" color="gray" icon="cube" >}}
 
 Extensions written in PLpgSQL
 
@@ -704,6 +710,7 @@ Extensions written in PLpgSQL
 |:---:|:---|:---|
 | 1504 | {{< alias "postgis_tiger_geocoder" >}} | PostGIS tiger geocoder and reverse geocoder |
 | 4220 | {{< alias "pg_relation_sql" >}} | Generate inlinable SQL functions for navigating PostgreSQL foreign-key relations |
+| 6100 | {{< alias "pg_plan_guard" >}} | Detect drift from captured PostgreSQL query plan baselines |
 | 6870 | {{< alias "powa" >}} | PostgreSQL Workload Analyser-core |
 | 9820 | {{< alias "pg_fact_loader" >}} | build fact tables with Postgres |
 {.wide .expand}

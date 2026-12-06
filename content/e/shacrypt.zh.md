@@ -1,0 +1,260 @@
+---
+title: "shacrypt"
+linkTitle: "shacrypt"
+description: "实现 SHA256-CRYPT 与 SHA512-CRYPT 密码哈希方案"
+weight: 4440
+pgext_generated: true
+categories: ["UTIL"]
+packaged: true
+languages: ["C"]
+licenses: ["PostgreSQL"]
+repos: ["PIGSTY"]
+page_width: full
+---
+
+[**shacrypt**](https://github.com/dverite/postgres-shacrypt) · 实现 SHA256-CRYPT 与 SHA512-CRYPT 密码哈希方案
+
+
+## 概览
+
+| ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
+|:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
+| **4440** | {{< badge content="shacrypt" link="https://github.com/dverite/postgres-shacrypt" >}} | {{< ext "shacrypt" >}} | `1.1` | {{< category "UTIL" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
+{.wide .expand}
+
+
+| 属性 | 可执行文件 | 动态库 | 需要预加载 | 需要建扩展 | 可迁移 | 可信 |
+|:----------:|:----------:|:-----------:|:---------:|:-------:|:-----------:|:-------:|
+| {{< badge content="--s-d-r" color="blue" >}} | {{< badge content="否" color="blue" >}} | {{< badge content="是" color="green" >}} | {{< badge content="否" color="blue" >}} | {{< badge content="是" color="green" >}} | {{< badge content="是" color="green" >}} | {{< badge content="否" color="orange" >}} |
+{.wide .expand}
+
+
+| **关联** |   |
+|:-----------------:|:----|
+| **相关扩展** | {{< ext "pgsodium" >}} {{< ext "pgcrypto" >}} {{< ext "pguecc" >}} {{< ext "cryptint" >}} {{< ext "pgcryptokey" >}} {{< ext "pgsmcrypto" >}} {{< ext "hashlib" >}} {{< ext "xxhash" >}} {{< ext "md5hash" >}} {{< ext "hashtypes" >}} |
+
+
+## 软件包
+
+| 类型 | 仓库 | 版本 | 兼容的 PostgreSQL 大版本 | 包名模式 | 依赖 |
+|:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.1` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `shacrypt` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.1` | {{< bg "19" "shacrypt_19" "green" >}} {{< bg "18" "shacrypt_18" "green" >}} {{< bg "17" "shacrypt_17" "green" >}} {{< bg "16" "shacrypt_16" "green" >}} {{< bg "15" "shacrypt_15" "green" >}} | `shacrypt_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.1` | {{< bg "19" "postgresql-19-shacrypt" "green" >}} {{< bg "18" "postgresql-18-shacrypt" "green" >}} {{< bg "17" "postgresql-17-shacrypt" "green" >}} {{< bg "16" "postgresql-16-shacrypt" "green" >}} {{< bg "15" "postgresql-15-shacrypt" "green" >}} | `postgresql-$v-shacrypt` | - |
+{.packages .wide .expand}
+
+
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
+|:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "shacrypt_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.1" "shacrypt_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "shacrypt_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.1" "shacrypt_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.1" "shacrypt_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.1" "shacrypt_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.1" "shacrypt_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.1" "shacrypt_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "shacrypt_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.1" "postgresql-19-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-18-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-17-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-16-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-15-shacrypt : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.1" "postgresql-19-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-18-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-17-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-16-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-15-shacrypt : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.1" "postgresql-19-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-18-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-17-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-16-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-15-shacrypt : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.1" "postgresql-19-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-18-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-17-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-16-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-15-shacrypt : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.1" "postgresql-19-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-18-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-17-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-16-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-15-shacrypt : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.1" "postgresql-19-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-18-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-17-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-16-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-15-shacrypt : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.1" "postgresql-19-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-18-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-17-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-16-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-15-shacrypt : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.1" "postgresql-19-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-18-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-17-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-16-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-15-shacrypt : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.1" "postgresql-19-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-18-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-17-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-16-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-15-shacrypt : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.1" "postgresql-19-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-18-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-17-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-16-shacrypt : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1" "postgresql-15-shacrypt : AVAIL 1" "green" >}} |
+{.matrix .wide .expand}
+
+
+{{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `shacrypt_19` | `1.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 38.4 KiB | [shacrypt_19-1.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/shacrypt_19-1.1-1PGSTY.el9.x86_64.rpm) |
+| `shacrypt_19` | `1.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 38.1 KiB | [shacrypt_19-1.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/shacrypt_19-1.1-1PGSTY.el9.aarch64.rpm) |
+| `shacrypt_19` | `1.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 38.1 KiB | [shacrypt_19-1.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/shacrypt_19-1.1-1PGSTY.el10.x86_64.rpm) |
+| `shacrypt_19` | `1.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 37.7 KiB | [shacrypt_19-1.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/shacrypt_19-1.1-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-shacrypt` | `1.1` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 30.3 KiB | [postgresql-19-shacrypt_1.1-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgres-shacrypt/postgresql-19-shacrypt_1.1-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-shacrypt` | `1.1` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 29.0 KiB | [postgresql-19-shacrypt_1.1-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgres-shacrypt/postgresql-19-shacrypt_1.1-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-shacrypt` | `1.1` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 31.1 KiB | [postgresql-19-shacrypt_1.1-2PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/postgres-shacrypt/postgresql-19-shacrypt_1.1-2PGSTY~trixie_amd64.deb) |
+| `postgresql-19-shacrypt` | `1.1` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 29.6 KiB | [postgresql-19-shacrypt_1.1-2PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/postgres-shacrypt/postgresql-19-shacrypt_1.1-2PGSTY~trixie_arm64.deb) |
+| `postgresql-19-shacrypt` | `1.1` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 32.2 KiB | [postgresql-19-shacrypt_1.1-2PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/postgres-shacrypt/postgresql-19-shacrypt_1.1-2PGSTY~jammy_amd64.deb) |
+| `postgresql-19-shacrypt` | `1.1` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 32.0 KiB | [postgresql-19-shacrypt_1.1-2PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/postgres-shacrypt/postgresql-19-shacrypt_1.1-2PGSTY~jammy_arm64.deb) |
+| `postgresql-19-shacrypt` | `1.1` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 31.3 KiB | [postgresql-19-shacrypt_1.1-2PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/postgres-shacrypt/postgresql-19-shacrypt_1.1-2PGSTY~noble_amd64.deb) |
+| `postgresql-19-shacrypt` | `1.1` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 30.9 KiB | [postgresql-19-shacrypt_1.1-2PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/postgres-shacrypt/postgresql-19-shacrypt_1.1-2PGSTY~noble_arm64.deb) |
+| `postgresql-19-shacrypt` | `1.1` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 32.2 KiB | [postgresql-19-shacrypt_1.1-2PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/postgres-shacrypt/postgresql-19-shacrypt_1.1-2PGSTY~resolute_amd64.deb) |
+| `postgresql-19-shacrypt` | `1.1` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 31.6 KiB | [postgresql-19-shacrypt_1.1-2PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/postgres-shacrypt/postgresql-19-shacrypt_1.1-2PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG18" value="pg18" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `shacrypt_18` | `1.1` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 38.3 KiB | [shacrypt_18-1.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/shacrypt_18-1.1-1PGSTY.el8.x86_64.rpm) |
+| `shacrypt_18` | `1.1` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 38.0 KiB | [shacrypt_18-1.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/shacrypt_18-1.1-1PGSTY.el8.aarch64.rpm) |
+| `shacrypt_18` | `1.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 38.4 KiB | [shacrypt_18-1.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/shacrypt_18-1.1-1PGSTY.el9.x86_64.rpm) |
+| `shacrypt_18` | `1.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 38.1 KiB | [shacrypt_18-1.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/shacrypt_18-1.1-1PGSTY.el9.aarch64.rpm) |
+| `shacrypt_18` | `1.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 38.1 KiB | [shacrypt_18-1.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/shacrypt_18-1.1-1PGSTY.el10.x86_64.rpm) |
+| `shacrypt_18` | `1.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 37.7 KiB | [shacrypt_18-1.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/shacrypt_18-1.1-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-shacrypt` | `1.1` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 30.3 KiB | [postgresql-18-shacrypt_1.1-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgres-shacrypt/postgresql-18-shacrypt_1.1-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-shacrypt` | `1.1` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 29.0 KiB | [postgresql-18-shacrypt_1.1-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgres-shacrypt/postgresql-18-shacrypt_1.1-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-shacrypt` | `1.1` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 31.1 KiB | [postgresql-18-shacrypt_1.1-2PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/postgres-shacrypt/postgresql-18-shacrypt_1.1-2PGSTY~trixie_amd64.deb) |
+| `postgresql-18-shacrypt` | `1.1` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 29.6 KiB | [postgresql-18-shacrypt_1.1-2PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/postgres-shacrypt/postgresql-18-shacrypt_1.1-2PGSTY~trixie_arm64.deb) |
+| `postgresql-18-shacrypt` | `1.1` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 32.2 KiB | [postgresql-18-shacrypt_1.1-2PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/postgres-shacrypt/postgresql-18-shacrypt_1.1-2PGSTY~jammy_amd64.deb) |
+| `postgresql-18-shacrypt` | `1.1` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 32.0 KiB | [postgresql-18-shacrypt_1.1-2PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/postgres-shacrypt/postgresql-18-shacrypt_1.1-2PGSTY~jammy_arm64.deb) |
+| `postgresql-18-shacrypt` | `1.1` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 31.3 KiB | [postgresql-18-shacrypt_1.1-2PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/postgres-shacrypt/postgresql-18-shacrypt_1.1-2PGSTY~noble_amd64.deb) |
+| `postgresql-18-shacrypt` | `1.1` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 30.9 KiB | [postgresql-18-shacrypt_1.1-2PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/postgres-shacrypt/postgresql-18-shacrypt_1.1-2PGSTY~noble_arm64.deb) |
+| `postgresql-18-shacrypt` | `1.1` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 32.2 KiB | [postgresql-18-shacrypt_1.1-2PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/postgres-shacrypt/postgresql-18-shacrypt_1.1-2PGSTY~resolute_amd64.deb) |
+| `postgresql-18-shacrypt` | `1.1` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 31.6 KiB | [postgresql-18-shacrypt_1.1-2PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/postgres-shacrypt/postgresql-18-shacrypt_1.1-2PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG17" value="pg17" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `shacrypt_17` | `1.1` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 38.2 KiB | [shacrypt_17-1.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/shacrypt_17-1.1-1PGSTY.el8.x86_64.rpm) |
+| `shacrypt_17` | `1.1` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 37.9 KiB | [shacrypt_17-1.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/shacrypt_17-1.1-1PGSTY.el8.aarch64.rpm) |
+| `shacrypt_17` | `1.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 38.4 KiB | [shacrypt_17-1.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/shacrypt_17-1.1-1PGSTY.el9.x86_64.rpm) |
+| `shacrypt_17` | `1.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 38.1 KiB | [shacrypt_17-1.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/shacrypt_17-1.1-1PGSTY.el9.aarch64.rpm) |
+| `shacrypt_17` | `1.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 38.1 KiB | [shacrypt_17-1.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/shacrypt_17-1.1-1PGSTY.el10.x86_64.rpm) |
+| `shacrypt_17` | `1.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 37.7 KiB | [shacrypt_17-1.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/shacrypt_17-1.1-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-shacrypt` | `1.1` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 30.2 KiB | [postgresql-17-shacrypt_1.1-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgres-shacrypt/postgresql-17-shacrypt_1.1-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-shacrypt` | `1.1` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 29.0 KiB | [postgresql-17-shacrypt_1.1-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgres-shacrypt/postgresql-17-shacrypt_1.1-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-shacrypt` | `1.1` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 31.0 KiB | [postgresql-17-shacrypt_1.1-2PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/postgres-shacrypt/postgresql-17-shacrypt_1.1-2PGSTY~trixie_amd64.deb) |
+| `postgresql-17-shacrypt` | `1.1` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 29.6 KiB | [postgresql-17-shacrypt_1.1-2PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/postgres-shacrypt/postgresql-17-shacrypt_1.1-2PGSTY~trixie_arm64.deb) |
+| `postgresql-17-shacrypt` | `1.1` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 32.4 KiB | [postgresql-17-shacrypt_1.1-2PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/postgres-shacrypt/postgresql-17-shacrypt_1.1-2PGSTY~jammy_amd64.deb) |
+| `postgresql-17-shacrypt` | `1.1` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 32.1 KiB | [postgresql-17-shacrypt_1.1-2PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/postgres-shacrypt/postgresql-17-shacrypt_1.1-2PGSTY~jammy_arm64.deb) |
+| `postgresql-17-shacrypt` | `1.1` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 31.3 KiB | [postgresql-17-shacrypt_1.1-2PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/postgres-shacrypt/postgresql-17-shacrypt_1.1-2PGSTY~noble_amd64.deb) |
+| `postgresql-17-shacrypt` | `1.1` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 30.9 KiB | [postgresql-17-shacrypt_1.1-2PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/postgres-shacrypt/postgresql-17-shacrypt_1.1-2PGSTY~noble_arm64.deb) |
+| `postgresql-17-shacrypt` | `1.1` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 32.2 KiB | [postgresql-17-shacrypt_1.1-2PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/postgres-shacrypt/postgresql-17-shacrypt_1.1-2PGSTY~resolute_amd64.deb) |
+| `postgresql-17-shacrypt` | `1.1` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 31.6 KiB | [postgresql-17-shacrypt_1.1-2PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/postgres-shacrypt/postgresql-17-shacrypt_1.1-2PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG16" value="pg16" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `shacrypt_16` | `1.1` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 38.2 KiB | [shacrypt_16-1.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/shacrypt_16-1.1-1PGSTY.el8.x86_64.rpm) |
+| `shacrypt_16` | `1.1` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 37.9 KiB | [shacrypt_16-1.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/shacrypt_16-1.1-1PGSTY.el8.aarch64.rpm) |
+| `shacrypt_16` | `1.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 38.4 KiB | [shacrypt_16-1.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/shacrypt_16-1.1-1PGSTY.el9.x86_64.rpm) |
+| `shacrypt_16` | `1.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 38.1 KiB | [shacrypt_16-1.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/shacrypt_16-1.1-1PGSTY.el9.aarch64.rpm) |
+| `shacrypt_16` | `1.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 38.1 KiB | [shacrypt_16-1.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/shacrypt_16-1.1-1PGSTY.el10.x86_64.rpm) |
+| `shacrypt_16` | `1.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 37.7 KiB | [shacrypt_16-1.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/shacrypt_16-1.1-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-shacrypt` | `1.1` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 30.2 KiB | [postgresql-16-shacrypt_1.1-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgres-shacrypt/postgresql-16-shacrypt_1.1-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-shacrypt` | `1.1` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 29.0 KiB | [postgresql-16-shacrypt_1.1-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgres-shacrypt/postgresql-16-shacrypt_1.1-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-shacrypt` | `1.1` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 31.1 KiB | [postgresql-16-shacrypt_1.1-2PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/postgres-shacrypt/postgresql-16-shacrypt_1.1-2PGSTY~trixie_amd64.deb) |
+| `postgresql-16-shacrypt` | `1.1` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 29.6 KiB | [postgresql-16-shacrypt_1.1-2PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/postgres-shacrypt/postgresql-16-shacrypt_1.1-2PGSTY~trixie_arm64.deb) |
+| `postgresql-16-shacrypt` | `1.1` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 32.4 KiB | [postgresql-16-shacrypt_1.1-2PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/postgres-shacrypt/postgresql-16-shacrypt_1.1-2PGSTY~jammy_amd64.deb) |
+| `postgresql-16-shacrypt` | `1.1` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 32.1 KiB | [postgresql-16-shacrypt_1.1-2PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/postgres-shacrypt/postgresql-16-shacrypt_1.1-2PGSTY~jammy_arm64.deb) |
+| `postgresql-16-shacrypt` | `1.1` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 31.3 KiB | [postgresql-16-shacrypt_1.1-2PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/postgres-shacrypt/postgresql-16-shacrypt_1.1-2PGSTY~noble_amd64.deb) |
+| `postgresql-16-shacrypt` | `1.1` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 30.9 KiB | [postgresql-16-shacrypt_1.1-2PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/postgres-shacrypt/postgresql-16-shacrypt_1.1-2PGSTY~noble_arm64.deb) |
+| `postgresql-16-shacrypt` | `1.1` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 32.2 KiB | [postgresql-16-shacrypt_1.1-2PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/postgres-shacrypt/postgresql-16-shacrypt_1.1-2PGSTY~resolute_amd64.deb) |
+| `postgresql-16-shacrypt` | `1.1` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 31.6 KiB | [postgresql-16-shacrypt_1.1-2PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/postgres-shacrypt/postgresql-16-shacrypt_1.1-2PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG15" value="pg15" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `shacrypt_15` | `1.1` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 38.3 KiB | [shacrypt_15-1.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/shacrypt_15-1.1-1PGSTY.el8.x86_64.rpm) |
+| `shacrypt_15` | `1.1` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 38.0 KiB | [shacrypt_15-1.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/shacrypt_15-1.1-1PGSTY.el8.aarch64.rpm) |
+| `shacrypt_15` | `1.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 38.7 KiB | [shacrypt_15-1.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/shacrypt_15-1.1-1PGSTY.el9.x86_64.rpm) |
+| `shacrypt_15` | `1.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 38.4 KiB | [shacrypt_15-1.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/shacrypt_15-1.1-1PGSTY.el9.aarch64.rpm) |
+| `shacrypt_15` | `1.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 38.4 KiB | [shacrypt_15-1.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/shacrypt_15-1.1-1PGSTY.el10.x86_64.rpm) |
+| `shacrypt_15` | `1.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 38.0 KiB | [shacrypt_15-1.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/shacrypt_15-1.1-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-shacrypt` | `1.1` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 30.3 KiB | [postgresql-15-shacrypt_1.1-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgres-shacrypt/postgresql-15-shacrypt_1.1-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-shacrypt` | `1.1` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 29.0 KiB | [postgresql-15-shacrypt_1.1-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/postgres-shacrypt/postgresql-15-shacrypt_1.1-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-shacrypt` | `1.1` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 31.1 KiB | [postgresql-15-shacrypt_1.1-2PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/postgres-shacrypt/postgresql-15-shacrypt_1.1-2PGSTY~trixie_amd64.deb) |
+| `postgresql-15-shacrypt` | `1.1` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 29.7 KiB | [postgresql-15-shacrypt_1.1-2PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/postgres-shacrypt/postgresql-15-shacrypt_1.1-2PGSTY~trixie_arm64.deb) |
+| `postgresql-15-shacrypt` | `1.1` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 32.7 KiB | [postgresql-15-shacrypt_1.1-2PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/postgres-shacrypt/postgresql-15-shacrypt_1.1-2PGSTY~jammy_amd64.deb) |
+| `postgresql-15-shacrypt` | `1.1` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 32.4 KiB | [postgresql-15-shacrypt_1.1-2PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/postgres-shacrypt/postgresql-15-shacrypt_1.1-2PGSTY~jammy_arm64.deb) |
+| `postgresql-15-shacrypt` | `1.1` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 31.5 KiB | [postgresql-15-shacrypt_1.1-2PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/postgres-shacrypt/postgresql-15-shacrypt_1.1-2PGSTY~noble_amd64.deb) |
+| `postgresql-15-shacrypt` | `1.1` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 31.1 KiB | [postgresql-15-shacrypt_1.1-2PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/postgres-shacrypt/postgresql-15-shacrypt_1.1-2PGSTY~noble_arm64.deb) |
+| `postgresql-15-shacrypt` | `1.1` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 32.4 KiB | [postgresql-15-shacrypt_1.1-2PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/postgres-shacrypt/postgresql-15-shacrypt_1.1-2PGSTY~resolute_amd64.deb) |
+| `postgresql-15-shacrypt` | `1.1` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 31.8 KiB | [postgresql-15-shacrypt_1.1-2PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/postgres-shacrypt/postgresql-15-shacrypt_1.1-2PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}{{< /tabs >}}
+
+## 源码
+
+{{< cards cols=3 >}}
+{{< card link="https://github.com/dverite/postgres-shacrypt" title="上游仓库" icon="github" subtitle="github.com/dverite/postgres-shacrypt" />}}
+{{< card link="https://repo.pigsty.cc/ext/src/shacrypt-1.1.tar.gz" title="源文件" icon="clipboard-list" subtitle="shacrypt-1.1.tar.gz" />}}
+{{< /cards >}}
+
+
+```bash
+pig build pkg shacrypt;		# build rpm/deb
+```
+
+
+## 安装
+
+启用 [PGDG](/zh/repo/pgdg/) 和 [PIGSTY](/zh/repo/pgsql/) 仓库并更新缓存。
+
+```bash
+pig repo add pgsql -u   # add both repo and update cache
+```
+
+使用 [pig](https://pig.pgsty.com/zh/) [安装扩展](https://pigsty.cc/docs/pgsql/ext/install/)。
+
+```bash
+pig install shacrypt;		# install by package name
+
+pig install shacrypt -v 19;   # install for PG 19
+pig install shacrypt -v 18;   # install for PG 18
+pig install shacrypt -v 17;   # install for PG 17
+pig install shacrypt -v 16;   # install for PG 16
+pig install shacrypt -v 15;   # install for PG 15
+
+```
+
+
+在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
+
+```sql
+CREATE EXTENSION shacrypt;
+```
+
+
+
+
+## 用法
+
+> [shacrypt: PostgreSQL 的 SHA-crypt 密码哈希](https://github.com/dverite/postgres-shacrypt)
+
+按照 [SHA-crypt 规范](https://www.akkadia.org/drepper/SHA-crypt.txt) 生成 SHA256-CRYPT 和 SHA512-CRYPT 密码哈希。
+
+### 函数
+
+#### `sha256_crypt(key text, salt text) RETURNS text`
+
+```sql
+SELECT sha256_crypt('clearpassword', 'somesalt');
+-- $5$somesalt$l3SlbI688JBlRS9RWFC1EwZLNJqfQKcrF3yhcbc7ffA
+```
+
+使用自定义轮数：
+
+```sql
+SELECT sha256_crypt('clearpassword', '$5$rounds=10000$somesalt');
+-- $5$rounds=10000$somesalt$OekH6Tu7EOJIAvxKJ4Ko4bG0DxgO83gZODJLTTjXJi5
+```
+
+#### `sha512_crypt(key text, salt text) RETURNS text`
+
+```sql
+SELECT sha512_crypt('clearpassword', 'somesalt');
+-- $6$somesalt$dDcgWMHOtvHI6qT/Khi3uaaxXN6v4N9bnOeWFl/Y6K3pzxi/...
+```
+
+### 盐值格式
+
+- 简单盐值：`'somesalt'`
+- 带算法前缀：`'$5$somesalt'`（SHA-256）或 `'$6$somesalt'`（SHA-512）
+- 带自定义轮数：`'$5$rounds=10000$somesalt'`

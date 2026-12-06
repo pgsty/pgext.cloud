@@ -3,14 +3,16 @@ title: "pg_vault_tde"
 linkTitle: "pg_vault_tde"
 description: "Transparent Data Encryption for PostgreSQL through custom table and index access methods"
 weight: 7510
+pgext_generated: true
 categories: ["SEC"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_vault_tde**](https://github.com/labmiriade/pg_vault_tde) : Transparent Data Encryption for PostgreSQL through custom table and index access methods
+[**pg_vault_tde**](https://github.com/labmiriade/pg_vault_tde) · Transparent Data Encryption for PostgreSQL through custom table and index access methods
 
 
 ## Overview
@@ -38,30 +40,30 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.7.2` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} {{< bg "14" "" "red" >}} | `pg_vault_tde` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.7.2` | {{< bg "18" "pg_vault_tde_18" "green" >}} {{< bg "17" "pg_vault_tde_17" "green" >}} {{< bg "16" "pg_vault_tde_16" "red" >}} {{< bg "15" "pg_vault_tde_15" "red" >}} {{< bg "14" "pg_vault_tde_14" "red" >}} | `pg_vault_tde_$v` | `openssl-libs`, `libcurl` |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.7.2` | {{< bg "18" "postgresql-18-pg-vault-tde" "green" >}} {{< bg "17" "postgresql-17-pg-vault-tde" "green" >}} {{< bg "16" "postgresql-16-pg-vault-tde" "red" >}} {{< bg "15" "postgresql-15-pg-vault-tde" "red" >}} {{< bg "14" "postgresql-14-pg-vault-tde" "red" >}} | `postgresql-$v-pg-vault-tde` | `libssl3 | libssl3t64`, `libcurl4 | libcurl4t64` |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.7.2` | {{< bg "19" "" "red" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} | `pg_vault_tde` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.7.2` | {{< bg "19" "pg_vault_tde_19" "red" >}} {{< bg "18" "pg_vault_tde_18" "green" >}} {{< bg "17" "pg_vault_tde_17" "green" >}} {{< bg "16" "pg_vault_tde_16" "red" >}} {{< bg "15" "pg_vault_tde_15" "red" >}} | `pg_vault_tde_$v` | `openssl-libs`, `libcurl` |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.7.2` | {{< bg "19" "postgresql-19-pg-vault-tde" "red" >}} {{< bg "18" "postgresql-18-pg-vault-tde" "green" >}} {{< bg "17" "postgresql-17-pg-vault-tde" "green" >}} {{< bg "16" "postgresql-16-pg-vault-tde" "red" >}} {{< bg "15" "postgresql-15-pg-vault-tde" "red" >}} | `postgresql-$v-pg-vault-tde` | `libssl3 | libssl3t64`, `libcurl4 | libcurl4t64` |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_vault_tde_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_14 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_vault_tde_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_14 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.7.2" "pg_vault_tde_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "pg_vault_tde_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vault_tde_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_14 : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.7.2" "pg_vault_tde_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "pg_vault_tde_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vault_tde_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_14 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.7.2" "pg_vault_tde_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "pg_vault_tde_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vault_tde_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_14 : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.7.2" "pg_vault_tde_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "pg_vault_tde_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vault_tde_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_14 : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-vault-tde : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-vault-tde : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-vault-tde : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-vault-tde : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-vault-tde : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-vault-tde : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-vault-tde : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-vault-tde : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-vault-tde : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-vault-tde : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_vault_tde_19 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_15 : N/A 0" "gray" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_vault_tde_19 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "N/A" "pg_vault_tde_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.7.2" "pg_vault_tde_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "pg_vault_tde_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vault_tde_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_15 : N/A 0" "gray" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "N/A" "pg_vault_tde_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.7.2" "pg_vault_tde_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "pg_vault_tde_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vault_tde_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_15 : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "N/A" "pg_vault_tde_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.7.2" "pg_vault_tde_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "pg_vault_tde_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vault_tde_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_15 : N/A 0" "gray" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "N/A" "pg_vault_tde_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.7.2" "pg_vault_tde_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "pg_vault_tde_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vault_tde_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vault_tde_15 : N/A 0" "gray" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "N/A" "postgresql-19-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "N/A" "postgresql-19-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "N/A" "postgresql-19-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "N/A" "postgresql-19-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "N/A" "postgresql-19-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "N/A" "postgresql-19-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "N/A" "postgresql-19-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "N/A" "postgresql-19-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "N/A" "postgresql-19-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "N/A" "postgresql-19-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-18-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.2" "postgresql-17-pg-vault-tde : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-vault-tde : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-vault-tde : N/A 0" "gray" >}} |
 {.matrix .wide .expand}
 
 
@@ -70,20 +72,20 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_vault_tde_18` | `1.7.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 424.8 KiB | [pg_vault_tde_18-1.7.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_vault_tde_18-1.7.2-1PGSTY.el9.x86_64.rpm) |
-| `pg_vault_tde_18` | `1.7.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 416.3 KiB | [pg_vault_tde_18-1.7.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_vault_tde_18-1.7.2-1PGSTY.el9.aarch64.rpm) |
-| `pg_vault_tde_18` | `1.7.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 427.1 KiB | [pg_vault_tde_18-1.7.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_vault_tde_18-1.7.2-1PGSTY.el10.x86_64.rpm) |
-| `pg_vault_tde_18` | `1.7.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 418.2 KiB | [pg_vault_tde_18-1.7.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_vault_tde_18-1.7.2-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pg-vault-tde` | `1.7.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 425.2 KiB | [postgresql-18-pg-vault-tde_1.7.2-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-vault-tde/postgresql-18-pg-vault-tde_1.7.2-1PGSTY~bookworm_amd64.deb) |
+| `pg_vault_tde_18` | `1.7.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 423.2 KiB | [pg_vault_tde_18-1.7.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_vault_tde_18-1.7.2-1PGSTY.el9.x86_64.rpm) |
+| `pg_vault_tde_18` | `1.7.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 415.1 KiB | [pg_vault_tde_18-1.7.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_vault_tde_18-1.7.2-1PGSTY.el9.aarch64.rpm) |
+| `pg_vault_tde_18` | `1.7.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 427.5 KiB | [pg_vault_tde_18-1.7.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_vault_tde_18-1.7.2-1PGSTY.el10.x86_64.rpm) |
+| `pg_vault_tde_18` | `1.7.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 418.5 KiB | [pg_vault_tde_18-1.7.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_vault_tde_18-1.7.2-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-pg-vault-tde` | `1.7.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 425.7 KiB | [postgresql-18-pg-vault-tde_1.7.2-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-vault-tde/postgresql-18-pg-vault-tde_1.7.2-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-18-pg-vault-tde` | `1.7.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 411.5 KiB | [postgresql-18-pg-vault-tde_1.7.2-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-vault-tde/postgresql-18-pg-vault-tde_1.7.2-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pg-vault-tde` | `1.7.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 426.0 KiB | [postgresql-18-pg-vault-tde_1.7.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-vault-tde/postgresql-18-pg-vault-tde_1.7.2-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-pg-vault-tde` | `1.7.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 412.0 KiB | [postgresql-18-pg-vault-tde_1.7.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-vault-tde/postgresql-18-pg-vault-tde_1.7.2-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-pg-vault-tde` | `1.7.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 446.2 KiB | [postgresql-18-pg-vault-tde_1.7.2-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-vault-tde/postgresql-18-pg-vault-tde_1.7.2-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-pg-vault-tde` | `1.7.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 435.2 KiB | [postgresql-18-pg-vault-tde_1.7.2-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-vault-tde/postgresql-18-pg-vault-tde_1.7.2-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-pg-vault-tde` | `1.7.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 434.9 KiB | [postgresql-18-pg-vault-tde_1.7.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-vault-tde/postgresql-18-pg-vault-tde_1.7.2-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-pg-vault-tde` | `1.7.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 426.4 KiB | [postgresql-18-pg-vault-tde_1.7.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-vault-tde/postgresql-18-pg-vault-tde_1.7.2-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-pg-vault-tde` | `1.7.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 412.1 KiB | [postgresql-18-pg-vault-tde_1.7.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-vault-tde/postgresql-18-pg-vault-tde_1.7.2-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-pg-vault-tde` | `1.7.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 445.2 KiB | [postgresql-18-pg-vault-tde_1.7.2-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-vault-tde/postgresql-18-pg-vault-tde_1.7.2-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pg-vault-tde` | `1.7.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 434.6 KiB | [postgresql-18-pg-vault-tde_1.7.2-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-vault-tde/postgresql-18-pg-vault-tde_1.7.2-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pg-vault-tde` | `1.7.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 435.3 KiB | [postgresql-18-pg-vault-tde_1.7.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-vault-tde/postgresql-18-pg-vault-tde_1.7.2-1PGSTY~noble_amd64.deb) |
 | `postgresql-18-pg-vault-tde` | `1.7.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 426.9 KiB | [postgresql-18-pg-vault-tde_1.7.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-vault-tde/postgresql-18-pg-vault-tde_1.7.2-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-pg-vault-tde` | `1.7.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 432.0 KiB | [postgresql-18-pg-vault-tde_1.7.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-vault-tde/postgresql-18-pg-vault-tde_1.7.2-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-pg-vault-tde` | `1.7.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 423.5 KiB | [postgresql-18-pg-vault-tde_1.7.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-vault-tde/postgresql-18-pg-vault-tde_1.7.2-1PGSTY~resolute_arm64.deb) |
+| `postgresql-18-pg-vault-tde` | `1.7.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 432.7 KiB | [postgresql-18-pg-vault-tde_1.7.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-vault-tde/postgresql-18-pg-vault-tde_1.7.2-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pg-vault-tde` | `1.7.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 424.0 KiB | [postgresql-18-pg-vault-tde_1.7.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-vault-tde/postgresql-18-pg-vault-tde_1.7.2-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -91,20 +93,20 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_vault_tde_17` | `1.7.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 426.3 KiB | [pg_vault_tde_17-1.7.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_vault_tde_17-1.7.2-1PGSTY.el9.x86_64.rpm) |
-| `pg_vault_tde_17` | `1.7.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 417.9 KiB | [pg_vault_tde_17-1.7.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_vault_tde_17-1.7.2-1PGSTY.el9.aarch64.rpm) |
-| `pg_vault_tde_17` | `1.7.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 428.5 KiB | [pg_vault_tde_17-1.7.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_vault_tde_17-1.7.2-1PGSTY.el10.x86_64.rpm) |
-| `pg_vault_tde_17` | `1.7.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 420.0 KiB | [pg_vault_tde_17-1.7.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_vault_tde_17-1.7.2-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pg-vault-tde` | `1.7.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 426.8 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pg-vault-tde` | `1.7.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 413.0 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pg-vault-tde` | `1.7.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 427.8 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-pg-vault-tde` | `1.7.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 413.4 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-pg-vault-tde` | `1.7.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 491.9 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-pg-vault-tde` | `1.7.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 483.2 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-pg-vault-tde` | `1.7.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 436.1 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-pg-vault-tde` | `1.7.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 428.6 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-pg-vault-tde` | `1.7.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 433.6 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-pg-vault-tde` | `1.7.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 424.8 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~resolute_arm64.deb) |
+| `pg_vault_tde_17` | `1.7.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 424.5 KiB | [pg_vault_tde_17-1.7.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_vault_tde_17-1.7.2-1PGSTY.el9.x86_64.rpm) |
+| `pg_vault_tde_17` | `1.7.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 416.2 KiB | [pg_vault_tde_17-1.7.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_vault_tde_17-1.7.2-1PGSTY.el9.aarch64.rpm) |
+| `pg_vault_tde_17` | `1.7.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 428.9 KiB | [pg_vault_tde_17-1.7.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_vault_tde_17-1.7.2-1PGSTY.el10.x86_64.rpm) |
+| `pg_vault_tde_17` | `1.7.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 420.2 KiB | [pg_vault_tde_17-1.7.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_vault_tde_17-1.7.2-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-pg-vault-tde` | `1.7.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 427.4 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-pg-vault-tde` | `1.7.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 413.4 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-pg-vault-tde` | `1.7.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 428.2 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-pg-vault-tde` | `1.7.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 413.9 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-pg-vault-tde` | `1.7.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 491.2 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-pg-vault-tde` | `1.7.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 482.6 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-pg-vault-tde` | `1.7.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 436.7 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-pg-vault-tde` | `1.7.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 429.1 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-pg-vault-tde` | `1.7.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 434.0 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-pg-vault-tde` | `1.7.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 425.4 KiB | [postgresql-17-pg-vault-tde_1.7.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-vault-tde/postgresql-17-pg-vault-tde_1.7.2-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -113,7 +115,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/labmiriade/pg_vault_tde" title="Repository" icon="github" subtitle="github.com/labmiriade/pg_vault_tde" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pg_vault_tde-1.7.2.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_vault_tde-1.7.2.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_vault_tde-1.7.2.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -133,7 +135,7 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_vault_tde;		# install via package name, for the active PG version
+pig install pg_vault_tde;		# install by package name
 
 pig install pg_vault_tde -v 18;   # install for PG 18
 pig install pg_vault_tde -v 17;   # install for PG 17

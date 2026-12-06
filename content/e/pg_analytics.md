@@ -3,13 +3,14 @@ title: "pg_analytics"
 linkTitle: "pg_analytics"
 description: "Postgres for analytics, powered by DuckDB"
 weight: 2420
+pgext_generated: true
 categories: ["OLAP"]
 languages: ["Rust"]
 licenses: ["PostgreSQL"]
 page_width: full
 ---
 
-[**pg_analytics**](https://github.com/paradedb/pg_analytics) : Postgres for analytics, powered by DuckDB
+[**pg_analytics**](https://github.com/paradedb/pg_analytics) · Postgres for analytics, powered by DuckDB
 
 
 ## Overview
@@ -19,217 +20,61 @@ page_width: full
 | **2420** | {{< badge content="pg_analytics" link="https://github.com/paradedb/pg_analytics" >}} | {{< ext "pg_analytics" >}} | `0.3.7` | {{< category "OLAP" >}} | {{< license "PostgreSQL" >}} | {{< language "Rust" >}} |
 {.wide .expand}
 
-
-|  Attribute | Has Binary | Has Library | Need Load | Has DDL | Relocatable | Trusted |
-|:----------:|:----------:|:-----------:|:---------:|:-------:|:-----------:|:-------:|
-| {{< badge content="--sLd--" color="blue" >}} | {{< badge content="No" color="blue" >}} | {{< badge content="Yes" color="green" >}} | {{< badge content="Yes" color="orange" >}} | {{< badge content="Yes" color="green" >}} | {{< badge content="no" color="orange" >}} | {{< badge content="no" color="orange" >}} |
-{.wide .expand}
-
-
-| **Relationships** |   |
-|:-----------------:|:----|
-|    **Schemas**    | `paradedb` |
-|   **See Also**    | {{< ext "pg_duckdb" >}} {{< ext "pg_mooncake" >}} {{< ext "duckdb_fdw" >}} {{< ext "pg_parquet" >}} {{< ext "columnar" >}} {{< ext "citus_columnar" >}} {{< ext "orioledb" >}} {{< ext "citus" >}} |
-
-> [!Note] archived, no longer maintained
-
-
-## Packages
-
-| Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
-|:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.3.7` | {{< bg "18" "" "red" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pg_analytics` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.3.7` | {{< bg "18" "pg_analytics_18" "red" >}} {{< bg "17" "pg_analytics_17" "green" >}} {{< bg "16" "pg_analytics_16" "green" >}} {{< bg "15" "pg_analytics_15" "green" >}} {{< bg "14" "pg_analytics_14" "green" >}} | `pg_analytics_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.3.7` | {{< bg "18" "postgresql-18-pg-analytics" "red" >}} {{< bg "17" "postgresql-17-pg-analytics" "green" >}} {{< bg "16" "postgresql-16-pg-analytics" "green" >}} {{< bg "15" "postgresql-15-pg-analytics" "green" >}} {{< bg "14" "postgresql-14-pg-analytics" "green" >}} | `postgresql-$v-pg-analytics` | - |
-{.packages .wide .expand}
-
-
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
-|:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} |      {{< bg "MISS" "pg_analytics_18 : MISS 0" "red" >}}      | {{< bg "PIGSTY 0.3.7" "pg_analytics_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "pg_analytics_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "pg_analytics_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "pg_analytics_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} |      {{< bg "MISS" "pg_analytics_18 : MISS 0" "red" >}}      | {{< bg "PIGSTY 0.3.7" "pg_analytics_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "pg_analytics_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "pg_analytics_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "pg_analytics_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} |      {{< bg "MISS" "pg_analytics_18 : MISS 0" "red" >}}      | {{< bg "PIGSTY 0.3.7" "pg_analytics_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "pg_analytics_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "pg_analytics_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "pg_analytics_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} |      {{< bg "MISS" "pg_analytics_18 : MISS 0" "red" >}}      | {{< bg "PIGSTY 0.3.7" "pg_analytics_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "pg_analytics_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "pg_analytics_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "pg_analytics_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} |      {{< bg "MISS" "pg_analytics_18 : MISS 0" "red" >}}      |      {{< bg "MISS" "pg_analytics_17 : MISS 0" "red" >}}      |      {{< bg "MISS" "pg_analytics_16 : MISS 0" "red" >}}      |      {{< bg "MISS" "pg_analytics_15 : MISS 0" "red" >}}      |      {{< bg "MISS" "pg_analytics_14 : MISS 0" "red" >}}      |
-| {{< os "el10.aarch64" >}} |      {{< bg "MISS" "pg_analytics_18 : MISS 0" "red" >}}      |      {{< bg "MISS" "pg_analytics_17 : MISS 0" "red" >}}      |      {{< bg "MISS" "pg_analytics_16 : MISS 0" "red" >}}      |      {{< bg "MISS" "pg_analytics_15 : MISS 0" "red" >}}      |      {{< bg "MISS" "pg_analytics_14 : MISS 0" "red" >}}      |
-| {{< os "d12.x86_64" >}} |      {{< bg "MISS" "postgresql-18-pg-analytics : MISS 0" "red" >}}      | {{< bg "PIGSTY 0.3.7" "postgresql-17-pg-analytics : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "postgresql-16-pg-analytics : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "postgresql-15-pg-analytics : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "postgresql-14-pg-analytics : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} |      {{< bg "MISS" "postgresql-18-pg-analytics : MISS 0" "red" >}}      | {{< bg "PIGSTY 0.3.7" "postgresql-17-pg-analytics : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "postgresql-16-pg-analytics : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "postgresql-15-pg-analytics : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "postgresql-14-pg-analytics : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} |      {{< bg "MISS" "postgresql-18-pg-analytics : MISS 0" "red" >}}      |      {{< bg "MISS" "postgresql-17-pg-analytics : MISS 0" "red" >}}      |      {{< bg "MISS" "postgresql-16-pg-analytics : MISS 0" "red" >}}      |      {{< bg "MISS" "postgresql-15-pg-analytics : MISS 0" "red" >}}      |      {{< bg "MISS" "postgresql-14-pg-analytics : MISS 0" "red" >}}      |
-| {{< os "d13.aarch64" >}} |      {{< bg "MISS" "postgresql-18-pg-analytics : MISS 0" "red" >}}      |      {{< bg "MISS" "postgresql-17-pg-analytics : MISS 0" "red" >}}      |      {{< bg "MISS" "postgresql-16-pg-analytics : MISS 0" "red" >}}      |      {{< bg "MISS" "postgresql-15-pg-analytics : MISS 0" "red" >}}      |      {{< bg "MISS" "postgresql-14-pg-analytics : MISS 0" "red" >}}      |
-| {{< os "u22.x86_64" >}} |      {{< bg "MISS" "postgresql-18-pg-analytics : MISS 0" "red" >}}      | {{< bg "PIGSTY 0.3.7" "postgresql-17-pg-analytics : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "postgresql-16-pg-analytics : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "postgresql-15-pg-analytics : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "postgresql-14-pg-analytics : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} |      {{< bg "MISS" "postgresql-18-pg-analytics : MISS 0" "red" >}}      | {{< bg "PIGSTY 0.3.7" "postgresql-17-pg-analytics : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "postgresql-16-pg-analytics : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "postgresql-15-pg-analytics : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "postgresql-14-pg-analytics : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} |      {{< bg "MISS" "postgresql-18-pg-analytics : MISS 0" "red" >}}      | {{< bg "PIGSTY 0.3.7" "postgresql-17-pg-analytics : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "postgresql-16-pg-analytics : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "postgresql-15-pg-analytics : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "postgresql-14-pg-analytics : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} |      {{< bg "MISS" "postgresql-18-pg-analytics : MISS 0" "red" >}}      | {{< bg "PIGSTY 0.3.7" "postgresql-17-pg-analytics : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "postgresql-16-pg-analytics : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "postgresql-15-pg-analytics : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.7" "postgresql-14-pg-analytics : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} |      {{< bg "MISS" "postgresql-18-pg-analytics : MISS 0" "red" >}}      |      {{< bg "MISS" "postgresql-17-pg-analytics : MISS 0" "red" >}}      |      {{< bg "MISS" "postgresql-16-pg-analytics : MISS 0" "red" >}}      |      {{< bg "MISS" "postgresql-15-pg-analytics : MISS 0" "red" >}}      |      {{< bg "MISS" "postgresql-14-pg-analytics : MISS 0" "red" >}}      |
-| {{< os "u26.aarch64" >}} |      {{< bg "MISS" "postgresql-18-pg-analytics : MISS 0" "red" >}}      |      {{< bg "MISS" "postgresql-17-pg-analytics : MISS 0" "red" >}}      |      {{< bg "MISS" "postgresql-16-pg-analytics : MISS 0" "red" >}}      |      {{< bg "MISS" "postgresql-15-pg-analytics : MISS 0" "red" >}}      |      {{< bg "MISS" "postgresql-14-pg-analytics : MISS 0" "red" >}}      |
-{.matrix .wide .expand}
-
-
-{{< tabs group="pgmajor" >}}
-{{< tab label="PG17" value="pg17" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_analytics_17` | `0.3.7` | [el8.x86_64](/os/el8.x86_64) | pigsty | 11.1 MiB | [pg_analytics_17-0.3.7-1PARADEDB.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_analytics_17-0.3.7-1PARADEDB.el8.x86_64.rpm) |
-| `pg_analytics_17` | `0.3.7` | [el8.aarch64](/os/el8.aarch64) | pigsty | 9.7 MiB | [pg_analytics_17-0.3.7-1PARADEDB.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_analytics_17-0.3.7-1PARADEDB.el8.aarch64.rpm) |
-| `pg_analytics_17` | `0.3.7` | [el9.x86_64](/os/el9.x86_64) | pigsty | 11.1 MiB | [pg_analytics_17-0.3.7-1PARADEDB.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_analytics_17-0.3.7-1PARADEDB.el9.x86_64.rpm) |
-| `pg_analytics_17` | `0.3.7` | [el9.aarch64](/os/el9.aarch64) | pigsty | 10.2 MiB | [pg_analytics_17-0.3.7-1PARADEDB.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_analytics_17-0.3.7-1PARADEDB.el9.aarch64.rpm) |
-| `postgresql-17-pg-analytics` | `0.3.7` | [d12.x86_64](/os/d12.x86_64) | pigsty | 10.2 MiB | [postgresql-17-pg-analytics_0.3.7_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postgresql-17-pg-analytics/postgresql-17-pg-analytics_0.3.7_amd64.deb) |
-| `postgresql-17-pg-analytics` | `0.3.7` | [d12.aarch64](/os/d12.aarch64) | pigsty | 8.8 MiB | [postgresql-17-pg-analytics_0.3.7_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postgresql-17-pg-analytics/postgresql-17-pg-analytics_0.3.7_arm64.deb) |
-| `postgresql-17-pg-analytics` | `0.3.7` | [u22.x86_64](/os/u22.x86_64) | pigsty | 10.3 MiB | [postgresql-17-pg-analytics_0.3.7_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postgresql-17-pg-analytics/postgresql-17-pg-analytics_0.3.7_amd64.deb) |
-| `postgresql-17-pg-analytics` | `0.3.7` | [u22.aarch64](/os/u22.aarch64) | pigsty | 9.0 MiB | [postgresql-17-pg-analytics_0.3.7_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postgresql-17-pg-analytics/postgresql-17-pg-analytics_0.3.7_arm64.deb) |
-| `postgresql-17-pg-analytics` | `0.3.7` | [u24.x86_64](/os/u24.x86_64) | pigsty | 10.6 MiB | [postgresql-17-pg-analytics_0.3.7_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postgresql-17-pg-analytics/postgresql-17-pg-analytics_0.3.7_amd64.deb) |
-| `postgresql-17-pg-analytics` | `0.3.7` | [u24.aarch64](/os/u24.aarch64) | pigsty | 9.2 MiB | [postgresql-17-pg-analytics_0.3.7_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postgresql-17-pg-analytics/postgresql-17-pg-analytics_0.3.7_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG16" value="pg16" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_analytics_16` | `0.3.7` | [el8.x86_64](/os/el8.x86_64) | pigsty | 11.1 MiB | [pg_analytics_16-0.3.7-1PARADEDB.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_analytics_16-0.3.7-1PARADEDB.el8.x86_64.rpm) |
-| `pg_analytics_16` | `0.3.7` | [el8.aarch64](/os/el8.aarch64) | pigsty | 9.7 MiB | [pg_analytics_16-0.3.7-1PARADEDB.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_analytics_16-0.3.7-1PARADEDB.el8.aarch64.rpm) |
-| `pg_analytics_16` | `0.3.7` | [el9.x86_64](/os/el9.x86_64) | pigsty | 11.1 MiB | [pg_analytics_16-0.3.7-1PARADEDB.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_analytics_16-0.3.7-1PARADEDB.el9.x86_64.rpm) |
-| `pg_analytics_16` | `0.3.7` | [el9.aarch64](/os/el9.aarch64) | pigsty | 10.2 MiB | [pg_analytics_16-0.3.7-1PARADEDB.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_analytics_16-0.3.7-1PARADEDB.el9.aarch64.rpm) |
-| `postgresql-16-pg-analytics` | `0.3.7` | [d12.x86_64](/os/d12.x86_64) | pigsty | 10.2 MiB | [postgresql-16-pg-analytics_0.3.7_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postgresql-16-pg-analytics/postgresql-16-pg-analytics_0.3.7_amd64.deb) |
-| `postgresql-16-pg-analytics` | `0.3.7` | [d12.aarch64](/os/d12.aarch64) | pigsty | 8.8 MiB | [postgresql-16-pg-analytics_0.3.7_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postgresql-16-pg-analytics/postgresql-16-pg-analytics_0.3.7_arm64.deb) |
-| `postgresql-16-pg-analytics` | `0.3.7` | [u22.x86_64](/os/u22.x86_64) | pigsty | 10.3 MiB | [postgresql-16-pg-analytics_0.3.7_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postgresql-16-pg-analytics/postgresql-16-pg-analytics_0.3.7_amd64.deb) |
-| `postgresql-16-pg-analytics` | `0.3.7` | [u22.aarch64](/os/u22.aarch64) | pigsty | 9.0 MiB | [postgresql-16-pg-analytics_0.3.7_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postgresql-16-pg-analytics/postgresql-16-pg-analytics_0.3.7_arm64.deb) |
-| `postgresql-16-pg-analytics` | `0.3.7` | [u24.x86_64](/os/u24.x86_64) | pigsty | 10.6 MiB | [postgresql-16-pg-analytics_0.3.7_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postgresql-16-pg-analytics/postgresql-16-pg-analytics_0.3.7_amd64.deb) |
-| `postgresql-16-pg-analytics` | `0.3.7` | [u24.aarch64](/os/u24.aarch64) | pigsty | 9.2 MiB | [postgresql-16-pg-analytics_0.3.7_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postgresql-16-pg-analytics/postgresql-16-pg-analytics_0.3.7_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG15" value="pg15" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_analytics_15` | `0.3.7` | [el8.x86_64](/os/el8.x86_64) | pigsty | 11.1 MiB | [pg_analytics_15-0.3.7-1PARADEDB.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_analytics_15-0.3.7-1PARADEDB.el8.x86_64.rpm) |
-| `pg_analytics_15` | `0.3.7` | [el8.aarch64](/os/el8.aarch64) | pigsty | 9.7 MiB | [pg_analytics_15-0.3.7-1PARADEDB.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_analytics_15-0.3.7-1PARADEDB.el8.aarch64.rpm) |
-| `pg_analytics_15` | `0.3.7` | [el9.x86_64](/os/el9.x86_64) | pigsty | 11.1 MiB | [pg_analytics_15-0.3.7-1PARADEDB.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_analytics_15-0.3.7-1PARADEDB.el9.x86_64.rpm) |
-| `pg_analytics_15` | `0.3.7` | [el9.aarch64](/os/el9.aarch64) | pigsty | 10.2 MiB | [pg_analytics_15-0.3.7-1PARADEDB.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_analytics_15-0.3.7-1PARADEDB.el9.aarch64.rpm) |
-| `postgresql-15-pg-analytics` | `0.3.7` | [d12.x86_64](/os/d12.x86_64) | pigsty | 10.2 MiB | [postgresql-15-pg-analytics_0.3.7_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postgresql-15-pg-analytics/postgresql-15-pg-analytics_0.3.7_amd64.deb) |
-| `postgresql-15-pg-analytics` | `0.3.7` | [d12.aarch64](/os/d12.aarch64) | pigsty | 8.8 MiB | [postgresql-15-pg-analytics_0.3.7_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postgresql-15-pg-analytics/postgresql-15-pg-analytics_0.3.7_arm64.deb) |
-| `postgresql-15-pg-analytics` | `0.3.7` | [u22.x86_64](/os/u22.x86_64) | pigsty | 10.4 MiB | [postgresql-15-pg-analytics_0.3.7_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postgresql-15-pg-analytics/postgresql-15-pg-analytics_0.3.7_amd64.deb) |
-| `postgresql-15-pg-analytics` | `0.3.7` | [u22.aarch64](/os/u22.aarch64) | pigsty | 9.0 MiB | [postgresql-15-pg-analytics_0.3.7_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postgresql-15-pg-analytics/postgresql-15-pg-analytics_0.3.7_arm64.deb) |
-| `postgresql-15-pg-analytics` | `0.3.7` | [u24.x86_64](/os/u24.x86_64) | pigsty | 10.5 MiB | [postgresql-15-pg-analytics_0.3.7_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postgresql-15-pg-analytics/postgresql-15-pg-analytics_0.3.7_amd64.deb) |
-| `postgresql-15-pg-analytics` | `0.3.7` | [u24.aarch64](/os/u24.aarch64) | pigsty | 9.2 MiB | [postgresql-15-pg-analytics_0.3.7_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postgresql-15-pg-analytics/postgresql-15-pg-analytics_0.3.7_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_analytics_14` | `0.3.7` | [el8.x86_64](/os/el8.x86_64) | pigsty | 11.1 MiB | [pg_analytics_14-0.3.7-1PARADEDB.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_analytics_14-0.3.7-1PARADEDB.el8.x86_64.rpm) |
-| `pg_analytics_14` | `0.3.7` | [el8.aarch64](/os/el8.aarch64) | pigsty | 9.7 MiB | [pg_analytics_14-0.3.7-1PARADEDB.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_analytics_14-0.3.7-1PARADEDB.el8.aarch64.rpm) |
-| `pg_analytics_14` | `0.3.7` | [el9.x86_64](/os/el9.x86_64) | pigsty | 11.1 MiB | [pg_analytics_14-0.3.7-1PARADEDB.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_analytics_14-0.3.7-1PARADEDB.el9.x86_64.rpm) |
-| `pg_analytics_14` | `0.3.7` | [el9.aarch64](/os/el9.aarch64) | pigsty | 10.2 MiB | [pg_analytics_14-0.3.7-1PARADEDB.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_analytics_14-0.3.7-1PARADEDB.el9.aarch64.rpm) |
-| `postgresql-14-pg-analytics` | `0.3.7` | [d12.x86_64](/os/d12.x86_64) | pigsty | 10.2 MiB | [postgresql-14-pg-analytics_0.3.7_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postgresql-14-pg-analytics/postgresql-14-pg-analytics_0.3.7_amd64.deb) |
-| `postgresql-14-pg-analytics` | `0.3.7` | [d12.aarch64](/os/d12.aarch64) | pigsty | 8.8 MiB | [postgresql-14-pg-analytics_0.3.7_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/postgresql-14-pg-analytics/postgresql-14-pg-analytics_0.3.7_arm64.deb) |
-| `postgresql-14-pg-analytics` | `0.3.7` | [u22.x86_64](/os/u22.x86_64) | pigsty | 10.3 MiB | [postgresql-14-pg-analytics_0.3.7_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postgresql-14-pg-analytics/postgresql-14-pg-analytics_0.3.7_amd64.deb) |
-| `postgresql-14-pg-analytics` | `0.3.7` | [u22.aarch64](/os/u22.aarch64) | pigsty | 9.0 MiB | [postgresql-14-pg-analytics_0.3.7_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/postgresql-14-pg-analytics/postgresql-14-pg-analytics_0.3.7_arm64.deb) |
-| `postgresql-14-pg-analytics` | `0.3.7` | [u24.x86_64](/os/u24.x86_64) | pigsty | 10.6 MiB | [postgresql-14-pg-analytics_0.3.7_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postgresql-14-pg-analytics/postgresql-14-pg-analytics_0.3.7_amd64.deb) |
-| `postgresql-14-pg-analytics` | `0.3.7` | [u24.aarch64](/os/u24.aarch64) | pigsty | 9.1 MiB | [postgresql-14-pg-analytics_0.3.7_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/postgresql-14-pg-analytics/postgresql-14-pg-analytics_0.3.7_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}{{< /tabs >}}
-
-## Source
-
-{{< cards cols=3 >}}
-{{< card link="https://github.com/paradedb/pg_analytics" title="Repository" icon="github" subtitle="github.com/paradedb/pg_analytics" />}}
-{{< /cards >}}
-
-
-## Install
-
-Make sure [**PGDG**](/repo/pgdg) and [**PIGSTY**](/repo/pgsql) repo available:
-
-```bash
-pig repo add pgsql -u   # add both repo and update cache
-```
-
-[**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
-
-```bash
-pig install pg_analytics;		# install via package name, for the active PG version
-
-pig install pg_analytics -v 17;   # install for PG 17
-pig install pg_analytics -v 16;   # install for PG 16
-pig install pg_analytics -v 15;   # install for PG 15
-pig install pg_analytics -v 14;   # install for PG 14
-
-```
-
-
-[**Config**](https://pigsty.io/docs/pgsql/ext/config/) this extension to [**`shared_preload_libraries`**](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES):
-
-```ini
-shared_preload_libraries = 'pg_analytics';
-```
-
-
-[**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
-
-```sql
-CREATE EXTENSION pg_analytics;
-```
-
-
+PostgreSQL · 14, 15, 16, 17
 
 
 ## Usage
 
-> [!WARNING] This extension is archived (Mar 2025) and no longer maintained. ParadeDB's analytics work is now part of pg_search. Consider using pg_duckdb or pg_mooncake for data lake analytics instead.
+Sources:
 
-https://github.com/paradedb/pg_analytics
+- [Official README for version 0.3.7](https://github.com/paradedb/pg_analytics/blob/v0.3.7/README.md)
+- [Extension control file](https://github.com/paradedb/pg_analytics/blob/v0.3.7/pg_analytics.control)
+- [Version 0.3.7 Rust manifest](https://github.com/paradedb/pg_analytics/blob/v0.3.7/Cargo.toml)
+- [SQL-visible helper APIs](https://github.com/paradedb/pg_analytics/tree/v0.3.7/src/api)
 
-Example, read parquet files from S3:
+`pg_analytics` 0.3.7 embeds DuckDB in PostgreSQL and exposes object-store files and data-lake formats through read-only FDWs. ParadeDB discontinued and archived this project in March 2025; it receives no maintenance and should be treated as a legacy integration.
 
-```bash
-CREATE EXTENSION pg_analytics;
-CREATE FOREIGN DATA WRAPPER parquet_wrapper HANDLER parquet_fdw_handler VALIDATOR parquet_fdw_validator;
+### Core Workflow
 
--- Provide S3 credentials
-CREATE SERVER parquet_server FOREIGN DATA WRAPPER parquet_wrapper;
+For hook-based query pushdown in every backend, upstream recommends adding the library to `postgresql.conf` and restarting PostgreSQL before creating the extension:
 
--- Create foreign table with auto schema creation
-CREATE FOREIGN TABLE trips ()
-SERVER parquet_server
-OPTIONS (files 's3://paradedb-benchmarks/yellow_tripdata_2024-01.parquet');
-
--- Success! Now you can query the remote Parquet file like a regular Postgres table
-SELECT COUNT(*) FROM trips;
-  count
----------
- 2964624
-(1 row)
+```text
+shared_preload_libraries = 'pg_analytics'
 ```
 
-This fdw is read-only for now.
-
-
-
-----
-
-## Iceberg Support
+Create a format-specific wrapper, server, and foreign table. An empty column list asks the extension to discover the Parquet schema:
 
 ```sql
 CREATE EXTENSION pg_analytics;
 
-CREATE FOREIGN DATA WRAPPER iceberg_wrapper
-    HANDLER iceberg_fdw_handler
-    VALIDATOR iceberg_fdw_validator;
+CREATE FOREIGN DATA WRAPPER parquet_wrapper
+HANDLER parquet_fdw_handler
+VALIDATOR parquet_fdw_validator;
 
-CREATE SERVER iceberg_server
-    FOREIGN DATA WRAPPER iceberg_wrapper;
+CREATE SERVER parquet_server
+FOREIGN DATA WRAPPER parquet_wrapper;
 
--- Replace the dummy schema with the actual schema
-CREATE FOREIGN TABLE iceberg_table (x INT)
-    SERVER iceberg_server
-    OPTIONS (files 's3://bucket/iceberg_folder');
+CREATE FOREIGN TABLE trips ()
+SERVER parquet_server
+OPTIONS (files 's3://paradedb-benchmarks/yellow_tripdata_2024-01.parquet');
 
--- Success! You can now query the Iceberg table
-SELECT COUNT(*) FROM iceberg_table;
+SELECT count(*) FROM trips;
 ```
+
+Credentials and object-store settings belong in a user mapping rather than the table definition. For S3-compatible storage, relevant mapping options include the credential values plus `type`, `region`, `endpoint`, `use_ssl`, and `url_style` as required by the endpoint.
+
+### Main Objects
+
+- FDW handler/validator pairs are provided for `csv`, `json`, `parquet`, `delta`, `iceberg`, and `spatial` sources.
+- Foreign-table option `files` identifies local paths, HTTP URLs, object-store URLs, or format-specific table locations.
+- `sniff_csv` reports detected CSV settings and columns.
+- `parquet_describe` and `parquet_schema` inspect Parquet relations.
+- `duckdb_execute` runs a statement on the embedded DuckDB connection; `duckdb_settings` and `duckdb_extensions` expose its state.
+
+Version 0.3.7 embeds DuckDB 1.1.0 and advertises PostgreSQL 13+ support. Upstream lists Parquet, CSV, JSON, geospatial files, Delta Lake, and Apache Iceberg, with local filesystems, HTTP, S3-compatible stores, Google Cloud Storage, Azure storage, and Hugging Face as sources.
+
+### Operational Boundaries
+
+The FDWs are read-only. Filesystem access and outbound requests occur from the PostgreSQL server process, and DuckDB query execution shares backend resources with transactional workloads. Restrict function execution, user mappings, file paths, and remote endpoints; do not expose `duckdb_execute` to untrusted roles.
+
+Adding `shared_preload_libraries` requires a restart. The archived project documents no Windows support and no future compatibility fixes. Pin the exact 0.3.7 build, test planner pushdown and type conversion on the target PostgreSQL release, and plan migration to a maintained design rather than adopting it for new production systems.

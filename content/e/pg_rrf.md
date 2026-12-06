@@ -3,14 +3,16 @@ title: "pg_rrf"
 linkTitle: "pg_rrf"
 description: "Reciprocal rank fusion functions for hybrid search"
 weight: 1845
+pgext_generated: true
 categories: ["RAG"]
+packaged: true
 languages: ["Rust"]
 licenses: ["MIT"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_rrf**](https://github.com/yuiseki/pg_rrf) : Reciprocal rank fusion functions for hybrid search
+[**pg_rrf**](https://github.com/yuiseki/pg_rrf) · Reciprocal rank fusion functions for hybrid search
 
 
 ## Overview
@@ -36,54 +38,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.0.3` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pg_rrf` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.0.3` | {{< bg "18" "pg_rrf_18" "green" >}} {{< bg "17" "pg_rrf_17" "green" >}} {{< bg "16" "pg_rrf_16" "green" >}} {{< bg "15" "pg_rrf_15" "green" >}} {{< bg "14" "pg_rrf_14" "green" >}} | `pg_rrf_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.0.3` | {{< bg "18" "postgresql-18-pg-rrf" "green" >}} {{< bg "17" "postgresql-17-pg-rrf" "green" >}} {{< bg "16" "postgresql-16-pg-rrf" "green" >}} {{< bg "15" "postgresql-15-pg-rrf" "green" >}} {{< bg "14" "postgresql-14-pg-rrf" "green" >}} | `postgresql-$v-pg-rrf` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.0.3` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_rrf` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.0.3` | {{< bg "19" "pg_rrf_19" "green" >}} {{< bg "18" "pg_rrf_18" "green" >}} {{< bg "17" "pg_rrf_17" "green" >}} {{< bg "16" "pg_rrf_16" "green" >}} {{< bg "15" "pg_rrf_15" "green" >}} | `pg_rrf_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.0.3` | {{< bg "19" "postgresql-19-pg-rrf" "green" >}} {{< bg "18" "postgresql-18-pg-rrf" "green" >}} {{< bg "17" "postgresql-17-pg-rrf" "green" >}} {{< bg "16" "postgresql-16-pg-rrf" "green" >}} {{< bg "15" "postgresql-15-pg-rrf" "green" >}} | `postgresql-$v-pg-rrf` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-pg-rrf : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-pg-rrf : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-pg-rrf : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-pg-rrf : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-pg-rrf : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-pg-rrf : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-pg-rrf : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-pg-rrf : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-pg-rrf : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-pg-rrf : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_rrf_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_rrf_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "pg_rrf_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-pg-rrf : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-pg-rrf : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_rrf_19` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 886.9 KiB | [pg_rrf_19-0.0.3-4PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_rrf_19-0.0.3-4PGSTY.el9.x86_64.rpm) |
+| `pg_rrf_19` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 847.6 KiB | [pg_rrf_19-0.0.3-4PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_rrf_19-0.0.3-4PGSTY.el9.aarch64.rpm) |
+| `pg_rrf_19` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 888.5 KiB | [pg_rrf_19-0.0.3-4PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_rrf_19-0.0.3-4PGSTY.el10.x86_64.rpm) |
+| `pg_rrf_19` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 848.9 KiB | [pg_rrf_19-0.0.3-4PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_rrf_19-0.0.3-4PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-pg-rrf` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 598.9 KiB | [postgresql-19-pg-rrf_0.0.3-4PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-19-pg-rrf_0.0.3-4PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-pg-rrf` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 520.8 KiB | [postgresql-19-pg-rrf_0.0.3-4PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-19-pg-rrf_0.0.3-4PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-pg-rrf` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 599.0 KiB | [postgresql-19-pg-rrf_0.0.3-4PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-19-pg-rrf_0.0.3-4PGSTY~trixie_amd64.deb) |
+| `postgresql-19-pg-rrf` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 520.1 KiB | [postgresql-19-pg-rrf_0.0.3-4PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-19-pg-rrf_0.0.3-4PGSTY~trixie_arm64.deb) |
+| `postgresql-19-pg-rrf` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 668.1 KiB | [postgresql-19-pg-rrf_0.0.3-4PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-19-pg-rrf_0.0.3-4PGSTY~jammy_amd64.deb) |
+| `postgresql-19-pg-rrf` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 613.2 KiB | [postgresql-19-pg-rrf_0.0.3-4PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-19-pg-rrf_0.0.3-4PGSTY~jammy_arm64.deb) |
+| `postgresql-19-pg-rrf` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 658.7 KiB | [postgresql-19-pg-rrf_0.0.3-4PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-19-pg-rrf_0.0.3-4PGSTY~noble_amd64.deb) |
+| `postgresql-19-pg-rrf` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 608.3 KiB | [postgresql-19-pg-rrf_0.0.3-4PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-19-pg-rrf_0.0.3-4PGSTY~noble_arm64.deb) |
+| `postgresql-19-pg-rrf` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 654.4 KiB | [postgresql-19-pg-rrf_0.0.3-4PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-19-pg-rrf_0.0.3-4PGSTY~resolute_amd64.deb) |
+| `postgresql-19-pg-rrf` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 605.9 KiB | [postgresql-19-pg-rrf_0.0.3-4PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-19-pg-rrf_0.0.3-4PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_rrf_18` | `0.0.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 856.7 KiB | [pg_rrf_18-0.0.3-3PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_rrf_18-0.0.3-3PIGSTY.el8.x86_64.rpm) |
 | `pg_rrf_18` | `0.0.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 769.0 KiB | [pg_rrf_18-0.0.3-3PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_rrf_18-0.0.3-3PIGSTY.el8.aarch64.rpm) |
-| `pg_rrf_18` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 867.4 KiB | [pg_rrf_18-0.0.3-3PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_rrf_18-0.0.3-3PIGSTY.el9.x86_64.rpm) |
-| `pg_rrf_18` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 815.4 KiB | [pg_rrf_18-0.0.3-3PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_rrf_18-0.0.3-3PIGSTY.el9.aarch64.rpm) |
-| `pg_rrf_18` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 867.2 KiB | [pg_rrf_18-0.0.3-3PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_rrf_18-0.0.3-3PIGSTY.el10.x86_64.rpm) |
-| `pg_rrf_18` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 794.1 KiB | [pg_rrf_18-0.0.3-3PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_rrf_18-0.0.3-3PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pg-rrf` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 682.5 KiB | [postgresql-18-pg-rrf_0.0.3-3PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-3PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pg-rrf` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 569.4 KiB | [postgresql-18-pg-rrf_0.0.3-3PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-3PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pg-rrf` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 682.9 KiB | [postgresql-18-pg-rrf_0.0.3-3PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-3PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-pg-rrf` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 569.2 KiB | [postgresql-18-pg-rrf_0.0.3-3PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-3PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-pg-rrf` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 760.3 KiB | [postgresql-18-pg-rrf_0.0.3-3PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-3PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-pg-rrf` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 670.8 KiB | [postgresql-18-pg-rrf_0.0.3-3PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-3PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-pg-rrf` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 752.3 KiB | [postgresql-18-pg-rrf_0.0.3-3PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-3PIGSTY~noble_amd64.deb) |
-| `postgresql-18-pg-rrf` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 662.5 KiB | [postgresql-18-pg-rrf_0.0.3-3PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-3PIGSTY~noble_arm64.deb) |
-| `postgresql-18-pg-rrf` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 747.8 KiB | [postgresql-18-pg-rrf_0.0.3-3PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-3PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-pg-rrf` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 661.5 KiB | [postgresql-18-pg-rrf_0.0.3-3PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-3PIGSTY~resolute_arm64.deb) |
+| `pg_rrf_18` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 881.1 KiB | [pg_rrf_18-0.0.3-4PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_rrf_18-0.0.3-4PGSTY.el9.x86_64.rpm) |
+| `pg_rrf_18` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 842.7 KiB | [pg_rrf_18-0.0.3-4PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_rrf_18-0.0.3-4PGSTY.el9.aarch64.rpm) |
+| `pg_rrf_18` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 881.5 KiB | [pg_rrf_18-0.0.3-4PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_rrf_18-0.0.3-4PGSTY.el10.x86_64.rpm) |
+| `pg_rrf_18` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 843.2 KiB | [pg_rrf_18-0.0.3-4PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_rrf_18-0.0.3-4PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-pg-rrf` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 597.4 KiB | [postgresql-18-pg-rrf_0.0.3-4PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-4PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-pg-rrf` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 517.7 KiB | [postgresql-18-pg-rrf_0.0.3-4PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-4PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pg-rrf` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 596.6 KiB | [postgresql-18-pg-rrf_0.0.3-4PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-4PGSTY~trixie_amd64.deb) |
+| `postgresql-18-pg-rrf` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 518.3 KiB | [postgresql-18-pg-rrf_0.0.3-4PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-4PGSTY~trixie_arm64.deb) |
+| `postgresql-18-pg-rrf` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 664.1 KiB | [postgresql-18-pg-rrf_0.0.3-4PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-4PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pg-rrf` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 611.5 KiB | [postgresql-18-pg-rrf_0.0.3-4PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-4PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pg-rrf` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 655.8 KiB | [postgresql-18-pg-rrf_0.0.3-4PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-4PGSTY~noble_amd64.deb) |
+| `postgresql-18-pg-rrf` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 606.2 KiB | [postgresql-18-pg-rrf_0.0.3-4PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-4PGSTY~noble_arm64.deb) |
+| `postgresql-18-pg-rrf` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 652.1 KiB | [postgresql-18-pg-rrf_0.0.3-4PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-4PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pg-rrf` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 603.2 KiB | [postgresql-18-pg-rrf_0.0.3-4PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-18-pg-rrf_0.0.3-4PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -93,20 +116,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_rrf_17` | `0.0.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 854.1 KiB | [pg_rrf_17-0.0.3-3PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_rrf_17-0.0.3-3PIGSTY.el8.x86_64.rpm) |
 | `pg_rrf_17` | `0.0.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 765.9 KiB | [pg_rrf_17-0.0.3-3PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_rrf_17-0.0.3-3PIGSTY.el8.aarch64.rpm) |
-| `pg_rrf_17` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 863.8 KiB | [pg_rrf_17-0.0.3-3PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_rrf_17-0.0.3-3PIGSTY.el9.x86_64.rpm) |
-| `pg_rrf_17` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 811.8 KiB | [pg_rrf_17-0.0.3-3PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_rrf_17-0.0.3-3PIGSTY.el9.aarch64.rpm) |
-| `pg_rrf_17` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 863.6 KiB | [pg_rrf_17-0.0.3-3PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_rrf_17-0.0.3-3PIGSTY.el10.x86_64.rpm) |
-| `pg_rrf_17` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 793.3 KiB | [pg_rrf_17-0.0.3-3PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_rrf_17-0.0.3-3PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pg-rrf` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 681.5 KiB | [postgresql-17-pg-rrf_0.0.3-3PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-3PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pg-rrf` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 567.3 KiB | [postgresql-17-pg-rrf_0.0.3-3PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-3PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pg-rrf` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 680.8 KiB | [postgresql-17-pg-rrf_0.0.3-3PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-3PIGSTY~trixie_amd64.deb) |
-| `postgresql-17-pg-rrf` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 568.1 KiB | [postgresql-17-pg-rrf_0.0.3-3PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-3PIGSTY~trixie_arm64.deb) |
-| `postgresql-17-pg-rrf` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 757.5 KiB | [postgresql-17-pg-rrf_0.0.3-3PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-3PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-pg-rrf` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 668.3 KiB | [postgresql-17-pg-rrf_0.0.3-3PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-3PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-pg-rrf` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 749.3 KiB | [postgresql-17-pg-rrf_0.0.3-3PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-3PIGSTY~noble_amd64.deb) |
-| `postgresql-17-pg-rrf` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 660.6 KiB | [postgresql-17-pg-rrf_0.0.3-3PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-3PIGSTY~noble_arm64.deb) |
-| `postgresql-17-pg-rrf` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 745.7 KiB | [postgresql-17-pg-rrf_0.0.3-3PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-3PIGSTY~resolute_amd64.deb) |
-| `postgresql-17-pg-rrf` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 659.2 KiB | [postgresql-17-pg-rrf_0.0.3-3PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-3PIGSTY~resolute_arm64.deb) |
+| `pg_rrf_17` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 876.0 KiB | [pg_rrf_17-0.0.3-4PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_rrf_17-0.0.3-4PGSTY.el9.x86_64.rpm) |
+| `pg_rrf_17` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 838.5 KiB | [pg_rrf_17-0.0.3-4PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_rrf_17-0.0.3-4PGSTY.el9.aarch64.rpm) |
+| `pg_rrf_17` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 877.1 KiB | [pg_rrf_17-0.0.3-4PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_rrf_17-0.0.3-4PGSTY.el10.x86_64.rpm) |
+| `pg_rrf_17` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 842.3 KiB | [pg_rrf_17-0.0.3-4PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_rrf_17-0.0.3-4PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-pg-rrf` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 594.1 KiB | [postgresql-17-pg-rrf_0.0.3-4PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-4PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-pg-rrf` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 515.7 KiB | [postgresql-17-pg-rrf_0.0.3-4PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-4PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-pg-rrf` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 594.2 KiB | [postgresql-17-pg-rrf_0.0.3-4PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-4PGSTY~trixie_amd64.deb) |
+| `postgresql-17-pg-rrf` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 518.3 KiB | [postgresql-17-pg-rrf_0.0.3-4PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-4PGSTY~trixie_arm64.deb) |
+| `postgresql-17-pg-rrf` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 660.5 KiB | [postgresql-17-pg-rrf_0.0.3-4PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-4PGSTY~jammy_amd64.deb) |
+| `postgresql-17-pg-rrf` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 609.3 KiB | [postgresql-17-pg-rrf_0.0.3-4PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-4PGSTY~jammy_arm64.deb) |
+| `postgresql-17-pg-rrf` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 654.0 KiB | [postgresql-17-pg-rrf_0.0.3-4PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-4PGSTY~noble_amd64.deb) |
+| `postgresql-17-pg-rrf` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 603.0 KiB | [postgresql-17-pg-rrf_0.0.3-4PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-4PGSTY~noble_arm64.deb) |
+| `postgresql-17-pg-rrf` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 649.2 KiB | [postgresql-17-pg-rrf_0.0.3-4PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-4PGSTY~resolute_amd64.deb) |
+| `postgresql-17-pg-rrf` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 601.3 KiB | [postgresql-17-pg-rrf_0.0.3-4PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-17-pg-rrf_0.0.3-4PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -116,20 +139,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_rrf_16` | `0.0.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 853.2 KiB | [pg_rrf_16-0.0.3-3PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_rrf_16-0.0.3-3PIGSTY.el8.x86_64.rpm) |
 | `pg_rrf_16` | `0.0.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 764.4 KiB | [pg_rrf_16-0.0.3-3PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_rrf_16-0.0.3-3PIGSTY.el8.aarch64.rpm) |
-| `pg_rrf_16` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 862.1 KiB | [pg_rrf_16-0.0.3-3PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_rrf_16-0.0.3-3PIGSTY.el9.x86_64.rpm) |
-| `pg_rrf_16` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 810.3 KiB | [pg_rrf_16-0.0.3-3PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_rrf_16-0.0.3-3PIGSTY.el9.aarch64.rpm) |
-| `pg_rrf_16` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 863.3 KiB | [pg_rrf_16-0.0.3-3PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_rrf_16-0.0.3-3PIGSTY.el10.x86_64.rpm) |
-| `pg_rrf_16` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 792.7 KiB | [pg_rrf_16-0.0.3-3PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_rrf_16-0.0.3-3PIGSTY.el10.aarch64.rpm) |
-| `postgresql-16-pg-rrf` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 680.9 KiB | [postgresql-16-pg-rrf_0.0.3-3PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-3PIGSTY~bookworm_amd64.deb) |
-| `postgresql-16-pg-rrf` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 566.7 KiB | [postgresql-16-pg-rrf_0.0.3-3PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-3PIGSTY~bookworm_arm64.deb) |
-| `postgresql-16-pg-rrf` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 681.3 KiB | [postgresql-16-pg-rrf_0.0.3-3PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-3PIGSTY~trixie_amd64.deb) |
-| `postgresql-16-pg-rrf` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 567.0 KiB | [postgresql-16-pg-rrf_0.0.3-3PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-3PIGSTY~trixie_arm64.deb) |
-| `postgresql-16-pg-rrf` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 758.0 KiB | [postgresql-16-pg-rrf_0.0.3-3PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-3PIGSTY~jammy_amd64.deb) |
-| `postgresql-16-pg-rrf` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 667.8 KiB | [postgresql-16-pg-rrf_0.0.3-3PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-3PIGSTY~jammy_arm64.deb) |
-| `postgresql-16-pg-rrf` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 749.9 KiB | [postgresql-16-pg-rrf_0.0.3-3PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-3PIGSTY~noble_amd64.deb) |
-| `postgresql-16-pg-rrf` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 659.6 KiB | [postgresql-16-pg-rrf_0.0.3-3PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-3PIGSTY~noble_arm64.deb) |
-| `postgresql-16-pg-rrf` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 745.3 KiB | [postgresql-16-pg-rrf_0.0.3-3PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-3PIGSTY~resolute_amd64.deb) |
-| `postgresql-16-pg-rrf` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 658.6 KiB | [postgresql-16-pg-rrf_0.0.3-3PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-3PIGSTY~resolute_arm64.deb) |
+| `pg_rrf_16` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 874.1 KiB | [pg_rrf_16-0.0.3-4PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_rrf_16-0.0.3-4PGSTY.el9.x86_64.rpm) |
+| `pg_rrf_16` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 835.3 KiB | [pg_rrf_16-0.0.3-4PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_rrf_16-0.0.3-4PGSTY.el9.aarch64.rpm) |
+| `pg_rrf_16` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 874.9 KiB | [pg_rrf_16-0.0.3-4PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_rrf_16-0.0.3-4PGSTY.el10.x86_64.rpm) |
+| `pg_rrf_16` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 836.7 KiB | [pg_rrf_16-0.0.3-4PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_rrf_16-0.0.3-4PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-pg-rrf` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 592.8 KiB | [postgresql-16-pg-rrf_0.0.3-4PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-4PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-pg-rrf` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 516.6 KiB | [postgresql-16-pg-rrf_0.0.3-4PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-4PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-pg-rrf` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 593.3 KiB | [postgresql-16-pg-rrf_0.0.3-4PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-4PGSTY~trixie_amd64.deb) |
+| `postgresql-16-pg-rrf` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 515.7 KiB | [postgresql-16-pg-rrf_0.0.3-4PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-4PGSTY~trixie_arm64.deb) |
+| `postgresql-16-pg-rrf` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 660.0 KiB | [postgresql-16-pg-rrf_0.0.3-4PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-4PGSTY~jammy_amd64.deb) |
+| `postgresql-16-pg-rrf` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 607.6 KiB | [postgresql-16-pg-rrf_0.0.3-4PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-4PGSTY~jammy_arm64.deb) |
+| `postgresql-16-pg-rrf` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 652.8 KiB | [postgresql-16-pg-rrf_0.0.3-4PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-4PGSTY~noble_amd64.deb) |
+| `postgresql-16-pg-rrf` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 602.5 KiB | [postgresql-16-pg-rrf_0.0.3-4PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-4PGSTY~noble_arm64.deb) |
+| `postgresql-16-pg-rrf` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 648.5 KiB | [postgresql-16-pg-rrf_0.0.3-4PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-4PGSTY~resolute_amd64.deb) |
+| `postgresql-16-pg-rrf` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 599.8 KiB | [postgresql-16-pg-rrf_0.0.3-4PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-16-pg-rrf_0.0.3-4PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -139,43 +162,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_rrf_15` | `0.0.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 842.9 KiB | [pg_rrf_15-0.0.3-3PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_rrf_15-0.0.3-3PIGSTY.el8.x86_64.rpm) |
 | `pg_rrf_15` | `0.0.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 755.1 KiB | [pg_rrf_15-0.0.3-3PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_rrf_15-0.0.3-3PIGSTY.el8.aarch64.rpm) |
-| `pg_rrf_15` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 852.2 KiB | [pg_rrf_15-0.0.3-3PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_rrf_15-0.0.3-3PIGSTY.el9.x86_64.rpm) |
-| `pg_rrf_15` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 800.6 KiB | [pg_rrf_15-0.0.3-3PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_rrf_15-0.0.3-3PIGSTY.el9.aarch64.rpm) |
-| `pg_rrf_15` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 852.5 KiB | [pg_rrf_15-0.0.3-3PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_rrf_15-0.0.3-3PIGSTY.el10.x86_64.rpm) |
-| `pg_rrf_15` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 787.9 KiB | [pg_rrf_15-0.0.3-3PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_rrf_15-0.0.3-3PIGSTY.el10.aarch64.rpm) |
-| `postgresql-15-pg-rrf` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 673.9 KiB | [postgresql-15-pg-rrf_0.0.3-3PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-3PIGSTY~bookworm_amd64.deb) |
-| `postgresql-15-pg-rrf` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 561.9 KiB | [postgresql-15-pg-rrf_0.0.3-3PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-3PIGSTY~bookworm_arm64.deb) |
-| `postgresql-15-pg-rrf` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 673.9 KiB | [postgresql-15-pg-rrf_0.0.3-3PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-3PIGSTY~trixie_amd64.deb) |
-| `postgresql-15-pg-rrf` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 562.3 KiB | [postgresql-15-pg-rrf_0.0.3-3PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-3PIGSTY~trixie_arm64.deb) |
-| `postgresql-15-pg-rrf` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 748.6 KiB | [postgresql-15-pg-rrf_0.0.3-3PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-3PIGSTY~jammy_amd64.deb) |
-| `postgresql-15-pg-rrf` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 663.1 KiB | [postgresql-15-pg-rrf_0.0.3-3PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-3PIGSTY~jammy_arm64.deb) |
-| `postgresql-15-pg-rrf` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 741.0 KiB | [postgresql-15-pg-rrf_0.0.3-3PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-3PIGSTY~noble_amd64.deb) |
-| `postgresql-15-pg-rrf` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 654.6 KiB | [postgresql-15-pg-rrf_0.0.3-3PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-3PIGSTY~noble_arm64.deb) |
-| `postgresql-15-pg-rrf` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 737.2 KiB | [postgresql-15-pg-rrf_0.0.3-3PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-3PIGSTY~resolute_amd64.deb) |
-| `postgresql-15-pg-rrf` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 652.9 KiB | [postgresql-15-pg-rrf_0.0.3-3PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-3PIGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_rrf_14` | `0.0.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 840.8 KiB | [pg_rrf_14-0.0.3-3PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_rrf_14-0.0.3-3PIGSTY.el8.x86_64.rpm) |
-| `pg_rrf_14` | `0.0.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 753.3 KiB | [pg_rrf_14-0.0.3-3PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_rrf_14-0.0.3-3PIGSTY.el8.aarch64.rpm) |
-| `pg_rrf_14` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 849.4 KiB | [pg_rrf_14-0.0.3-3PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_rrf_14-0.0.3-3PIGSTY.el9.x86_64.rpm) |
-| `pg_rrf_14` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 798.2 KiB | [pg_rrf_14-0.0.3-3PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_rrf_14-0.0.3-3PIGSTY.el9.aarch64.rpm) |
-| `pg_rrf_14` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 849.2 KiB | [pg_rrf_14-0.0.3-3PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_rrf_14-0.0.3-3PIGSTY.el10.x86_64.rpm) |
-| `pg_rrf_14` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 785.5 KiB | [pg_rrf_14-0.0.3-3PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_rrf_14-0.0.3-3PIGSTY.el10.aarch64.rpm) |
-| `postgresql-14-pg-rrf` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 672.1 KiB | [postgresql-14-pg-rrf_0.0.3-3PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-14-pg-rrf_0.0.3-3PIGSTY~bookworm_amd64.deb) |
-| `postgresql-14-pg-rrf` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 560.5 KiB | [postgresql-14-pg-rrf_0.0.3-3PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-14-pg-rrf_0.0.3-3PIGSTY~bookworm_arm64.deb) |
-| `postgresql-14-pg-rrf` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 671.9 KiB | [postgresql-14-pg-rrf_0.0.3-3PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-14-pg-rrf_0.0.3-3PIGSTY~trixie_amd64.deb) |
-| `postgresql-14-pg-rrf` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 560.8 KiB | [postgresql-14-pg-rrf_0.0.3-3PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-14-pg-rrf_0.0.3-3PIGSTY~trixie_arm64.deb) |
-| `postgresql-14-pg-rrf` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 745.8 KiB | [postgresql-14-pg-rrf_0.0.3-3PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-14-pg-rrf_0.0.3-3PIGSTY~jammy_amd64.deb) |
-| `postgresql-14-pg-rrf` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 661.1 KiB | [postgresql-14-pg-rrf_0.0.3-3PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-14-pg-rrf_0.0.3-3PIGSTY~jammy_arm64.deb) |
-| `postgresql-14-pg-rrf` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 739.8 KiB | [postgresql-14-pg-rrf_0.0.3-3PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-14-pg-rrf_0.0.3-3PIGSTY~noble_amd64.deb) |
-| `postgresql-14-pg-rrf` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 652.5 KiB | [postgresql-14-pg-rrf_0.0.3-3PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-14-pg-rrf_0.0.3-3PIGSTY~noble_arm64.deb) |
-| `postgresql-14-pg-rrf` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 735.1 KiB | [postgresql-14-pg-rrf_0.0.3-3PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-14-pg-rrf_0.0.3-3PIGSTY~resolute_amd64.deb) |
-| `postgresql-14-pg-rrf` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 650.8 KiB | [postgresql-14-pg-rrf_0.0.3-3PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-14-pg-rrf_0.0.3-3PIGSTY~resolute_arm64.deb) |
+| `pg_rrf_15` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 866.9 KiB | [pg_rrf_15-0.0.3-4PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_rrf_15-0.0.3-4PGSTY.el9.x86_64.rpm) |
+| `pg_rrf_15` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 827.8 KiB | [pg_rrf_15-0.0.3-4PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_rrf_15-0.0.3-4PGSTY.el9.aarch64.rpm) |
+| `pg_rrf_15` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 867.0 KiB | [pg_rrf_15-0.0.3-4PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_rrf_15-0.0.3-4PGSTY.el10.x86_64.rpm) |
+| `pg_rrf_15` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 828.6 KiB | [pg_rrf_15-0.0.3-4PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_rrf_15-0.0.3-4PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-pg-rrf` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 590.4 KiB | [postgresql-15-pg-rrf_0.0.3-4PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-4PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-pg-rrf` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 512.8 KiB | [postgresql-15-pg-rrf_0.0.3-4PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-4PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-pg-rrf` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 590.8 KiB | [postgresql-15-pg-rrf_0.0.3-4PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-4PGSTY~trixie_amd64.deb) |
+| `postgresql-15-pg-rrf` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 513.4 KiB | [postgresql-15-pg-rrf_0.0.3-4PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-4PGSTY~trixie_arm64.deb) |
+| `postgresql-15-pg-rrf` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 656.5 KiB | [postgresql-15-pg-rrf_0.0.3-4PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-4PGSTY~jammy_amd64.deb) |
+| `postgresql-15-pg-rrf` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 605.1 KiB | [postgresql-15-pg-rrf_0.0.3-4PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-4PGSTY~jammy_arm64.deb) |
+| `postgresql-15-pg-rrf` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 648.3 KiB | [postgresql-15-pg-rrf_0.0.3-4PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-4PGSTY~noble_amd64.deb) |
+| `postgresql-15-pg-rrf` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 598.4 KiB | [postgresql-15-pg-rrf_0.0.3-4PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-4PGSTY~noble_arm64.deb) |
+| `postgresql-15-pg-rrf` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 644.0 KiB | [postgresql-15-pg-rrf_0.0.3-4PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-4PGSTY~resolute_amd64.deb) |
+| `postgresql-15-pg-rrf` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 596.7 KiB | [postgresql-15-pg-rrf_0.0.3-4PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-rrf/postgresql-15-pg-rrf_0.0.3-4PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -184,7 +184,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/yuiseki/pg_rrf" title="Repository" icon="github" subtitle="github.com/yuiseki/pg_rrf" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pg_rrf-0.0.3.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_rrf-0.0.3.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_rrf-0.0.3.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -204,13 +204,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_rrf;		# install via package name, for the active PG version
+pig install pg_rrf;		# install by package name
 
+pig install pg_rrf -v 19;   # install for PG 19
 pig install pg_rrf -v 18;   # install for PG 18
 pig install pg_rrf -v 17;   # install for PG 17
 pig install pg_rrf -v 16;   # install for PG 16
 pig install pg_rrf -v 15;   # install for PG 15
-pig install pg_rrf -v 14;   # install for PG 14
 
 ```
 

@@ -3,14 +3,16 @@ title: "pgpool_regclass"
 linkTitle: "pgpool_regclass"
 description: "replacement for regclass"
 weight: 5920
+pgext_generated: true
 categories: ["ADMIN"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["PGDG"]
 page_width: full
 ---
 
-[**pgpool**](https://pgpool.net/) : replacement for regclass
+[**pgpool**](https://pgpool.net/) · replacement for regclass
 
 
 ## Overview
@@ -39,30 +41,30 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `4.7.3` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pgpool` | - |
-| **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `4.7.3` | {{< bg "18" "pgpool-II-pg18-extensions" "green" >}} {{< bg "17" "pgpool-II-pg17-extensions" "green" >}} {{< bg "16" "pgpool-II-pg16-extensions" "green" >}} {{< bg "15" "pgpool-II-pg15-extensions" "green" >}} {{< bg "14" "pgpool-II-pg14-extensions" "green" >}} | `pgpool-II-pg$v-extensions` | - |
-| **DEB** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `4.7.3` | {{< bg "18" "postgresql-18-pgpool2" "green" >}} {{< bg "17" "postgresql-17-pgpool2" "green" >}} {{< bg "16" "postgresql-16-pgpool2" "green" >}} {{< bg "15" "postgresql-15-pgpool2" "green" >}} {{< bg "14" "postgresql-14-pgpool2" "green" >}} | `postgresql-$v-pgpool2` | - |
+| **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `4.7.3` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pgpool` | - |
+| **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `4.7.3` | {{< bg "19" "pgpool-II-pg19-extensions" "green" >}} {{< bg "18" "pgpool-II-pg18-extensions" "green" >}} {{< bg "17" "pgpool-II-pg17-extensions" "green" >}} {{< bg "16" "pgpool-II-pg16-extensions" "green" >}} {{< bg "15" "pgpool-II-pg15-extensions" "green" >}} | `pgpool-II-pg$v-extensions` | - |
+| **DEB** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `4.7.3` | {{< bg "19" "postgresql-19-pgpool2" "green" >}} {{< bg "18" "postgresql-18-pgpool2" "green" >}} {{< bg "17" "postgresql-17-pgpool2" "green" >}} {{< bg "16" "postgresql-16-pgpool2" "green" >}} {{< bg "15" "postgresql-15-pgpool2" "green" >}} | `postgresql-$v-pgpool2` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg18-extensions : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg17-extensions : AVAIL 12" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg16-extensions : AVAIL 15" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg15-extensions : AVAIL 18" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg14-extensions : AVAIL 21" "blue" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg18-extensions : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg17-extensions : AVAIL 12" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg16-extensions : AVAIL 15" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg15-extensions : AVAIL 17" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg14-extensions : AVAIL 17" "blue" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg18-extensions : AVAIL 14" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg17-extensions : AVAIL 19" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg16-extensions : AVAIL 22" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg15-extensions : AVAIL 25" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg14-extensions : AVAIL 27" "blue" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg18-extensions : AVAIL 14" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg17-extensions : AVAIL 19" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg16-extensions : AVAIL 22" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg15-extensions : AVAIL 25" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg14-extensions : AVAIL 25" "blue" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg18-extensions : AVAIL 15" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg17-extensions : AVAIL 18" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg16-extensions : AVAIL 18" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg15-extensions : AVAIL 18" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg14-extensions : AVAIL 18" "blue" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg18-extensions : AVAIL 15" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg17-extensions : AVAIL 18" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg16-extensions : AVAIL 18" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg15-extensions : AVAIL 18" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg14-extensions : AVAIL 18" "blue" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-14-pgpool2 : AVAIL 3" "blue" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-14-pgpool2 : AVAIL 3" "blue" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-14-pgpool2 : AVAIL 3" "blue" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-14-pgpool2 : AVAIL 3" "blue" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-14-pgpool2 : AVAIL 3" "blue" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-14-pgpool2 : AVAIL 3" "blue" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-14-pgpool2 : AVAIL 3" "blue" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-14-pgpool2 : AVAIL 3" "blue" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-14-pgpool2 : AVAIL 3" "blue" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-14-pgpool2 : AVAIL 3" "blue" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pgpool-II-pg19-extensions : N/A 0" "gray" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg18-extensions : AVAIL 9" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg17-extensions : AVAIL 14" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg16-extensions : AVAIL 17" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg15-extensions : AVAIL 20" "blue" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pgpool-II-pg19-extensions : N/A 0" "gray" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg18-extensions : AVAIL 9" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg17-extensions : AVAIL 14" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg16-extensions : AVAIL 17" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg15-extensions : AVAIL 19" "blue" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg19-extensions : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg18-extensions : AVAIL 21" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg17-extensions : AVAIL 26" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg16-extensions : AVAIL 29" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg15-extensions : AVAIL 32" "blue" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg19-extensions : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg18-extensions : AVAIL 21" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg17-extensions : AVAIL 26" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg16-extensions : AVAIL 29" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg15-extensions : AVAIL 32" "blue" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg19-extensions : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg18-extensions : AVAIL 23" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg17-extensions : AVAIL 26" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg16-extensions : AVAIL 26" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg15-extensions : AVAIL 26" "blue" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg19-extensions : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg18-extensions : AVAIL 23" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg17-extensions : AVAIL 26" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg16-extensions : AVAIL 26" "blue" >}} | {{< bg "PGDG 4.7.3" "pgpool-II-pg15-extensions : AVAIL 26" "blue" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PGDG 4.7.3" "postgresql-19-pgpool2 : AVAIL 1" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PGDG 4.7.3" "postgresql-19-pgpool2 : AVAIL 1" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PGDG 4.7.3" "postgresql-19-pgpool2 : AVAIL 1" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PGDG 4.7.3" "postgresql-19-pgpool2 : AVAIL 1" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PGDG 4.7.3" "postgresql-19-pgpool2 : AVAIL 1" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PGDG 4.7.3" "postgresql-19-pgpool2 : AVAIL 1" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PGDG 4.7.3" "postgresql-19-pgpool2 : AVAIL 1" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PGDG 4.7.3" "postgresql-19-pgpool2 : AVAIL 1" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PGDG 4.7.3" "postgresql-19-pgpool2 : AVAIL 1" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PGDG 4.7.3" "postgresql-19-pgpool2 : AVAIL 1" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-18-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-17-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-16-pgpool2 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.7.3" "postgresql-15-pgpool2 : AVAIL 3" "blue" >}} |
 {.matrix .wide .expand}
 
 
@@ -84,14 +86,14 @@ pig repo add pgdg -u    # add pgdg repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pgpool;		# install via package name, for the active PG version
-pig install pgpool_regclass;		# install by extension name, for the current active PG version
+pig install pgpool;		# install by package name
+pig install pgpool_regclass;		# install by extension name
 
+pig install pgpool_regclass -v 19;   # install for PG 19
 pig install pgpool_regclass -v 18;   # install for PG 18
 pig install pgpool_regclass -v 17;   # install for PG 17
 pig install pgpool_regclass -v 16;   # install for PG 16
 pig install pgpool_regclass -v 15;   # install for PG 15
-pig install pgpool_regclass -v 14;   # install for PG 14
 
 ```
 

@@ -3,14 +3,16 @@ title: "stannum"
 linkTitle: "stannum"
 description: "Experimental TINQL text search with BM25 and segmented indexes"
 weight: 2320
+pgext_generated: true
 categories: ["FTS"]
+packaged: true
 languages: ["Rust"]
 licenses: ["AGPL-3.0-or-later"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**stannum**](https://github.com/TeamSpringbird/stannum) : Experimental TINQL text search with BM25 and segmented indexes
+[**stannum**](https://github.com/TeamSpringbird/stannum) · Experimental TINQL text search with BM25 and segmented indexes
 
 
 ## Overview
@@ -39,30 +41,30 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} {{< bg "14" "" "red" >}} | `stannum` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "18" "stannum_18" "green" >}} {{< bg "17" "stannum_17" "green" >}} {{< bg "16" "stannum_16" "red" >}} {{< bg "15" "stannum_15" "red" >}} {{< bg "14" "stannum_14" "red" >}} | `stannum_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "18" "postgresql-18-stannum" "green" >}} {{< bg "17" "postgresql-17-stannum" "green" >}} {{< bg "16" "postgresql-16-stannum" "red" >}} {{< bg "15" "postgresql-15-stannum" "red" >}} {{< bg "14" "postgresql-14-stannum" "red" >}} | `postgresql-$v-stannum` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "19" "" "red" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} | `stannum` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "19" "stannum_19" "red" >}} {{< bg "18" "stannum_18" "green" >}} {{< bg "17" "stannum_17" "green" >}} {{< bg "16" "stannum_16" "red" >}} {{< bg "15" "stannum_15" "red" >}} | `stannum_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "19" "postgresql-19-stannum" "red" >}} {{< bg "18" "postgresql-18-stannum" "green" >}} {{< bg "17" "postgresql-17-stannum" "green" >}} {{< bg "16" "postgresql-16-stannum" "red" >}} {{< bg "15" "postgresql-15-stannum" "red" >}} | `postgresql-$v-stannum` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "stannum_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "stannum_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "stannum_16 : N/A 0" "gray" >}} | {{< bg "N/A" "stannum_15 : N/A 0" "gray" >}} | {{< bg "N/A" "stannum_14 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "stannum_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "stannum_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "stannum_16 : N/A 0" "gray" >}} | {{< bg "N/A" "stannum_15 : N/A 0" "gray" >}} | {{< bg "N/A" "stannum_14 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "stannum_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "stannum_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "stannum_16 : N/A 0" "gray" >}} | {{< bg "N/A" "stannum_15 : N/A 0" "gray" >}} | {{< bg "N/A" "stannum_14 : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "stannum_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "stannum_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "stannum_16 : N/A 0" "gray" >}} | {{< bg "N/A" "stannum_15 : N/A 0" "gray" >}} | {{< bg "N/A" "stannum_14 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "stannum_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "stannum_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "stannum_16 : N/A 0" "gray" >}} | {{< bg "N/A" "stannum_15 : N/A 0" "gray" >}} | {{< bg "N/A" "stannum_14 : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "stannum_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "stannum_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "stannum_16 : N/A 0" "gray" >}} | {{< bg "N/A" "stannum_15 : N/A 0" "gray" >}} | {{< bg "N/A" "stannum_14 : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-stannum : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-stannum : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-stannum : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-stannum : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-stannum : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-stannum : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-stannum : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-stannum : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-stannum : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-stannum : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "stannum_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "stannum_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "stannum_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "stannum_16 : N/A 0" "gray" >}} | {{< bg "N/A" "stannum_15 : N/A 0" "gray" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "stannum_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "stannum_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "stannum_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "stannum_16 : N/A 0" "gray" >}} | {{< bg "N/A" "stannum_15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "N/A" "stannum_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "stannum_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "stannum_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "stannum_16 : N/A 0" "gray" >}} | {{< bg "N/A" "stannum_15 : N/A 0" "gray" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "N/A" "stannum_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "stannum_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "stannum_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "stannum_16 : N/A 0" "gray" >}} | {{< bg "N/A" "stannum_15 : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "N/A" "stannum_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "stannum_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "stannum_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "stannum_16 : N/A 0" "gray" >}} | {{< bg "N/A" "stannum_15 : N/A 0" "gray" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "N/A" "stannum_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "stannum_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "stannum_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "stannum_16 : N/A 0" "gray" >}} | {{< bg "N/A" "stannum_15 : N/A 0" "gray" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "N/A" "postgresql-19-stannum : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "N/A" "postgresql-19-stannum : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "N/A" "postgresql-19-stannum : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "N/A" "postgresql-19-stannum : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "N/A" "postgresql-19-stannum : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "N/A" "postgresql-19-stannum : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "N/A" "postgresql-19-stannum : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "N/A" "postgresql-19-stannum : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "N/A" "postgresql-19-stannum : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "N/A" "postgresql-19-stannum : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-stannum : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-stannum : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-stannum : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stannum : N/A 0" "gray" >}} |
 {.matrix .wide .expand}
 
 
@@ -73,20 +75,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `stannum_18` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 3.5 MiB | [stannum_18-0.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/stannum_18-0.1.0-1PGSTY.el8.x86_64.rpm) |
 | `stannum_18` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 3.1 MiB | [stannum_18-0.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/stannum_18-0.1.0-1PGSTY.el8.aarch64.rpm) |
-| `stannum_18` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 3.5 MiB | [stannum_18-0.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/stannum_18-0.1.0-1PGSTY.el9.x86_64.rpm) |
-| `stannum_18` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.3 MiB | [stannum_18-0.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/stannum_18-0.1.0-1PGSTY.el9.aarch64.rpm) |
-| `stannum_18` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 3.5 MiB | [stannum_18-0.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/stannum_18-0.1.0-1PGSTY.el10.x86_64.rpm) |
-| `stannum_18` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.3 MiB | [stannum_18-0.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/stannum_18-0.1.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-stannum` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.9 MiB | [postgresql-18-stannum_0.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/s/stannum/postgresql-18-stannum_0.1.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-stannum` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.5 MiB | [postgresql-18-stannum_0.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/s/stannum/postgresql-18-stannum_0.1.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-stannum` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.0 MiB | [postgresql-18-stannum_0.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/s/stannum/postgresql-18-stannum_0.1.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-stannum` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.5 MiB | [postgresql-18-stannum_0.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/s/stannum/postgresql-18-stannum_0.1.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-stannum` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.3 MiB | [postgresql-18-stannum_0.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/s/stannum/postgresql-18-stannum_0.1.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-stannum` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.0 MiB | [postgresql-18-stannum_0.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/s/stannum/postgresql-18-stannum_0.1.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-stannum` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.2 MiB | [postgresql-18-stannum_0.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/s/stannum/postgresql-18-stannum_0.1.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-stannum` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.0 MiB | [postgresql-18-stannum_0.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/s/stannum/postgresql-18-stannum_0.1.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-stannum` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.2 MiB | [postgresql-18-stannum_0.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/s/stannum/postgresql-18-stannum_0.1.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-stannum` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.0 MiB | [postgresql-18-stannum_0.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/s/stannum/postgresql-18-stannum_0.1.0-1PGSTY~resolute_arm64.deb) |
+| `stannum_18` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 3.6 MiB | [stannum_18-0.1.0-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/stannum_18-0.1.0-2PGSTY.el9.x86_64.rpm) |
+| `stannum_18` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.5 MiB | [stannum_18-0.1.0-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/stannum_18-0.1.0-2PGSTY.el9.aarch64.rpm) |
+| `stannum_18` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 3.6 MiB | [stannum_18-0.1.0-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/stannum_18-0.1.0-2PGSTY.el10.x86_64.rpm) |
+| `stannum_18` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.5 MiB | [stannum_18-0.1.0-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/stannum_18-0.1.0-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-stannum` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.5 MiB | [postgresql-18-stannum_0.1.0-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/s/stannum/postgresql-18-stannum_0.1.0-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-stannum` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.2 MiB | [postgresql-18-stannum_0.1.0-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/s/stannum/postgresql-18-stannum_0.1.0-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-stannum` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.5 MiB | [postgresql-18-stannum_0.1.0-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/s/stannum/postgresql-18-stannum_0.1.0-2PGSTY~trixie_amd64.deb) |
+| `postgresql-18-stannum` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.2 MiB | [postgresql-18-stannum_0.1.0-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/s/stannum/postgresql-18-stannum_0.1.0-2PGSTY~trixie_arm64.deb) |
+| `postgresql-18-stannum` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.7 MiB | [postgresql-18-stannum_0.1.0-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/s/stannum/postgresql-18-stannum_0.1.0-2PGSTY~jammy_amd64.deb) |
+| `postgresql-18-stannum` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.7 MiB | [postgresql-18-stannum_0.1.0-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/s/stannum/postgresql-18-stannum_0.1.0-2PGSTY~jammy_arm64.deb) |
+| `postgresql-18-stannum` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.7 MiB | [postgresql-18-stannum_0.1.0-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/s/stannum/postgresql-18-stannum_0.1.0-2PGSTY~noble_amd64.deb) |
+| `postgresql-18-stannum` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.6 MiB | [postgresql-18-stannum_0.1.0-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/s/stannum/postgresql-18-stannum_0.1.0-2PGSTY~noble_arm64.deb) |
+| `postgresql-18-stannum` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 2.7 MiB | [postgresql-18-stannum_0.1.0-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/s/stannum/postgresql-18-stannum_0.1.0-2PGSTY~resolute_amd64.deb) |
+| `postgresql-18-stannum` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.6 MiB | [postgresql-18-stannum_0.1.0-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/s/stannum/postgresql-18-stannum_0.1.0-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -96,20 +98,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `stannum_17` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 3.5 MiB | [stannum_17-0.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/stannum_17-0.1.0-1PGSTY.el8.x86_64.rpm) |
 | `stannum_17` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 3.1 MiB | [stannum_17-0.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/stannum_17-0.1.0-1PGSTY.el8.aarch64.rpm) |
-| `stannum_17` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 3.5 MiB | [stannum_17-0.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/stannum_17-0.1.0-1PGSTY.el9.x86_64.rpm) |
-| `stannum_17` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.3 MiB | [stannum_17-0.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/stannum_17-0.1.0-1PGSTY.el9.aarch64.rpm) |
-| `stannum_17` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 3.5 MiB | [stannum_17-0.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/stannum_17-0.1.0-1PGSTY.el10.x86_64.rpm) |
-| `stannum_17` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.2 MiB | [stannum_17-0.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/stannum_17-0.1.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-stannum` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.0 MiB | [postgresql-17-stannum_0.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/s/stannum/postgresql-17-stannum_0.1.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-stannum` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.5 MiB | [postgresql-17-stannum_0.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/s/stannum/postgresql-17-stannum_0.1.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-stannum` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.0 MiB | [postgresql-17-stannum_0.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/s/stannum/postgresql-17-stannum_0.1.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-stannum` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.5 MiB | [postgresql-17-stannum_0.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/s/stannum/postgresql-17-stannum_0.1.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-stannum` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.3 MiB | [postgresql-17-stannum_0.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/s/stannum/postgresql-17-stannum_0.1.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-stannum` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.0 MiB | [postgresql-17-stannum_0.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/s/stannum/postgresql-17-stannum_0.1.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-stannum` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.3 MiB | [postgresql-17-stannum_0.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/s/stannum/postgresql-17-stannum_0.1.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-stannum` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.0 MiB | [postgresql-17-stannum_0.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/s/stannum/postgresql-17-stannum_0.1.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-stannum` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.2 MiB | [postgresql-17-stannum_0.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/s/stannum/postgresql-17-stannum_0.1.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-stannum` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.0 MiB | [postgresql-17-stannum_0.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/s/stannum/postgresql-17-stannum_0.1.0-1PGSTY~resolute_arm64.deb) |
+| `stannum_17` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 3.6 MiB | [stannum_17-0.1.0-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/stannum_17-0.1.0-2PGSTY.el9.x86_64.rpm) |
+| `stannum_17` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.5 MiB | [stannum_17-0.1.0-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/stannum_17-0.1.0-2PGSTY.el9.aarch64.rpm) |
+| `stannum_17` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 3.6 MiB | [stannum_17-0.1.0-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/stannum_17-0.1.0-2PGSTY.el10.x86_64.rpm) |
+| `stannum_17` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.5 MiB | [stannum_17-0.1.0-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/stannum_17-0.1.0-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-stannum` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 2.5 MiB | [postgresql-17-stannum_0.1.0-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/s/stannum/postgresql-17-stannum_0.1.0-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-stannum` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.2 MiB | [postgresql-17-stannum_0.1.0-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/s/stannum/postgresql-17-stannum_0.1.0-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-stannum` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 2.5 MiB | [postgresql-17-stannum_0.1.0-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/s/stannum/postgresql-17-stannum_0.1.0-2PGSTY~trixie_amd64.deb) |
+| `postgresql-17-stannum` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.2 MiB | [postgresql-17-stannum_0.1.0-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/s/stannum/postgresql-17-stannum_0.1.0-2PGSTY~trixie_arm64.deb) |
+| `postgresql-17-stannum` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.7 MiB | [postgresql-17-stannum_0.1.0-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/s/stannum/postgresql-17-stannum_0.1.0-2PGSTY~jammy_amd64.deb) |
+| `postgresql-17-stannum` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.7 MiB | [postgresql-17-stannum_0.1.0-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/s/stannum/postgresql-17-stannum_0.1.0-2PGSTY~jammy_arm64.deb) |
+| `postgresql-17-stannum` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.7 MiB | [postgresql-17-stannum_0.1.0-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/s/stannum/postgresql-17-stannum_0.1.0-2PGSTY~noble_amd64.deb) |
+| `postgresql-17-stannum` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.6 MiB | [postgresql-17-stannum_0.1.0-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/s/stannum/postgresql-17-stannum_0.1.0-2PGSTY~noble_arm64.deb) |
+| `postgresql-17-stannum` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 2.7 MiB | [postgresql-17-stannum_0.1.0-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/s/stannum/postgresql-17-stannum_0.1.0-2PGSTY~resolute_amd64.deb) |
+| `postgresql-17-stannum` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.6 MiB | [postgresql-17-stannum_0.1.0-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/s/stannum/postgresql-17-stannum_0.1.0-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -118,7 +120,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/TeamSpringbird/stannum" title="Repository" icon="github" subtitle="github.com/TeamSpringbird/stannum" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="stannum-0.1.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/stannum-0.1.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="stannum-0.1.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -138,7 +140,7 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install stannum;		# install via package name, for the active PG version
+pig install stannum;		# install by package name
 
 pig install stannum -v 18;   # install for PG 18
 pig install stannum -v 17;   # install for PG 17

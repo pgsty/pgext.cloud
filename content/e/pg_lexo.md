@@ -3,14 +3,16 @@ title: "pg_lexo"
 linkTitle: "pg_lexo"
 description: "Lexicographic position type for inserting and reordering list items"
 weight: 3530
+pgext_generated: true
 categories: ["TYPE"]
+packaged: true
 languages: ["Rust"]
 licenses: ["MIT"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_lexo**](https://github.com/Blad3Mak3r/pg_lexo) : Lexicographic position type for inserting and reordering list items
+[**pg_lexo**](https://github.com/Blad3Mak3r/pg_lexo) · Lexicographic position type for inserting and reordering list items
 
 
 ## Overview
@@ -38,54 +40,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.6.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "red" >}} {{< bg "14" "" "red" >}} | `pg_lexo` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.6.1` | {{< bg "18" "pg_lexo_18" "green" >}} {{< bg "17" "pg_lexo_17" "green" >}} {{< bg "16" "pg_lexo_16" "green" >}} {{< bg "15" "pg_lexo_15" "red" >}} {{< bg "14" "pg_lexo_14" "red" >}} | `pg_lexo_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.6.1` | {{< bg "18" "postgresql-18-pg-lexo" "green" >}} {{< bg "17" "postgresql-17-pg-lexo" "green" >}} {{< bg "16" "postgresql-16-pg-lexo" "green" >}} {{< bg "15" "postgresql-15-pg-lexo" "red" >}} {{< bg "14" "postgresql-14-pg-lexo" "red" >}} | `postgresql-$v-pg-lexo` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.6.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "red" >}} | `pg_lexo` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.6.1` | {{< bg "19" "pg_lexo_19" "green" >}} {{< bg "18" "pg_lexo_18" "green" >}} {{< bg "17" "pg_lexo_17" "green" >}} {{< bg "16" "pg_lexo_16" "green" >}} {{< bg "15" "pg_lexo_15" "red" >}} | `pg_lexo_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.6.1` | {{< bg "19" "postgresql-19-pg-lexo" "green" >}} {{< bg "18" "postgresql-18-pg-lexo" "green" >}} {{< bg "17" "postgresql-17-pg-lexo" "green" >}} {{< bg "16" "postgresql-16-pg-lexo" "green" >}} {{< bg "15" "postgresql-15-pg-lexo" "red" >}} | `postgresql-$v-pg-lexo` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_lexo_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_lexo_14 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_lexo_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_lexo_14 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_lexo_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_lexo_14 : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_lexo_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_lexo_14 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_lexo_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_lexo_14 : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_lexo_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_lexo_14 : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-lexo : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-lexo : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-lexo : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-lexo : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-lexo : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-lexo : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-lexo : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-lexo : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-lexo : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-lexo : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_lexo_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_lexo_15 : N/A 0" "gray" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_lexo_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_lexo_15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_lexo_15 : N/A 0" "gray" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_lexo_15 : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_lexo_15 : N/A 0" "gray" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "pg_lexo_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_lexo_15 : N/A 0" "gray" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-19-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-19-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-19-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-19-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-19-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-19-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-19-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-19-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-19-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-19-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-18-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-17-pg-lexo : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.6.1" "postgresql-16-pg-lexo : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-pg-lexo : N/A 0" "gray" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_lexo_19` | `0.6.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 934.0 KiB | [pg_lexo_19-0.6.1-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_lexo_19-0.6.1-2PGSTY.el9.x86_64.rpm) |
+| `pg_lexo_19` | `0.6.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 902.1 KiB | [pg_lexo_19-0.6.1-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_lexo_19-0.6.1-2PGSTY.el9.aarch64.rpm) |
+| `pg_lexo_19` | `0.6.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 934.3 KiB | [pg_lexo_19-0.6.1-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_lexo_19-0.6.1-2PGSTY.el10.x86_64.rpm) |
+| `pg_lexo_19` | `0.6.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 903.0 KiB | [pg_lexo_19-0.6.1-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_lexo_19-0.6.1-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-pg-lexo` | `0.6.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 634.9 KiB | [postgresql-19-pg-lexo_0.6.1-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-pg-lexo` | `0.6.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 554.8 KiB | [postgresql-19-pg-lexo_0.6.1-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-pg-lexo` | `0.6.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 635.2 KiB | [postgresql-19-pg-lexo_0.6.1-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~trixie_amd64.deb) |
+| `postgresql-19-pg-lexo` | `0.6.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 555.2 KiB | [postgresql-19-pg-lexo_0.6.1-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~trixie_arm64.deb) |
+| `postgresql-19-pg-lexo` | `0.6.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 705.7 KiB | [postgresql-19-pg-lexo_0.6.1-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~jammy_amd64.deb) |
+| `postgresql-19-pg-lexo` | `0.6.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 655.2 KiB | [postgresql-19-pg-lexo_0.6.1-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~jammy_arm64.deb) |
+| `postgresql-19-pg-lexo` | `0.6.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 691.6 KiB | [postgresql-19-pg-lexo_0.6.1-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~noble_amd64.deb) |
+| `postgresql-19-pg-lexo` | `0.6.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 650.5 KiB | [postgresql-19-pg-lexo_0.6.1-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~noble_arm64.deb) |
+| `postgresql-19-pg-lexo` | `0.6.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 688.5 KiB | [postgresql-19-pg-lexo_0.6.1-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~resolute_amd64.deb) |
+| `postgresql-19-pg-lexo` | `0.6.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 648.1 KiB | [postgresql-19-pg-lexo_0.6.1-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-19-pg-lexo_0.6.1-2PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_lexo_18` | `0.6.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 378.5 KiB | [pg_lexo_18-0.6.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_lexo_18-0.6.1-1PGSTY.el8.x86_64.rpm) |
 | `pg_lexo_18` | `0.6.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 265.6 KiB | [pg_lexo_18-0.6.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_lexo_18-0.6.1-1PGSTY.el8.aarch64.rpm) |
-| `pg_lexo_18` | `0.6.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 395.5 KiB | [pg_lexo_18-0.6.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_lexo_18-0.6.1-1PGSTY.el9.x86_64.rpm) |
-| `pg_lexo_18` | `0.6.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 284.9 KiB | [pg_lexo_18-0.6.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_lexo_18-0.6.1-1PGSTY.el9.aarch64.rpm) |
-| `pg_lexo_18` | `0.6.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 395.5 KiB | [pg_lexo_18-0.6.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_lexo_18-0.6.1-1PGSTY.el10.x86_64.rpm) |
-| `pg_lexo_18` | `0.6.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 285.2 KiB | [pg_lexo_18-0.6.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_lexo_18-0.6.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pg-lexo` | `0.6.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 323.5 KiB | [postgresql-18-pg-lexo_0.6.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pg-lexo` | `0.6.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 216.2 KiB | [postgresql-18-pg-lexo_0.6.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pg-lexo` | `0.6.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 323.3 KiB | [postgresql-18-pg-lexo_0.6.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-pg-lexo` | `0.6.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 216.1 KiB | [postgresql-18-pg-lexo_0.6.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-pg-lexo` | `0.6.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 364.1 KiB | [postgresql-18-pg-lexo_0.6.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-pg-lexo` | `0.6.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 251.5 KiB | [postgresql-18-pg-lexo_0.6.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-pg-lexo` | `0.6.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 357.9 KiB | [postgresql-18-pg-lexo_0.6.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-pg-lexo` | `0.6.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 250.3 KiB | [postgresql-18-pg-lexo_0.6.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-pg-lexo` | `0.6.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 356.6 KiB | [postgresql-18-pg-lexo_0.6.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-pg-lexo` | `0.6.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 249.6 KiB | [postgresql-18-pg-lexo_0.6.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-1PGSTY~resolute_arm64.deb) |
+| `pg_lexo_18` | `0.6.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 928.3 KiB | [pg_lexo_18-0.6.1-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_lexo_18-0.6.1-2PGSTY.el9.x86_64.rpm) |
+| `pg_lexo_18` | `0.6.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 896.3 KiB | [pg_lexo_18-0.6.1-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_lexo_18-0.6.1-2PGSTY.el9.aarch64.rpm) |
+| `pg_lexo_18` | `0.6.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 929.7 KiB | [pg_lexo_18-0.6.1-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_lexo_18-0.6.1-2PGSTY.el10.x86_64.rpm) |
+| `pg_lexo_18` | `0.6.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 896.9 KiB | [pg_lexo_18-0.6.1-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_lexo_18-0.6.1-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-pg-lexo` | `0.6.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 632.3 KiB | [postgresql-18-pg-lexo_0.6.1-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-pg-lexo` | `0.6.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 553.3 KiB | [postgresql-18-pg-lexo_0.6.1-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pg-lexo` | `0.6.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 632.5 KiB | [postgresql-18-pg-lexo_0.6.1-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~trixie_amd64.deb) |
+| `postgresql-18-pg-lexo` | `0.6.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 553.5 KiB | [postgresql-18-pg-lexo_0.6.1-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~trixie_arm64.deb) |
+| `postgresql-18-pg-lexo` | `0.6.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 703.1 KiB | [postgresql-18-pg-lexo_0.6.1-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pg-lexo` | `0.6.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 654.0 KiB | [postgresql-18-pg-lexo_0.6.1-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pg-lexo` | `0.6.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 693.6 KiB | [postgresql-18-pg-lexo_0.6.1-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~noble_amd64.deb) |
+| `postgresql-18-pg-lexo` | `0.6.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 648.6 KiB | [postgresql-18-pg-lexo_0.6.1-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~noble_arm64.deb) |
+| `postgresql-18-pg-lexo` | `0.6.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 685.2 KiB | [postgresql-18-pg-lexo_0.6.1-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pg-lexo` | `0.6.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 646.8 KiB | [postgresql-18-pg-lexo_0.6.1-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-18-pg-lexo_0.6.1-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -95,20 +118,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_lexo_17` | `0.6.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 378.4 KiB | [pg_lexo_17-0.6.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_lexo_17-0.6.1-1PGSTY.el8.x86_64.rpm) |
 | `pg_lexo_17` | `0.6.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 265.6 KiB | [pg_lexo_17-0.6.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_lexo_17-0.6.1-1PGSTY.el8.aarch64.rpm) |
-| `pg_lexo_17` | `0.6.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 395.4 KiB | [pg_lexo_17-0.6.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_lexo_17-0.6.1-1PGSTY.el9.x86_64.rpm) |
-| `pg_lexo_17` | `0.6.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 285.1 KiB | [pg_lexo_17-0.6.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_lexo_17-0.6.1-1PGSTY.el9.aarch64.rpm) |
-| `pg_lexo_17` | `0.6.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 395.5 KiB | [pg_lexo_17-0.6.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_lexo_17-0.6.1-1PGSTY.el10.x86_64.rpm) |
-| `pg_lexo_17` | `0.6.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 285.1 KiB | [pg_lexo_17-0.6.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_lexo_17-0.6.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pg-lexo` | `0.6.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 323.6 KiB | [postgresql-17-pg-lexo_0.6.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pg-lexo` | `0.6.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 215.9 KiB | [postgresql-17-pg-lexo_0.6.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pg-lexo` | `0.6.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 323.4 KiB | [postgresql-17-pg-lexo_0.6.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-pg-lexo` | `0.6.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 215.7 KiB | [postgresql-17-pg-lexo_0.6.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-pg-lexo` | `0.6.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 364.1 KiB | [postgresql-17-pg-lexo_0.6.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-pg-lexo` | `0.6.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 250.9 KiB | [postgresql-17-pg-lexo_0.6.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-pg-lexo` | `0.6.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 357.8 KiB | [postgresql-17-pg-lexo_0.6.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-pg-lexo` | `0.6.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 250.0 KiB | [postgresql-17-pg-lexo_0.6.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-pg-lexo` | `0.6.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 356.4 KiB | [postgresql-17-pg-lexo_0.6.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-pg-lexo` | `0.6.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 249.5 KiB | [postgresql-17-pg-lexo_0.6.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-1PGSTY~resolute_arm64.deb) |
+| `pg_lexo_17` | `0.6.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 923.7 KiB | [pg_lexo_17-0.6.1-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_lexo_17-0.6.1-2PGSTY.el9.x86_64.rpm) |
+| `pg_lexo_17` | `0.6.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 894.5 KiB | [pg_lexo_17-0.6.1-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_lexo_17-0.6.1-2PGSTY.el9.aarch64.rpm) |
+| `pg_lexo_17` | `0.6.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 924.8 KiB | [pg_lexo_17-0.6.1-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_lexo_17-0.6.1-2PGSTY.el10.x86_64.rpm) |
+| `pg_lexo_17` | `0.6.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 895.1 KiB | [pg_lexo_17-0.6.1-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_lexo_17-0.6.1-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-pg-lexo` | `0.6.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 631.3 KiB | [postgresql-17-pg-lexo_0.6.1-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-pg-lexo` | `0.6.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 551.3 KiB | [postgresql-17-pg-lexo_0.6.1-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-pg-lexo` | `0.6.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 630.2 KiB | [postgresql-17-pg-lexo_0.6.1-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~trixie_amd64.deb) |
+| `postgresql-17-pg-lexo` | `0.6.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 551.6 KiB | [postgresql-17-pg-lexo_0.6.1-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~trixie_arm64.deb) |
+| `postgresql-17-pg-lexo` | `0.6.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 700.2 KiB | [postgresql-17-pg-lexo_0.6.1-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~jammy_amd64.deb) |
+| `postgresql-17-pg-lexo` | `0.6.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 650.5 KiB | [postgresql-17-pg-lexo_0.6.1-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~jammy_arm64.deb) |
+| `postgresql-17-pg-lexo` | `0.6.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 690.6 KiB | [postgresql-17-pg-lexo_0.6.1-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~noble_amd64.deb) |
+| `postgresql-17-pg-lexo` | `0.6.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 645.8 KiB | [postgresql-17-pg-lexo_0.6.1-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~noble_arm64.deb) |
+| `postgresql-17-pg-lexo` | `0.6.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 682.3 KiB | [postgresql-17-pg-lexo_0.6.1-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~resolute_amd64.deb) |
+| `postgresql-17-pg-lexo` | `0.6.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 644.6 KiB | [postgresql-17-pg-lexo_0.6.1-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-17-pg-lexo_0.6.1-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -118,20 +141,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_lexo_16` | `0.6.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 378.4 KiB | [pg_lexo_16-0.6.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_lexo_16-0.6.1-1PGSTY.el8.x86_64.rpm) |
 | `pg_lexo_16` | `0.6.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 265.6 KiB | [pg_lexo_16-0.6.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_lexo_16-0.6.1-1PGSTY.el8.aarch64.rpm) |
-| `pg_lexo_16` | `0.6.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 395.4 KiB | [pg_lexo_16-0.6.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_lexo_16-0.6.1-1PGSTY.el9.x86_64.rpm) |
-| `pg_lexo_16` | `0.6.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 284.9 KiB | [pg_lexo_16-0.6.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_lexo_16-0.6.1-1PGSTY.el9.aarch64.rpm) |
-| `pg_lexo_16` | `0.6.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 395.4 KiB | [pg_lexo_16-0.6.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_lexo_16-0.6.1-1PGSTY.el10.x86_64.rpm) |
-| `pg_lexo_16` | `0.6.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 285.0 KiB | [pg_lexo_16-0.6.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_lexo_16-0.6.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-16-pg-lexo` | `0.6.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 329.5 KiB | [postgresql-16-pg-lexo_0.6.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-16-pg-lexo` | `0.6.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 222.6 KiB | [postgresql-16-pg-lexo_0.6.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-16-pg-lexo` | `0.6.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 329.9 KiB | [postgresql-16-pg-lexo_0.6.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-16-pg-lexo` | `0.6.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 222.5 KiB | [postgresql-16-pg-lexo_0.6.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-16-pg-lexo` | `0.6.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 370.8 KiB | [postgresql-16-pg-lexo_0.6.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-16-pg-lexo` | `0.6.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 257.5 KiB | [postgresql-16-pg-lexo_0.6.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-16-pg-lexo` | `0.6.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 364.5 KiB | [postgresql-16-pg-lexo_0.6.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-pg-lexo` | `0.6.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 256.6 KiB | [postgresql-16-pg-lexo_0.6.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-16-pg-lexo` | `0.6.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 362.9 KiB | [postgresql-16-pg-lexo_0.6.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-16-pg-lexo` | `0.6.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 256.0 KiB | [postgresql-16-pg-lexo_0.6.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-1PGSTY~resolute_arm64.deb) |
+| `pg_lexo_16` | `0.6.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 921.6 KiB | [pg_lexo_16-0.6.1-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_lexo_16-0.6.1-2PGSTY.el9.x86_64.rpm) |
+| `pg_lexo_16` | `0.6.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 888.5 KiB | [pg_lexo_16-0.6.1-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_lexo_16-0.6.1-2PGSTY.el9.aarch64.rpm) |
+| `pg_lexo_16` | `0.6.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 921.9 KiB | [pg_lexo_16-0.6.1-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_lexo_16-0.6.1-2PGSTY.el10.x86_64.rpm) |
+| `pg_lexo_16` | `0.6.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 889.2 KiB | [pg_lexo_16-0.6.1-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_lexo_16-0.6.1-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-pg-lexo` | `0.6.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 628.7 KiB | [postgresql-16-pg-lexo_0.6.1-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-pg-lexo` | `0.6.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 550.5 KiB | [postgresql-16-pg-lexo_0.6.1-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-pg-lexo` | `0.6.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 628.7 KiB | [postgresql-16-pg-lexo_0.6.1-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~trixie_amd64.deb) |
+| `postgresql-16-pg-lexo` | `0.6.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 550.6 KiB | [postgresql-16-pg-lexo_0.6.1-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~trixie_arm64.deb) |
+| `postgresql-16-pg-lexo` | `0.6.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 698.9 KiB | [postgresql-16-pg-lexo_0.6.1-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~jammy_amd64.deb) |
+| `postgresql-16-pg-lexo` | `0.6.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 649.2 KiB | [postgresql-16-pg-lexo_0.6.1-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~jammy_arm64.deb) |
+| `postgresql-16-pg-lexo` | `0.6.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 690.1 KiB | [postgresql-16-pg-lexo_0.6.1-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~noble_amd64.deb) |
+| `postgresql-16-pg-lexo` | `0.6.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 645.4 KiB | [postgresql-16-pg-lexo_0.6.1-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~noble_arm64.deb) |
+| `postgresql-16-pg-lexo` | `0.6.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 681.6 KiB | [postgresql-16-pg-lexo_0.6.1-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~resolute_amd64.deb) |
+| `postgresql-16-pg-lexo` | `0.6.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 642.5 KiB | [postgresql-16-pg-lexo_0.6.1-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-lexo/postgresql-16-pg-lexo_0.6.1-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -140,7 +163,8 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/Blad3Mak3r/pg_lexo" title="Repository" icon="github" subtitle="github.com/Blad3Mak3r/pg_lexo" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pg_lexo-0.6.1.tar.gz pg_lexo-0.6.1-Cargo.lock" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_lexo-0.6.1.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_lexo-0.6.1.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_lexo-0.6.1-Cargo.lock" title="Source file" icon="clipboard-list" subtitle="pg_lexo-0.6.1-Cargo.lock" />}}
 {{< /cards >}}
 
 
@@ -160,8 +184,9 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_lexo;		# install via package name, for the active PG version
+pig install pg_lexo;		# install by package name
 
+pig install pg_lexo -v 19;   # install for PG 19
 pig install pg_lexo -v 18;   # install for PG 18
 pig install pg_lexo -v 17;   # install for PG 17
 pig install pg_lexo -v 16;   # install for PG 16

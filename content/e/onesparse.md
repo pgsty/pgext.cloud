@@ -3,14 +3,16 @@ title: "onesparse"
 linkTitle: "onesparse"
 description: "Sparse linear algebra and graph extension for PostgreSQL 18"
 weight: 2620
+pgext_generated: true
 categories: ["FEAT"]
+packaged: true
 languages: ["C"]
 licenses: ["Apache-2.0"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**one_sparse**](https://github.com/OneSparse/OneSparse) : Sparse linear algebra and graph extension for PostgreSQL 18
+[**one_sparse**](https://github.com/OneSparse/OneSparse) · Sparse linear algebra and graph extension for PostgreSQL 18
 
 
 ## Overview
@@ -39,54 +41,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "red" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} {{< bg "14" "" "red" >}} | `one_sparse` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "18" "onesparse_18" "green" >}} {{< bg "17" "onesparse_17" "red" >}} {{< bg "16" "onesparse_16" "red" >}} {{< bg "15" "onesparse_15" "red" >}} {{< bg "14" "onesparse_14" "red" >}} | `onesparse_$v` | `graphblas`, `lagraph` |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "18" "postgresql-18-onesparse" "green" >}} {{< bg "17" "postgresql-17-onesparse" "red" >}} {{< bg "16" "postgresql-16-onesparse" "red" >}} {{< bg "15" "postgresql-15-onesparse" "red" >}} {{< bg "14" "postgresql-14-onesparse" "red" >}} | `postgresql-$v-onesparse` | `libgraphblas10`, `liblagraph1`, `liblagraphx1` |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "red" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} | `one_sparse` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "19" "onesparse_19" "green" >}} {{< bg "18" "onesparse_18" "green" >}} {{< bg "17" "onesparse_17" "red" >}} {{< bg "16" "onesparse_16" "red" >}} {{< bg "15" "onesparse_15" "red" >}} | `onesparse_$v` | `graphblas`, `lagraph` |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "19" "postgresql-19-onesparse" "green" >}} {{< bg "18" "postgresql-18-onesparse" "green" >}} {{< bg "17" "postgresql-17-onesparse" "red" >}} {{< bg "16" "postgresql-16-onesparse" "red" >}} {{< bg "15" "postgresql-15-onesparse" "red" >}} | `postgresql-$v-onesparse` | `libgraphblas10`, `liblagraph1`, `liblagraphx1` |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "onesparse_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "onesparse_17 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_16 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_15 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_14 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "onesparse_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "onesparse_17 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_16 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_15 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_14 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "onesparse_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "onesparse_17 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_16 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_15 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_14 : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "onesparse_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "onesparse_17 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_16 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_15 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_14 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "onesparse_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "onesparse_17 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_16 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_15 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_14 : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "onesparse_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "onesparse_17 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_16 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_15 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_14 : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-onesparse : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-onesparse : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-onesparse : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-onesparse : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-onesparse : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-onesparse : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-onesparse : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-onesparse : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-onesparse : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-onesparse : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "onesparse_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.0" "onesparse_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "onesparse_17 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_16 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_15 : N/A 0" "gray" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "onesparse_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.0" "onesparse_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "onesparse_17 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_16 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "onesparse_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "onesparse_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "onesparse_17 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_16 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_15 : N/A 0" "gray" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "onesparse_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "onesparse_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "onesparse_17 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_16 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_15 : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "onesparse_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "onesparse_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "onesparse_17 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_16 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_15 : N/A 0" "gray" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "onesparse_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "onesparse_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "onesparse_17 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_16 : N/A 0" "gray" >}} | {{< bg "N/A" "onesparse_15 : N/A 0" "gray" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-onesparse : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-onesparse : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-onesparse : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-onesparse : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-onesparse : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-onesparse : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-onesparse : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-onesparse : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-onesparse : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-onesparse : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-onesparse : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-onesparse : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-onesparse : N/A 0" "gray" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `onesparse_19` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 675.8 KiB | [onesparse_19-1.0.0-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/onesparse_19-1.0.0-2PGSTY.el9.x86_64.rpm) |
+| `onesparse_19` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 665.9 KiB | [onesparse_19-1.0.0-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/onesparse_19-1.0.0-2PGSTY.el9.aarch64.rpm) |
+| `onesparse_19` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 687.0 KiB | [onesparse_19-1.0.0-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/onesparse_19-1.0.0-2PGSTY.el10.x86_64.rpm) |
+| `onesparse_19` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 673.3 KiB | [onesparse_19-1.0.0-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/onesparse_19-1.0.0-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-onesparse` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 596.4 KiB | [postgresql-19-onesparse_1.0.0-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/onesparse/postgresql-19-onesparse_1.0.0-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-onesparse` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 577.3 KiB | [postgresql-19-onesparse_1.0.0-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/onesparse/postgresql-19-onesparse_1.0.0-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-onesparse` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 592.7 KiB | [postgresql-19-onesparse_1.0.0-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/onesparse/postgresql-19-onesparse_1.0.0-2PGSTY~trixie_amd64.deb) |
+| `postgresql-19-onesparse` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 576.7 KiB | [postgresql-19-onesparse_1.0.0-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/onesparse/postgresql-19-onesparse_1.0.0-2PGSTY~trixie_arm64.deb) |
+| `postgresql-19-onesparse` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 695.4 KiB | [postgresql-19-onesparse_1.0.0-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/o/onesparse/postgresql-19-onesparse_1.0.0-2PGSTY~jammy_amd64.deb) |
+| `postgresql-19-onesparse` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 683.5 KiB | [postgresql-19-onesparse_1.0.0-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/o/onesparse/postgresql-19-onesparse_1.0.0-2PGSTY~jammy_arm64.deb) |
+| `postgresql-19-onesparse` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 645.6 KiB | [postgresql-19-onesparse_1.0.0-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/o/onesparse/postgresql-19-onesparse_1.0.0-2PGSTY~noble_amd64.deb) |
+| `postgresql-19-onesparse` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 634.8 KiB | [postgresql-19-onesparse_1.0.0-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/o/onesparse/postgresql-19-onesparse_1.0.0-2PGSTY~noble_arm64.deb) |
+| `postgresql-19-onesparse` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 658.2 KiB | [postgresql-19-onesparse_1.0.0-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/o/onesparse/postgresql-19-onesparse_1.0.0-2PGSTY~resolute_amd64.deb) |
+| `postgresql-19-onesparse` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 642.0 KiB | [postgresql-19-onesparse_1.0.0-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/o/onesparse/postgresql-19-onesparse_1.0.0-2PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `onesparse_18` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 677.7 KiB | [onesparse_18-1.0.0-2PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/onesparse_18-1.0.0-2PGSTY.el8.x86_64.rpm) |
+| `onesparse_18` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 677.0 KiB | [onesparse_18-1.0.0-2PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/onesparse_18-1.0.0-2PGSTY.el8.x86_64.rpm) |
 | `onesparse_18` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 656.3 KiB | [onesparse_18-1.0.0-2PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/onesparse_18-1.0.0-2PGSTY.el8.aarch64.rpm) |
-| `onesparse_18` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 681.0 KiB | [onesparse_18-1.0.0-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/onesparse_18-1.0.0-2PGSTY.el9.x86_64.rpm) |
-| `onesparse_18` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 669.4 KiB | [onesparse_18-1.0.0-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/onesparse_18-1.0.0-2PGSTY.el9.aarch64.rpm) |
-| `onesparse_18` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 685.5 KiB | [onesparse_18-1.0.0-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/onesparse_18-1.0.0-2PGSTY.el10.x86_64.rpm) |
-| `onesparse_18` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 673.0 KiB | [onesparse_18-1.0.0-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/onesparse_18-1.0.0-2PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-onesparse` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 596.7 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-onesparse` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 578.1 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-onesparse` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 593.5 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~trixie_amd64.deb) |
-| `postgresql-18-onesparse` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 578.4 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~trixie_arm64.deb) |
-| `postgresql-18-onesparse` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 694.4 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~jammy_amd64.deb) |
-| `postgresql-18-onesparse` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 683.0 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~jammy_arm64.deb) |
-| `postgresql-18-onesparse` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 645.7 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~noble_amd64.deb) |
-| `postgresql-18-onesparse` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 635.4 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~noble_arm64.deb) |
-| `postgresql-18-onesparse` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 658.0 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~resolute_amd64.deb) |
-| `postgresql-18-onesparse` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 642.2 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~resolute_arm64.deb) |
+| `onesparse_18` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 675.7 KiB | [onesparse_18-1.0.0-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/onesparse_18-1.0.0-2PGSTY.el9.x86_64.rpm) |
+| `onesparse_18` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 666.1 KiB | [onesparse_18-1.0.0-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/onesparse_18-1.0.0-2PGSTY.el9.aarch64.rpm) |
+| `onesparse_18` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 687.1 KiB | [onesparse_18-1.0.0-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/onesparse_18-1.0.0-2PGSTY.el10.x86_64.rpm) |
+| `onesparse_18` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 673.4 KiB | [onesparse_18-1.0.0-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/onesparse_18-1.0.0-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-onesparse` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 601.4 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-onesparse` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 576.6 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-onesparse` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 595.9 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~trixie_amd64.deb) |
+| `postgresql-18-onesparse` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 576.3 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~trixie_arm64.deb) |
+| `postgresql-18-onesparse` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 695.0 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~jammy_amd64.deb) |
+| `postgresql-18-onesparse` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 683.3 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~jammy_arm64.deb) |
+| `postgresql-18-onesparse` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 646.0 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~noble_amd64.deb) |
+| `postgresql-18-onesparse` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 634.5 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~noble_arm64.deb) |
+| `postgresql-18-onesparse` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 658.1 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~resolute_amd64.deb) |
+| `postgresql-18-onesparse` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 642.3 KiB | [postgresql-18-onesparse_1.0.0-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/o/onesparse/postgresql-18-onesparse_1.0.0-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -95,7 +118,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/OneSparse/OneSparse" title="Repository" icon="github" subtitle="github.com/OneSparse/OneSparse" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="onesparse-1.0.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/onesparse-1.0.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="onesparse-1.0.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -115,9 +138,10 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install one_sparse;		# install via package name, for the active PG version
-pig install onesparse;		# install by extension name, for the current active PG version
+pig install one_sparse;		# install by package name
+pig install onesparse;		# install by extension name
 
+pig install onesparse -v 19;   # install for PG 19
 pig install onesparse -v 18;   # install for PG 18
 
 ```

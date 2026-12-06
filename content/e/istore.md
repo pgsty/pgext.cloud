@@ -3,14 +3,16 @@ title: "istore"
 linkTitle: "istore"
 description: "Integer key/value types with arithmetic, aggregation, and GIN indexing"
 weight: 3710
+pgext_generated: true
 categories: ["TYPE"]
+packaged: true
 languages: ["C"]
 licenses: ["MIT"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**istore**](https://github.com/adjust/istore) : Integer key/value types with arithmetic, aggregation, and GIN indexing
+[**istore**](https://github.com/adjust/istore) · Integer key/value types with arithmetic, aggregation, and GIN indexing
 
 
 ## Overview
@@ -38,54 +40,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.12` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `istore` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.12` | {{< bg "18" "istore_18" "green" >}} {{< bg "17" "istore_17" "green" >}} {{< bg "16" "istore_16" "green" >}} {{< bg "15" "istore_15" "green" >}} {{< bg "14" "istore_14" "green" >}} | `istore_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.12` | {{< bg "18" "postgresql-18-istore" "green" >}} {{< bg "17" "postgresql-17-istore" "green" >}} {{< bg "16" "postgresql-16-istore" "green" >}} {{< bg "15" "postgresql-15-istore" "green" >}} {{< bg "14" "postgresql-14-istore" "green" >}} | `postgresql-$v-istore` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.12` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `istore` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.12` | {{< bg "19" "istore_19" "green" >}} {{< bg "18" "istore_18" "green" >}} {{< bg "17" "istore_17" "green" >}} {{< bg "16" "istore_16" "green" >}} {{< bg "15" "istore_15" "green" >}} | `istore_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.12` | {{< bg "19" "postgresql-19-istore" "green" >}} {{< bg "18" "postgresql-18-istore" "green" >}} {{< bg "17" "postgresql-17-istore" "green" >}} {{< bg "16" "postgresql-16-istore" "green" >}} {{< bg "15" "postgresql-15-istore" "green" >}} | `postgresql-$v-istore` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.1.12" "istore_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.1.12" "istore_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.1.12" "istore_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.1.12" "istore_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.1.12" "istore_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.1.12" "istore_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-14-istore : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-14-istore : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-14-istore : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-14-istore : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-14-istore : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-14-istore : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-14-istore : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-14-istore : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-14-istore : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-14-istore : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "istore_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.12" "istore_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "istore_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.12" "istore_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.1.12" "istore_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.1.12" "istore_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.1.12" "istore_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.1.12" "istore_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "istore_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-19-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-19-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-19-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-19-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-19-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-19-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-19-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-19-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-19-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-19-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-18-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-17-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-16-istore : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.12" "postgresql-15-istore : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `istore_19` | `0.1.12` | [el9.x86_64](/os/el9.x86_64) | pigsty | 133.4 KiB | [istore_19-0.1.12-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/istore_19-0.1.12-1PGSTY.el9.x86_64.rpm) |
+| `istore_19` | `0.1.12` | [el9.aarch64](/os/el9.aarch64) | pigsty | 131.7 KiB | [istore_19-0.1.12-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/istore_19-0.1.12-1PGSTY.el9.aarch64.rpm) |
+| `istore_19` | `0.1.12` | [el10.x86_64](/os/el10.x86_64) | pigsty | 134.4 KiB | [istore_19-0.1.12-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/istore_19-0.1.12-1PGSTY.el10.x86_64.rpm) |
+| `istore_19` | `0.1.12` | [el10.aarch64](/os/el10.aarch64) | pigsty | 132.3 KiB | [istore_19-0.1.12-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/istore_19-0.1.12-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-istore` | `0.1.12` | [d12.x86_64](/os/d12.x86_64) | pigsty | 113.3 KiB | [postgresql-19-istore_0.1.12-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-19-istore_0.1.12-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-istore` | `0.1.12` | [d12.aarch64](/os/d12.aarch64) | pigsty | 110.8 KiB | [postgresql-19-istore_0.1.12-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-19-istore_0.1.12-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-istore` | `0.1.12` | [d13.x86_64](/os/d13.x86_64) | pigsty | 113.6 KiB | [postgresql-19-istore_0.1.12-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-19-istore_0.1.12-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-istore` | `0.1.12` | [d13.aarch64](/os/d13.aarch64) | pigsty | 111.1 KiB | [postgresql-19-istore_0.1.12-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-19-istore_0.1.12-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-istore` | `0.1.12` | [u22.x86_64](/os/u22.x86_64) | pigsty | 125.6 KiB | [postgresql-19-istore_0.1.12-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-19-istore_0.1.12-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-istore` | `0.1.12` | [u22.aarch64](/os/u22.aarch64) | pigsty | 123.6 KiB | [postgresql-19-istore_0.1.12-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-19-istore_0.1.12-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-istore` | `0.1.12` | [u24.x86_64](/os/u24.x86_64) | pigsty | 122.2 KiB | [postgresql-19-istore_0.1.12-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-19-istore_0.1.12-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-istore` | `0.1.12` | [u24.aarch64](/os/u24.aarch64) | pigsty | 121.3 KiB | [postgresql-19-istore_0.1.12-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-19-istore_0.1.12-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-istore` | `0.1.12` | [u26.x86_64](/os/u26.x86_64) | pigsty | 120.7 KiB | [postgresql-19-istore_0.1.12-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-19-istore_0.1.12-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-istore` | `0.1.12` | [u26.aarch64](/os/u26.aarch64) | pigsty | 119.6 KiB | [postgresql-19-istore_0.1.12-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-19-istore_0.1.12-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `istore_18` | `0.1.12` | [el8.x86_64](/os/el8.x86_64) | pigsty | 129.8 KiB | [istore_18-0.1.12-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/istore_18-0.1.12-1PGSTY.el8.x86_64.rpm) |
-| `istore_18` | `0.1.12` | [el8.aarch64](/os/el8.aarch64) | pigsty | 126.9 KiB | [istore_18-0.1.12-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/istore_18-0.1.12-1PGSTY.el8.aarch64.rpm) |
-| `istore_18` | `0.1.12` | [el9.x86_64](/os/el9.x86_64) | pigsty | 133.3 KiB | [istore_18-0.1.12-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/istore_18-0.1.12-1PGSTY.el9.x86_64.rpm) |
+| `istore_18` | `0.1.12` | [el8.x86_64](/os/el8.x86_64) | pigsty | 129.9 KiB | [istore_18-0.1.12-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/istore_18-0.1.12-1PGSTY.el8.x86_64.rpm) |
+| `istore_18` | `0.1.12` | [el8.aarch64](/os/el8.aarch64) | pigsty | 126.7 KiB | [istore_18-0.1.12-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/istore_18-0.1.12-1PGSTY.el8.aarch64.rpm) |
+| `istore_18` | `0.1.12` | [el9.x86_64](/os/el9.x86_64) | pigsty | 133.6 KiB | [istore_18-0.1.12-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/istore_18-0.1.12-1PGSTY.el9.x86_64.rpm) |
 | `istore_18` | `0.1.12` | [el9.aarch64](/os/el9.aarch64) | pigsty | 131.6 KiB | [istore_18-0.1.12-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/istore_18-0.1.12-1PGSTY.el9.aarch64.rpm) |
-| `istore_18` | `0.1.12` | [el10.x86_64](/os/el10.x86_64) | pigsty | 133.9 KiB | [istore_18-0.1.12-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/istore_18-0.1.12-1PGSTY.el10.x86_64.rpm) |
-| `istore_18` | `0.1.12` | [el10.aarch64](/os/el10.aarch64) | pigsty | 132.2 KiB | [istore_18-0.1.12-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/istore_18-0.1.12-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-istore` | `0.1.12` | [d12.x86_64](/os/d12.x86_64) | pigsty | 109.2 KiB | [postgresql-18-istore_0.1.12-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-istore` | `0.1.12` | [d12.aarch64](/os/d12.aarch64) | pigsty | 106.7 KiB | [postgresql-18-istore_0.1.12-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-istore` | `0.1.12` | [d13.x86_64](/os/d13.x86_64) | pigsty | 109.4 KiB | [postgresql-18-istore_0.1.12-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-istore` | `0.1.12` | [d13.aarch64](/os/d13.aarch64) | pigsty | 106.9 KiB | [postgresql-18-istore_0.1.12-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-istore` | `0.1.12` | [u22.x86_64](/os/u22.x86_64) | pigsty | 121.9 KiB | [postgresql-18-istore_0.1.12-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-istore` | `0.1.12` | [u22.aarch64](/os/u22.aarch64) | pigsty | 119.9 KiB | [postgresql-18-istore_0.1.12-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-istore` | `0.1.12` | [u24.x86_64](/os/u24.x86_64) | pigsty | 118.2 KiB | [postgresql-18-istore_0.1.12-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-istore` | `0.1.12` | [u24.aarch64](/os/u24.aarch64) | pigsty | 117.3 KiB | [postgresql-18-istore_0.1.12-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-istore` | `0.1.12` | [u26.x86_64](/os/u26.x86_64) | pigsty | 116.9 KiB | [postgresql-18-istore_0.1.12-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-istore` | `0.1.12` | [u26.aarch64](/os/u26.aarch64) | pigsty | 115.3 KiB | [postgresql-18-istore_0.1.12-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~resolute_arm64.deb) |
+| `istore_18` | `0.1.12` | [el10.x86_64](/os/el10.x86_64) | pigsty | 134.3 KiB | [istore_18-0.1.12-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/istore_18-0.1.12-1PGSTY.el10.x86_64.rpm) |
+| `istore_18` | `0.1.12` | [el10.aarch64](/os/el10.aarch64) | pigsty | 132.5 KiB | [istore_18-0.1.12-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/istore_18-0.1.12-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-istore` | `0.1.12` | [d12.x86_64](/os/d12.x86_64) | pigsty | 113.4 KiB | [postgresql-18-istore_0.1.12-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-istore` | `0.1.12` | [d12.aarch64](/os/d12.aarch64) | pigsty | 110.6 KiB | [postgresql-18-istore_0.1.12-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-istore` | `0.1.12` | [d13.x86_64](/os/d13.x86_64) | pigsty | 113.6 KiB | [postgresql-18-istore_0.1.12-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-istore` | `0.1.12` | [d13.aarch64](/os/d13.aarch64) | pigsty | 111.0 KiB | [postgresql-18-istore_0.1.12-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-istore` | `0.1.12` | [u22.x86_64](/os/u22.x86_64) | pigsty | 125.7 KiB | [postgresql-18-istore_0.1.12-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-istore` | `0.1.12` | [u22.aarch64](/os/u22.aarch64) | pigsty | 123.7 KiB | [postgresql-18-istore_0.1.12-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-istore` | `0.1.12` | [u24.x86_64](/os/u24.x86_64) | pigsty | 122.1 KiB | [postgresql-18-istore_0.1.12-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-istore` | `0.1.12` | [u24.aarch64](/os/u24.aarch64) | pigsty | 121.2 KiB | [postgresql-18-istore_0.1.12-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-istore` | `0.1.12` | [u26.x86_64](/os/u26.x86_64) | pigsty | 120.9 KiB | [postgresql-18-istore_0.1.12-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-istore` | `0.1.12` | [u26.aarch64](/os/u26.aarch64) | pigsty | 119.4 KiB | [postgresql-18-istore_0.1.12-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-18-istore_0.1.12-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -94,21 +117,21 @@ page_width: full
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `istore_17` | `0.1.12` | [el8.x86_64](/os/el8.x86_64) | pigsty | 128.8 KiB | [istore_17-0.1.12-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/istore_17-0.1.12-1PGSTY.el8.x86_64.rpm) |
-| `istore_17` | `0.1.12` | [el8.aarch64](/os/el8.aarch64) | pigsty | 127.0 KiB | [istore_17-0.1.12-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/istore_17-0.1.12-1PGSTY.el8.aarch64.rpm) |
-| `istore_17` | `0.1.12` | [el9.x86_64](/os/el9.x86_64) | pigsty | 132.2 KiB | [istore_17-0.1.12-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/istore_17-0.1.12-1PGSTY.el9.x86_64.rpm) |
-| `istore_17` | `0.1.12` | [el9.aarch64](/os/el9.aarch64) | pigsty | 131.7 KiB | [istore_17-0.1.12-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/istore_17-0.1.12-1PGSTY.el9.aarch64.rpm) |
-| `istore_17` | `0.1.12` | [el10.x86_64](/os/el10.x86_64) | pigsty | 132.9 KiB | [istore_17-0.1.12-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/istore_17-0.1.12-1PGSTY.el10.x86_64.rpm) |
-| `istore_17` | `0.1.12` | [el10.aarch64](/os/el10.aarch64) | pigsty | 132.2 KiB | [istore_17-0.1.12-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/istore_17-0.1.12-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-istore` | `0.1.12` | [d12.x86_64](/os/d12.x86_64) | pigsty | 108.2 KiB | [postgresql-17-istore_0.1.12-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-istore` | `0.1.12` | [d12.aarch64](/os/d12.aarch64) | pigsty | 105.5 KiB | [postgresql-17-istore_0.1.12-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-istore` | `0.1.12` | [d13.x86_64](/os/d13.x86_64) | pigsty | 108.3 KiB | [postgresql-17-istore_0.1.12-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-istore` | `0.1.12` | [d13.aarch64](/os/d13.aarch64) | pigsty | 105.8 KiB | [postgresql-17-istore_0.1.12-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-istore` | `0.1.12` | [u22.x86_64](/os/u22.x86_64) | pigsty | 129.6 KiB | [postgresql-17-istore_0.1.12-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-istore` | `0.1.12` | [u22.aarch64](/os/u22.aarch64) | pigsty | 127.3 KiB | [postgresql-17-istore_0.1.12-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-istore` | `0.1.12` | [u24.x86_64](/os/u24.x86_64) | pigsty | 117.2 KiB | [postgresql-17-istore_0.1.12-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-istore` | `0.1.12` | [u24.aarch64](/os/u24.aarch64) | pigsty | 116.1 KiB | [postgresql-17-istore_0.1.12-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-istore` | `0.1.12` | [u26.x86_64](/os/u26.x86_64) | pigsty | 116.0 KiB | [postgresql-17-istore_0.1.12-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-istore` | `0.1.12` | [u26.aarch64](/os/u26.aarch64) | pigsty | 114.4 KiB | [postgresql-17-istore_0.1.12-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~resolute_arm64.deb) |
+| `istore_17` | `0.1.12` | [el8.aarch64](/os/el8.aarch64) | pigsty | 125.5 KiB | [istore_17-0.1.12-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/istore_17-0.1.12-1PGSTY.el8.aarch64.rpm) |
+| `istore_17` | `0.1.12` | [el9.x86_64](/os/el9.x86_64) | pigsty | 132.4 KiB | [istore_17-0.1.12-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/istore_17-0.1.12-1PGSTY.el9.x86_64.rpm) |
+| `istore_17` | `0.1.12` | [el9.aarch64](/os/el9.aarch64) | pigsty | 130.5 KiB | [istore_17-0.1.12-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/istore_17-0.1.12-1PGSTY.el9.aarch64.rpm) |
+| `istore_17` | `0.1.12` | [el10.x86_64](/os/el10.x86_64) | pigsty | 133.3 KiB | [istore_17-0.1.12-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/istore_17-0.1.12-1PGSTY.el10.x86_64.rpm) |
+| `istore_17` | `0.1.12` | [el10.aarch64](/os/el10.aarch64) | pigsty | 132.6 KiB | [istore_17-0.1.12-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/istore_17-0.1.12-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-istore` | `0.1.12` | [d12.x86_64](/os/d12.x86_64) | pigsty | 112.3 KiB | [postgresql-17-istore_0.1.12-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-istore` | `0.1.12` | [d12.aarch64](/os/d12.aarch64) | pigsty | 109.5 KiB | [postgresql-17-istore_0.1.12-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-istore` | `0.1.12` | [d13.x86_64](/os/d13.x86_64) | pigsty | 112.2 KiB | [postgresql-17-istore_0.1.12-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-istore` | `0.1.12` | [d13.aarch64](/os/d13.aarch64) | pigsty | 109.8 KiB | [postgresql-17-istore_0.1.12-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-istore` | `0.1.12` | [u22.x86_64](/os/u22.x86_64) | pigsty | 133.7 KiB | [postgresql-17-istore_0.1.12-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-istore` | `0.1.12` | [u22.aarch64](/os/u22.aarch64) | pigsty | 131.4 KiB | [postgresql-17-istore_0.1.12-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-istore` | `0.1.12` | [u24.x86_64](/os/u24.x86_64) | pigsty | 121.2 KiB | [postgresql-17-istore_0.1.12-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-istore` | `0.1.12` | [u24.aarch64](/os/u24.aarch64) | pigsty | 120.1 KiB | [postgresql-17-istore_0.1.12-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-istore` | `0.1.12` | [u26.x86_64](/os/u26.x86_64) | pigsty | 120.2 KiB | [postgresql-17-istore_0.1.12-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-istore` | `0.1.12` | [u26.aarch64](/os/u26.aarch64) | pigsty | 118.3 KiB | [postgresql-17-istore_0.1.12-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-17-istore_0.1.12-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -117,21 +140,21 @@ page_width: full
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `istore_16` | `0.1.12` | [el8.x86_64](/os/el8.x86_64) | pigsty | 128.8 KiB | [istore_16-0.1.12-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/istore_16-0.1.12-1PGSTY.el8.x86_64.rpm) |
-| `istore_16` | `0.1.12` | [el8.aarch64](/os/el8.aarch64) | pigsty | 127.0 KiB | [istore_16-0.1.12-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/istore_16-0.1.12-1PGSTY.el8.aarch64.rpm) |
-| `istore_16` | `0.1.12` | [el9.x86_64](/os/el9.x86_64) | pigsty | 132.2 KiB | [istore_16-0.1.12-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/istore_16-0.1.12-1PGSTY.el9.x86_64.rpm) |
-| `istore_16` | `0.1.12` | [el9.aarch64](/os/el9.aarch64) | pigsty | 131.7 KiB | [istore_16-0.1.12-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/istore_16-0.1.12-1PGSTY.el9.aarch64.rpm) |
-| `istore_16` | `0.1.12` | [el10.x86_64](/os/el10.x86_64) | pigsty | 132.9 KiB | [istore_16-0.1.12-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/istore_16-0.1.12-1PGSTY.el10.x86_64.rpm) |
-| `istore_16` | `0.1.12` | [el10.aarch64](/os/el10.aarch64) | pigsty | 132.2 KiB | [istore_16-0.1.12-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/istore_16-0.1.12-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-16-istore` | `0.1.12` | [d12.x86_64](/os/d12.x86_64) | pigsty | 108.1 KiB | [postgresql-16-istore_0.1.12-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-16-istore` | `0.1.12` | [d12.aarch64](/os/d12.aarch64) | pigsty | 105.5 KiB | [postgresql-16-istore_0.1.12-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-16-istore` | `0.1.12` | [d13.x86_64](/os/d13.x86_64) | pigsty | 108.3 KiB | [postgresql-16-istore_0.1.12-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~trixie_amd64.deb) |
-| `postgresql-16-istore` | `0.1.12` | [d13.aarch64](/os/d13.aarch64) | pigsty | 105.9 KiB | [postgresql-16-istore_0.1.12-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~trixie_arm64.deb) |
-| `postgresql-16-istore` | `0.1.12` | [u22.x86_64](/os/u22.x86_64) | pigsty | 129.5 KiB | [postgresql-16-istore_0.1.12-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~jammy_amd64.deb) |
-| `postgresql-16-istore` | `0.1.12` | [u22.aarch64](/os/u22.aarch64) | pigsty | 127.2 KiB | [postgresql-16-istore_0.1.12-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~jammy_arm64.deb) |
-| `postgresql-16-istore` | `0.1.12` | [u24.x86_64](/os/u24.x86_64) | pigsty | 117.3 KiB | [postgresql-16-istore_0.1.12-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-istore` | `0.1.12` | [u24.aarch64](/os/u24.aarch64) | pigsty | 116.2 KiB | [postgresql-16-istore_0.1.12-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~noble_arm64.deb) |
-| `postgresql-16-istore` | `0.1.12` | [u26.x86_64](/os/u26.x86_64) | pigsty | 116.0 KiB | [postgresql-16-istore_0.1.12-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~resolute_amd64.deb) |
-| `postgresql-16-istore` | `0.1.12` | [u26.aarch64](/os/u26.aarch64) | pigsty | 114.4 KiB | [postgresql-16-istore_0.1.12-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~resolute_arm64.deb) |
+| `istore_16` | `0.1.12` | [el8.aarch64](/os/el8.aarch64) | pigsty | 125.5 KiB | [istore_16-0.1.12-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/istore_16-0.1.12-1PGSTY.el8.aarch64.rpm) |
+| `istore_16` | `0.1.12` | [el9.x86_64](/os/el9.x86_64) | pigsty | 132.4 KiB | [istore_16-0.1.12-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/istore_16-0.1.12-1PGSTY.el9.x86_64.rpm) |
+| `istore_16` | `0.1.12` | [el9.aarch64](/os/el9.aarch64) | pigsty | 130.5 KiB | [istore_16-0.1.12-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/istore_16-0.1.12-1PGSTY.el9.aarch64.rpm) |
+| `istore_16` | `0.1.12` | [el10.x86_64](/os/el10.x86_64) | pigsty | 133.3 KiB | [istore_16-0.1.12-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/istore_16-0.1.12-1PGSTY.el10.x86_64.rpm) |
+| `istore_16` | `0.1.12` | [el10.aarch64](/os/el10.aarch64) | pigsty | 132.6 KiB | [istore_16-0.1.12-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/istore_16-0.1.12-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-istore` | `0.1.12` | [d12.x86_64](/os/d12.x86_64) | pigsty | 112.2 KiB | [postgresql-16-istore_0.1.12-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-istore` | `0.1.12` | [d12.aarch64](/os/d12.aarch64) | pigsty | 109.8 KiB | [postgresql-16-istore_0.1.12-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-istore` | `0.1.12` | [d13.x86_64](/os/d13.x86_64) | pigsty | 112.4 KiB | [postgresql-16-istore_0.1.12-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-istore` | `0.1.12` | [d13.aarch64](/os/d13.aarch64) | pigsty | 109.8 KiB | [postgresql-16-istore_0.1.12-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-istore` | `0.1.12` | [u22.x86_64](/os/u22.x86_64) | pigsty | 133.6 KiB | [postgresql-16-istore_0.1.12-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-istore` | `0.1.12` | [u22.aarch64](/os/u22.aarch64) | pigsty | 131.3 KiB | [postgresql-16-istore_0.1.12-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-istore` | `0.1.12` | [u24.x86_64](/os/u24.x86_64) | pigsty | 121.2 KiB | [postgresql-16-istore_0.1.12-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-istore` | `0.1.12` | [u24.aarch64](/os/u24.aarch64) | pigsty | 120.1 KiB | [postgresql-16-istore_0.1.12-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-istore` | `0.1.12` | [u26.x86_64](/os/u26.x86_64) | pigsty | 120.1 KiB | [postgresql-16-istore_0.1.12-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-istore` | `0.1.12` | [u26.aarch64](/os/u26.aarch64) | pigsty | 118.2 KiB | [postgresql-16-istore_0.1.12-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-16-istore_0.1.12-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -140,44 +163,21 @@ page_width: full
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `istore_15` | `0.1.12` | [el8.x86_64](/os/el8.x86_64) | pigsty | 128.3 KiB | [istore_15-0.1.12-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/istore_15-0.1.12-1PGSTY.el8.x86_64.rpm) |
-| `istore_15` | `0.1.12` | [el8.aarch64](/os/el8.aarch64) | pigsty | 126.6 KiB | [istore_15-0.1.12-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/istore_15-0.1.12-1PGSTY.el8.aarch64.rpm) |
-| `istore_15` | `0.1.12` | [el9.x86_64](/os/el9.x86_64) | pigsty | 129.1 KiB | [istore_15-0.1.12-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/istore_15-0.1.12-1PGSTY.el9.x86_64.rpm) |
-| `istore_15` | `0.1.12` | [el9.aarch64](/os/el9.aarch64) | pigsty | 128.2 KiB | [istore_15-0.1.12-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/istore_15-0.1.12-1PGSTY.el9.aarch64.rpm) |
-| `istore_15` | `0.1.12` | [el10.x86_64](/os/el10.x86_64) | pigsty | 129.5 KiB | [istore_15-0.1.12-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/istore_15-0.1.12-1PGSTY.el10.x86_64.rpm) |
-| `istore_15` | `0.1.12` | [el10.aarch64](/os/el10.aarch64) | pigsty | 128.5 KiB | [istore_15-0.1.12-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/istore_15-0.1.12-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-15-istore` | `0.1.12` | [d12.x86_64](/os/d12.x86_64) | pigsty | 107.9 KiB | [postgresql-15-istore_0.1.12-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-15-istore` | `0.1.12` | [d12.aarch64](/os/d12.aarch64) | pigsty | 105.0 KiB | [postgresql-15-istore_0.1.12-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-15-istore` | `0.1.12` | [d13.x86_64](/os/d13.x86_64) | pigsty | 108.0 KiB | [postgresql-15-istore_0.1.12-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~trixie_amd64.deb) |
-| `postgresql-15-istore` | `0.1.12` | [d13.aarch64](/os/d13.aarch64) | pigsty | 105.4 KiB | [postgresql-15-istore_0.1.12-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~trixie_arm64.deb) |
-| `postgresql-15-istore` | `0.1.12` | [u22.x86_64](/os/u22.x86_64) | pigsty | 126.1 KiB | [postgresql-15-istore_0.1.12-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~jammy_amd64.deb) |
-| `postgresql-15-istore` | `0.1.12` | [u22.aarch64](/os/u22.aarch64) | pigsty | 123.3 KiB | [postgresql-15-istore_0.1.12-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~jammy_arm64.deb) |
-| `postgresql-15-istore` | `0.1.12` | [u24.x86_64](/os/u24.x86_64) | pigsty | 113.8 KiB | [postgresql-15-istore_0.1.12-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~noble_amd64.deb) |
-| `postgresql-15-istore` | `0.1.12` | [u24.aarch64](/os/u24.aarch64) | pigsty | 112.3 KiB | [postgresql-15-istore_0.1.12-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~noble_arm64.deb) |
-| `postgresql-15-istore` | `0.1.12` | [u26.x86_64](/os/u26.x86_64) | pigsty | 112.6 KiB | [postgresql-15-istore_0.1.12-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~resolute_amd64.deb) |
-| `postgresql-15-istore` | `0.1.12` | [u26.aarch64](/os/u26.aarch64) | pigsty | 110.8 KiB | [postgresql-15-istore_0.1.12-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `istore_14` | `0.1.12` | [el8.x86_64](/os/el8.x86_64) | pigsty | 128.2 KiB | [istore_14-0.1.12-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/istore_14-0.1.12-1PGSTY.el8.x86_64.rpm) |
-| `istore_14` | `0.1.12` | [el8.aarch64](/os/el8.aarch64) | pigsty | 126.5 KiB | [istore_14-0.1.12-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/istore_14-0.1.12-1PGSTY.el8.aarch64.rpm) |
-| `istore_14` | `0.1.12` | [el9.x86_64](/os/el9.x86_64) | pigsty | 129.0 KiB | [istore_14-0.1.12-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/istore_14-0.1.12-1PGSTY.el9.x86_64.rpm) |
-| `istore_14` | `0.1.12` | [el9.aarch64](/os/el9.aarch64) | pigsty | 128.1 KiB | [istore_14-0.1.12-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/istore_14-0.1.12-1PGSTY.el9.aarch64.rpm) |
-| `istore_14` | `0.1.12` | [el10.x86_64](/os/el10.x86_64) | pigsty | 129.4 KiB | [istore_14-0.1.12-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/istore_14-0.1.12-1PGSTY.el10.x86_64.rpm) |
-| `istore_14` | `0.1.12` | [el10.aarch64](/os/el10.aarch64) | pigsty | 128.5 KiB | [istore_14-0.1.12-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/istore_14-0.1.12-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-14-istore` | `0.1.12` | [d12.x86_64](/os/d12.x86_64) | pigsty | 111.6 KiB | [postgresql-14-istore_0.1.12-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-14-istore_0.1.12-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-14-istore` | `0.1.12` | [d12.aarch64](/os/d12.aarch64) | pigsty | 108.8 KiB | [postgresql-14-istore_0.1.12-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-14-istore_0.1.12-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-14-istore` | `0.1.12` | [d13.x86_64](/os/d13.x86_64) | pigsty | 111.6 KiB | [postgresql-14-istore_0.1.12-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-14-istore_0.1.12-1PGSTY~trixie_amd64.deb) |
-| `postgresql-14-istore` | `0.1.12` | [d13.aarch64](/os/d13.aarch64) | pigsty | 109.1 KiB | [postgresql-14-istore_0.1.12-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-14-istore_0.1.12-1PGSTY~trixie_arm64.deb) |
-| `postgresql-14-istore` | `0.1.12` | [u22.x86_64](/os/u22.x86_64) | pigsty | 129.8 KiB | [postgresql-14-istore_0.1.12-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-14-istore_0.1.12-1PGSTY~jammy_amd64.deb) |
-| `postgresql-14-istore` | `0.1.12` | [u22.aarch64](/os/u22.aarch64) | pigsty | 127.1 KiB | [postgresql-14-istore_0.1.12-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-14-istore_0.1.12-1PGSTY~jammy_arm64.deb) |
-| `postgresql-14-istore` | `0.1.12` | [u24.x86_64](/os/u24.x86_64) | pigsty | 117.3 KiB | [postgresql-14-istore_0.1.12-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-14-istore_0.1.12-1PGSTY~noble_amd64.deb) |
-| `postgresql-14-istore` | `0.1.12` | [u24.aarch64](/os/u24.aarch64) | pigsty | 115.9 KiB | [postgresql-14-istore_0.1.12-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-14-istore_0.1.12-1PGSTY~noble_arm64.deb) |
-| `postgresql-14-istore` | `0.1.12` | [u26.x86_64](/os/u26.x86_64) | pigsty | 116.2 KiB | [postgresql-14-istore_0.1.12-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-14-istore_0.1.12-1PGSTY~resolute_amd64.deb) |
-| `postgresql-14-istore` | `0.1.12` | [u26.aarch64](/os/u26.aarch64) | pigsty | 114.4 KiB | [postgresql-14-istore_0.1.12-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-14-istore_0.1.12-1PGSTY~resolute_arm64.deb) |
+| `istore_15` | `0.1.12` | [el8.aarch64](/os/el8.aarch64) | pigsty | 126.4 KiB | [istore_15-0.1.12-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/istore_15-0.1.12-1PGSTY.el8.aarch64.rpm) |
+| `istore_15` | `0.1.12` | [el9.x86_64](/os/el9.x86_64) | pigsty | 129.0 KiB | [istore_15-0.1.12-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/istore_15-0.1.12-1PGSTY.el9.x86_64.rpm) |
+| `istore_15` | `0.1.12` | [el9.aarch64](/os/el9.aarch64) | pigsty | 128.1 KiB | [istore_15-0.1.12-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/istore_15-0.1.12-1PGSTY.el9.aarch64.rpm) |
+| `istore_15` | `0.1.12` | [el10.x86_64](/os/el10.x86_64) | pigsty | 129.9 KiB | [istore_15-0.1.12-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/istore_15-0.1.12-1PGSTY.el10.x86_64.rpm) |
+| `istore_15` | `0.1.12` | [el10.aarch64](/os/el10.aarch64) | pigsty | 129.0 KiB | [istore_15-0.1.12-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/istore_15-0.1.12-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-istore` | `0.1.12` | [d12.x86_64](/os/d12.x86_64) | pigsty | 112.0 KiB | [postgresql-15-istore_0.1.12-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-istore` | `0.1.12` | [d12.aarch64](/os/d12.aarch64) | pigsty | 109.0 KiB | [postgresql-15-istore_0.1.12-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-istore` | `0.1.12` | [d13.x86_64](/os/d13.x86_64) | pigsty | 112.1 KiB | [postgresql-15-istore_0.1.12-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-istore` | `0.1.12` | [d13.aarch64](/os/d13.aarch64) | pigsty | 109.3 KiB | [postgresql-15-istore_0.1.12-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-istore` | `0.1.12` | [u22.x86_64](/os/u22.x86_64) | pigsty | 130.2 KiB | [postgresql-15-istore_0.1.12-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-istore` | `0.1.12` | [u22.aarch64](/os/u22.aarch64) | pigsty | 127.4 KiB | [postgresql-15-istore_0.1.12-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-istore` | `0.1.12` | [u24.x86_64](/os/u24.x86_64) | pigsty | 117.7 KiB | [postgresql-15-istore_0.1.12-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-istore` | `0.1.12` | [u24.aarch64](/os/u24.aarch64) | pigsty | 116.3 KiB | [postgresql-15-istore_0.1.12-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-istore` | `0.1.12` | [u26.x86_64](/os/u26.x86_64) | pigsty | 116.7 KiB | [postgresql-15-istore_0.1.12-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-istore` | `0.1.12` | [u26.aarch64](/os/u26.aarch64) | pigsty | 114.9 KiB | [postgresql-15-istore_0.1.12-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/i/istore/postgresql-15-istore_0.1.12-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -186,7 +186,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/adjust/istore" title="Repository" icon="github" subtitle="github.com/adjust/istore" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="istore-0.1.12.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/istore-0.1.12.tar.gz" title="Source file" icon="clipboard-list" subtitle="istore-0.1.12.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -206,13 +206,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install istore;		# install via package name, for the active PG version
+pig install istore;		# install by package name
 
+pig install istore -v 19;   # install for PG 19
 pig install istore -v 18;   # install for PG 18
 pig install istore -v 17;   # install for PG 17
 pig install istore -v 16;   # install for PG 16
 pig install istore -v 15;   # install for PG 15
-pig install istore -v 14;   # install for PG 14
 
 ```
 

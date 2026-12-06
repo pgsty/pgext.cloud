@@ -3,14 +3,16 @@ title: "session_variable"
 linkTitle: "session_variable"
 description: "Registration and manipulation of session variables and constants"
 weight: 9120
+pgext_generated: true
 categories: ["SIM"]
+packaged: true
 languages: ["C"]
 licenses: ["GPL-3.0"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**session_variable**](https://github.com/splendiddata/session_variable) : Registration and manipulation of session variables and constants
+[**session_variable**](https://github.com/splendiddata/session_variable) · Registration and manipulation of session variables and constants
 
 
 ## Overview
@@ -37,42 +39,63 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `3.6` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `session_variable` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `3.6` | {{< bg "18" "session_variable_18" "green" >}} {{< bg "17" "session_variable_17" "green" >}} {{< bg "16" "session_variable_16" "green" >}} {{< bg "15" "session_variable_15" "green" >}} {{< bg "14" "session_variable_14" "green" >}} | `session_variable_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `3.6` | {{< bg "18" "postgresql-18-session-variable" "green" >}} {{< bg "17" "postgresql-17-session-variable" "green" >}} {{< bg "16" "postgresql-16-session-variable" "green" >}} {{< bg "15" "postgresql-15-session-variable" "green" >}} {{< bg "14" "postgresql-14-session-variable" "green" >}} | `postgresql-$v-session-variable` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `3.6` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `session_variable` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `3.6` | {{< bg "19" "session_variable_19" "green" >}} {{< bg "18" "session_variable_18" "green" >}} {{< bg "17" "session_variable_17" "green" >}} {{< bg "16" "session_variable_16" "green" >}} {{< bg "15" "session_variable_15" "green" >}} | `session_variable_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `3.6` | {{< bg "19" "postgresql-19-session-variable" "green" >}} {{< bg "18" "postgresql-18-session-variable" "green" >}} {{< bg "17" "postgresql-17-session-variable" "green" >}} {{< bg "16" "postgresql-16-session-variable" "green" >}} {{< bg "15" "postgresql-15-session-variable" "green" >}} | `postgresql-$v-session-variable` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 3.6" "session_variable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 3.6" "session_variable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 3.6" "session_variable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 3.6" "session_variable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 3.6" "session_variable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 3.6" "session_variable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-14-session-variable : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-14-session-variable : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-14-session-variable : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-14-session-variable : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-14-session-variable : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-14-session-variable : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-14-session-variable : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-14-session-variable : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-14-session-variable : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-14-session-variable : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "session_variable_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 3.6" "session_variable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "session_variable_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 3.6" "session_variable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 3.6" "session_variable_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 3.6" "session_variable_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 3.6" "session_variable_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 3.6" "session_variable_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "session_variable_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 3.6" "postgresql-19-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 3.6" "postgresql-19-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 3.6" "postgresql-19-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 3.6" "postgresql-19-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 3.6" "postgresql-19-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 3.6" "postgresql-19-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 3.6" "postgresql-19-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 3.6" "postgresql-19-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 3.6" "postgresql-19-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 3.6" "postgresql-19-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-18-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-17-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-16-session-variable : AVAIL 1" "green" >}} | {{< bg "PIGSTY 3.6" "postgresql-15-session-variable : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `session_variable_19` | `3.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 61.6 KiB | [session_variable_19-3.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/session_variable_19-3.6-1PGSTY.el9.x86_64.rpm) |
+| `session_variable_19` | `3.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 60.5 KiB | [session_variable_19-3.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/session_variable_19-3.6-1PGSTY.el9.aarch64.rpm) |
+| `session_variable_19` | `3.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 61.8 KiB | [session_variable_19-3.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/session_variable_19-3.6-1PGSTY.el10.x86_64.rpm) |
+| `session_variable_19` | `3.6` | [el10.aarch64](/os/el10.aarch64) | pigsty | 60.3 KiB | [session_variable_19-3.6-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/session_variable_19-3.6-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-session-variable` | `3.6` | [d12.x86_64](/os/d12.x86_64) | pigsty | 58.5 KiB | [postgresql-19-session-variable_3.6-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/s/session-variable/postgresql-19-session-variable_3.6-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-session-variable` | `3.6` | [d12.aarch64](/os/d12.aarch64) | pigsty | 57.5 KiB | [postgresql-19-session-variable_3.6-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/s/session-variable/postgresql-19-session-variable_3.6-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-session-variable` | `3.6` | [d13.x86_64](/os/d13.x86_64) | pigsty | 58.4 KiB | [postgresql-19-session-variable_3.6-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/s/session-variable/postgresql-19-session-variable_3.6-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-session-variable` | `3.6` | [d13.aarch64](/os/d13.aarch64) | pigsty | 57.4 KiB | [postgresql-19-session-variable_3.6-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/s/session-variable/postgresql-19-session-variable_3.6-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-session-variable` | `3.6` | [u22.x86_64](/os/u22.x86_64) | pigsty | 61.8 KiB | [postgresql-19-session-variable_3.6-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/s/session-variable/postgresql-19-session-variable_3.6-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-session-variable` | `3.6` | [u22.aarch64](/os/u22.aarch64) | pigsty | 61.2 KiB | [postgresql-19-session-variable_3.6-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/s/session-variable/postgresql-19-session-variable_3.6-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-session-variable` | `3.6` | [u24.x86_64](/os/u24.x86_64) | pigsty | 60.2 KiB | [postgresql-19-session-variable_3.6-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/s/session-variable/postgresql-19-session-variable_3.6-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-session-variable` | `3.6` | [u24.aarch64](/os/u24.aarch64) | pigsty | 59.7 KiB | [postgresql-19-session-variable_3.6-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/s/session-variable/postgresql-19-session-variable_3.6-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-session-variable` | `3.6` | [u26.x86_64](/os/u26.x86_64) | pigsty | 59.9 KiB | [postgresql-19-session-variable_3.6-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/s/session-variable/postgresql-19-session-variable_3.6-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-session-variable` | `3.6` | [u26.aarch64](/os/u26.aarch64) | pigsty | 58.9 KiB | [postgresql-19-session-variable_3.6-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/s/session-variable/postgresql-19-session-variable_3.6-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `session_variable_18` | `3.6` | [el8.x86_64](/os/el8.x86_64) | pigsty | 61.3 KiB | [session_variable_18-3.6-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/session_variable_18-3.6-1PGSTY.el8.x86_64.rpm) |
-| `session_variable_18` | `3.6` | [el8.aarch64](/os/el8.aarch64) | pigsty | 60.0 KiB | [session_variable_18-3.6-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/session_variable_18-3.6-1PGSTY.el8.aarch64.rpm) |
+| `session_variable_18` | `3.6` | [el8.x86_64](/os/el8.x86_64) | pigsty | 61.1 KiB | [session_variable_18-3.6-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/session_variable_18-3.6-1PGSTY.el8.x86_64.rpm) |
+| `session_variable_18` | `3.6` | [el8.aarch64](/os/el8.aarch64) | pigsty | 60.2 KiB | [session_variable_18-3.6-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/session_variable_18-3.6-1PGSTY.el8.aarch64.rpm) |
 | `session_variable_18` | `3.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 61.6 KiB | [session_variable_18-3.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/session_variable_18-3.6-1PGSTY.el9.x86_64.rpm) |
-| `session_variable_18` | `3.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 60.2 KiB | [session_variable_18-3.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/session_variable_18-3.6-1PGSTY.el9.aarch64.rpm) |
+| `session_variable_18` | `3.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 60.5 KiB | [session_variable_18-3.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/session_variable_18-3.6-1PGSTY.el9.aarch64.rpm) |
 | `session_variable_18` | `3.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 61.8 KiB | [session_variable_18-3.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/session_variable_18-3.6-1PGSTY.el10.x86_64.rpm) |
 | `session_variable_18` | `3.6` | [el10.aarch64](/os/el10.aarch64) | pigsty | 60.4 KiB | [session_variable_18-3.6-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/session_variable_18-3.6-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-18-session-variable` | `3.6` | [d12.x86_64](/os/d12.x86_64) | pigsty | 58.5 KiB | [postgresql-18-session-variable_3.6-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/s/session-variable/postgresql-18-session-variable_3.6-1PGSTY~bookworm_amd64.deb) |
@@ -92,11 +115,11 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `session_variable_17` | `3.6` | [el8.x86_64](/os/el8.x86_64) | pigsty | 61.3 KiB | [session_variable_17-3.6-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/session_variable_17-3.6-1PGSTY.el8.x86_64.rpm) |
-| `session_variable_17` | `3.6` | [el8.aarch64](/os/el8.aarch64) | pigsty | 59.9 KiB | [session_variable_17-3.6-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/session_variable_17-3.6-1PGSTY.el8.aarch64.rpm) |
-| `session_variable_17` | `3.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 61.5 KiB | [session_variable_17-3.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/session_variable_17-3.6-1PGSTY.el9.x86_64.rpm) |
-| `session_variable_17` | `3.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 60.1 KiB | [session_variable_17-3.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/session_variable_17-3.6-1PGSTY.el9.aarch64.rpm) |
-| `session_variable_17` | `3.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 61.7 KiB | [session_variable_17-3.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/session_variable_17-3.6-1PGSTY.el10.x86_64.rpm) |
+| `session_variable_17` | `3.6` | [el8.x86_64](/os/el8.x86_64) | pigsty | 61.1 KiB | [session_variable_17-3.6-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/session_variable_17-3.6-1PGSTY.el8.x86_64.rpm) |
+| `session_variable_17` | `3.6` | [el8.aarch64](/os/el8.aarch64) | pigsty | 60.2 KiB | [session_variable_17-3.6-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/session_variable_17-3.6-1PGSTY.el8.aarch64.rpm) |
+| `session_variable_17` | `3.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 61.7 KiB | [session_variable_17-3.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/session_variable_17-3.6-1PGSTY.el9.x86_64.rpm) |
+| `session_variable_17` | `3.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 60.5 KiB | [session_variable_17-3.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/session_variable_17-3.6-1PGSTY.el9.aarch64.rpm) |
+| `session_variable_17` | `3.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 61.8 KiB | [session_variable_17-3.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/session_variable_17-3.6-1PGSTY.el10.x86_64.rpm) |
 | `session_variable_17` | `3.6` | [el10.aarch64](/os/el10.aarch64) | pigsty | 60.3 KiB | [session_variable_17-3.6-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/session_variable_17-3.6-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-17-session-variable` | `3.6` | [d12.x86_64](/os/d12.x86_64) | pigsty | 58.4 KiB | [postgresql-17-session-variable_3.6-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/s/session-variable/postgresql-17-session-variable_3.6-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-17-session-variable` | `3.6` | [d12.aarch64](/os/d12.aarch64) | pigsty | 57.4 KiB | [postgresql-17-session-variable_3.6-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/s/session-variable/postgresql-17-session-variable_3.6-1PGSTY~bookworm_arm64.deb) |
@@ -107,7 +130,7 @@ page_width: full
 | `postgresql-17-session-variable` | `3.6` | [u24.x86_64](/os/u24.x86_64) | pigsty | 60.1 KiB | [postgresql-17-session-variable_3.6-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/s/session-variable/postgresql-17-session-variable_3.6-1PGSTY~noble_amd64.deb) |
 | `postgresql-17-session-variable` | `3.6` | [u24.aarch64](/os/u24.aarch64) | pigsty | 59.6 KiB | [postgresql-17-session-variable_3.6-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/s/session-variable/postgresql-17-session-variable_3.6-1PGSTY~noble_arm64.deb) |
 | `postgresql-17-session-variable` | `3.6` | [u26.x86_64](/os/u26.x86_64) | pigsty | 59.9 KiB | [postgresql-17-session-variable_3.6-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/s/session-variable/postgresql-17-session-variable_3.6-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-session-variable` | `3.6` | [u26.aarch64](/os/u26.aarch64) | pigsty | 58.8 KiB | [postgresql-17-session-variable_3.6-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/s/session-variable/postgresql-17-session-variable_3.6-1PGSTY~resolute_arm64.deb) |
+| `postgresql-17-session-variable` | `3.6` | [u26.aarch64](/os/u26.aarch64) | pigsty | 58.9 KiB | [postgresql-17-session-variable_3.6-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/s/session-variable/postgresql-17-session-variable_3.6-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -115,11 +138,11 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `session_variable_16` | `3.6` | [el8.x86_64](/os/el8.x86_64) | pigsty | 61.3 KiB | [session_variable_16-3.6-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/session_variable_16-3.6-1PGSTY.el8.x86_64.rpm) |
-| `session_variable_16` | `3.6` | [el8.aarch64](/os/el8.aarch64) | pigsty | 60.0 KiB | [session_variable_16-3.6-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/session_variable_16-3.6-1PGSTY.el8.aarch64.rpm) |
-| `session_variable_16` | `3.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 61.5 KiB | [session_variable_16-3.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/session_variable_16-3.6-1PGSTY.el9.x86_64.rpm) |
-| `session_variable_16` | `3.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 60.1 KiB | [session_variable_16-3.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/session_variable_16-3.6-1PGSTY.el9.aarch64.rpm) |
-| `session_variable_16` | `3.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 61.7 KiB | [session_variable_16-3.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/session_variable_16-3.6-1PGSTY.el10.x86_64.rpm) |
+| `session_variable_16` | `3.6` | [el8.x86_64](/os/el8.x86_64) | pigsty | 61.1 KiB | [session_variable_16-3.6-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/session_variable_16-3.6-1PGSTY.el8.x86_64.rpm) |
+| `session_variable_16` | `3.6` | [el8.aarch64](/os/el8.aarch64) | pigsty | 60.2 KiB | [session_variable_16-3.6-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/session_variable_16-3.6-1PGSTY.el8.aarch64.rpm) |
+| `session_variable_16` | `3.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 61.7 KiB | [session_variable_16-3.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/session_variable_16-3.6-1PGSTY.el9.x86_64.rpm) |
+| `session_variable_16` | `3.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 60.5 KiB | [session_variable_16-3.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/session_variable_16-3.6-1PGSTY.el9.aarch64.rpm) |
+| `session_variable_16` | `3.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 61.8 KiB | [session_variable_16-3.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/session_variable_16-3.6-1PGSTY.el10.x86_64.rpm) |
 | `session_variable_16` | `3.6` | [el10.aarch64](/os/el10.aarch64) | pigsty | 60.3 KiB | [session_variable_16-3.6-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/session_variable_16-3.6-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-16-session-variable` | `3.6` | [d12.x86_64](/os/d12.x86_64) | pigsty | 58.4 KiB | [postgresql-16-session-variable_3.6-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/s/session-variable/postgresql-16-session-variable_3.6-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-16-session-variable` | `3.6` | [d12.aarch64](/os/d12.aarch64) | pigsty | 57.4 KiB | [postgresql-16-session-variable_3.6-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/s/session-variable/postgresql-16-session-variable_3.6-1PGSTY~bookworm_arm64.deb) |
@@ -138,11 +161,11 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `session_variable_15` | `3.6` | [el8.x86_64](/os/el8.x86_64) | pigsty | 61.6 KiB | [session_variable_15-3.6-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/session_variable_15-3.6-1PGSTY.el8.x86_64.rpm) |
-| `session_variable_15` | `3.6` | [el8.aarch64](/os/el8.aarch64) | pigsty | 60.3 KiB | [session_variable_15-3.6-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/session_variable_15-3.6-1PGSTY.el8.aarch64.rpm) |
-| `session_variable_15` | `3.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 62.1 KiB | [session_variable_15-3.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/session_variable_15-3.6-1PGSTY.el9.x86_64.rpm) |
-| `session_variable_15` | `3.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 60.7 KiB | [session_variable_15-3.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/session_variable_15-3.6-1PGSTY.el9.aarch64.rpm) |
-| `session_variable_15` | `3.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 62.2 KiB | [session_variable_15-3.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/session_variable_15-3.6-1PGSTY.el10.x86_64.rpm) |
+| `session_variable_15` | `3.6` | [el8.x86_64](/os/el8.x86_64) | pigsty | 61.4 KiB | [session_variable_15-3.6-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/session_variable_15-3.6-1PGSTY.el8.x86_64.rpm) |
+| `session_variable_15` | `3.6` | [el8.aarch64](/os/el8.aarch64) | pigsty | 60.6 KiB | [session_variable_15-3.6-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/session_variable_15-3.6-1PGSTY.el8.aarch64.rpm) |
+| `session_variable_15` | `3.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 62.3 KiB | [session_variable_15-3.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/session_variable_15-3.6-1PGSTY.el9.x86_64.rpm) |
+| `session_variable_15` | `3.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 61.2 KiB | [session_variable_15-3.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/session_variable_15-3.6-1PGSTY.el9.aarch64.rpm) |
+| `session_variable_15` | `3.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 62.3 KiB | [session_variable_15-3.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/session_variable_15-3.6-1PGSTY.el10.x86_64.rpm) |
 | `session_variable_15` | `3.6` | [el10.aarch64](/os/el10.aarch64) | pigsty | 61.0 KiB | [session_variable_15-3.6-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/session_variable_15-3.6-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-15-session-variable` | `3.6` | [d12.x86_64](/os/d12.x86_64) | pigsty | 58.8 KiB | [postgresql-15-session-variable_3.6-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/s/session-variable/postgresql-15-session-variable_3.6-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-15-session-variable` | `3.6` | [d12.aarch64](/os/d12.aarch64) | pigsty | 57.6 KiB | [postgresql-15-session-variable_3.6-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/s/session-variable/postgresql-15-session-variable_3.6-1PGSTY~bookworm_arm64.deb) |
@@ -156,36 +179,13 @@ page_width: full
 | `postgresql-15-session-variable` | `3.6` | [u26.aarch64](/os/u26.aarch64) | pigsty | 59.7 KiB | [postgresql-15-session-variable_3.6-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/s/session-variable/postgresql-15-session-variable_3.6-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `session_variable_14` | `3.6` | [el8.x86_64](/os/el8.x86_64) | pigsty | 61.6 KiB | [session_variable_14-3.6-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/session_variable_14-3.6-1PGSTY.el8.x86_64.rpm) |
-| `session_variable_14` | `3.6` | [el8.aarch64](/os/el8.aarch64) | pigsty | 60.3 KiB | [session_variable_14-3.6-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/session_variable_14-3.6-1PGSTY.el8.aarch64.rpm) |
-| `session_variable_14` | `3.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 62.1 KiB | [session_variable_14-3.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/session_variable_14-3.6-1PGSTY.el9.x86_64.rpm) |
-| `session_variable_14` | `3.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 60.7 KiB | [session_variable_14-3.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/session_variable_14-3.6-1PGSTY.el9.aarch64.rpm) |
-| `session_variable_14` | `3.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 62.3 KiB | [session_variable_14-3.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/session_variable_14-3.6-1PGSTY.el10.x86_64.rpm) |
-| `session_variable_14` | `3.6` | [el10.aarch64](/os/el10.aarch64) | pigsty | 61.0 KiB | [session_variable_14-3.6-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/session_variable_14-3.6-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-14-session-variable` | `3.6` | [d12.x86_64](/os/d12.x86_64) | pigsty | 58.7 KiB | [postgresql-14-session-variable_3.6-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/s/session-variable/postgresql-14-session-variable_3.6-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-14-session-variable` | `3.6` | [d12.aarch64](/os/d12.aarch64) | pigsty | 57.6 KiB | [postgresql-14-session-variable_3.6-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/s/session-variable/postgresql-14-session-variable_3.6-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-14-session-variable` | `3.6` | [d13.x86_64](/os/d13.x86_64) | pigsty | 58.7 KiB | [postgresql-14-session-variable_3.6-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/s/session-variable/postgresql-14-session-variable_3.6-1PGSTY~trixie_amd64.deb) |
-| `postgresql-14-session-variable` | `3.6` | [d13.aarch64](/os/d13.aarch64) | pigsty | 57.7 KiB | [postgresql-14-session-variable_3.6-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/s/session-variable/postgresql-14-session-variable_3.6-1PGSTY~trixie_arm64.deb) |
-| `postgresql-14-session-variable` | `3.6` | [u22.x86_64](/os/u22.x86_64) | pigsty | 66.4 KiB | [postgresql-14-session-variable_3.6-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/s/session-variable/postgresql-14-session-variable_3.6-1PGSTY~jammy_amd64.deb) |
-| `postgresql-14-session-variable` | `3.6` | [u22.aarch64](/os/u22.aarch64) | pigsty | 65.8 KiB | [postgresql-14-session-variable_3.6-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/s/session-variable/postgresql-14-session-variable_3.6-1PGSTY~jammy_arm64.deb) |
-| `postgresql-14-session-variable` | `3.6` | [u24.x86_64](/os/u24.x86_64) | pigsty | 60.8 KiB | [postgresql-14-session-variable_3.6-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/s/session-variable/postgresql-14-session-variable_3.6-1PGSTY~noble_amd64.deb) |
-| `postgresql-14-session-variable` | `3.6` | [u24.aarch64](/os/u24.aarch64) | pigsty | 59.9 KiB | [postgresql-14-session-variable_3.6-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/s/session-variable/postgresql-14-session-variable_3.6-1PGSTY~noble_arm64.deb) |
-| `postgresql-14-session-variable` | `3.6` | [u26.x86_64](/os/u26.x86_64) | pigsty | 60.3 KiB | [postgresql-14-session-variable_3.6-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/s/session-variable/postgresql-14-session-variable_3.6-1PGSTY~resolute_amd64.deb) |
-| `postgresql-14-session-variable` | `3.6` | [u26.aarch64](/os/u26.aarch64) | pigsty | 59.7 KiB | [postgresql-14-session-variable_3.6-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/s/session-variable/postgresql-14-session-variable_3.6-1PGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
 {{< /tab >}}{{< /tabs >}}
 
 ## Source
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/splendiddata/session_variable" title="Repository" icon="github" subtitle="github.com/splendiddata/session_variable" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="session_variable-3.6.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/session_variable-3.6.tar.gz" title="Source file" icon="clipboard-list" subtitle="session_variable-3.6.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -205,13 +205,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install session_variable;		# install via package name, for the active PG version
+pig install session_variable;		# install by package name
 
+pig install session_variable -v 19;   # install for PG 19
 pig install session_variable -v 18;   # install for PG 18
 pig install session_variable -v 17;   # install for PG 17
 pig install session_variable -v 16;   # install for PG 16
 pig install session_variable -v 15;   # install for PG 15
-pig install session_variable -v 14;   # install for PG 14
 
 ```
 

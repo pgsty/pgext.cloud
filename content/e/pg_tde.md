@@ -3,21 +3,23 @@ title: "pg_tde"
 linkTitle: "pg_tde"
 description: "Percona pg_tde access method"
 weight: 7500
+pgext_generated: true
 categories: ["SEC"]
+packaged: true
 languages: ["C"]
 licenses: ["MIT"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_tde**](https://github.com/percona/pg_tde) : Percona pg_tde access method
+[**pg_tde**](https://github.com/percona/pg_tde) · Percona pg_tde access method
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **7500** | {{< badge content="pg_tde" link="https://github.com/percona/pg_tde" >}} | {{< ext "pg_tde" >}} | `2.2.2` | {{< category "SEC" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
+| **7500** | {{< badge content="pg_tde" link="https://github.com/percona/pg_tde" >}} | {{< ext "pg_tde" >}} | `2.3.0` | {{< category "SEC" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 
@@ -31,61 +33,82 @@ page_width: full
 |:-----------------:|:----|
 |   **See Also**    | {{< ext "column_encrypt" >}} {{< ext "pg_enigma" >}} {{< ext "supabase_vault" >}} {{< ext "pgsodium" >}} {{< ext "pgcryptokey" >}} {{< ext "anon" >}} {{< ext "pgcrypto" >}} {{< ext "pgsmcrypto" >}} |
 
-> [!Note] Percona PG18.6 kernel + preload; pkg 2.2.2; SQL 2.2.
+> [!Note] Requires the Percona kernel and pg_tde preload.
 
 
 ## Packages
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.2.2` | {{< bg "18" "" "green" >}} {{< bg "17" "" "red" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} {{< bg "14" "" "red" >}} | `pg_tde` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `18.6` | {{< bg "18" "pgtde-18" "green" >}} {{< bg "17" "pgtde-17" "red" >}} {{< bg "16" "pgtde-16" "red" >}} {{< bg "15" "pgtde-15" "red" >}} {{< bg "14" "pgtde-14" "red" >}} | `pgtde-$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `18.6` | {{< bg "18" "pgtde-18" "green" >}} {{< bg "17" "pgtde-17" "red" >}} {{< bg "16" "pgtde-16" "red" >}} {{< bg "15" "pgtde-15" "red" >}} {{< bg "14" "pgtde-14" "red" >}} | `pgtde-$v` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.3.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "red" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} | `pg_tde` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `19.0` | {{< bg "19" "pgtde-19" "green" >}} {{< bg "18" "pgtde-18" "green" >}} {{< bg "17" "pgtde-17" "red" >}} {{< bg "16" "pgtde-16" "red" >}} {{< bg "15" "pgtde-15" "red" >}} | `pgtde-$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `19.0` | {{< bg "19" "pgtde-19" "green" >}} {{< bg "18" "pgtde-18" "green" >}} {{< bg "17" "pgtde-17" "red" >}} {{< bg "16" "pgtde-16" "red" >}} {{< bg "15" "pgtde-15" "red" >}} | `pgtde-$v` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 18.6" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-14 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 18.6" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-14 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 18.6" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-14 : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 18.6" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-14 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 18.6" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-14 : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 18.6" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-14 : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 18.6" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-14 : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 18.6" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-14 : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 18.6" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-14 : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 18.6" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-14 : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 18.6" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-14 : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 18.6" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-14 : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 18.6" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-14 : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 18.6" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-14 : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 18.6" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-14 : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 18.6" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-14 : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pgtde-19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 18.6" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pgtde-19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 18.6" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 19.0" "pgtde-19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.7" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 19.0" "pgtde-19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.7" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 19.0" "pgtde-19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.7" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 19.0" "pgtde-19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.7" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 19.0" "pgtde-19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.7" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 19.0" "pgtde-19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.7" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 19.0" "pgtde-19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.7" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 19.0" "pgtde-19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.7" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 19.0" "pgtde-19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.7" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 19.0" "pgtde-19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.7" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 19.0" "pgtde-19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.7" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 19.0" "pgtde-19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.7" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 19.0" "pgtde-19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.7" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 19.0" "pgtde-19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 18.7" "pgtde-18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgtde-17 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgtde-15 : N/A 0" "gray" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pgtde-19` | `19.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 21.5 MiB | [pgtde-19-19.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgtde-19-19.0-1PGSTY.el9.x86_64.rpm) |
+| `pgtde-19` | `19.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 21.1 MiB | [pgtde-19-19.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgtde-19-19.0-1PGSTY.el9.aarch64.rpm) |
+| `pgtde-19` | `19.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 21.6 MiB | [pgtde-19-19.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgtde-19-19.0-1PGSTY.el10.x86_64.rpm) |
+| `pgtde-19` | `19.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 21.3 MiB | [pgtde-19-19.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgtde-19-19.0-1PGSTY.el10.aarch64.rpm) |
+| `pgtde-19` | `19.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 21.2 MiB | [pgtde-19_19.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~bookworm_amd64.deb) |
+| `pgtde-19` | `19.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 20.5 MiB | [pgtde-19_19.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~bookworm_arm64.deb) |
+| `pgtde-19` | `19.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 19.6 MiB | [pgtde-19_19.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~trixie_amd64.deb) |
+| `pgtde-19` | `19.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 19.0 MiB | [pgtde-19_19.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~trixie_arm64.deb) |
+| `pgtde-19` | `19.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 22.9 MiB | [pgtde-19_19.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~jammy_amd64.deb) |
+| `pgtde-19` | `19.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 22.6 MiB | [pgtde-19_19.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~jammy_arm64.deb) |
+| `pgtde-19` | `19.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 21.4 MiB | [pgtde-19_19.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~noble_amd64.deb) |
+| `pgtde-19` | `19.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 21.2 MiB | [pgtde-19_19.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~noble_arm64.deb) |
+| `pgtde-19` | `19.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 21.1 MiB | [pgtde-19_19.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~resolute_amd64.deb) |
+| `pgtde-19` | `19.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 20.8 MiB | [pgtde-19_19.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgtde-19/pgtde-19_19.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgtde-18` | `18.6` | [el8.x86_64](/os/el8.x86_64) | pigsty | 21.9 MiB | [pgtde-18-18.6-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgtde-18-18.6-1PGSTY.el8.x86_64.rpm) |
 | `pgtde-18` | `18.6` | [el8.aarch64](/os/el8.aarch64) | pigsty | 21.4 MiB | [pgtde-18-18.6-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgtde-18-18.6-1PGSTY.el8.aarch64.rpm) |
-| `pgtde-18` | `18.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 20.6 MiB | [pgtde-18-18.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgtde-18-18.6-1PGSTY.el9.x86_64.rpm) |
-| `pgtde-18` | `18.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 20.3 MiB | [pgtde-18-18.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgtde-18-18.6-1PGSTY.el9.aarch64.rpm) |
-| `pgtde-18` | `18.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 20.7 MiB | [pgtde-18-18.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgtde-18-18.6-1PGSTY.el10.x86_64.rpm) |
-| `pgtde-18` | `18.6` | [el10.aarch64](/os/el10.aarch64) | pigsty | 20.4 MiB | [pgtde-18-18.6-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgtde-18-18.6-1PGSTY.el10.aarch64.rpm) |
-| `pgtde-18` | `18.6` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.3 MiB | [pgtde-18_18.6-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~bookworm_amd64.deb) |
-| `pgtde-18` | `18.6` | [d12.aarch64](/os/d12.aarch64) | pigsty | 19.8 MiB | [pgtde-18_18.6-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~bookworm_arm64.deb) |
-| `pgtde-18` | `18.6` | [d13.x86_64](/os/d13.x86_64) | pigsty | 18.7 MiB | [pgtde-18_18.6-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~trixie_amd64.deb) |
-| `pgtde-18` | `18.6` | [d13.aarch64](/os/d13.aarch64) | pigsty | 18.2 MiB | [pgtde-18_18.6-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~trixie_arm64.deb) |
-| `pgtde-18` | `18.6` | [u22.x86_64](/os/u22.x86_64) | pigsty | 22.1 MiB | [pgtde-18_18.6-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~jammy_amd64.deb) |
-| `pgtde-18` | `18.6` | [u22.aarch64](/os/u22.aarch64) | pigsty | 21.8 MiB | [pgtde-18_18.6-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~jammy_arm64.deb) |
-| `pgtde-18` | `18.6` | [u24.x86_64](/os/u24.x86_64) | pigsty | 20.5 MiB | [pgtde-18_18.6-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~noble_amd64.deb) |
-| `pgtde-18` | `18.6` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.2 MiB | [pgtde-18_18.6-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~noble_arm64.deb) |
-| `pgtde-18` | `18.6` | [u26.x86_64](/os/u26.x86_64) | pigsty | 20.2 MiB | [pgtde-18_18.6-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~resolute_amd64.deb) |
-| `pgtde-18` | `18.6` | [u26.aarch64](/os/u26.aarch64) | pigsty | 19.9 MiB | [pgtde-18_18.6-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgtde-18/pgtde-18_18.6-1PGSTY~resolute_arm64.deb) |
+| `pgtde-18` | `18.7` | [el9.x86_64](/os/el9.x86_64) | pigsty | 20.7 MiB | [pgtde-18-18.7-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgtde-18-18.7-1PGSTY.el9.x86_64.rpm) |
+| `pgtde-18` | `18.7` | [el9.aarch64](/os/el9.aarch64) | pigsty | 20.4 MiB | [pgtde-18-18.7-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgtde-18-18.7-1PGSTY.el9.aarch64.rpm) |
+| `pgtde-18` | `18.7` | [el10.x86_64](/os/el10.x86_64) | pigsty | 20.9 MiB | [pgtde-18-18.7-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgtde-18-18.7-1PGSTY.el10.x86_64.rpm) |
+| `pgtde-18` | `18.7` | [el10.aarch64](/os/el10.aarch64) | pigsty | 20.5 MiB | [pgtde-18-18.7-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgtde-18-18.7-1PGSTY.el10.aarch64.rpm) |
+| `pgtde-18` | `18.7` | [d12.x86_64](/os/d12.x86_64) | pigsty | 20.5 MiB | [pgtde-18_18.7-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~bookworm_amd64.deb) |
+| `pgtde-18` | `18.7` | [d12.aarch64](/os/d12.aarch64) | pigsty | 19.9 MiB | [pgtde-18_18.7-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~bookworm_arm64.deb) |
+| `pgtde-18` | `18.7` | [d13.x86_64](/os/d13.x86_64) | pigsty | 18.9 MiB | [pgtde-18_18.7-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~trixie_amd64.deb) |
+| `pgtde-18` | `18.7` | [d13.aarch64](/os/d13.aarch64) | pigsty | 18.3 MiB | [pgtde-18_18.7-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~trixie_arm64.deb) |
+| `pgtde-18` | `18.7` | [u22.x86_64](/os/u22.x86_64) | pigsty | 22.2 MiB | [pgtde-18_18.7-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~jammy_amd64.deb) |
+| `pgtde-18` | `18.7` | [u22.aarch64](/os/u22.aarch64) | pigsty | 22.0 MiB | [pgtde-18_18.7-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~jammy_arm64.deb) |
+| `pgtde-18` | `18.7` | [u24.x86_64](/os/u24.x86_64) | pigsty | 20.7 MiB | [pgtde-18_18.7-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~noble_amd64.deb) |
+| `pgtde-18` | `18.7` | [u24.aarch64](/os/u24.aarch64) | pigsty | 20.4 MiB | [pgtde-18_18.7-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~noble_arm64.deb) |
+| `pgtde-18` | `18.7` | [u26.x86_64](/os/u26.x86_64) | pigsty | 20.4 MiB | [pgtde-18_18.7-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~resolute_amd64.deb) |
+| `pgtde-18` | `18.7` | [u26.aarch64](/os/u26.aarch64) | pigsty | 20.0 MiB | [pgtde-18_18.7-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgtde-18/pgtde-18_18.7-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -94,7 +117,29 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/percona/pg_tde" title="Repository" icon="github" subtitle="github.com/percona/pg_tde" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="percona-postgresql-18.6.tar.gz percona-pg_tde18-2.2.2.tar.gz pgtde-pg-config percona-postgis-3.5.7.tar.gz percona-pgvector_18-0.8.6.tar.gz percona-wal2json-2.6.tar.gz percona-pg_repack-1.5.3.tar.gz percona-pgaudit-18.0.tar.gz percona-pgaudit18_set_user-4.2.0.tar.gz percona-pg-stat-monitor18-2.3.2.tar.gz percona-pg_gather-33.tar.gz pgtde-sfcgal-config" />}}
+{{< card link="https://repo.pigsty.io/ext/src/percona-postgresql-19.0.1.tar.gz" title="Source file" icon="clipboard-list" subtitle="percona-postgresql-19.0.1.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/percona-pg_tde19-2.3.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="percona-pg_tde19-2.3.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pgtde-pg-config" title="Source file" icon="clipboard-list" subtitle="pgtde-pg-config" />}}
+{{< card link="https://repo.pigsty.io/ext/src/percona-postgis-3.7.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="percona-postgis-3.7.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/percona-pgvector_19-0.8.7.tar.gz" title="Source file" icon="clipboard-list" subtitle="percona-pgvector_19-0.8.7.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/percona-wal2json-2.7.tar.gz" title="Source file" icon="clipboard-list" subtitle="percona-wal2json-2.7.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/percona-pg_repack-1.5.3.tar.gz" title="Source file" icon="clipboard-list" subtitle="percona-pg_repack-1.5.3.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/percona-pgaudit-19.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="percona-pgaudit-19.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/percona-pgaudit19_set_user-4.3.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="percona-pgaudit19_set_user-4.3.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/percona-pg_stat_monitor-2.4.1.tar.gz" title="Source file" icon="clipboard-list" subtitle="percona-pg_stat_monitor-2.4.1.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/percona-pg_gather-33.tar.gz" title="Source file" icon="clipboard-list" subtitle="percona-pg_gather-33.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pgtde-sfcgal-config" title="Source file" icon="clipboard-list" subtitle="pgtde-sfcgal-config" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pgtde-19.0.sources.sha256" title="Source file" icon="clipboard-list" subtitle="pgtde-19.0.sources.sha256" />}}
+{{< card link="https://repo.pigsty.io/ext/src/percona-address-standardizer19-3.7.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="percona-address-standardizer19-3.7.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/percona-postgis-tiger-geocoder19-2025.2.tar.gz" title="Source file" icon="clipboard-list" subtitle="percona-postgis-tiger-geocoder19-2025.2.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/percona-postgresql-18.7.1.tar.gz" title="Source file" icon="clipboard-list" subtitle="percona-postgresql-18.7.1.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/percona-pg_tde18-2.2.2.tar.gz" title="Source file" icon="clipboard-list" subtitle="percona-pg_tde18-2.2.2.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/percona-postgis-3.5.7.tar.gz" title="Source file" icon="clipboard-list" subtitle="percona-postgis-3.5.7.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/percona-pgvector_18-0.8.7.tar.gz" title="Source file" icon="clipboard-list" subtitle="percona-pgvector_18-0.8.7.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/percona-pgaudit-18.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="percona-pgaudit-18.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/percona-pgaudit18_set_user-4.3.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="percona-pgaudit18_set_user-4.3.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/percona-pg_stat_monitor-2.4.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="percona-pg_stat_monitor-2.4.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pgtde-18.7.sources.sha256" title="Source file" icon="clipboard-list" subtitle="pgtde-18.7.sources.sha256" />}}
 {{< /cards >}}
 
 
@@ -114,8 +159,9 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_tde;		# install via package name, for the active PG version
+pig install pg_tde;		# install by package name
 
+pig install pg_tde -v 19;   # install for PG 19
 pig install pg_tde -v 18;   # install for PG 18
 
 ```
@@ -138,12 +184,12 @@ CREATE EXTENSION pg_tde;
 
 Sources:
 
-- [pg_tde 2.2 setup](https://github.com/percona/pg_tde/blob/2.2.0/documentation/docs/setup.md)
-- [Key-provider and key-management functions](https://github.com/percona/pg_tde/blob/2.2.0/documentation/docs/functions.md)
-- [pg_tde 2.2.0 release notes](https://github.com/percona/pg_tde/blob/2.2.0/documentation/docs/release-notes/release-notes-v2.2.0.md)
-- [Transparent data encryption limitations](https://github.com/percona/pg_tde/blob/2.2.0/documentation/docs/index/tde-limitations.md)
-- [TDE table access method](https://github.com/percona/pg_tde/blob/2.2.0/documentation/docs/index/table-access-method.md)
-- [WAL encryption](https://github.com/percona/pg_tde/blob/2.2.0/documentation/docs/wal-encryption.md)
+- [pg_tde 2.3 setup](https://github.com/percona/pg_tde/blob/2.3.0/documentation/docs/setup.md)
+- [Key-provider and key-management functions](https://github.com/percona/pg_tde/blob/2.3.0/documentation/docs/functions.md)
+- [pg_tde 2.3.0 release notes](https://github.com/percona/pg_tde/blob/2.3.0/documentation/docs/release-notes/release-notes-v2.3.0.md)
+- [Transparent data encryption limitations](https://github.com/percona/pg_tde/blob/2.3.0/documentation/docs/index/tde-limitations.md)
+- [TDE table access method](https://github.com/percona/pg_tde/blob/2.3.0/documentation/docs/index/table-access-method.md)
+- [WAL encryption](https://github.com/percona/pg_tde/blob/2.3.0/documentation/docs/wal-encryption.md)
 
 pg_tde provides transparent data encryption for Percona Server for PostgreSQL. It encrypts table data through the tde_heap access method and can encrypt WAL, with keys managed by file, HashiCorp Vault, or KMIP providers. It is not a drop-in extension for community PostgreSQL.
 
@@ -157,7 +203,7 @@ Then enable pg_tde in every database that will use encrypted tables:
 
     CREATE EXTENSION pg_tde;
 
-Run setup as a superuser or suitably privileged database owner. Upstream pg_tde 2.2 is tied to compatible Percona Server for PostgreSQL 17 or 18 builds; the 2.2.0 release notes warn that it is incompatible with Percona Distribution releases older than 17.10 and 18.4.
+Run setup as a superuser or suitably privileged database owner. Use a matching Percona Server build. Release 2.3.0 adds PostgreSQL 19 support and retains SQL extension version 2.3. Its `pg_tde_waldump` understands the custom resource manager and its `--rmgr` filter. This source support does not establish package availability for a new PostgreSQL major.
 
 ### Configure a Key Provider
 

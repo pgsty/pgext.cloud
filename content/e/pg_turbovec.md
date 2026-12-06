@@ -3,21 +3,23 @@ title: "pg_turbovec"
 linkTitle: "pg_turbovec"
 description: "TurboQuant-compressed vector type and ANN index access method for PostgreSQL."
 weight: 1980
+pgext_generated: true
 categories: ["RAG"]
+packaged: true
 languages: ["Rust"]
 licenses: ["Apache-2.0"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_turbovec**](https://codeberg.org/gregburd/pg_turbovec) : TurboQuant-compressed vector type and ANN index access method for PostgreSQL.
+[**pg_turbovec**](https://codeberg.org/gregburd/pg_turbovec) · TurboQuant-compressed vector type and ANN index access method for PostgreSQL.
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **1980** | {{< badge content="pg_turbovec" link="https://codeberg.org/gregburd/pg_turbovec" >}} | {{< ext "pg_turbovec" >}} | `2.15.0` | {{< category "RAG" >}} | {{< license "Apache-2.0" >}} | {{< language "Rust" >}} |
+| **1980** | {{< badge content="pg_turbovec" link="https://codeberg.org/gregburd/pg_turbovec" >}} | {{< ext "pg_turbovec" >}} | `2.17.0` | {{< category "RAG" >}} | {{< license "Apache-2.0" >}} | {{< language "Rust" >}} |
 {.wide .expand}
 
 
@@ -32,61 +34,82 @@ page_width: full
 |    **Schemas**    | `turbovec` |
 |   **See Also**    | {{< ext "vector" >}} {{< ext "vchord" >}} {{< ext "vectorscale" >}} |
 
-> [!Note] Upstream 2.15.0 keeps wire format 8 and SQL surface. It reports empty-built IVF as degraded and fixes its later scan failure, caches query TOAST decoding and IVF rotation matrices. Healthy 2.x indexes need no routine REINDEX; rebuild empty-built IVF after loading to train cells. Earlier 1.x and corruption-repair requirements remain.
+> [!Note] Rebuild 1.x indexes for 2.x and empty-built IVF indexes after loading data. Check pre-2.16.4 indexes affected by savepoint rollback for missing rows.
 
 
 ## Packages
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.15.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pg_turbovec` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.15.0` | {{< bg "18" "pg_turbovec_18" "green" >}} {{< bg "17" "pg_turbovec_17" "green" >}} {{< bg "16" "pg_turbovec_16" "green" >}} {{< bg "15" "pg_turbovec_15" "green" >}} {{< bg "14" "pg_turbovec_14" "green" >}} | `pg_turbovec_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.15.0` | {{< bg "18" "postgresql-18-pg-turbovec" "green" >}} {{< bg "17" "postgresql-17-pg-turbovec" "green" >}} {{< bg "16" "postgresql-16-pg-turbovec" "green" >}} {{< bg "15" "postgresql-15-pg-turbovec" "green" >}} {{< bg "14" "postgresql-14-pg-turbovec" "green" >}} | `postgresql-$v-pg-turbovec` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.17.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_turbovec` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.17.0` | {{< bg "19" "pg_turbovec_19" "green" >}} {{< bg "18" "pg_turbovec_18" "green" >}} {{< bg "17" "pg_turbovec_17" "green" >}} {{< bg "16" "pg_turbovec_16" "green" >}} {{< bg "15" "pg_turbovec_15" "green" >}} | `pg_turbovec_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.17.0` | {{< bg "19" "postgresql-19-pg-turbovec" "green" >}} {{< bg "18" "postgresql-18-pg-turbovec" "green" >}} {{< bg "17" "postgresql-17-pg-turbovec" "green" >}} {{< bg "16" "postgresql-16-pg-turbovec" "green" >}} {{< bg "15" "postgresql-15-pg-turbovec" "green" >}} | `postgresql-$v-pg-turbovec` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "pg_turbovec_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-14-pg-turbovec : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-14-pg-turbovec : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-14-pg-turbovec : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-14-pg-turbovec : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-14-pg-turbovec : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-14-pg-turbovec : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-14-pg-turbovec : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-14-pg-turbovec : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-14-pg-turbovec : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.15.0" "postgresql-14-pg-turbovec : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_turbovec_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_turbovec_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "pg_turbovec_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-19-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-19-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-19-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-19-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-19-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-19-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-19-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-19-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-19-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-19-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-18-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-17-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-16-pg-turbovec : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.17.0" "postgresql-15-pg-turbovec : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_turbovec_19` | `2.17.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1.8 MiB | [pg_turbovec_19-2.17.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_turbovec_19-2.17.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_turbovec_19` | `2.17.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.6 MiB | [pg_turbovec_19-2.17.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_turbovec_19-2.17.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_turbovec_19` | `2.17.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1.9 MiB | [pg_turbovec_19-2.17.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_turbovec_19-2.17.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_turbovec_19` | `2.17.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.6 MiB | [pg_turbovec_19-2.17.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_turbovec_19-2.17.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-pg-turbovec` | `2.17.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.7 MiB | [postgresql-19-pg-turbovec_2.17.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-pg-turbovec` | `2.17.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.3 MiB | [postgresql-19-pg-turbovec_2.17.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-pg-turbovec` | `2.17.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.7 MiB | [postgresql-19-pg-turbovec_2.17.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-pg-turbovec` | `2.17.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.3 MiB | [postgresql-19-pg-turbovec_2.17.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-pg-turbovec` | `2.17.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.7 MiB | [postgresql-19-pg-turbovec_2.17.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-pg-turbovec` | `2.17.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.4 MiB | [postgresql-19-pg-turbovec_2.17.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-pg-turbovec` | `2.17.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.7 MiB | [postgresql-19-pg-turbovec_2.17.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-pg-turbovec` | `2.17.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.4 MiB | [postgresql-19-pg-turbovec_2.17.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-pg-turbovec` | `2.17.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.7 MiB | [postgresql-19-pg-turbovec_2.17.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-pg-turbovec` | `2.17.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.4 MiB | [postgresql-19-pg-turbovec_2.17.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-19-pg-turbovec_2.17.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_turbovec_18` | `2.15.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 2.1 MiB | [pg_turbovec_18-2.15.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_turbovec_18-2.15.0-1PGSTY.el8.x86_64.rpm) |
-| `pg_turbovec_18` | `2.15.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 1.7 MiB | [pg_turbovec_18-2.15.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_turbovec_18-2.15.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_turbovec_18` | `2.15.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.1 MiB | [pg_turbovec_18-2.15.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_turbovec_18-2.15.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_turbovec_18` | `2.15.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.8 MiB | [pg_turbovec_18-2.15.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_turbovec_18-2.15.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_turbovec_18` | `2.15.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.1 MiB | [pg_turbovec_18-2.15.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_turbovec_18-2.15.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_turbovec_18` | `2.15.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.8 MiB | [pg_turbovec_18-2.15.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_turbovec_18-2.15.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pg-turbovec` | `2.15.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.9 MiB | [postgresql-18-pg-turbovec_2.15.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.15.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pg-turbovec` | `2.15.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.5 MiB | [postgresql-18-pg-turbovec_2.15.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.15.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pg-turbovec` | `2.15.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.9 MiB | [postgresql-18-pg-turbovec_2.15.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.15.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-pg-turbovec` | `2.15.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.5 MiB | [postgresql-18-pg-turbovec_2.15.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.15.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-pg-turbovec` | `2.15.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.0 MiB | [postgresql-18-pg-turbovec_2.15.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.15.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-pg-turbovec` | `2.15.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.6 MiB | [postgresql-18-pg-turbovec_2.15.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.15.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-pg-turbovec` | `2.15.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.0 MiB | [postgresql-18-pg-turbovec_2.15.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.15.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-pg-turbovec` | `2.15.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.6 MiB | [postgresql-18-pg-turbovec_2.15.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.15.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-pg-turbovec` | `2.15.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 2.0 MiB | [postgresql-18-pg-turbovec_2.15.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.15.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-pg-turbovec` | `2.15.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.6 MiB | [postgresql-18-pg-turbovec_2.15.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.15.0-1PGSTY~resolute_arm64.deb) |
+| `pg_turbovec_18` | `2.17.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 1.8 MiB | [pg_turbovec_18-2.17.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_turbovec_18-2.17.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_turbovec_18` | `2.17.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 1.5 MiB | [pg_turbovec_18-2.17.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_turbovec_18-2.17.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_turbovec_18` | `2.17.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1.8 MiB | [pg_turbovec_18-2.17.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_turbovec_18-2.17.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_turbovec_18` | `2.17.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.6 MiB | [pg_turbovec_18-2.17.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_turbovec_18-2.17.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_turbovec_18` | `2.17.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1.8 MiB | [pg_turbovec_18-2.17.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_turbovec_18-2.17.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_turbovec_18` | `2.17.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.6 MiB | [pg_turbovec_18-2.17.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_turbovec_18-2.17.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-pg-turbovec` | `2.17.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.7 MiB | [postgresql-18-pg-turbovec_2.17.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-pg-turbovec` | `2.17.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.3 MiB | [postgresql-18-pg-turbovec_2.17.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pg-turbovec` | `2.17.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.7 MiB | [postgresql-18-pg-turbovec_2.17.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-pg-turbovec` | `2.17.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.3 MiB | [postgresql-18-pg-turbovec_2.17.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-pg-turbovec` | `2.17.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.7 MiB | [postgresql-18-pg-turbovec_2.17.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pg-turbovec` | `2.17.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.4 MiB | [postgresql-18-pg-turbovec_2.17.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pg-turbovec` | `2.17.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.7 MiB | [postgresql-18-pg-turbovec_2.17.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-pg-turbovec` | `2.17.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.4 MiB | [postgresql-18-pg-turbovec_2.17.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-pg-turbovec` | `2.17.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.7 MiB | [postgresql-18-pg-turbovec_2.17.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pg-turbovec` | `2.17.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.4 MiB | [postgresql-18-pg-turbovec_2.17.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-18-pg-turbovec_2.17.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -94,22 +117,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_turbovec_17` | `2.15.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 2.1 MiB | [pg_turbovec_17-2.15.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_turbovec_17-2.15.0-1PGSTY.el8.x86_64.rpm) |
-| `pg_turbovec_17` | `2.15.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 1.7 MiB | [pg_turbovec_17-2.15.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_turbovec_17-2.15.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_turbovec_17` | `2.15.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.1 MiB | [pg_turbovec_17-2.15.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_turbovec_17-2.15.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_turbovec_17` | `2.15.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.8 MiB | [pg_turbovec_17-2.15.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_turbovec_17-2.15.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_turbovec_17` | `2.15.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.1 MiB | [pg_turbovec_17-2.15.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_turbovec_17-2.15.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_turbovec_17` | `2.15.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.8 MiB | [pg_turbovec_17-2.15.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_turbovec_17-2.15.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pg-turbovec` | `2.15.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.9 MiB | [postgresql-17-pg-turbovec_2.15.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.15.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pg-turbovec` | `2.15.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.5 MiB | [postgresql-17-pg-turbovec_2.15.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.15.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pg-turbovec` | `2.15.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.9 MiB | [postgresql-17-pg-turbovec_2.15.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.15.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-pg-turbovec` | `2.15.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.5 MiB | [postgresql-17-pg-turbovec_2.15.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.15.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-pg-turbovec` | `2.15.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.0 MiB | [postgresql-17-pg-turbovec_2.15.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.15.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-pg-turbovec` | `2.15.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.6 MiB | [postgresql-17-pg-turbovec_2.15.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.15.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-pg-turbovec` | `2.15.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.0 MiB | [postgresql-17-pg-turbovec_2.15.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.15.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-pg-turbovec` | `2.15.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.6 MiB | [postgresql-17-pg-turbovec_2.15.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.15.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-pg-turbovec` | `2.15.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.9 MiB | [postgresql-17-pg-turbovec_2.15.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.15.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-pg-turbovec` | `2.15.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.6 MiB | [postgresql-17-pg-turbovec_2.15.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.15.0-1PGSTY~resolute_arm64.deb) |
+| `pg_turbovec_17` | `2.17.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 1.8 MiB | [pg_turbovec_17-2.17.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_turbovec_17-2.17.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_turbovec_17` | `2.17.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 1.5 MiB | [pg_turbovec_17-2.17.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_turbovec_17-2.17.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_turbovec_17` | `2.17.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1.8 MiB | [pg_turbovec_17-2.17.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_turbovec_17-2.17.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_turbovec_17` | `2.17.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.6 MiB | [pg_turbovec_17-2.17.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_turbovec_17-2.17.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_turbovec_17` | `2.17.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1.8 MiB | [pg_turbovec_17-2.17.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_turbovec_17-2.17.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_turbovec_17` | `2.17.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.6 MiB | [pg_turbovec_17-2.17.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_turbovec_17-2.17.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-pg-turbovec` | `2.17.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.7 MiB | [postgresql-17-pg-turbovec_2.17.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-pg-turbovec` | `2.17.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.3 MiB | [postgresql-17-pg-turbovec_2.17.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-pg-turbovec` | `2.17.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.7 MiB | [postgresql-17-pg-turbovec_2.17.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-pg-turbovec` | `2.17.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.3 MiB | [postgresql-17-pg-turbovec_2.17.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-pg-turbovec` | `2.17.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.7 MiB | [postgresql-17-pg-turbovec_2.17.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-pg-turbovec` | `2.17.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.4 MiB | [postgresql-17-pg-turbovec_2.17.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-pg-turbovec` | `2.17.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.7 MiB | [postgresql-17-pg-turbovec_2.17.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-pg-turbovec` | `2.17.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.4 MiB | [postgresql-17-pg-turbovec_2.17.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-pg-turbovec` | `2.17.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.7 MiB | [postgresql-17-pg-turbovec_2.17.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-pg-turbovec` | `2.17.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.4 MiB | [postgresql-17-pg-turbovec_2.17.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-17-pg-turbovec_2.17.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -117,22 +140,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_turbovec_16` | `2.15.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 2.1 MiB | [pg_turbovec_16-2.15.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_turbovec_16-2.15.0-1PGSTY.el8.x86_64.rpm) |
-| `pg_turbovec_16` | `2.15.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 1.7 MiB | [pg_turbovec_16-2.15.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_turbovec_16-2.15.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_turbovec_16` | `2.15.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.1 MiB | [pg_turbovec_16-2.15.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_turbovec_16-2.15.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_turbovec_16` | `2.15.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.8 MiB | [pg_turbovec_16-2.15.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_turbovec_16-2.15.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_turbovec_16` | `2.15.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.1 MiB | [pg_turbovec_16-2.15.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_turbovec_16-2.15.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_turbovec_16` | `2.15.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.8 MiB | [pg_turbovec_16-2.15.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_turbovec_16-2.15.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-16-pg-turbovec` | `2.15.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.9 MiB | [postgresql-16-pg-turbovec_2.15.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.15.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-16-pg-turbovec` | `2.15.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.5 MiB | [postgresql-16-pg-turbovec_2.15.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.15.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-16-pg-turbovec` | `2.15.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.9 MiB | [postgresql-16-pg-turbovec_2.15.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.15.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-16-pg-turbovec` | `2.15.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.5 MiB | [postgresql-16-pg-turbovec_2.15.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.15.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-16-pg-turbovec` | `2.15.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.0 MiB | [postgresql-16-pg-turbovec_2.15.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.15.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-16-pg-turbovec` | `2.15.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.6 MiB | [postgresql-16-pg-turbovec_2.15.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.15.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-16-pg-turbovec` | `2.15.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.0 MiB | [postgresql-16-pg-turbovec_2.15.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.15.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-pg-turbovec` | `2.15.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.6 MiB | [postgresql-16-pg-turbovec_2.15.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.15.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-16-pg-turbovec` | `2.15.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.9 MiB | [postgresql-16-pg-turbovec_2.15.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.15.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-16-pg-turbovec` | `2.15.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.6 MiB | [postgresql-16-pg-turbovec_2.15.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.15.0-1PGSTY~resolute_arm64.deb) |
+| `pg_turbovec_16` | `2.17.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 1.8 MiB | [pg_turbovec_16-2.17.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_turbovec_16-2.17.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_turbovec_16` | `2.17.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 1.5 MiB | [pg_turbovec_16-2.17.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_turbovec_16-2.17.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_turbovec_16` | `2.17.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1.8 MiB | [pg_turbovec_16-2.17.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_turbovec_16-2.17.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_turbovec_16` | `2.17.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.6 MiB | [pg_turbovec_16-2.17.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_turbovec_16-2.17.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_turbovec_16` | `2.17.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1.8 MiB | [pg_turbovec_16-2.17.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_turbovec_16-2.17.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_turbovec_16` | `2.17.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.6 MiB | [pg_turbovec_16-2.17.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_turbovec_16-2.17.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-pg-turbovec` | `2.17.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.7 MiB | [postgresql-16-pg-turbovec_2.17.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-pg-turbovec` | `2.17.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.3 MiB | [postgresql-16-pg-turbovec_2.17.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-pg-turbovec` | `2.17.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.7 MiB | [postgresql-16-pg-turbovec_2.17.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-pg-turbovec` | `2.17.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.3 MiB | [postgresql-16-pg-turbovec_2.17.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-pg-turbovec` | `2.17.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.7 MiB | [postgresql-16-pg-turbovec_2.17.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-pg-turbovec` | `2.17.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.4 MiB | [postgresql-16-pg-turbovec_2.17.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-pg-turbovec` | `2.17.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.7 MiB | [postgresql-16-pg-turbovec_2.17.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-pg-turbovec` | `2.17.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.4 MiB | [postgresql-16-pg-turbovec_2.17.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-pg-turbovec` | `2.17.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.7 MiB | [postgresql-16-pg-turbovec_2.17.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-pg-turbovec` | `2.17.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.4 MiB | [postgresql-16-pg-turbovec_2.17.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-16-pg-turbovec_2.17.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -140,45 +163,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_turbovec_15` | `2.15.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 2.1 MiB | [pg_turbovec_15-2.15.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_turbovec_15-2.15.0-1PGSTY.el8.x86_64.rpm) |
-| `pg_turbovec_15` | `2.15.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 1.7 MiB | [pg_turbovec_15-2.15.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_turbovec_15-2.15.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_turbovec_15` | `2.15.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.1 MiB | [pg_turbovec_15-2.15.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_turbovec_15-2.15.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_turbovec_15` | `2.15.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.8 MiB | [pg_turbovec_15-2.15.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_turbovec_15-2.15.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_turbovec_15` | `2.15.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.1 MiB | [pg_turbovec_15-2.15.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_turbovec_15-2.15.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_turbovec_15` | `2.15.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.8 MiB | [pg_turbovec_15-2.15.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_turbovec_15-2.15.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-15-pg-turbovec` | `2.15.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.9 MiB | [postgresql-15-pg-turbovec_2.15.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.15.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-15-pg-turbovec` | `2.15.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.5 MiB | [postgresql-15-pg-turbovec_2.15.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.15.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-15-pg-turbovec` | `2.15.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.9 MiB | [postgresql-15-pg-turbovec_2.15.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.15.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-15-pg-turbovec` | `2.15.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.5 MiB | [postgresql-15-pg-turbovec_2.15.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.15.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-15-pg-turbovec` | `2.15.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.0 MiB | [postgresql-15-pg-turbovec_2.15.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.15.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-15-pg-turbovec` | `2.15.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.6 MiB | [postgresql-15-pg-turbovec_2.15.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.15.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-15-pg-turbovec` | `2.15.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.9 MiB | [postgresql-15-pg-turbovec_2.15.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.15.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-15-pg-turbovec` | `2.15.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.6 MiB | [postgresql-15-pg-turbovec_2.15.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.15.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-15-pg-turbovec` | `2.15.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.9 MiB | [postgresql-15-pg-turbovec_2.15.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.15.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-15-pg-turbovec` | `2.15.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.6 MiB | [postgresql-15-pg-turbovec_2.15.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.15.0-1PGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_turbovec_14` | `2.15.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 2.1 MiB | [pg_turbovec_14-2.15.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_turbovec_14-2.15.0-1PGSTY.el8.x86_64.rpm) |
-| `pg_turbovec_14` | `2.15.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 1.7 MiB | [pg_turbovec_14-2.15.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_turbovec_14-2.15.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_turbovec_14` | `2.15.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.1 MiB | [pg_turbovec_14-2.15.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_turbovec_14-2.15.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_turbovec_14` | `2.15.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.8 MiB | [pg_turbovec_14-2.15.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_turbovec_14-2.15.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_turbovec_14` | `2.15.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.1 MiB | [pg_turbovec_14-2.15.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_turbovec_14-2.15.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_turbovec_14` | `2.15.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.8 MiB | [pg_turbovec_14-2.15.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_turbovec_14-2.15.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-14-pg-turbovec` | `2.15.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.9 MiB | [postgresql-14-pg-turbovec_2.15.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-14-pg-turbovec_2.15.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-14-pg-turbovec` | `2.15.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.5 MiB | [postgresql-14-pg-turbovec_2.15.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-14-pg-turbovec_2.15.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-14-pg-turbovec` | `2.15.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.9 MiB | [postgresql-14-pg-turbovec_2.15.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-14-pg-turbovec_2.15.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-14-pg-turbovec` | `2.15.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.5 MiB | [postgresql-14-pg-turbovec_2.15.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-14-pg-turbovec_2.15.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-14-pg-turbovec` | `2.15.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.0 MiB | [postgresql-14-pg-turbovec_2.15.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-14-pg-turbovec_2.15.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-14-pg-turbovec` | `2.15.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.6 MiB | [postgresql-14-pg-turbovec_2.15.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-14-pg-turbovec_2.15.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-14-pg-turbovec` | `2.15.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.9 MiB | [postgresql-14-pg-turbovec_2.15.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-14-pg-turbovec_2.15.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-14-pg-turbovec` | `2.15.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.6 MiB | [postgresql-14-pg-turbovec_2.15.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-14-pg-turbovec_2.15.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-14-pg-turbovec` | `2.15.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.9 MiB | [postgresql-14-pg-turbovec_2.15.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-14-pg-turbovec_2.15.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-14-pg-turbovec` | `2.15.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.6 MiB | [postgresql-14-pg-turbovec_2.15.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-14-pg-turbovec_2.15.0-1PGSTY~resolute_arm64.deb) |
+| `pg_turbovec_15` | `2.17.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 1.8 MiB | [pg_turbovec_15-2.17.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_turbovec_15-2.17.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_turbovec_15` | `2.17.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 1.5 MiB | [pg_turbovec_15-2.17.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_turbovec_15-2.17.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_turbovec_15` | `2.17.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1.8 MiB | [pg_turbovec_15-2.17.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_turbovec_15-2.17.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_turbovec_15` | `2.17.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.6 MiB | [pg_turbovec_15-2.17.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_turbovec_15-2.17.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_turbovec_15` | `2.17.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1.8 MiB | [pg_turbovec_15-2.17.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_turbovec_15-2.17.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_turbovec_15` | `2.17.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.6 MiB | [pg_turbovec_15-2.17.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_turbovec_15-2.17.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-pg-turbovec` | `2.17.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.7 MiB | [postgresql-15-pg-turbovec_2.17.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-pg-turbovec` | `2.17.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.3 MiB | [postgresql-15-pg-turbovec_2.17.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-pg-turbovec` | `2.17.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.7 MiB | [postgresql-15-pg-turbovec_2.17.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-pg-turbovec` | `2.17.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.3 MiB | [postgresql-15-pg-turbovec_2.17.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-pg-turbovec` | `2.17.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.7 MiB | [postgresql-15-pg-turbovec_2.17.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-pg-turbovec` | `2.17.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.4 MiB | [postgresql-15-pg-turbovec_2.17.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-pg-turbovec` | `2.17.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.7 MiB | [postgresql-15-pg-turbovec_2.17.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-pg-turbovec` | `2.17.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.4 MiB | [postgresql-15-pg-turbovec_2.17.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-pg-turbovec` | `2.17.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.6 MiB | [postgresql-15-pg-turbovec_2.17.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-pg-turbovec` | `2.17.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.4 MiB | [postgresql-15-pg-turbovec_2.17.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-turbovec/postgresql-15-pg-turbovec_2.17.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -187,7 +187,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://codeberg.org/gregburd/pg_turbovec" title="Repository" icon="link" subtitle="codeberg.org/gregburd/pg_turbovec" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pg_turbovec-2.15.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_turbovec-2.17.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_turbovec-2.17.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -207,13 +207,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_turbovec;		# install via package name, for the active PG version
+pig install pg_turbovec;		# install by package name
 
+pig install pg_turbovec -v 19;   # install for PG 19
 pig install pg_turbovec -v 18;   # install for PG 18
 pig install pg_turbovec -v 17;   # install for PG 17
 pig install pg_turbovec -v 16;   # install for PG 16
 pig install pg_turbovec -v 15;   # install for PG 15
-pig install pg_turbovec -v 14;   # install for PG 14
 
 ```
 
@@ -228,14 +228,20 @@ CREATE EXTENSION pg_turbovec;
 
 Sources:
 
-- [Threads per query](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.15.0/docs/PRODUCTION.md)
-- [v2.15.0 README](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.15.0/README.md)
-- [v2.15.0 changelog](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.15.0/CHANGELOG.md)
-- [Upgrade matrix](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.15.0/docs/UPGRADING.md)
-- [Control file](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.15.0/pg_turbovec.control)
-- [Filtering guide](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.15.0/docs/FILTERING.md)
+- [2.17.0 filtering](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.17.0/docs/FILTERING.md)
 
-`pg_turbovec` 2.15.0 provides the `turbovec.vector` type and compact vector indexes with candidate reranking against the original heap vectors. Flat search scans quantized codes; IVF additionally searches selected cells. Both are approximate unless the candidate set contains every true neighbour. **Upgrading any 1.x index to 2.x requires rebuilding it.**
+
+- [2.17.0 changelog](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.17.0/CHANGELOG.md)
+- [2.17.0 control](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.17.0/pg_turbovec.control)
+- [2.17.0 README](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.17.0/README.md)
+- [Threads per query](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.16.0/docs/PRODUCTION.md)
+- [v2.16.0 README](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.16.0/README.md)
+- [v2.16.0 changelog](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.16.0/CHANGELOG.md)
+- [Upgrade matrix](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.16.0/docs/UPGRADING.md)
+- [Control file](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.16.0/pg_turbovec.control)
+- [Filtering guide](https://api.pgxn.org/src/pg_turbovec/pg_turbovec-2.16.0/docs/FILTERING.md)
+
+`pg_turbovec` 2.17.0 provides the `turbovec.vector` type and compact vector indexes with candidate reranking against the original heap vectors. Flat search scans quantized codes; IVF additionally searches selected cells. Both are approximate unless the candidate set contains every true neighbour. **Upgrading any 1.x index to 2.x requires rebuilding it.**
 
 ### Create and Query Vectors
 
@@ -272,7 +278,7 @@ Indexed vectors must have a consistent dimension that is a multiple of 8; the ty
 
 Indexes and queries can run without preload, but upstream recommends adding the library to `shared_preload_libraries` for its tuning GUCs. Merge it with existing entries and restart PostgreSQL; do not replace other required libraries:
 
-```conf
+```ini
 shared_preload_libraries = 'pg_turbovec'
 ```
 
@@ -309,7 +315,7 @@ The 2.10.2-to-2.10.3 patch preserves format 8 and does not itself require reinde
 
 ### Compatibility and Maintenance
 
-The control file fixes objects in schema `turbovec`, sets `superuser = false`, and is not relocatable. Upstream covers PostgreSQL 13–18 and labels PostgreSQL 19 experimental in this release; current Pigsty packages cover 14–18. Binary replacement, tuning preload and major-format migration have separate restart/rebuild requirements. Version 2.10.3 parallelizes cold-backend code repacking; it does not change existing index bytes. Budget index-build memory, temporary space, WAL and vacuum work from the actual corpus, rather than treating upstream benchmark numbers as guarantees.
+The control file fixes objects in schema `turbovec`, sets `superuser = false`, and is not relocatable. Upstream 2.17.0 supports PostgreSQL 13–19; package availability must be checked separately. Binary replacement, tuning preload and major-format migration have separate restart/rebuild requirements. Version 2.10.3 parallelizes cold-backend code repacking; it does not change existing index bytes. Budget index-build memory, temporary space, WAL and vacuum work from the actual corpus, rather than treating upstream benchmark numbers as guarantees.
 
 ### 2.11.0 Upgrade
 
@@ -343,6 +349,32 @@ Version 2.14.1 fixes stale backend caches after overlapping commits, loss of IVF
 
 Two histories require a one-time REINDEX: an IVF index that received inserts after VACUUM on an earlier release, and any index emptied by VACUUM while a writer transaction remained open. On a quiet table, `VACUUM (INDEX_CLEANUP ON)` followed by `turbovec.turbovec_check(regclass)` can help compare the estimated live index entries with the covered heap rows. Include the non-null vector condition and any partial-index predicate; excess index entries require REINDEX. Other healthy 2.x indexes need no routine rebuild. This does not remove the mandatory 1.x rebuild or repair of existing corruption.
 
+### 2.15.2 REINDEX and VACUUM Fixes
+
+Version 2.15.2 drops a dirty per-backend mutation cache entry when a `REINDEX` keeps the relation OID but changes its relfilenode, then reloads the rebuilt file. It also keeps the flat-index vector count and moved slot in one WAL record, so a cancelled VACUUM cannot leave duplicate IDs. The wire format, SQL surface and scores remain unchanged; healthy 2.x indexes need no REINDEX. Reconnect long-lived writers after replacing the library; repair an index already corrupted by the older VACUUM bug with a plain `REINDEX INDEX`.
+
 ### 2.15.0 Empty IVF and Scan Caches
 
 An IVF index built empty is now reported as degraded, and scanning it after loading rows correctly falls back to a flat scan instead of failing when the rotation dimension is uninitialized. Query vectors stored out of line are decoded once per expression, and IVF rotation matrices are cached. Format 8, scoring and SQL objects remain unchanged. Install matching files, update to 2.15.0 and recycle old-library connections; healthy 2.x indexes need no routine REINDEX. Rebuild an empty-built IVF after loading if trained cells are wanted; adding only the new degraded-report flag to an existing empty build is optional. Earlier 1.x migration and corruption-repair requirements remain.
+
+### 2.16.0 IVF E-means Trainer
+
+Version 2.16.0 trains IVF coarse centroids with e-means by default, replacing the previous Lloyd trainer. The new `turbovec.ivf_use_emeans` boolean GUC defaults to `on`; set it to `off` before `CREATE INDEX` or `REINDEX` to retain Lloyd. `turbovec.ivf_emeans_epochs` defaults to 4 and accepts 1 through 64. This is a build-time choice: the SQL surface and wire format remain unchanged, existing indexes continue to read, and no forced REINDEX is required. Reindex an IVF index only when adopting centroids trained by the new method, and reconnect long-lived sessions after replacing the library.
+
+### 2.16.1 Locked Build Fix
+
+Version 2.16.1 commits the `Cargo.lock` matching the turbovec dependency required by 2.16.0, so locked, offline and Nix builds work from the release tag. Runtime behavior, wire format, SQL surface and scores are unchanged; healthy 2.x indexes do not need REINDEX. The normal update is `ALTER EXTENSION pg_turbovec UPDATE TO '2.16.1';`, followed by reconnecting sessions so they load the replacement library.
+
+### Version 2.16.2
+
+Version 2.16.2 promotes PostgreSQL 19 to supported status and updates the upstream pgrx dependency to 0.19.4. It preserves the SQL surface and index format, so this upgrade introduces no REINDEX requirement. Install matching library files and apply `ALTER EXTENSION pg_turbovec UPDATE TO '2.16.2';`. Earlier repair requirements still apply to indexes written by affected older versions.
+
+### Transaction Correctness in 2.16.4
+
+Version 2.16.4 fixes missing index rows after savepoint rollback, stale index reads after another session commits, and unlogged-index crash initialization. No format rebuild is required for this upgrade. It does not repair rows already lost from an affected index: after relevant savepoint rollbacks or caught PL/pgSQL exceptions, follow the upstream count check after VACUUM and use REINDEX if rows are missing.
+
+### 2.17.0: Filter Columns and Cancellable Builds
+
+A new index may place one ordinary filter column after the vector column. Equality filters can use a valid, nonpartial, nonexpression B-tree on that column with matching collation/operator family. The value is not stored in the vector index. Up to `turbovec.filter_exact_max` matches (default 1024), every match is scored and exactly reranked; larger sets mask the approximate search. Without a suitable B-tree, or beyond `turbovec.filter_max_matches` (default 1000000), the scan post-filters and may return fewer rows. `turbovec.last_filter_mode()` reports the chosen route. Supported filters include integer, text, UUID, boolean and date types; this is equality support, not a general predicate index.
+
+IVF training now responds promptly to cancellation. This release adds SQL objects but keeps format 8 and does not require routine REINDEX. Install matching files, replace old-library sessions and run `ALTER EXTENSION pg_turbovec UPDATE TO '2.17.0'`. Earlier mandatory repairs and the 1.x rebuild remain applicable.

@@ -6,8 +6,139 @@ weight: 400
 
 Check [Infra Repo](/repo/infra) for usage instructions.
 
-## 2026-11-09
+## 2026-12-05 {.update date="2026-12-05"}
 
+| 名称 | 当前仓库版本 | 构建版本 | 备注 |
+| --- | --- | --- | --- |
+| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.50.0) | 0.49.1 | 0.50.0 |  |
+| [barn](https://github.com/pgsty/barn/releases/tag/v1.5.0) | 1.4.0 | 1.5.0 |  |
+| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/main/binary-amd64/Packages.gz) | 2.1.333-1 | 2.1.337-1 |  |
+| [cloudflared](https://github.com/cloudflare/cloudflared/releases/tag/2026.12.0) | 2026.11.2 | 2026.12.0 |  |
+| [code](https://update.code.visualstudio.com/api/releases/stable) | 1.148.0 | 1.149.0 |  |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.174.0) | 0.172.0 | 0.174.0 |  |
+| [crush](https://github.com/charmbracelet/crush/releases/tag/v0.105.0) | 0.104.0 | 0.105.0 |  |
+| [dblab](https://github.com/danvergara/dblab/releases/tag/v0.55.3) | 0.55.2 | 0.55.3 |  |
+| [grafana-plugins](https://grafana.com/api/plugins/marcusolsson-json-datasource) | 13.3.1 | 13.3.2 | noarch，JSON 数据源 1.4.6 |
+| [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_6.0) | 5.6 | 6.0 | PG 19.0，新包名 ivorysql-6（DEB）、ivorysql6（RPM） |
+| [k3s](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1) | 1.37.2+k3s1 | 1.37.3+k3s1 |  |
+| [k3s-images](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1) | 1.37.2+k3s1 | 1.37.3+k3s1 | 须配套本批 K3s |
+| [kafka-exporter](https://github.com/danielqsj/kafka_exporter/releases/tag/v1.12.0) | 1.11.0 | 1.12.0 |  |
+| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.19.0) | 1.18.0 | 1.19.0 | 双架构源码构建，glibc ≥ 2.28 |
+| [nginx-exporter](https://github.com/nginx/nginx-prometheus-exporter/releases/tag/v1.5.4) | 1.5.3 | 1.5.4 |  |
+| [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest/releases/tag/v4.2.0) | 4.1.0 | 4.2.0 |  |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.291) | 1.4.284 | 1.4.291 |  |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.8.0) | 1.7.0 | 1.8.0 |  |
+| [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.7) | 16.6 | 16.7 |  |
+| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.3) | 1.2.1 | 1.2.3 | 暂缓入库，待确认 SELv2 分发授权 |
+| [uv](https://github.com/astral-sh/uv/releases/tag/0.13.13) | 0.13.10 | 0.13.13 |  |
+{.wide .expand}
+
+## 2026-12-01 {.update date="2026-12-01"}
+
+| 名称                                                                                                            | 原版本        | 新版本        | 备注                                                                      |
+|-----------------------------------------------------------------------------------------------------------------|---------------|---------------|---------------------------------------------------------------------------|
+| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.49.1)                                        | 0.47.0        | 0.49.1        |                                                                           |
+| [alertmanager](https://github.com/prometheus/alertmanager/releases/tag/v0.35.1)                                 | 0.35.0        | 0.35.1        |                                                                           |
+| [barn](https://github.com/pgsty/barn/releases/tag/v1.4.0)                                                       | 1.2.0         | 1.4.0         | 先升级 Barn 再刷新镜像目录（Rocky 10、Ubuntu 26.04）                      |
+| [cargo-pgrx-0194](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.19.4)                             | —             | 0.19.4        | PG13–19，修复 CVE-2026-6460 需重编扩展                                    |
+| [cargo-pgrx-0195](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.19.5)                             | —             | 0.19.5        | PG13–19，Rust 1.96+                                                       |
+| [cargo-pgrx-0200](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.20.0)                             | —             | 0.20.0        | PG15–19，修复 CVE-2026-6460 需重编扩展                                    |
+| [cargo-pgrx-0201](https://github.com/pgcentralfoundation/pgrx/releases/tag/v0.20.1)                             | —             | 0.20.1        | PG15–19，Rust 1.99.1+                                                     |
+| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/main/binary-amd64/Packages.gz)    | 2.1.322       | 2.1.333-1     |                                                                           |
+| [cloudflared](https://github.com/cloudflare/cloudflared/releases/tag/2026.11.2)                                 | 2026.10.7     | 2026.11.2     |                                                                           |
+| [code](https://code.visualstudio.com/updates)                                                                   | 1.146.0       | 1.148.0       | arm64 套接字过滤需 `apply-seccomp`                                        |
+| [code-server](https://github.com/coder/code-server/releases/tag/v4.146.0)                                       | 4.145.2       | 4.146.0       | arm64 套接字过滤需 `apply-seccomp`                                        |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.172.0)                                             | 0.167.2       | 0.172.0       |                                                                           |
+| [crush](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)                                           | 0.100.0       | 0.104.0       |                                                                           |
+| [duckdb](https://github.com/duckdb/duckdb/releases/tag/v2.0.1)                                                  | 2.0.0         | 2.0.1         |                                                                           |
+| [etcd](https://github.com/etcd-io/etcd/releases/tag/v3.7.4)                                                     | 3.7.3         | 3.7.4         |                                                                           |
+| [garage](https://git.deuxfleurs.fr/Deuxfleurs/garage/releases/tag/v2.6.0)                                       | 2.5.0         | 2.6.0         |                                                                           |
+| [grafana](https://grafana.com/grafana/download/13.3.2)                                                          | 13.3.1        | 13.3.2        |                                                                           |
+| [grafana-infinity-ds](https://github.com/grafana/grafana-infinity-datasource/releases/tag/v4.1.8)               | 4.1.6         | 4.1.8         |                                                                           |
+| [grafana-plugins](https://grafana.com/grafana/plugins/marcusolsson-json-datasource/)                            | 13.3.0        | 13.3.1        | JSON 数据源 1.4.5                                                         |
+| [grafana-victorialogs-ds](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/tag/v0.35.0)      | 0.34.0        | 0.35.0        | VictoriaLogs ≥ 1.54.0                                                     |
+| [grafana-victoriametrics-ds](https://github.com/VictoriaMetrics/victoriametrics-datasource/releases/tag/v1.0.3) | 1.0.1         | 1.0.3         |                                                                           |
+| [headscale](https://github.com/juanfont/headscale/releases/tag/v0.29.8)                                         | 0.29.7        | 0.29.8        | Tailscale 客户端 ≥ 1.80.0                                                 |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.171.0)                                                  | 0.169.0       | 0.171.0       |                                                                           |
+| [logcli](https://github.com/grafana/loki/releases/tag/v3.7.11)                                                  | 3.7.9         | 3.7.11        |                                                                           |
+| [loki](https://github.com/grafana/loki/releases/tag/v3.7.11)                                                    | 3.7.9         | 3.7.11        |                                                                           |
+| [loki-canary](https://github.com/grafana/loki/releases/tag/v3.7.11)                                             | 3.7.9         | 3.7.11        |                                                                           |
+| [maddy](https://github.com/foxcpp/maddy/releases/tag/v0.9.8)                                                    | 0.9.7         | 0.9.8         |                                                                           |
+| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.18.0)                                   | 1.16.0        | 1.18.0        | glibc 2.28+                                                               |
+| [mongodb-exporter](https://github.com/percona/mongodb_exporter/releases/tag/v0.55.0)                            | 0.54.0        | 0.55.0        |                                                                           |
+| [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.4.23)                                                   | 3.4.20        | 3.4.23        |                                                                           |
+| [node-exporter](https://github.com/prometheus/node_exporter/releases/tag/v1.13.1)                               | 1.12.1        | 1.13.1        |                                                                           |
+| [nodejs](https://nodejs.org/dist/v26.14.0/)                                                                     | 26.13.1       | 26.14.0       | RPM Epoch 2                                                               |
+| [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest/releases/tag/v4.1.0)                                      | 3.21.0        | 4.1.0         | 登录与授权变更，amd64 需 x86-64-v2                                        |
+| [openbao](https://github.com/openbao/openbao/releases/tag/v2.7.3)                                               | 2.7.2         | 2.7.3         |                                                                           |
+| [opencode](https://github.com/anomalyco/opencode/releases/tag/v1.19.6)                                          | 1.19.5-2PGSTY | 1.19.6-1PGSTY |                                                                           |
+| [opentofu](https://github.com/opentofu/opentofu/releases/tag/v1.13.11)                                          | 1.13.9        | 1.13.11       | 包名 `tofu`，修复 GO-2026-6859                                            |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.284)                                              | —             | 1.4.284       | 官方 DEB/RPM                                                              |
+| [pgbot](https://github.com/pgrundev/pgbot/releases/tag/v0.11.1)                                                 | 0.9.0         | 0.11.1        |                                                                           |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.8.0)                                                     | 1.7.1         | 1.8.0         | 构建机改用 `pgext repo`                                                   |
+| [pgschema](https://github.com/pgplex/pgschema/releases/tag/v1.15.0)                                             | 1.14.1        | 1.15.0        |                                                                           |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.7.0)                                     | 1.5.2         | 1.7.0         |                                                                           |
+| [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.6)                                          | 16.5          | 16.6          |                                                                           |
+| [redis-exporter](https://github.com/oliver006/redis_exporter/releases/tag/v1.99.0)                              | 1.97.0        | 1.99.0        |                                                                           |
+| [restic](https://github.com/restic/restic/releases/tag/v0.20.0)                                                 | 0.19.1        | 0.20.0        |                                                                           |
+| [rust-toolchain](https://static.rust-lang.org/dist/2026-11-27/channel-rust-stable.toml)                         | 1.99.1        | 1.100.1       | glibc ≥ 2.17                                                              |
+| [rustfs](https://github.com/rustfs/rustfs/releases/tag/1.0.7)                                                   | 1.0.5         | 1.0.7         |                                                                           |
+| [sabiql](https://github.com/riii111/sabiql/releases/tag/v3.3.0)                                                 | 3.0.3         | 3.3.0         | glibc ≥ 2.39                                                              |
+| [sealos](https://github.com/labring/sealos/releases/tag/v5.0.1)                                                 | 5.1.1         | 5.0.1-2PGSTY  | 锁定 Apache-2.0 版，须手动降级                                            |
+| [seaweedfs](https://github.com/seaweedfs/seaweedfs/releases/tag/4.56)                                           | 4.53          | 4.56          | 包版本 4.56.0                                                             |
+| [sow](https://github.com/pgsty/sow/releases/tag/v0.9.0)                                                         | 0.7.1         | 0.9.0         | 先用 0.7.1 完成中断的 GC。严格校验用 `--strict`                           |
+| [sql-studio](https://github.com/frectonz/sql-studio/releases/tag/0.1.54)                                        | 0.1.53        | 0.1.54        |                                                                           |
+| [sqlcmd](https://github.com/microsoft/go-sqlcmd/releases/tag/v1.11.0)                                           | 1.10.0        | 1.11.0        |                                                                           |
+| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.1)                                        | 1.1.0         | 1.2.1         | 1.2.2 暂缓入库，待确认 SELv2 分发授权                                     |
+| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.13)                                              | —             | 0.1.13        | glibc 2.34+（可选组件 2.39+）                                             |
+| [tailcat](https://github.com/tailscale/tailcat/releases/tag/v0.8.0)                                             | 0.7.0         | 0.8.0         |                                                                           |
+| [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle/releases/tag/0.18.0)                                   | 0.17.9        | 0.18.0        | 副本须从 0.17.6+ 升级，先于客户端（最低 0.16.4）                          |
+| [timescaledb-tools](https://github.com/timescale/timescaledb-parallel-copy/releases/tag/v0.14.1)                | 0.19.1-1PGSTY | 0.19.1-3PGSTY | parallel-copy 0.13.2 → 0.14.1                                             |
+| [uv](https://github.com/astral-sh/uv/releases/tag/0.13.10)                                                      | 0.13.7        | 0.13.10       |                                                                           |
+| [vector](https://vector.dev/releases/0.63.0/)                                                                   | 0.61.0        | 0.63.0        | VRL 指标字段及 Kubernetes CA 变更，MongoDB 源需 4.4+                      |
+| [victoria-logs](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.55.0)                           | 1.53.0        | 1.55.0        |                                                                           |
+| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0)                    | 1.156.0       | 1.157.0       | 含 cluster 和 vmutils，`vmctl vm-native` 需 `--vm-native-filter-time-end` |
+| [vlagent](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.55.0)                                 | 1.53.0        | 1.55.0        |                                                                           |
+| [vlogscli](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.55.0)                                | 1.53.0        | 1.55.0        |                                                                           |
+{.wide .expand}
+
+## 2026-11-12 {.update date="2026-11-12"}
+| 名称                                                                                                      | 原版本             | 新版本             | 备注                                                      |
+|-----------------------------------------------------------------------------------------------------------|--------------------|--------------------|-----------------------------------------------------------|
+| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.47.0)                                  | 0.46.1             | 0.47.0             |                                                           |
+| [alertmanager](https://github.com/prometheus/alertmanager/releases/tag/v0.35.0)                           | 0.34.1             | 0.35.0             |                                                           |
+| [barn](https://github.com/pgsty/barn/releases/tag/v1.2.0)                                                 | 1.1.0              | 1.2.0              |                                                           |
+| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/main/binary-amd64/Packages) | 2.1.319            | 2.1.322            | 改用官方包，旧 `claude` 用户须手动迁移                    |
+| [code](https://update.code.visualstudio.com/api/update/linux-deb-x64/stable/latest)                       | 1.145.2            | 1.146.0            |                                                           |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.167.2)                                       | 0.167.0            | 0.167.2            | 完整运行时，含 `bwrap`                                    |
+| [dblab](https://github.com/danvergara/dblab/releases/tag/v0.55.2)                                         | 0.55.1             | 0.55.2             |                                                           |
+| [golang](https://go.dev/dl/?mode=json)                                                                    | 1.27.3             | 1.27.4             |                                                           |
+| [grafana](https://github.com/grafana/grafana/releases/tag/v13.3.1)                                        | 13.3.0             | 13.3.1             |                                                           |
+| [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_5.6)                                | 5.4                | 5.6                | 基于 PG 18.6。DEB 名为 `ivorysql-5`，RPM 名为 `ivorysql5` |
+| [mcli](https://github.com/pgsty/mc/releases/tag/RELEASE.2026-11-12T00-00-00Z)                             | 20261109000000.0.0 | 20261112000000.0.0 |                                                           |
+| [nodejs](https://nodejs.org/dist/index.json)                                                              | 24.22.1            | 26.13.1            | Node 26 LTS，RPM epoch 2，npm 全局前缀 `/usr/local`       |
+| [opencode](https://github.com/anomalyco/opencode/releases/tag/v1.19.5)                                    | 1.19.5-1PGSTY      | 1.19.5-2PGSTY      | 仅更新打包修订号                                          |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.256)                                        | —                  | 1.4.256            | 官方 DEB/RPM 已校验，待入库                               |
+| [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.6.1)                                   | 1.6.0              | 1.6.1              |                                                           |
+| [pg-hardstorage](https://github.com/cybertec-postgresql/pg_hardstorage/releases/tag/v1.7.0)               | 1.6.0              | 1.7.0              |                                                           |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.7.1)                                               | 1.6.0              | 1.7.1              |                                                           |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.5.2)                               | —                  | 1.5.2              | 首次入库，含完整运行时                                    |
+| [pig](https://github.com/pgsty/pig/releases/tag/v1.11.0)                                                  | 1.10.4             | 1.11.0             | 支持 Pigsty 4.6.0，内置 625 项扩展                        |
+| [rainfrog](https://github.com/achristmascarl/rainfrog/releases/tag/v0.4.7)                                | 0.4.6              | 0.4.7              |                                                           |
+| [rustfs](https://github.com/rustfs/rustfs/releases/tag/1.0.5)                                             | 1.0.4              | 1.0.5              |                                                           |
+| [sabiql](https://github.com/riii111/sabiql/releases/tag/v3.0.3)                                           | 3.0.2              | 3.0.3              |                                                           |
+| [sealos](https://github.com/labring/sealos/releases/tag/v5.1.1)                                           | 5.0.1              | 5.1.1              | 源码为 Sustainable Use License，RPM 标为 Apache 2.0       |
+| [silo](https://github.com/pgsty/silo/releases/tag/RELEASE.2026-11-12T00-00-00Z)                           | 20261026000000.0.0 | 20261112000000.0.0 | 内置 Console 2.7.2                                        |
+| [silo-console](https://github.com/pgsty/silo-console/releases/tag/v2.7.2)                                 | 2.7.0              | 2.7.2              | 配套 SILO 20261112                                        |
+| [sow](https://github.com/pgsty/sow/releases/tag/v0.7.1)                                                   | 0.7.0              | 0.7.1              |                                                           |
+| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.1.0)                                  | 1.0.3              | 1.1.0              |                                                           |
+| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.9)                                         | —                  | 0.1.9              | 已构建，待入库。RPM 复用官方 DEB 载荷                     |
+| [timescaledb-tools](https://github.com/timescale/timescaledb-tune/releases/tag/v0.19.1)                   | 0.19.0             | 0.19.1             | tune 0.19.1，parallel-copy 0.13.2                         |
+| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.156.0)              | 1.155.0            | 1.156.0            | 同步更新 victoria-metrics-cluster、vmutils                |
+| [xray](https://github.com/XTLS/Xray-core/releases/tag/v26.11.9)                                           | 26.10.31           | 26.11.9            |                                                           |
+{.wide .expand}
+
+## 2026-11-09 {.update date="2026-11-09"}
 | 名称                           | 原版本             | 新版本             | 备注                       |
 |--------------------------------|--------------------|--------------------|----------------------------|
 | barn                           | 1.0.0              | 1.1.0              | 上游原生包                 |
@@ -38,8 +169,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-11-06
-
+## 2026-11-06 {.update date="2026-11-06"}
 | 名称                       | 旧版本  | 新版本  | 备注                   |
 | :------------------------- | :------ | :------ | :--------------------- |
 | barn                       | 0.9.3   | 1.0.0   | 首个稳定版             |
@@ -67,8 +197,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 | uv                         | 0.13.6  | 0.13.7  |                        |
 | victoria-traces            | 0.12.1  | 0.13.0  | gRPC TLS 改为可选      |
 
-## 2026-11-01
-
+## 2026-11-01 {.update date="2026-11-01"}
 | 名称                | 旧版本    | 新版本    | 备注          |
 | :------------------ | :-------- | :-------- | :------------ |
 | alertmanager        | 0.34.1    | 0.34.2    |               |
@@ -93,8 +222,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 | vector              | 0.60.0    | 0.61.0    |               |
 | xray                | 26.10.21  | 26.10.31  |               |
 
-## 2026-10-27
-
+## 2026-10-27 {.update date="2026-10-27"}
 | 名称                     | 旧版本             | 新版本             | 备注                         |
 |:-------------------------|:-------------------|:-------------------|:-----------------------------|
 | silo                     | 20261018000000.0.0 | 20261026000000.0.0 | S3 对象存储                  |
@@ -158,8 +286,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-10-19
-
+## 2026-10-19 {.update date="2026-10-19"}
 | 名称                    | 旧版本             | 新版本             | 备注                                                                        |
 |:------------------------|:-------------------|:-------------------|:----------------------------------------------------------------------------|
 | barn                    | —                  | 0.9.0              | 新增；上游预发布；原生双架构 DEB/RPM；本地已入库，仓库 RPM 副本已签名       |
@@ -179,8 +306,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-10-16
-
+## 2026-10-16 {.update date="2026-10-16"}
 | 名称                    | 旧版本        | 新版本        | 备注                                                                                        |
 |:------------------------|:--------------|:--------------|:--------------------------------------------------------------------------------------------|
 | claude                  | 2.1.296       | 2.1.301       | 官方校验值与双架构实际版本已核验；本地已入库                                                |
@@ -208,8 +334,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-10-11
-
+## 2026-10-11 {.update date="2026-10-11"}
 | 名称                | 旧版本   | 新版本    | 备注                                      |
 |:--------------------|:---------|:----------|:------------------------------------------|
 | agentsview          | 0.44.0   | 0.45.0    | 双架构；本地已入库                        |
@@ -238,8 +363,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-10-05
-
+## 2026-10-05 {.update date="2026-10-05"}
 本地构建批次：升级 22 套配方，共 24 个软件包、96 个 RPM/DEB 制品。所有下载均经 8888 Xray 代理；MCP Toolbox 已完成双架构 CGO 源码构建。96 个制品均已导入本地 `repo/apt/infra` 与 `repo/yum/infra` 仓库，完成 Pigsty RPM/索引签名及双架构 APT/DNF 客户端验证。下表的原始字节保留指缓存和构建制品，仓库 RPM 副本另行签名。尚未执行在线上传。
 
 | 名称            | 旧版本  | 新版本  | 备注                                                                                          |
@@ -271,8 +395,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-09-29
-
+## 2026-09-29 {.update date="2026-09-29"}
 本地构建批次：升级 26 套配方，新增 cargo-pgrx-0193，共 29 个软件包、116 个 RPM/DEB 制品。下载均经 8888 Xray 代理；MCP Toolbox 单独处理。此记录不表示软件包已发布到在线仓库。
 
 | 名称             | 旧版本   | 新版本   | 备注                                                       |
@@ -309,8 +432,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-09-19
-
+## 2026-09-19 {.update date="2026-09-19"}
 本地构建批次；下载均经 8118 代理。此记录不表示软件包已发布到在线仓库。
 
 | 名称                       | 旧版本             | 新版本             | 备注                                                         |
@@ -366,8 +488,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-09-01
-
+## 2026-09-01 {.update date="2026-09-01"}
 | 名称             | 旧值                              | 新值               | 备注                                               |
 |:-----------------|:----------------------------------|:-------------------|:---------------------------------------------------|
 | claude           | 2.1.241                           | 2.1.252            | 通过代理下载并按官方清单核验，已构建双架构 RPM/DEB |
@@ -405,8 +526,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-08-30
-
+## 2026-08-30 {.update date="2026-08-30"}
 | 名称    | 旧值 | 新值                              | 备注                                                              |
 |:--------|:-----|:----------------------------------|:------------------------------------------------------------------|
 | tailcat | -    | 0.0.0-20260830010511-7c2a6ea60429 | 上游尚无标签；固定源码提交与离线 vendor，已构建双架构静态 RPM/DEB |
@@ -415,8 +535,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-08-24
-
+## 2026-08-24 {.update date="2026-08-24"}
 | 名称                | 旧值       | 新值       | 备注                                               |
 |:--------------------|:-----------|:-----------|:---------------------------------------------------|
 | agentsview          | 0.40.1     | 0.41.1     | 已核验上游制品并构建双架构 RPM/DEB                 |
@@ -458,8 +577,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-08-12
-
+## 2026-08-12 {.update date="2026-08-12"}
 | 名称                | 旧值    | 新值    | 备注                                               |
 |:--------------------|:--------|:--------|:---------------------------------------------------|
 | claude              | 2.1.226 | 2.1.227 | 通过代理下载并按官方清单核验，已构建双架构 RPM/DEB |
@@ -477,8 +595,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-08-08
-
+## 2026-08-08 {.update date="2026-08-08"}
 | Name                    | Old                  | New            | Comment                                                   |
 |:------------------------|:---------------------|:---------------|:----------------------------------------------------------|
 | claude                  | 2.1.223              | 2.1.226        | 通过代理下载并按官方清单核验，已构建双架构 RPM/DEB        |
@@ -533,8 +650,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-07-30
-
+## 2026-07-30 {.update date="2026-07-30"}
 | 名称            | 旧值          | 新值          | 备注                                    |
 |:----------------|:--------------|:--------------|:----------------------------------------|
 | agentsview      | 0.38.1        | 0.39.0        |                                         |
@@ -567,8 +683,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-07-23
-
+## 2026-07-23 {.update date="2026-07-23"}
 | 名称                    | 旧值    | 新值    | 备注 |
 |:------------------------|:--------|:--------|:-----|
 | claude                  | 2.1.215 | 2.1.218 |      |
@@ -591,8 +706,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-07-20
-
+## 2026-07-20 {.update date="2026-07-20"}
 | 名称                     | 旧值     | 新值      | 备注                                             |
 |:-------------------------|:---------|:----------|:-------------------------------------------------|
 | pg-exporter              | 1.3.0    | 1.4.0     | 改为从上游 Linux tarball 重新打包                |
@@ -622,8 +736,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-07-16
-
+## 2026-07-16 {.update date="2026-07-16"}
 | 名称           | 旧版本   | 新版本   | 备注                     |
 |:---------------|:---------|:---------|:-------------------------|
 | jmx-exporter   | -        | 1.6.0    | 新增 noarch 软件包       |
@@ -653,8 +766,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-07-10
-
+## 2026-07-10 {.update date="2026-07-10"}
 | 名称        | 旧版本   | 新版本   | 备注                     |
 |:------------|:---------|:---------|:-------------------------|
 | prometheus  | 3.13.0   | 3.13.1   |                          |
@@ -672,8 +784,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-07-08
-
+## 2026-07-08 {.update date="2026-07-08"}
 | 名称                       | 旧版本  | 新版本  | 备注 |
 |:---------------------------|:--------|:--------|:-----|
 | pg-hardstorage             | -       | 1.0.8   |      |
@@ -706,8 +817,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-07-04
-
+## 2026-07-04 {.update date="2026-07-04"}
 | 名称                       | 旧版本         | 新版本         | 备注 |
 |:---------------------------|:---------------|:---------------|:-----|
 | prometheus                 | 3.12.0         | 3.13.0         |      |
@@ -737,8 +847,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-07-01
-
+## 2026-07-01 {.update date="2026-07-01"}
 | 名称                     | 旧版本   | 新版本   | 备注 |
 |:-------------------------|:---------|:---------|:-----|
 | agentsview               | 0.32.1   | 0.34.5   |      |
@@ -783,8 +892,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-06-12
-
+## 2026-06-12 {.update date="2026-06-12"}
 | 名称                       | 旧版本   | 新版本   | 备注                          |
 |:---------------------------|:---------|:---------|:------------------------------|
 | prometheus                 | 3.11.3   | 3.12.0   |                               |
@@ -836,8 +944,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-05-11
-
+## 2026-05-11 {.update date="2026-05-11"}
 | 名称                     | 旧版本   | 新版本   | 备注                     |
 |:-------------------------|:---------|:---------|:-------------------------|
 | victoria-metrics         | 1.142.0  | 1.143.0  | VictoriaMetrics 主包     |
@@ -870,8 +977,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-04-30
-
+## 2026-04-30 {.update date="2026-04-30"}
 | 名称                     | 旧版本         | 新版本   | 备注                                   |
 |:-------------------------|:---------------|:---------|:---------------------------------------|
 | prometheus               | 3.11.2         | 3.11.3   |                                        |
@@ -902,8 +1008,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-04-25
-
+## 2026-04-25 {.update date="2026-04-25"}
 | 名称                | 旧版本  | 新版本  | 备注                           |
 |:--------------------|:--------|:--------|:-------------------------------|
 | grafana             | 13.0.0  | 13.0.1  | 直链元数据更新                 |
@@ -925,8 +1030,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-04-19
-
+## 2026-04-19 {.update date="2026-04-19"}
 | 名称                       | 旧版本          | 新版本         | 备注                                |
 |:---------------------------|:----------------|:---------------|:------------------------------------|
 | victoria-logs              | 1.49.0          | 1.50.0         | 主包                                |
@@ -955,8 +1059,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-04-14
-
+## 2026-04-14 {.update date="2026-04-14"}
 | 名称                       | 旧版本         | 新版本          | 备注                                        |
 |:---------------------------|:---------------|:----------------|:--------------------------------------------|
 | prometheus                 | 3.10.0         | 3.11.2          |                                             |
@@ -1011,8 +1114,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-03-21
-
+## 2026-03-21 {.update date="2026-03-21"}
 | 名称                     | 旧版本         | 新版本         | 备注 |
 |:-------------------------|:---------------|:---------------|:-----|
 | grafana                  | 12.4.0         | 12.4.1         |      |
@@ -1065,8 +1167,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-03-05
-
+## 2026-03-05 {.update date="2026-03-05"}
 | 名称                     | 旧版本         | 新版本         | 备注 |
 |:-------------------------|:---------------|:---------------|:-----|
 | asciinema                | 3.1.0          | 3.2.0          |      |
@@ -1091,8 +1192,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-02-26
-
+## 2026-02-26 {.update date="2026-02-26"}
 | 名称                       | 旧版本  | 新版本  | 备注 |
 |:---------------------------|:--------|:--------|:-----|
 | grafana                    | 12.3.3  | 12.4.0  |      |
@@ -1121,8 +1221,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-02-22
-
+## 2026-02-22 {.update date="2026-02-22"}
 | 名称                     | 旧版本  | 新版本  | 备注 |
 |:-------------------------|:--------|:--------|:-----|
 | victoria-metrics         | 1.135.0 | 1.136.0 |      |
@@ -1138,8 +1237,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-02-18
-
+## 2026-02-18 {.update date="2026-02-18"}
 | 名称                       | 旧版本         | 新版本         | 备注 |
 |:---------------------------|:---------------|:---------------|:-----|
 | grafana                    | 12.3.2         | 12.3.3         |      |
@@ -1167,8 +1265,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-02-12
-
+## 2026-02-12 {.update date="2026-02-12"}
 | 名称                | 旧版本  | 新版本  | 备注 |
 |:--------------------|:--------|:--------|:-----|
 | alertmanager        | 0.31.0  | 0.31.1  |      |
@@ -1182,8 +1279,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-02-08
-
+## 2026-02-08 {.update date="2026-02-08"}
 | 名称                       | 旧版本         | 新版本         | 备注 |
 |:---------------------------|:---------------|:---------------|:-----|
 | alertmanager               | 0.30.1         | 0.31.0         |      |
@@ -1227,8 +1323,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-01-25
-
+## 2026-01-25 {.update date="2026-01-25"}
 | 名称                       | 旧版本  | 新版本   | 备注 |
 |:---------------------------|:--------|:---------|:-----|
 | alertmanager               | 0.30.0  | 0.30.1   |      |
@@ -1250,8 +1345,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-01-16
-
+## 2026-01-16 {.update date="2026-01-16"}
 | 名称                       | 旧版本   | 新版本   | 备注 |
 |:---------------------------|:---------|:---------|:-----|
 | prometheus                 | 3.8.1    | 3.9.1    |      |
@@ -1280,8 +1374,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2026-01-08
-
+## 2026-01-08 {.update date="2026-01-08"}
 | 名称          | 旧版本 | 新版本  | 备注                    |
 |:--------------|:-------|:--------|:------------------------|
 | code          | -      | 1.107.0 | 新增                    |
@@ -1299,8 +1392,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2025-12-25
-
+## 2025-12-25 {.update date="2025-12-25"}
 | 名称                | 旧版本 | 新版本 | 备注               |
 |:--------------------|:-------|:-------|:-------------------|
 | pig                 | 0.8.0  | 0.9.0  | routine update     |
@@ -1320,8 +1412,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2025-12-16
-
+## 2025-12-16 {.update date="2025-12-16"}
 | 名称              | 旧版本         | 新版本         | 备注     |
 |:------------------|:---------------|:---------------|:---------|
 | victoria-metrics  | 1.131.0        | 1.132.0        |          |
@@ -1339,8 +1430,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2025-12-04
-
+## 2025-12-04 {.update date="2025-12-04"}
 | 名称                    | 旧版本  | 新版本    | 备注 |
 |:------------------------|:--------|:----------|:-----|
 | rustfs                  | -       | 1.0.0-a71 | new  |
@@ -1361,8 +1451,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2025-11-20
-
+## 2025-11-20 {.update date="2025-11-20"}
 | 名称                       | 旧版本  | 新版本  | 备注           |
 |:---------------------------|:--------|:--------|:---------------|
 | pgschema                   | -       | 1.4.2   | new            |
@@ -1389,8 +1478,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 
 
 
-## 2025-11-08
-
+## 2025-11-08 {.update date="2025-11-08"}
 MinIO 不再提供二进制发行版，后续 MinIO 打包将由 Pigsty 维护
 
 | 名称                       | 旧版本  | 新版本  | 备注 |
@@ -1419,8 +1507,7 @@ MinIO 不再提供二进制发行版，后续 MinIO 打包将由 Pigsty 维护
 
 
 
-## 2025-10-18
-
+## 2025-10-18 {.update date="2025-10-18"}
 | 名称                       |     旧版本     |     新版本     | 备注 |
 |:---------------------------|:--------------:|:--------------:|:-----|
 | prometheus                 |     3.5.0      |     3.6.0      |      |
@@ -1448,8 +1535,7 @@ MinIO 不再提供二进制发行版，后续 MinIO 打包将由 Pigsty 维护
 
 
 
-## 2025-08-15
-
+## 2025-08-15 {.update date="2025-08-15"}
 | 名称                       | 旧版本  | 新版本  | 备注 |
 |:---------------------------|:-------:|:-------:|:-----|
 | grafana                    | 12.0.0  | 12.1.0  |      |
@@ -1472,8 +1558,7 @@ MinIO 不再提供二进制发行版，后续 MinIO 打包将由 Pigsty 维护
 
 
 
-## 2025-07-24
-
+## 2025-07-24 {.update date="2025-07-24"}
 | 名称     | 旧版本 |        新版本        | 备注                       |
 |:---------|:------:|:--------------------:|:---------------------------|
 | FerretDB |   -    |        2.4.0         | work with documentdb 1.105 |
@@ -1486,8 +1571,7 @@ MinIO 不再提供二进制发行版，后续 MinIO 打包将由 Pigsty 维护
 
 
 
-## 2025-07-16
-
+## 2025-07-16 {.update date="2025-07-16"}
 | 名称                       | 旧版本  | 新版本  | 备注                         |
 |:---------------------------|:-------:|:-------:|:-----------------------------|
 | genai-toolbox              |  0.8.0  |  0.9.0  | MCP toolbox for various DBMS |
@@ -1507,8 +1591,7 @@ MinIO 不再提供二进制发行版，后续 MinIO 打包将由 Pigsty 维护
 
 
 
-## 2025-07-04
-
+## 2025-07-04 {.update date="2025-07-04"}
 | 名称                       | 旧版本  | 新版本  | 备注 |
 |:---------------------------|:-------:|:-------:|:-----|
 | prometheus                 |  3.4.1  |  3.4.2  | -    |
@@ -1533,8 +1616,7 @@ MinIO 不再提供二进制发行版，后续 MinIO 打包将由 Pigsty 维护
 
 
 
-## 2025-06-01
-
+## 2025-06-01 {.update date="2025-06-01"}
 | 名称                    | 旧版本 | 新版本  | 备注 |
 |:------------------------|:------:|:-------:|:-----|
 | grafana                 |   -    | 12.0.1  | -    |
@@ -1551,8 +1633,7 @@ MinIO 不再提供二进制发行版，后续 MinIO 打包将由 Pigsty 维护
 
 
 
-## 2025-05-22
-
+## 2025-05-22 {.update date="2025-05-22"}
 | 名称                       | 旧版本 |     新版本     | 备注                  |
 |:---------------------------|:------:|:--------------:|:----------------------|
 | dblab                      |   -    |     0.32.0     | -                     |
@@ -1583,8 +1664,7 @@ MinIO 不再提供二进制发行版，后续 MinIO 打包将由 Pigsty 维护
 
 
 
-## 2025-04-23
-
+## 2025-04-23 {.update date="2025-04-23"}
 | 名称                | 旧版本 |     新版本     | 备注 |
 |:--------------------|:------:|:--------------:|:-----|
 | mtail               |   -    |     3.0.8      | 新增 |
@@ -1606,8 +1686,7 @@ MinIO 不再提供二进制发行版，后续 MinIO 打包将由 Pigsty 维护
 
 
 
-## 2025-04-05
-
+## 2025-04-05 {.update date="2025-04-05"}
 | 名称             | 旧版本 |     新版本     | 备注 |
 |:-----------------|:------:|:--------------:|:-----|
 | pig              |   -    |     0.3.4      | -    |
@@ -1628,8 +1707,7 @@ MinIO 不再提供二进制发行版，后续 MinIO 打包将由 Pigsty 维护
 
 
 
-## 2025-03-23
-
+## 2025-03-23 {.update date="2025-03-23"}
 | 名称                | 旧版本 | 新版本 | 备注    |
 |:--------------------|:------:|:------:|:--------|
 | etcd                |   -    | 3.5.20 | -       |
@@ -1641,8 +1719,7 @@ MinIO 不再提供二进制发行版，后续 MinIO 打包将由 Pigsty 维护
 
 
 
-## 2025-03-17
-
+## 2025-03-17 {.update date="2025-03-17"}
 | 名称                       | 旧版本 | 新版本  | 备注 |
 |:---------------------------|:------:|:-------:|:-----|
 | kafka                      |   -    |  4.0.0  | -    |
@@ -1673,8 +1750,7 @@ MinIO 不再提供二进制发行版，后续 MinIO 打包将由 Pigsty 维护
 
 
 
-## 2025-02-12
-
+## 2025-02-12 {.update date="2025-02-12"}
 | 名称                |     旧版本     |     新版本     | 备注 |
 |:--------------------|:--------------:|:--------------:|:-----|
 | pushgateway         |     1.10.0     |     1.11.0     | -    |
@@ -1700,8 +1776,7 @@ MinIO 不再提供二进制发行版，后续 MinIO 打包将由 Pigsty 维护
 
 
 
-## 2024-11-19
-
+## 2024-11-19 {.update date="2024-11-19"}
 | 名称                | 旧版本  | 新版本  | 备注 |
 |:--------------------|:-------:|:-------:|:-----|
 | Prometheus          | 2.54.0  |  3.0.0  | -    |

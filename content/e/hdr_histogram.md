@@ -3,14 +3,16 @@ title: "hdr_histogram"
 linkTitle: "hdr_histogram"
 description: "HDR histogram type, percentile queries and mergeable aggregation."
 weight: 4715
+pgext_generated: true
 categories: ["FUNC"]
+packaged: true
 languages: ["C"]
 licenses: ["MIT"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**hdr_histogram**](https://github.com/vovcke/pg_hdr_histogram) : HDR histogram type, percentile queries and mergeable aggregation.
+[**hdr_histogram**](https://github.com/vovcke/pg_hdr_histogram) · HDR histogram type, percentile queries and mergeable aggregation.
 
 
 ## Overview
@@ -33,42 +35,63 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `hdr_histogram` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "18" "hdr_histogram_18" "green" >}} {{< bg "17" "hdr_histogram_17" "green" >}} {{< bg "16" "hdr_histogram_16" "green" >}} {{< bg "15" "hdr_histogram_15" "green" >}} {{< bg "14" "hdr_histogram_14" "green" >}} | `hdr_histogram_$v` | `zlib` |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "18" "postgresql-18-hdr-histogram" "green" >}} {{< bg "17" "postgresql-17-hdr-histogram" "green" >}} {{< bg "16" "postgresql-16-hdr-histogram" "green" >}} {{< bg "15" "postgresql-15-hdr-histogram" "green" >}} {{< bg "14" "postgresql-14-hdr-histogram" "green" >}} | `postgresql-$v-hdr-histogram` | `zlib1g` |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `hdr_histogram` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "19" "hdr_histogram_19" "green" >}} {{< bg "18" "hdr_histogram_18" "green" >}} {{< bg "17" "hdr_histogram_17" "green" >}} {{< bg "16" "hdr_histogram_16" "green" >}} {{< bg "15" "hdr_histogram_15" "green" >}} | `hdr_histogram_$v` | `zlib` |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "19" "postgresql-19-hdr-histogram" "green" >}} {{< bg "18" "postgresql-18-hdr-histogram" "green" >}} {{< bg "17" "postgresql-17-hdr-histogram" "green" >}} {{< bg "16" "postgresql-16-hdr-histogram" "green" >}} {{< bg "15" "postgresql-15-hdr-histogram" "green" >}} | `postgresql-$v-hdr-histogram` | `zlib1g` |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-hdr-histogram : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-hdr-histogram : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-hdr-histogram : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-hdr-histogram : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-hdr-histogram : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-hdr-histogram : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-hdr-histogram : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-hdr-histogram : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-hdr-histogram : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-14-hdr-histogram : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "hdr_histogram_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "hdr_histogram_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "hdr_histogram_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-19-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-17-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-16-hdr-histogram : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-15-hdr-histogram : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `hdr_histogram_19` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 75.9 KiB | [hdr_histogram_19-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/hdr_histogram_19-1.0.0-1PGSTY.el9.x86_64.rpm) |
+| `hdr_histogram_19` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 72.2 KiB | [hdr_histogram_19-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/hdr_histogram_19-1.0.0-1PGSTY.el9.aarch64.rpm) |
+| `hdr_histogram_19` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 76.7 KiB | [hdr_histogram_19-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/hdr_histogram_19-1.0.0-1PGSTY.el10.x86_64.rpm) |
+| `hdr_histogram_19` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 72.6 KiB | [hdr_histogram_19-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/hdr_histogram_19-1.0.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-hdr-histogram` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 70.5 KiB | [postgresql-19-hdr-histogram_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/h/hdr-histogram/postgresql-19-hdr-histogram_1.0.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-hdr-histogram` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 66.9 KiB | [postgresql-19-hdr-histogram_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/h/hdr-histogram/postgresql-19-hdr-histogram_1.0.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-hdr-histogram` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 71.6 KiB | [postgresql-19-hdr-histogram_1.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/h/hdr-histogram/postgresql-19-hdr-histogram_1.0.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-hdr-histogram` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 67.9 KiB | [postgresql-19-hdr-histogram_1.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/h/hdr-histogram/postgresql-19-hdr-histogram_1.0.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-hdr-histogram` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 69.4 KiB | [postgresql-19-hdr-histogram_1.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/h/hdr-histogram/postgresql-19-hdr-histogram_1.0.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-hdr-histogram` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 65.7 KiB | [postgresql-19-hdr-histogram_1.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/h/hdr-histogram/postgresql-19-hdr-histogram_1.0.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-hdr-histogram` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 68.2 KiB | [postgresql-19-hdr-histogram_1.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/h/hdr-histogram/postgresql-19-hdr-histogram_1.0.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-hdr-histogram` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 64.8 KiB | [postgresql-19-hdr-histogram_1.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/h/hdr-histogram/postgresql-19-hdr-histogram_1.0.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-hdr-histogram` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 68.7 KiB | [postgresql-19-hdr-histogram_1.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/h/hdr-histogram/postgresql-19-hdr-histogram_1.0.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-hdr-histogram` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 65.2 KiB | [postgresql-19-hdr-histogram_1.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/h/hdr-histogram/postgresql-19-hdr-histogram_1.0.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `hdr_histogram_18` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 79.4 KiB | [hdr_histogram_18-1.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/hdr_histogram_18-1.0.0-1PGSTY.el8.x86_64.rpm) |
-| `hdr_histogram_18` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 76.4 KiB | [hdr_histogram_18-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/hdr_histogram_18-1.0.0-1PGSTY.el8.aarch64.rpm) |
-| `hdr_histogram_18` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 76.0 KiB | [hdr_histogram_18-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/hdr_histogram_18-1.0.0-1PGSTY.el9.x86_64.rpm) |
-| `hdr_histogram_18` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 72.1 KiB | [hdr_histogram_18-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/hdr_histogram_18-1.0.0-1PGSTY.el9.aarch64.rpm) |
+| `hdr_histogram_18` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 76.5 KiB | [hdr_histogram_18-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/hdr_histogram_18-1.0.0-1PGSTY.el8.aarch64.rpm) |
+| `hdr_histogram_18` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 75.9 KiB | [hdr_histogram_18-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/hdr_histogram_18-1.0.0-1PGSTY.el9.x86_64.rpm) |
+| `hdr_histogram_18` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 72.2 KiB | [hdr_histogram_18-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/hdr_histogram_18-1.0.0-1PGSTY.el9.aarch64.rpm) |
 | `hdr_histogram_18` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 76.8 KiB | [hdr_histogram_18-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/hdr_histogram_18-1.0.0-1PGSTY.el10.x86_64.rpm) |
 | `hdr_histogram_18` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 72.7 KiB | [hdr_histogram_18-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/hdr_histogram_18-1.0.0-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-18-hdr-histogram` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 70.5 KiB | [postgresql-18-hdr-histogram_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/h/hdr-histogram/postgresql-18-hdr-histogram_1.0.0-1PGSTY~bookworm_amd64.deb) |
@@ -80,7 +103,7 @@ page_width: full
 | `postgresql-18-hdr-histogram` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 68.3 KiB | [postgresql-18-hdr-histogram_1.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/h/hdr-histogram/postgresql-18-hdr-histogram_1.0.0-1PGSTY~noble_amd64.deb) |
 | `postgresql-18-hdr-histogram` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 64.8 KiB | [postgresql-18-hdr-histogram_1.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/h/hdr-histogram/postgresql-18-hdr-histogram_1.0.0-1PGSTY~noble_arm64.deb) |
 | `postgresql-18-hdr-histogram` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 68.7 KiB | [postgresql-18-hdr-histogram_1.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/h/hdr-histogram/postgresql-18-hdr-histogram_1.0.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-hdr-histogram` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 65.1 KiB | [postgresql-18-hdr-histogram_1.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/h/hdr-histogram/postgresql-18-hdr-histogram_1.0.0-1PGSTY~resolute_arm64.deb) |
+| `postgresql-18-hdr-histogram` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 65.2 KiB | [postgresql-18-hdr-histogram_1.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/h/hdr-histogram/postgresql-18-hdr-histogram_1.0.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -89,8 +112,8 @@ page_width: full
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `hdr_histogram_17` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 79.4 KiB | [hdr_histogram_17-1.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/hdr_histogram_17-1.0.0-1PGSTY.el8.x86_64.rpm) |
-| `hdr_histogram_17` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 76.4 KiB | [hdr_histogram_17-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/hdr_histogram_17-1.0.0-1PGSTY.el8.aarch64.rpm) |
-| `hdr_histogram_17` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 76.1 KiB | [hdr_histogram_17-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/hdr_histogram_17-1.0.0-1PGSTY.el9.x86_64.rpm) |
+| `hdr_histogram_17` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 76.5 KiB | [hdr_histogram_17-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/hdr_histogram_17-1.0.0-1PGSTY.el8.aarch64.rpm) |
+| `hdr_histogram_17` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 75.9 KiB | [hdr_histogram_17-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/hdr_histogram_17-1.0.0-1PGSTY.el9.x86_64.rpm) |
 | `hdr_histogram_17` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 72.1 KiB | [hdr_histogram_17-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/hdr_histogram_17-1.0.0-1PGSTY.el9.aarch64.rpm) |
 | `hdr_histogram_17` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 76.7 KiB | [hdr_histogram_17-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/hdr_histogram_17-1.0.0-1PGSTY.el10.x86_64.rpm) |
 | `hdr_histogram_17` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 72.7 KiB | [hdr_histogram_17-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/hdr_histogram_17-1.0.0-1PGSTY.el10.aarch64.rpm) |
@@ -99,7 +122,7 @@ page_width: full
 | `postgresql-17-hdr-histogram` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 71.7 KiB | [postgresql-17-hdr-histogram_1.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/h/hdr-histogram/postgresql-17-hdr-histogram_1.0.0-1PGSTY~trixie_amd64.deb) |
 | `postgresql-17-hdr-histogram` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 67.9 KiB | [postgresql-17-hdr-histogram_1.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/h/hdr-histogram/postgresql-17-hdr-histogram_1.0.0-1PGSTY~trixie_arm64.deb) |
 | `postgresql-17-hdr-histogram` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 72.6 KiB | [postgresql-17-hdr-histogram_1.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/h/hdr-histogram/postgresql-17-hdr-histogram_1.0.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-hdr-histogram` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 68.5 KiB | [postgresql-17-hdr-histogram_1.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/h/hdr-histogram/postgresql-17-hdr-histogram_1.0.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-hdr-histogram` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 68.6 KiB | [postgresql-17-hdr-histogram_1.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/h/hdr-histogram/postgresql-17-hdr-histogram_1.0.0-1PGSTY~jammy_arm64.deb) |
 | `postgresql-17-hdr-histogram` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 68.2 KiB | [postgresql-17-hdr-histogram_1.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/h/hdr-histogram/postgresql-17-hdr-histogram_1.0.0-1PGSTY~noble_amd64.deb) |
 | `postgresql-17-hdr-histogram` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 64.8 KiB | [postgresql-17-hdr-histogram_1.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/h/hdr-histogram/postgresql-17-hdr-histogram_1.0.0-1PGSTY~noble_arm64.deb) |
 | `postgresql-17-hdr-histogram` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 68.7 KiB | [postgresql-17-hdr-histogram_1.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/h/hdr-histogram/postgresql-17-hdr-histogram_1.0.0-1PGSTY~resolute_amd64.deb) |
@@ -112,11 +135,11 @@ page_width: full
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `hdr_histogram_16` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 79.3 KiB | [hdr_histogram_16-1.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/hdr_histogram_16-1.0.0-1PGSTY.el8.x86_64.rpm) |
-| `hdr_histogram_16` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 76.4 KiB | [hdr_histogram_16-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/hdr_histogram_16-1.0.0-1PGSTY.el8.aarch64.rpm) |
-| `hdr_histogram_16` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 76.1 KiB | [hdr_histogram_16-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/hdr_histogram_16-1.0.0-1PGSTY.el9.x86_64.rpm) |
+| `hdr_histogram_16` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 76.5 KiB | [hdr_histogram_16-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/hdr_histogram_16-1.0.0-1PGSTY.el8.aarch64.rpm) |
+| `hdr_histogram_16` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 75.9 KiB | [hdr_histogram_16-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/hdr_histogram_16-1.0.0-1PGSTY.el9.x86_64.rpm) |
 | `hdr_histogram_16` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 72.1 KiB | [hdr_histogram_16-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/hdr_histogram_16-1.0.0-1PGSTY.el9.aarch64.rpm) |
 | `hdr_histogram_16` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 76.7 KiB | [hdr_histogram_16-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/hdr_histogram_16-1.0.0-1PGSTY.el10.x86_64.rpm) |
-| `hdr_histogram_16` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 72.6 KiB | [hdr_histogram_16-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/hdr_histogram_16-1.0.0-1PGSTY.el10.aarch64.rpm) |
+| `hdr_histogram_16` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 72.7 KiB | [hdr_histogram_16-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/hdr_histogram_16-1.0.0-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-16-hdr-histogram` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 70.5 KiB | [postgresql-16-hdr-histogram_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/h/hdr-histogram/postgresql-16-hdr-histogram_1.0.0-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-16-hdr-histogram` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 66.8 KiB | [postgresql-16-hdr-histogram_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/h/hdr-histogram/postgresql-16-hdr-histogram_1.0.0-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-16-hdr-histogram` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 71.7 KiB | [postgresql-16-hdr-histogram_1.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/h/hdr-histogram/postgresql-16-hdr-histogram_1.0.0-1PGSTY~trixie_amd64.deb) |
@@ -124,7 +147,7 @@ page_width: full
 | `postgresql-16-hdr-histogram` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 72.6 KiB | [postgresql-16-hdr-histogram_1.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/h/hdr-histogram/postgresql-16-hdr-histogram_1.0.0-1PGSTY~jammy_amd64.deb) |
 | `postgresql-16-hdr-histogram` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 68.6 KiB | [postgresql-16-hdr-histogram_1.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/h/hdr-histogram/postgresql-16-hdr-histogram_1.0.0-1PGSTY~jammy_arm64.deb) |
 | `postgresql-16-hdr-histogram` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 68.2 KiB | [postgresql-16-hdr-histogram_1.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/h/hdr-histogram/postgresql-16-hdr-histogram_1.0.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-hdr-histogram` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 65.6 KiB | [postgresql-16-hdr-histogram_1.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/h/hdr-histogram/postgresql-16-hdr-histogram_1.0.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-hdr-histogram` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 64.8 KiB | [postgresql-16-hdr-histogram_1.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/h/hdr-histogram/postgresql-16-hdr-histogram_1.0.0-1PGSTY~noble_arm64.deb) |
 | `postgresql-16-hdr-histogram` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 68.7 KiB | [postgresql-16-hdr-histogram_1.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/h/hdr-histogram/postgresql-16-hdr-histogram_1.0.0-1PGSTY~resolute_amd64.deb) |
 | `postgresql-16-hdr-histogram` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 65.2 KiB | [postgresql-16-hdr-histogram_1.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/h/hdr-histogram/postgresql-16-hdr-histogram_1.0.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
@@ -135,13 +158,13 @@ page_width: full
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `hdr_histogram_15` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 79.7 KiB | [hdr_histogram_15-1.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/hdr_histogram_15-1.0.0-1PGSTY.el8.x86_64.rpm) |
-| `hdr_histogram_15` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 76.9 KiB | [hdr_histogram_15-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/hdr_histogram_15-1.0.0-1PGSTY.el8.aarch64.rpm) |
-| `hdr_histogram_15` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 82.9 KiB | [hdr_histogram_15-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/hdr_histogram_15-1.0.0-1PGSTY.el9.x86_64.rpm) |
-| `hdr_histogram_15` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 79.1 KiB | [hdr_histogram_15-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/hdr_histogram_15-1.0.0-1PGSTY.el9.aarch64.rpm) |
+| `hdr_histogram_15` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 77.0 KiB | [hdr_histogram_15-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/hdr_histogram_15-1.0.0-1PGSTY.el8.aarch64.rpm) |
+| `hdr_histogram_15` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 82.8 KiB | [hdr_histogram_15-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/hdr_histogram_15-1.0.0-1PGSTY.el9.x86_64.rpm) |
+| `hdr_histogram_15` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 79.3 KiB | [hdr_histogram_15-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/hdr_histogram_15-1.0.0-1PGSTY.el9.aarch64.rpm) |
 | `hdr_histogram_15` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 83.6 KiB | [hdr_histogram_15-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/hdr_histogram_15-1.0.0-1PGSTY.el10.x86_64.rpm) |
 | `hdr_histogram_15` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 79.9 KiB | [hdr_histogram_15-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/hdr_histogram_15-1.0.0-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-15-hdr-histogram` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 71.1 KiB | [postgresql-15-hdr-histogram_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/h/hdr-histogram/postgresql-15-hdr-histogram_1.0.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-15-hdr-histogram` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 71.1 KiB | [postgresql-15-hdr-histogram_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/h/hdr-histogram/postgresql-15-hdr-histogram_1.0.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-hdr-histogram` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 67.6 KiB | [postgresql-15-hdr-histogram_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/h/hdr-histogram/postgresql-15-hdr-histogram_1.0.0-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-15-hdr-histogram` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 72.3 KiB | [postgresql-15-hdr-histogram_1.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/h/hdr-histogram/postgresql-15-hdr-histogram_1.0.0-1PGSTY~trixie_amd64.deb) |
 | `postgresql-15-hdr-histogram` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 68.5 KiB | [postgresql-15-hdr-histogram_1.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/h/hdr-histogram/postgresql-15-hdr-histogram_1.0.0-1PGSTY~trixie_arm64.deb) |
 | `postgresql-15-hdr-histogram` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 78.6 KiB | [postgresql-15-hdr-histogram_1.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/h/hdr-histogram/postgresql-15-hdr-histogram_1.0.0-1PGSTY~jammy_amd64.deb) |
@@ -152,36 +175,13 @@ page_width: full
 | `postgresql-15-hdr-histogram` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 71.7 KiB | [postgresql-15-hdr-histogram_1.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/h/hdr-histogram/postgresql-15-hdr-histogram_1.0.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `hdr_histogram_14` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 79.7 KiB | [hdr_histogram_14-1.0.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/hdr_histogram_14-1.0.0-1PGSTY.el8.x86_64.rpm) |
-| `hdr_histogram_14` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 76.8 KiB | [hdr_histogram_14-1.0.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/hdr_histogram_14-1.0.0-1PGSTY.el8.aarch64.rpm) |
-| `hdr_histogram_14` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 82.9 KiB | [hdr_histogram_14-1.0.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/hdr_histogram_14-1.0.0-1PGSTY.el9.x86_64.rpm) |
-| `hdr_histogram_14` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 79.2 KiB | [hdr_histogram_14-1.0.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/hdr_histogram_14-1.0.0-1PGSTY.el9.aarch64.rpm) |
-| `hdr_histogram_14` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 83.6 KiB | [hdr_histogram_14-1.0.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/hdr_histogram_14-1.0.0-1PGSTY.el10.x86_64.rpm) |
-| `hdr_histogram_14` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 79.9 KiB | [hdr_histogram_14-1.0.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/hdr_histogram_14-1.0.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-14-hdr-histogram` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 71.0 KiB | [postgresql-14-hdr-histogram_1.0.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/h/hdr-histogram/postgresql-14-hdr-histogram_1.0.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-14-hdr-histogram` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 67.5 KiB | [postgresql-14-hdr-histogram_1.0.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/h/hdr-histogram/postgresql-14-hdr-histogram_1.0.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-14-hdr-histogram` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 72.2 KiB | [postgresql-14-hdr-histogram_1.0.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/h/hdr-histogram/postgresql-14-hdr-histogram_1.0.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-14-hdr-histogram` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 68.5 KiB | [postgresql-14-hdr-histogram_1.0.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/h/hdr-histogram/postgresql-14-hdr-histogram_1.0.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-14-hdr-histogram` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 78.5 KiB | [postgresql-14-hdr-histogram_1.0.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/h/hdr-histogram/postgresql-14-hdr-histogram_1.0.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-14-hdr-histogram` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 75.1 KiB | [postgresql-14-hdr-histogram_1.0.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/h/hdr-histogram/postgresql-14-hdr-histogram_1.0.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-14-hdr-histogram` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 74.3 KiB | [postgresql-14-hdr-histogram_1.0.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/h/hdr-histogram/postgresql-14-hdr-histogram_1.0.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-14-hdr-histogram` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 71.3 KiB | [postgresql-14-hdr-histogram_1.0.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/h/hdr-histogram/postgresql-14-hdr-histogram_1.0.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-14-hdr-histogram` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 75.0 KiB | [postgresql-14-hdr-histogram_1.0.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/h/hdr-histogram/postgresql-14-hdr-histogram_1.0.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-14-hdr-histogram` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 71.6 KiB | [postgresql-14-hdr-histogram_1.0.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/h/hdr-histogram/postgresql-14-hdr-histogram_1.0.0-1PGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
 {{< /tab >}}{{< /tabs >}}
 
 ## Source
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/vovcke/pg_hdr_histogram" title="Repository" icon="github" subtitle="github.com/vovcke/pg_hdr_histogram" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="hdr_histogram-1.0.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/hdr_histogram-1.0.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="hdr_histogram-1.0.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -201,13 +201,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install hdr_histogram;		# install via package name, for the active PG version
+pig install hdr_histogram;		# install by package name
 
+pig install hdr_histogram -v 19;   # install for PG 19
 pig install hdr_histogram -v 18;   # install for PG 18
 pig install hdr_histogram -v 17;   # install for PG 17
 pig install hdr_histogram -v 16;   # install for PG 16
 pig install hdr_histogram -v 15;   # install for PG 15
-pig install hdr_histogram -v 14;   # install for PG 14
 
 ```
 

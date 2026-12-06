@@ -3,14 +3,16 @@ title: "kafka_fdw"
 linkTitle: "kafka_fdw"
 description: "kafka Foreign Data Wrapper for CSV formatted messages"
 weight: 8730
+pgext_generated: true
 categories: ["FDW"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**kafka_fdw**](https://github.com/adjust/kafka_fdw) : kafka Foreign Data Wrapper for CSV formatted messages
+[**kafka_fdw**](https://github.com/adjust/kafka_fdw) · kafka Foreign Data Wrapper for CSV formatted messages
 
 
 ## Overview
@@ -36,54 +38,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.0.3` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `kafka_fdw` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.0.3` | {{< bg "18" "kafka_fdw_18" "green" >}} {{< bg "17" "kafka_fdw_17" "green" >}} {{< bg "16" "kafka_fdw_16" "green" >}} {{< bg "15" "kafka_fdw_15" "green" >}} {{< bg "14" "kafka_fdw_14" "green" >}} | `kafka_fdw_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.0.3` | {{< bg "18" "postgresql-18-kafka-fdw" "green" >}} {{< bg "17" "postgresql-17-kafka-fdw" "green" >}} {{< bg "16" "postgresql-16-kafka-fdw" "green" >}} {{< bg "15" "postgresql-15-kafka-fdw" "green" >}} {{< bg "14" "postgresql-14-kafka-fdw" "green" >}} | `postgresql-$v-kafka-fdw` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.0.3` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `kafka_fdw` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.0.3` | {{< bg "19" "kafka_fdw_19" "green" >}} {{< bg "18" "kafka_fdw_18" "green" >}} {{< bg "17" "kafka_fdw_17" "green" >}} {{< bg "16" "kafka_fdw_16" "green" >}} {{< bg "15" "kafka_fdw_15" "green" >}} | `kafka_fdw_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.0.3` | {{< bg "19" "postgresql-19-kafka-fdw" "green" >}} {{< bg "18" "postgresql-18-kafka-fdw" "green" >}} {{< bg "17" "postgresql-17-kafka-fdw" "green" >}} {{< bg "16" "postgresql-16-kafka-fdw" "green" >}} {{< bg "15" "postgresql-15-kafka-fdw" "green" >}} | `postgresql-$v-kafka-fdw` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-kafka-fdw : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-kafka-fdw : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-kafka-fdw : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-kafka-fdw : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-kafka-fdw : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-kafka-fdw : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-kafka-fdw : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-kafka-fdw : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-kafka-fdw : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-14-kafka-fdw : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "kafka_fdw_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "kafka_fdw_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "kafka_fdw_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-19-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-18-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-17-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-16-kafka-fdw : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.0.3" "postgresql-15-kafka-fdw : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `kafka_fdw_19` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 87.0 KiB | [kafka_fdw_19-0.0.3-3PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/kafka_fdw_19-0.0.3-3PGSTY.el9.x86_64.rpm) |
+| `kafka_fdw_19` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 86.0 KiB | [kafka_fdw_19-0.0.3-3PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/kafka_fdw_19-0.0.3-3PGSTY.el9.aarch64.rpm) |
+| `kafka_fdw_19` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 88.2 KiB | [kafka_fdw_19-0.0.3-3PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/kafka_fdw_19-0.0.3-3PGSTY.el10.x86_64.rpm) |
+| `kafka_fdw_19` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 87.1 KiB | [kafka_fdw_19-0.0.3-3PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/kafka_fdw_19-0.0.3-3PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-kafka-fdw` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 79.2 KiB | [postgresql-19-kafka-fdw_0.0.3-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-19-kafka-fdw_0.0.3-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-kafka-fdw` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 77.0 KiB | [postgresql-19-kafka-fdw_0.0.3-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-19-kafka-fdw_0.0.3-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-kafka-fdw` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 79.2 KiB | [postgresql-19-kafka-fdw_0.0.3-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-19-kafka-fdw_0.0.3-2PGSTY~trixie_amd64.deb) |
+| `postgresql-19-kafka-fdw` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 77.4 KiB | [postgresql-19-kafka-fdw_0.0.3-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-19-kafka-fdw_0.0.3-2PGSTY~trixie_arm64.deb) |
+| `postgresql-19-kafka-fdw` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 85.1 KiB | [postgresql-19-kafka-fdw_0.0.3-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-19-kafka-fdw_0.0.3-2PGSTY~jammy_amd64.deb) |
+| `postgresql-19-kafka-fdw` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 83.8 KiB | [postgresql-19-kafka-fdw_0.0.3-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-19-kafka-fdw_0.0.3-2PGSTY~jammy_arm64.deb) |
+| `postgresql-19-kafka-fdw` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 82.7 KiB | [postgresql-19-kafka-fdw_0.0.3-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-19-kafka-fdw_0.0.3-2PGSTY~noble_amd64.deb) |
+| `postgresql-19-kafka-fdw` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 81.3 KiB | [postgresql-19-kafka-fdw_0.0.3-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-19-kafka-fdw_0.0.3-2PGSTY~noble_arm64.deb) |
+| `postgresql-19-kafka-fdw` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 82.1 KiB | [postgresql-19-kafka-fdw_0.0.3-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-19-kafka-fdw_0.0.3-2PGSTY~resolute_amd64.deb) |
+| `postgresql-19-kafka-fdw` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 80.8 KiB | [postgresql-19-kafka-fdw_0.0.3-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-19-kafka-fdw_0.0.3-2PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `kafka_fdw_18` | `0.0.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 34.6 KiB | [kafka_fdw_18-0.0.3-2PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/kafka_fdw_18-0.0.3-2PIGSTY.el8.x86_64.rpm) |
-| `kafka_fdw_18` | `0.0.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 33.5 KiB | [kafka_fdw_18-0.0.3-2PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/kafka_fdw_18-0.0.3-2PIGSTY.el8.aarch64.rpm) |
-| `kafka_fdw_18` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 33.5 KiB | [kafka_fdw_18-0.0.3-2PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/kafka_fdw_18-0.0.3-2PIGSTY.el9.x86_64.rpm) |
-| `kafka_fdw_18` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 33.0 KiB | [kafka_fdw_18-0.0.3-2PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/kafka_fdw_18-0.0.3-2PIGSTY.el9.aarch64.rpm) |
-| `kafka_fdw_18` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 34.6 KiB | [kafka_fdw_18-0.0.3-2PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/kafka_fdw_18-0.0.3-2PIGSTY.el10.x86_64.rpm) |
-| `kafka_fdw_18` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 33.8 KiB | [kafka_fdw_18-0.0.3-2PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/kafka_fdw_18-0.0.3-2PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-kafka-fdw` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 79.0 KiB | [postgresql-18-kafka-fdw_0.0.3-2PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-kafka-fdw` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 76.8 KiB | [postgresql-18-kafka-fdw_0.0.3-2PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-kafka-fdw` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 79.0 KiB | [postgresql-18-kafka-fdw_0.0.3-2PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-kafka-fdw` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 77.3 KiB | [postgresql-18-kafka-fdw_0.0.3-2PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-kafka-fdw` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 84.9 KiB | [postgresql-18-kafka-fdw_0.0.3-2PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-kafka-fdw` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 83.5 KiB | [postgresql-18-kafka-fdw_0.0.3-2PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-kafka-fdw` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 82.4 KiB | [postgresql-18-kafka-fdw_0.0.3-2PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PIGSTY~noble_amd64.deb) |
-| `postgresql-18-kafka-fdw` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 81.2 KiB | [postgresql-18-kafka-fdw_0.0.3-2PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PIGSTY~noble_arm64.deb) |
-| `postgresql-18-kafka-fdw` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 81.9 KiB | [postgresql-18-kafka-fdw_0.0.3-2PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-kafka-fdw` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 80.5 KiB | [postgresql-18-kafka-fdw_0.0.3-2PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PIGSTY~resolute_arm64.deb) |
+| `kafka_fdw_18` | `0.0.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 86.0 KiB | [kafka_fdw_18-0.0.3-2.git20251030.8615082PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/kafka_fdw_18-0.0.3-2.git20251030.8615082PGSTY.el8.x86_64.rpm) |
+| `kafka_fdw_18` | `0.0.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 84.0 KiB | [kafka_fdw_18-0.0.3-2.git20251030.8615082PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/kafka_fdw_18-0.0.3-2.git20251030.8615082PGSTY.el8.aarch64.rpm) |
+| `kafka_fdw_18` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 87.1 KiB | [kafka_fdw_18-0.0.3-3PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/kafka_fdw_18-0.0.3-3PGSTY.el9.x86_64.rpm) |
+| `kafka_fdw_18` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 86.0 KiB | [kafka_fdw_18-0.0.3-3PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/kafka_fdw_18-0.0.3-3PGSTY.el9.aarch64.rpm) |
+| `kafka_fdw_18` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 88.3 KiB | [kafka_fdw_18-0.0.3-3PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/kafka_fdw_18-0.0.3-3PGSTY.el10.x86_64.rpm) |
+| `kafka_fdw_18` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 87.1 KiB | [kafka_fdw_18-0.0.3-3PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/kafka_fdw_18-0.0.3-3PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-kafka-fdw` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 79.2 KiB | [postgresql-18-kafka-fdw_0.0.3-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-kafka-fdw` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 77.0 KiB | [postgresql-18-kafka-fdw_0.0.3-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-kafka-fdw` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 79.3 KiB | [postgresql-18-kafka-fdw_0.0.3-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PGSTY~trixie_amd64.deb) |
+| `postgresql-18-kafka-fdw` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 77.5 KiB | [postgresql-18-kafka-fdw_0.0.3-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PGSTY~trixie_arm64.deb) |
+| `postgresql-18-kafka-fdw` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 85.2 KiB | [postgresql-18-kafka-fdw_0.0.3-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PGSTY~jammy_amd64.deb) |
+| `postgresql-18-kafka-fdw` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 83.8 KiB | [postgresql-18-kafka-fdw_0.0.3-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PGSTY~jammy_arm64.deb) |
+| `postgresql-18-kafka-fdw` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 82.7 KiB | [postgresql-18-kafka-fdw_0.0.3-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PGSTY~noble_amd64.deb) |
+| `postgresql-18-kafka-fdw` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 81.3 KiB | [postgresql-18-kafka-fdw_0.0.3-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PGSTY~noble_arm64.deb) |
+| `postgresql-18-kafka-fdw` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 82.2 KiB | [postgresql-18-kafka-fdw_0.0.3-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PGSTY~resolute_amd64.deb) |
+| `postgresql-18-kafka-fdw` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 80.7 KiB | [postgresql-18-kafka-fdw_0.0.3-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-18-kafka-fdw_0.0.3-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -91,22 +114,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `kafka_fdw_17` | `0.0.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 34.6 KiB | [kafka_fdw_17-0.0.3-2PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/kafka_fdw_17-0.0.3-2PIGSTY.el8.x86_64.rpm) |
-| `kafka_fdw_17` | `0.0.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 33.4 KiB | [kafka_fdw_17-0.0.3-2PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/kafka_fdw_17-0.0.3-2PIGSTY.el8.aarch64.rpm) |
-| `kafka_fdw_17` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 33.5 KiB | [kafka_fdw_17-0.0.3-2PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/kafka_fdw_17-0.0.3-2PIGSTY.el9.x86_64.rpm) |
-| `kafka_fdw_17` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 33.0 KiB | [kafka_fdw_17-0.0.3-2PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/kafka_fdw_17-0.0.3-2PIGSTY.el9.aarch64.rpm) |
-| `kafka_fdw_17` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 34.5 KiB | [kafka_fdw_17-0.0.3-2PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/kafka_fdw_17-0.0.3-2PIGSTY.el10.x86_64.rpm) |
-| `kafka_fdw_17` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 33.9 KiB | [kafka_fdw_17-0.0.3-2PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/kafka_fdw_17-0.0.3-2PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-kafka-fdw` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 78.8 KiB | [postgresql-17-kafka-fdw_0.0.3-2PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-kafka-fdw` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 76.6 KiB | [postgresql-17-kafka-fdw_0.0.3-2PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-kafka-fdw` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 78.8 KiB | [postgresql-17-kafka-fdw_0.0.3-2PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PIGSTY~trixie_amd64.deb) |
-| `postgresql-17-kafka-fdw` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 77.0 KiB | [postgresql-17-kafka-fdw_0.0.3-2PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PIGSTY~trixie_arm64.deb) |
-| `postgresql-17-kafka-fdw` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 106.0 KiB | [postgresql-17-kafka-fdw_0.0.3-2PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-kafka-fdw` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 104.5 KiB | [postgresql-17-kafka-fdw_0.0.3-2PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-kafka-fdw` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 82.2 KiB | [postgresql-17-kafka-fdw_0.0.3-2PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PIGSTY~noble_amd64.deb) |
-| `postgresql-17-kafka-fdw` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 80.9 KiB | [postgresql-17-kafka-fdw_0.0.3-2PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PIGSTY~noble_arm64.deb) |
-| `postgresql-17-kafka-fdw` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 81.7 KiB | [postgresql-17-kafka-fdw_0.0.3-2PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PIGSTY~resolute_amd64.deb) |
-| `postgresql-17-kafka-fdw` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 80.3 KiB | [postgresql-17-kafka-fdw_0.0.3-2PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PIGSTY~resolute_arm64.deb) |
+| `kafka_fdw_17` | `0.0.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 85.9 KiB | [kafka_fdw_17-0.0.3-2.git20251030.8615082PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/kafka_fdw_17-0.0.3-2.git20251030.8615082PGSTY.el8.x86_64.rpm) |
+| `kafka_fdw_17` | `0.0.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 83.9 KiB | [kafka_fdw_17-0.0.3-2.git20251030.8615082PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/kafka_fdw_17-0.0.3-2.git20251030.8615082PGSTY.el8.aarch64.rpm) |
+| `kafka_fdw_17` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 87.0 KiB | [kafka_fdw_17-0.0.3-3PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/kafka_fdw_17-0.0.3-3PGSTY.el9.x86_64.rpm) |
+| `kafka_fdw_17` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 85.9 KiB | [kafka_fdw_17-0.0.3-3PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/kafka_fdw_17-0.0.3-3PGSTY.el9.aarch64.rpm) |
+| `kafka_fdw_17` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 88.0 KiB | [kafka_fdw_17-0.0.3-3PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/kafka_fdw_17-0.0.3-3PGSTY.el10.x86_64.rpm) |
+| `kafka_fdw_17` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 87.0 KiB | [kafka_fdw_17-0.0.3-3PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/kafka_fdw_17-0.0.3-3PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-kafka-fdw` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 79.0 KiB | [postgresql-17-kafka-fdw_0.0.3-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-kafka-fdw` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 76.8 KiB | [postgresql-17-kafka-fdw_0.0.3-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-kafka-fdw` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 79.0 KiB | [postgresql-17-kafka-fdw_0.0.3-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PGSTY~trixie_amd64.deb) |
+| `postgresql-17-kafka-fdw` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 77.2 KiB | [postgresql-17-kafka-fdw_0.0.3-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PGSTY~trixie_arm64.deb) |
+| `postgresql-17-kafka-fdw` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 106.2 KiB | [postgresql-17-kafka-fdw_0.0.3-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PGSTY~jammy_amd64.deb) |
+| `postgresql-17-kafka-fdw` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 104.8 KiB | [postgresql-17-kafka-fdw_0.0.3-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PGSTY~jammy_arm64.deb) |
+| `postgresql-17-kafka-fdw` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 82.4 KiB | [postgresql-17-kafka-fdw_0.0.3-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PGSTY~noble_amd64.deb) |
+| `postgresql-17-kafka-fdw` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 81.1 KiB | [postgresql-17-kafka-fdw_0.0.3-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PGSTY~noble_arm64.deb) |
+| `postgresql-17-kafka-fdw` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 82.0 KiB | [postgresql-17-kafka-fdw_0.0.3-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PGSTY~resolute_amd64.deb) |
+| `postgresql-17-kafka-fdw` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 80.6 KiB | [postgresql-17-kafka-fdw_0.0.3-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-17-kafka-fdw_0.0.3-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -114,22 +137,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `kafka_fdw_16` | `0.0.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 37.0 KiB | [kafka_fdw_16-0.0.3-2PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/kafka_fdw_16-0.0.3-2PIGSTY.el8.x86_64.rpm) |
-| `kafka_fdw_16` | `0.0.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 35.4 KiB | [kafka_fdw_16-0.0.3-2PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/kafka_fdw_16-0.0.3-2PIGSTY.el8.aarch64.rpm) |
-| `kafka_fdw_16` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 36.0 KiB | [kafka_fdw_16-0.0.3-2PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/kafka_fdw_16-0.0.3-2PIGSTY.el9.x86_64.rpm) |
-| `kafka_fdw_16` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 35.2 KiB | [kafka_fdw_16-0.0.3-2PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/kafka_fdw_16-0.0.3-2PIGSTY.el9.aarch64.rpm) |
-| `kafka_fdw_16` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 36.8 KiB | [kafka_fdw_16-0.0.3-2PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/kafka_fdw_16-0.0.3-2PIGSTY.el10.x86_64.rpm) |
-| `kafka_fdw_16` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 36.1 KiB | [kafka_fdw_16-0.0.3-2PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/kafka_fdw_16-0.0.3-2PIGSTY.el10.aarch64.rpm) |
-| `postgresql-16-kafka-fdw` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 84.4 KiB | [postgresql-16-kafka-fdw_0.0.3-2PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PIGSTY~bookworm_amd64.deb) |
-| `postgresql-16-kafka-fdw` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 81.9 KiB | [postgresql-16-kafka-fdw_0.0.3-2PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PIGSTY~bookworm_arm64.deb) |
-| `postgresql-16-kafka-fdw` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 84.4 KiB | [postgresql-16-kafka-fdw_0.0.3-2PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PIGSTY~trixie_amd64.deb) |
-| `postgresql-16-kafka-fdw` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 82.3 KiB | [postgresql-16-kafka-fdw_0.0.3-2PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PIGSTY~trixie_arm64.deb) |
-| `postgresql-16-kafka-fdw` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 112.0 KiB | [postgresql-16-kafka-fdw_0.0.3-2PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PIGSTY~jammy_amd64.deb) |
-| `postgresql-16-kafka-fdw` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 110.1 KiB | [postgresql-16-kafka-fdw_0.0.3-2PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PIGSTY~jammy_arm64.deb) |
-| `postgresql-16-kafka-fdw` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 88.1 KiB | [postgresql-16-kafka-fdw_0.0.3-2PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PIGSTY~noble_amd64.deb) |
-| `postgresql-16-kafka-fdw` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 86.9 KiB | [postgresql-16-kafka-fdw_0.0.3-2PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PIGSTY~noble_arm64.deb) |
-| `postgresql-16-kafka-fdw` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 87.5 KiB | [postgresql-16-kafka-fdw_0.0.3-2PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PIGSTY~resolute_amd64.deb) |
-| `postgresql-16-kafka-fdw` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 86.4 KiB | [postgresql-16-kafka-fdw_0.0.3-2PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PIGSTY~resolute_arm64.deb) |
+| `kafka_fdw_16` | `0.0.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 92.2 KiB | [kafka_fdw_16-0.0.3-2.git20251030.8615082PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/kafka_fdw_16-0.0.3-2.git20251030.8615082PGSTY.el8.x86_64.rpm) |
+| `kafka_fdw_16` | `0.0.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 89.7 KiB | [kafka_fdw_16-0.0.3-2.git20251030.8615082PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/kafka_fdw_16-0.0.3-2.git20251030.8615082PGSTY.el8.aarch64.rpm) |
+| `kafka_fdw_16` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 93.6 KiB | [kafka_fdw_16-0.0.3-3PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/kafka_fdw_16-0.0.3-3PGSTY.el9.x86_64.rpm) |
+| `kafka_fdw_16` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 92.0 KiB | [kafka_fdw_16-0.0.3-3PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/kafka_fdw_16-0.0.3-3PGSTY.el9.aarch64.rpm) |
+| `kafka_fdw_16` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 94.6 KiB | [kafka_fdw_16-0.0.3-3PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/kafka_fdw_16-0.0.3-3PGSTY.el10.x86_64.rpm) |
+| `kafka_fdw_16` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 93.0 KiB | [kafka_fdw_16-0.0.3-3PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/kafka_fdw_16-0.0.3-3PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-kafka-fdw` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 84.8 KiB | [postgresql-16-kafka-fdw_0.0.3-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-kafka-fdw` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 82.4 KiB | [postgresql-16-kafka-fdw_0.0.3-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-kafka-fdw` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 84.8 KiB | [postgresql-16-kafka-fdw_0.0.3-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PGSTY~trixie_amd64.deb) |
+| `postgresql-16-kafka-fdw` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 82.7 KiB | [postgresql-16-kafka-fdw_0.0.3-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PGSTY~trixie_arm64.deb) |
+| `postgresql-16-kafka-fdw` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 112.5 KiB | [postgresql-16-kafka-fdw_0.0.3-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PGSTY~jammy_amd64.deb) |
+| `postgresql-16-kafka-fdw` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 110.7 KiB | [postgresql-16-kafka-fdw_0.0.3-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PGSTY~jammy_arm64.deb) |
+| `postgresql-16-kafka-fdw` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 88.5 KiB | [postgresql-16-kafka-fdw_0.0.3-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PGSTY~noble_amd64.deb) |
+| `postgresql-16-kafka-fdw` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 87.2 KiB | [postgresql-16-kafka-fdw_0.0.3-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PGSTY~noble_arm64.deb) |
+| `postgresql-16-kafka-fdw` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 88.0 KiB | [postgresql-16-kafka-fdw_0.0.3-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PGSTY~resolute_amd64.deb) |
+| `postgresql-16-kafka-fdw` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 86.9 KiB | [postgresql-16-kafka-fdw_0.0.3-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-16-kafka-fdw_0.0.3-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -137,45 +160,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `kafka_fdw_15` | `0.0.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 37.3 KiB | [kafka_fdw_15-0.0.3-2PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/kafka_fdw_15-0.0.3-2PIGSTY.el8.x86_64.rpm) |
-| `kafka_fdw_15` | `0.0.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 35.6 KiB | [kafka_fdw_15-0.0.3-2PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/kafka_fdw_15-0.0.3-2PIGSTY.el8.aarch64.rpm) |
-| `kafka_fdw_15` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 36.6 KiB | [kafka_fdw_15-0.0.3-2PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/kafka_fdw_15-0.0.3-2PIGSTY.el9.x86_64.rpm) |
-| `kafka_fdw_15` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 35.9 KiB | [kafka_fdw_15-0.0.3-2PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/kafka_fdw_15-0.0.3-2PIGSTY.el9.aarch64.rpm) |
-| `kafka_fdw_15` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 37.4 KiB | [kafka_fdw_15-0.0.3-2PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/kafka_fdw_15-0.0.3-2PIGSTY.el10.x86_64.rpm) |
-| `kafka_fdw_15` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 36.8 KiB | [kafka_fdw_15-0.0.3-2PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/kafka_fdw_15-0.0.3-2PIGSTY.el10.aarch64.rpm) |
-| `postgresql-15-kafka-fdw` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 84.3 KiB | [postgresql-15-kafka-fdw_0.0.3-2PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PIGSTY~bookworm_amd64.deb) |
-| `postgresql-15-kafka-fdw` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 81.8 KiB | [postgresql-15-kafka-fdw_0.0.3-2PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PIGSTY~bookworm_arm64.deb) |
-| `postgresql-15-kafka-fdw` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 84.4 KiB | [postgresql-15-kafka-fdw_0.0.3-2PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PIGSTY~trixie_amd64.deb) |
-| `postgresql-15-kafka-fdw` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 82.2 KiB | [postgresql-15-kafka-fdw_0.0.3-2PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PIGSTY~trixie_arm64.deb) |
-| `postgresql-15-kafka-fdw` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 111.7 KiB | [postgresql-15-kafka-fdw_0.0.3-2PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PIGSTY~jammy_amd64.deb) |
-| `postgresql-15-kafka-fdw` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 109.8 KiB | [postgresql-15-kafka-fdw_0.0.3-2PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PIGSTY~jammy_arm64.deb) |
-| `postgresql-15-kafka-fdw` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 88.2 KiB | [postgresql-15-kafka-fdw_0.0.3-2PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PIGSTY~noble_amd64.deb) |
-| `postgresql-15-kafka-fdw` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 87.0 KiB | [postgresql-15-kafka-fdw_0.0.3-2PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PIGSTY~noble_arm64.deb) |
-| `postgresql-15-kafka-fdw` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 87.5 KiB | [postgresql-15-kafka-fdw_0.0.3-2PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PIGSTY~resolute_amd64.deb) |
-| `postgresql-15-kafka-fdw` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 86.4 KiB | [postgresql-15-kafka-fdw_0.0.3-2PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PIGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `kafka_fdw_14` | `0.0.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 37.3 KiB | [kafka_fdw_14-0.0.3-2PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/kafka_fdw_14-0.0.3-2PIGSTY.el8.x86_64.rpm) |
-| `kafka_fdw_14` | `0.0.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 35.6 KiB | [kafka_fdw_14-0.0.3-2PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/kafka_fdw_14-0.0.3-2PIGSTY.el8.aarch64.rpm) |
-| `kafka_fdw_14` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 36.6 KiB | [kafka_fdw_14-0.0.3-2PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/kafka_fdw_14-0.0.3-2PIGSTY.el9.x86_64.rpm) |
-| `kafka_fdw_14` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 35.9 KiB | [kafka_fdw_14-0.0.3-2PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/kafka_fdw_14-0.0.3-2PIGSTY.el9.aarch64.rpm) |
-| `kafka_fdw_14` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 37.4 KiB | [kafka_fdw_14-0.0.3-2PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/kafka_fdw_14-0.0.3-2PIGSTY.el10.x86_64.rpm) |
-| `kafka_fdw_14` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 36.9 KiB | [kafka_fdw_14-0.0.3-2PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/kafka_fdw_14-0.0.3-2PIGSTY.el10.aarch64.rpm) |
-| `postgresql-14-kafka-fdw` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 84.3 KiB | [postgresql-14-kafka-fdw_0.0.3-2PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-14-kafka-fdw_0.0.3-2PIGSTY~bookworm_amd64.deb) |
-| `postgresql-14-kafka-fdw` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 81.6 KiB | [postgresql-14-kafka-fdw_0.0.3-2PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-14-kafka-fdw_0.0.3-2PIGSTY~bookworm_arm64.deb) |
-| `postgresql-14-kafka-fdw` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 84.3 KiB | [postgresql-14-kafka-fdw_0.0.3-2PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-14-kafka-fdw_0.0.3-2PIGSTY~trixie_amd64.deb) |
-| `postgresql-14-kafka-fdw` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 82.2 KiB | [postgresql-14-kafka-fdw_0.0.3-2PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-14-kafka-fdw_0.0.3-2PIGSTY~trixie_arm64.deb) |
-| `postgresql-14-kafka-fdw` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 111.7 KiB | [postgresql-14-kafka-fdw_0.0.3-2PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-14-kafka-fdw_0.0.3-2PIGSTY~jammy_amd64.deb) |
-| `postgresql-14-kafka-fdw` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 109.9 KiB | [postgresql-14-kafka-fdw_0.0.3-2PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-14-kafka-fdw_0.0.3-2PIGSTY~jammy_arm64.deb) |
-| `postgresql-14-kafka-fdw` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 88.1 KiB | [postgresql-14-kafka-fdw_0.0.3-2PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-14-kafka-fdw_0.0.3-2PIGSTY~noble_amd64.deb) |
-| `postgresql-14-kafka-fdw` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 86.9 KiB | [postgresql-14-kafka-fdw_0.0.3-2PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-14-kafka-fdw_0.0.3-2PIGSTY~noble_arm64.deb) |
-| `postgresql-14-kafka-fdw` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 87.4 KiB | [postgresql-14-kafka-fdw_0.0.3-2PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-14-kafka-fdw_0.0.3-2PIGSTY~resolute_amd64.deb) |
-| `postgresql-14-kafka-fdw` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 86.3 KiB | [postgresql-14-kafka-fdw_0.0.3-2PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-14-kafka-fdw_0.0.3-2PIGSTY~resolute_arm64.deb) |
+| `kafka_fdw_15` | `0.0.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 92.1 KiB | [kafka_fdw_15-0.0.3-2.git20251030.8615082PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/kafka_fdw_15-0.0.3-2.git20251030.8615082PGSTY.el8.x86_64.rpm) |
+| `kafka_fdw_15` | `0.0.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 89.4 KiB | [kafka_fdw_15-0.0.3-2.git20251030.8615082PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/kafka_fdw_15-0.0.3-2.git20251030.8615082PGSTY.el8.aarch64.rpm) |
+| `kafka_fdw_15` | `0.0.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 93.8 KiB | [kafka_fdw_15-0.0.3-3PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/kafka_fdw_15-0.0.3-3PGSTY.el9.x86_64.rpm) |
+| `kafka_fdw_15` | `0.0.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 92.1 KiB | [kafka_fdw_15-0.0.3-3PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/kafka_fdw_15-0.0.3-3PGSTY.el9.aarch64.rpm) |
+| `kafka_fdw_15` | `0.0.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 94.7 KiB | [kafka_fdw_15-0.0.3-3PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/kafka_fdw_15-0.0.3-3PGSTY.el10.x86_64.rpm) |
+| `kafka_fdw_15` | `0.0.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 93.1 KiB | [kafka_fdw_15-0.0.3-3PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/kafka_fdw_15-0.0.3-3PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-kafka-fdw` | `0.0.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 84.7 KiB | [postgresql-15-kafka-fdw_0.0.3-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-kafka-fdw` | `0.0.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 82.3 KiB | [postgresql-15-kafka-fdw_0.0.3-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-kafka-fdw` | `0.0.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 84.8 KiB | [postgresql-15-kafka-fdw_0.0.3-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PGSTY~trixie_amd64.deb) |
+| `postgresql-15-kafka-fdw` | `0.0.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 82.7 KiB | [postgresql-15-kafka-fdw_0.0.3-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PGSTY~trixie_arm64.deb) |
+| `postgresql-15-kafka-fdw` | `0.0.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 112.2 KiB | [postgresql-15-kafka-fdw_0.0.3-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PGSTY~jammy_amd64.deb) |
+| `postgresql-15-kafka-fdw` | `0.0.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 110.3 KiB | [postgresql-15-kafka-fdw_0.0.3-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PGSTY~jammy_arm64.deb) |
+| `postgresql-15-kafka-fdw` | `0.0.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 88.7 KiB | [postgresql-15-kafka-fdw_0.0.3-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PGSTY~noble_amd64.deb) |
+| `postgresql-15-kafka-fdw` | `0.0.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 87.3 KiB | [postgresql-15-kafka-fdw_0.0.3-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PGSTY~noble_arm64.deb) |
+| `postgresql-15-kafka-fdw` | `0.0.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 87.9 KiB | [postgresql-15-kafka-fdw_0.0.3-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PGSTY~resolute_amd64.deb) |
+| `postgresql-15-kafka-fdw` | `0.0.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 86.9 KiB | [postgresql-15-kafka-fdw_0.0.3-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/k/kafka-fdw/postgresql-15-kafka-fdw_0.0.3-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -184,7 +184,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/adjust/kafka_fdw" title="Repository" icon="github" subtitle="github.com/adjust/kafka_fdw" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="kafka_fdw-0.0.3+git20251030.8615082.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/kafka_fdw-0.0.3+git20251030.8615082.tar.gz" title="Source file" icon="clipboard-list" subtitle="kafka_fdw-0.0.3+git20251030.8615082.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -204,13 +204,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install kafka_fdw;		# install via package name, for the active PG version
+pig install kafka_fdw;		# install by package name
 
+pig install kafka_fdw -v 19;   # install for PG 19
 pig install kafka_fdw -v 18;   # install for PG 18
 pig install kafka_fdw -v 17;   # install for PG 17
 pig install kafka_fdw -v 16;   # install for PG 16
 pig install kafka_fdw -v 15;   # install for PG 15
-pig install kafka_fdw -v 14;   # install for PG 14
 
 ```
 

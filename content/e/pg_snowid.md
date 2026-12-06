@@ -1,0 +1,73 @@
+---
+title: "pg_snowid"
+linkTitle: "pg_snowid"
+description: "Generate thread-safe, time-sorted Snowflake-like IDs in PostgreSQL"
+weight: 100925
+pgext_generated: true
+categories: ["FUNC"]
+languages: ["Rust"]
+licenses: ["MIT"]
+page_width: full
+---
+
+[**pg_snowid**](https://github.com/rixlhq/snowid-postgres) · Generate thread-safe, time-sorted Snowflake-like IDs in PostgreSQL
+
+
+## Overview
+
+|    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
+|:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
+| **100925** | {{< badge content="pg_snowid" link="https://github.com/rixlhq/snowid-postgres" >}} | {{< ext "pg_snowid" >}} | `3.3.0` | {{< category "FUNC" >}} | {{< license "MIT" >}} | {{< language "Rust" >}} |
+{.wide .expand}
+
+PostgreSQL · 18, 19
+
+
+## Usage
+
+Sources:
+
+- [Official README](https://github.com/rixlhq/snowid-postgres/blob/dc9657255736792bfe2504885032225d174c732e/README.md)
+- [Extension control file](https://github.com/rixlhq/snowid-postgres/blob/dc9657255736792bfe2504885032225d174c732e/pg_snowid.control)
+- [Function and shared-memory implementation](https://github.com/rixlhq/snowid-postgres/blob/dc9657255736792bfe2504885032225d174c732e/src/lib.rs)
+
+pg_snowid generates time-ordered 64-bit Snowflake-like identifiers and compact Base62 representations in PostgreSQL. It keeps per-key generators in shared memory and needs a distinct node ID for each PostgreSQL instance in a distributed deployment.
+
+### Core Workflow
+
+Add `pg_snowid` to `shared_preload_libraries`, restart PostgreSQL, create the extension, and set the node before generating any ID:
+
+
+```sql
+CREATE EXTENSION pg_snowid;
+
+SELECT snowid_set_node(5::smallint);
+
+CREATE TABLE event (
+  id bigint PRIMARY KEY DEFAULT snowid_generate(1::oid),
+  payload jsonb NOT NULL
+);
+
+INSERT INTO event(payload) VALUES ('{"kind":"created"}');
+SELECT id, snowid_get_timestamp(id) FROM event;
+```
+
+The generator key passed to `snowid_generate` is an integer-like OID value. Keep a stable, documented key per ID domain; it selects shared generator state but is not encoded in the resulting ID.
+
+### Important Objects
+
+- `snowid_set_node` sets node ID 0 through 1023 before any generator is created; the default is 1.
+- `snowid_get_node` returns the active node ID.
+- `snowid_generate` and `snowid_generate_base62` generate one numeric or Base62 ID.
+- `snowid_try_generate` and `snowid_try_generate_base62` return null instead of moving logical time ahead.
+- `snowid_generate_batch` and `snowid_try_generate_batch` reserve up to 100,000 IDs.
+- `snowid_get_timestamp` and `snowid_get_timestamp_base62` extract the millisecond timestamp.
+- `snowid_stats` reports node and generator state.
+
+### Operational Notes
+
+Under sustained load, normal generation advances a logical timestamp rather than waiting, so an embedded timestamp can be ahead of wall-clock time. The try variants preserve wall-clock behavior but may return null or a short batch. Node ID is not derived automatically; reusing it across instances risks collisions, and changing it after a generator exists requires a PostgreSQL restart. Separate generator keys are independent and the key is absent from the bit layout, so do not assume global uniqueness across keys without an application-level test and constraint strategy.
+
+### Version 3.3.0
+
+Version3.3.0 moves to pgrx0.20.1 and supports PostgreSQL18 and19. Install the binary for the selected major and restart to replace the preloaded module. Inspect available SQL upgrade paths before altering an existing installation; the release version alone does not prove an upgrade script exists. Preserve the node-ID and generator-key policy across failover.

@@ -5,17 +5,14 @@
 {{- $cats := partialCached "pgext/categories.html" "categories" -}}
 
 <section class="pgx-hero pgx-wrap">
-  <p class="pgx-eyebrow">{{ cond $zh "pgext.cloud · PostgreSQL 的一切可能" "pgext.cloud · everything postgresql can become" }}</p>
   <h1>{{ if $zh }}<em>PostgreSQL</em> 扩展目录{{ else }}The <em>PostgreSQL</em> Extension Catalog{{ end }}</h1>
   <p class="pgx-hero-sub">
     {{- /* Kept on one line: a template newline inside Chinese text renders as a
          visible space between the two characters it falls between. */ -}}
     {{- if $zh -}}
-      检索 <b>{{ lang.FormatNumberCustom 0 $s.all }}</b> 个 PostgreSQL 扩展的能力，以及其中 <b>{{ lang.FormatNumberCustom 0 $s.packaged }}</b> 个在 <b>{{ $s.targets }}</b> 个 Linux 平台上的可用性。
+      查阅 <b>{{ lang.FormatNumberCustom 0 $s.all }}</b> 个扩展的用法，并核对其中 <b>{{ lang.FormatNumberCustom 0 $s.packaged }}</b> 个已打包扩展在 <b>{{ $s.targets }}</b> 个 Linux 平台上的可用版本。
     {{- else -}}
-      Explore the superpowers of <b>{{ lang.FormatNumberCustom 0 $s.all }}</b> PostgreSQL
-      extensions, and the availability of <b>{{ lang.FormatNumberCustom 0 $s.packaged }}</b>
-      extension artifacts across <b>{{ $s.targets }}</b> Linux platforms.
+      Read usage guides for <b>{{ lang.FormatNumberCustom 0 $s.all }}</b> extensions and check which versions of the <b>{{ lang.FormatNumberCustom 0 $s.packaged }}</b> packaged extensions are available across <b>{{ $s.targets }}</b> Linux platforms.
     {{- end -}}
   </p>
   <ul class="pgx-hero-stats">
@@ -87,7 +84,7 @@
       </a>
       <div class="pgx-facet-values">
         <button type="button" class="pgx-fbtn any" data-facet="pg" data-value="" aria-pressed="true">{{ cond $zh "全部" "Any" }}</button>
-        {{- range slice 18 17 16 15 14 }}
+        {{- range $data.pgs }}
         <button type="button" class="pgx-fbtn" data-facet="pg" data-value="{{ . }}" aria-pressed="false">PG{{ . }}</button>
         {{- end }}
       </div>

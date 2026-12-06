@@ -1,0 +1,76 @@
+---
+title: "pg_ripple"
+linkTitle: "pg_ripple"
+description: "在 PostgreSQL 18 内提供支持 SPARQL、SHACL、Datalog 推理、联邦查询与图分析的 RDF 知识图谱引擎。"
+weight: 101085
+pgext_generated: true
+categories: ["FEAT"]
+languages: ["Rust"]
+licenses: ["Apache-2.0"]
+page_width: full
+---
+
+[**pg_ripple**](https://github.com/trickle-labs/pg-ripple) · 在 PostgreSQL 18 内提供支持 SPARQL、SHACL、Datalog 推理、联邦查询与图分析的 RDF 知识图谱引擎。
+
+
+## 概览
+
+| ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
+|:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
+| **101085** | {{< badge content="pg_ripple" link="https://github.com/trickle-labs/pg-ripple" >}} | {{< ext "pg_ripple" >}} | `0.136.0` | {{< category "FEAT" >}} | {{< license "Apache-2.0" >}} | {{< language "Rust" >}} |
+{.wide .expand}
+
+PostgreSQL · 18
+
+
+## 用法
+
+来源：
+
+- [官方安装指南](https://github.com/trickle-labs/pg-ripple/blob/57bc06d7790f7337341027790a1775e268f0a58a/docs/src/getting-started/installation.md)
+- [官方五分钟教程](https://github.com/trickle-labs/pg-ripple/blob/57bc06d7790f7337341027790a1775e268f0a58a/docs/src/getting-started/hello-world.md)
+- [官方扩展控制文件](https://github.com/trickle-labs/pg-ripple/blob/57bc06d7790f7337341027790a1775e268f0a58a/pg_ripple.control)
+
+`pg_ripple` 是面向 PostgreSQL 18 的 RDF 知识图谱引擎，支持 SPARQL 查询、SHACL 校验、Datalog 推理、联邦查询与图分析。图数据存储在 PostgreSQL 内；本次复核的版本为 `0.136.0`，安装需要超级用户。
+
+### 核心流程
+
+HTAP 合并工作进程和共享内存字典缓存要求预加载。将扩展名追加到现有的 `shared_preload_libraries` 列表并重启 PostgreSQL，然后运行以下 SQL。
+
+```sql
+CREATE EXTENSION pg_ripple;
+
+SELECT pg_ripple.register_prefix('ex', 'http://example.org/');
+SELECT pg_ripple.register_prefix('foaf', 'http://xmlns.com/foaf/0.1/');
+
+SELECT pg_ripple.load_turtle('
+  @prefix ex: <http://example.org/> .
+  @prefix foaf: <http://xmlns.com/foaf/0.1/> .
+  ex:alice foaf:name "Alice" .
+  ex:bob foaf:name "Bob" .
+');
+
+SELECT *
+FROM pg_ripple.sparql('
+  PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+  SELECT ?person ?name WHERE {
+    ?person foaf:name ?name .
+  }
+');
+```
+
+`load_turtle` 返回加载的三元组数量。`sparql` 每行返回一个 JSONB 对象，以查询变量为键。
+
+### 主要 SQL 接口
+
+- `register_prefix` 管理短命名空间前缀。
+- `insert_triple`、`delete_triple` 与 `triple_count` 提供直接的三元组操作和基本检查。
+- `load_turtle` 加载 Turtle 文档；命名图 API 可分隔租户或数据来源。
+- `sparql` 及其解释和游标变体从 SQL 执行图查询。
+- SHACL、Datalog、推理、向量/混合搜索、订阅、导出和管理 API 分别作为独立功能组提供文档。
+
+### 运维边界
+
+这一源码版本面向 PostgreSQL `18`，不能假设兼容更早的大版本。扩展会创建内部模式和按谓词划分的存储，包括 delta、main 与 tombstone 关系。应使用公开函数，不要直接修改内部对象。基本调用可以按需加载动态库，但生产级 HTAP 与共享内存功能需要 `shared_preload_libraries` 和重启。
+
+这个宽广且快速演进的 API 必须按版本使用。应固定扩展及所有 HTTP 或 relay 配套组件的版本，验证备份恢复与升级，并在公开端点或远端数据源前检查安全和对外联邦设置。

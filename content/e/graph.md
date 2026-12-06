@@ -3,14 +3,16 @@ title: "graph"
 linkTitle: "graph"
 description: "Graph database capabilities for PostgreSQL"
 weight: 2630
+pgext_generated: true
 categories: ["FEAT"]
+packaged: true
 languages: ["Rust"]
 licenses: ["Apache-2.0"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pggraph**](https://github.com/evokoa/pggraph) : Graph database capabilities for PostgreSQL
+[**pggraph**](https://github.com/evokoa/pggraph) · Graph database capabilities for PostgreSQL
 
 
 ## Overview
@@ -39,54 +41,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.2.1` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pggraph` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.2.1` | {{< bg "18" "pggraph_18" "green" >}} {{< bg "17" "pggraph_17" "green" >}} {{< bg "16" "pggraph_16" "green" >}} {{< bg "15" "pggraph_15" "green" >}} {{< bg "14" "pggraph_14" "green" >}} | `pggraph_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.2.1` | {{< bg "18" "postgresql-18-pggraph" "green" >}} {{< bg "17" "postgresql-17-pggraph" "green" >}} {{< bg "16" "postgresql-16-pggraph" "green" >}} {{< bg "15" "postgresql-15-pggraph" "green" >}} {{< bg "14" "postgresql-14-pggraph" "green" >}} | `postgresql-$v-pggraph` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.2.1` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pggraph` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.2.1` | {{< bg "19" "pggraph_19" "green" >}} {{< bg "18" "pggraph_18" "green" >}} {{< bg "17" "pggraph_17" "green" >}} {{< bg "16" "pggraph_16" "green" >}} {{< bg "15" "pggraph_15" "green" >}} | `pggraph_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.2.1` | {{< bg "19" "postgresql-19-pggraph" "green" >}} {{< bg "18" "postgresql-18-pggraph" "green" >}} {{< bg "17" "postgresql-17-pggraph" "green" >}} {{< bg "16" "postgresql-16-pggraph" "green" >}} {{< bg "15" "postgresql-15-pggraph" "green" >}} | `postgresql-$v-pggraph` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-14-pggraph : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-14-pggraph : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-14-pggraph : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-14-pggraph : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-14-pggraph : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-14-pggraph : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-14-pggraph : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-14-pggraph : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-14-pggraph : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-14-pggraph : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pggraph_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pggraph_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "pggraph_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-19-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-19-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-19-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-19-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-19-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-19-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-19-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-19-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-19-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-19-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-18-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-17-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-16-pggraph : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.2.1" "postgresql-15-pggraph : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pggraph_19` | `1.2.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.5 MiB | [pggraph_19-1.2.1-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pggraph_19-1.2.1-2PGSTY.el9.x86_64.rpm) |
+| `pggraph_19` | `1.2.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.2 MiB | [pggraph_19-1.2.1-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pggraph_19-1.2.1-2PGSTY.el9.aarch64.rpm) |
+| `pggraph_19` | `1.2.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.5 MiB | [pggraph_19-1.2.1-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pggraph_19-1.2.1-2PGSTY.el10.x86_64.rpm) |
+| `pggraph_19` | `1.2.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.2 MiB | [pggraph_19-1.2.1-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pggraph_19-1.2.1-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-pggraph` | `1.2.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.2 MiB | [postgresql-19-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-pggraph` | `1.2.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.7 MiB | [postgresql-19-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-pggraph` | `1.2.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.2 MiB | [postgresql-19-pggraph_1.2.1-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~trixie_amd64.deb) |
+| `postgresql-19-pggraph` | `1.2.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.7 MiB | [postgresql-19-pggraph_1.2.1-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~trixie_arm64.deb) |
+| `postgresql-19-pggraph` | `1.2.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.5 MiB | [postgresql-19-pggraph_1.2.1-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~jammy_amd64.deb) |
+| `postgresql-19-pggraph` | `1.2.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.2 MiB | [postgresql-19-pggraph_1.2.1-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~jammy_arm64.deb) |
+| `postgresql-19-pggraph` | `1.2.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.5 MiB | [postgresql-19-pggraph_1.2.1-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~noble_amd64.deb) |
+| `postgresql-19-pggraph` | `1.2.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.2 MiB | [postgresql-19-pggraph_1.2.1-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~noble_arm64.deb) |
+| `postgresql-19-pggraph` | `1.2.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.4 MiB | [postgresql-19-pggraph_1.2.1-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~resolute_amd64.deb) |
+| `postgresql-19-pggraph` | `1.2.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.2 MiB | [postgresql-19-pggraph_1.2.1-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-19-pggraph_1.2.1-2PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pggraph_18` | `1.2.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.3 MiB | [pggraph_18-1.2.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pggraph_18-1.2.1-1PGSTY.el8.x86_64.rpm) |
 | `pggraph_18` | `1.2.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 3.5 MiB | [pggraph_18-1.2.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pggraph_18-1.2.1-1PGSTY.el8.aarch64.rpm) |
-| `pggraph_18` | `1.2.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.2 MiB | [pggraph_18-1.2.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pggraph_18-1.2.1-1PGSTY.el9.x86_64.rpm) |
-| `pggraph_18` | `1.2.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.7 MiB | [pggraph_18-1.2.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pggraph_18-1.2.1-1PGSTY.el9.aarch64.rpm) |
-| `pggraph_18` | `1.2.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.2 MiB | [pggraph_18-1.2.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pggraph_18-1.2.1-1PGSTY.el10.x86_64.rpm) |
-| `pggraph_18` | `1.2.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.7 MiB | [pggraph_18-1.2.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pggraph_18-1.2.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pggraph` | `1.2.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.6 MiB | [postgresql-18-pggraph_1.2.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pggraph` | `1.2.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 3.0 MiB | [postgresql-18-pggraph_1.2.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pggraph` | `1.2.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.6 MiB | [postgresql-18-pggraph_1.2.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-pggraph` | `1.2.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 3.0 MiB | [postgresql-18-pggraph_1.2.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-pggraph` | `1.2.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 4.0 MiB | [postgresql-18-pggraph_1.2.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-pggraph` | `1.2.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.5 MiB | [postgresql-18-pggraph_1.2.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-pggraph` | `1.2.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.9 MiB | [postgresql-18-pggraph_1.2.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-pggraph` | `1.2.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.5 MiB | [postgresql-18-pggraph_1.2.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-pggraph` | `1.2.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.9 MiB | [postgresql-18-pggraph_1.2.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-pggraph` | `1.2.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.5 MiB | [postgresql-18-pggraph_1.2.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-1PGSTY~resolute_arm64.deb) |
+| `pggraph_18` | `1.2.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.5 MiB | [pggraph_18-1.2.1-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pggraph_18-1.2.1-2PGSTY.el9.x86_64.rpm) |
+| `pggraph_18` | `1.2.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.2 MiB | [pggraph_18-1.2.1-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pggraph_18-1.2.1-2PGSTY.el9.aarch64.rpm) |
+| `pggraph_18` | `1.2.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.5 MiB | [pggraph_18-1.2.1-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pggraph_18-1.2.1-2PGSTY.el10.x86_64.rpm) |
+| `pggraph_18` | `1.2.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.2 MiB | [pggraph_18-1.2.1-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pggraph_18-1.2.1-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-pggraph` | `1.2.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.2 MiB | [postgresql-18-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-pggraph` | `1.2.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.7 MiB | [postgresql-18-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pggraph` | `1.2.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.2 MiB | [postgresql-18-pggraph_1.2.1-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~trixie_amd64.deb) |
+| `postgresql-18-pggraph` | `1.2.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.7 MiB | [postgresql-18-pggraph_1.2.1-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~trixie_arm64.deb) |
+| `postgresql-18-pggraph` | `1.2.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.5 MiB | [postgresql-18-pggraph_1.2.1-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pggraph` | `1.2.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.2 MiB | [postgresql-18-pggraph_1.2.1-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pggraph` | `1.2.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.5 MiB | [postgresql-18-pggraph_1.2.1-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~noble_amd64.deb) |
+| `postgresql-18-pggraph` | `1.2.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.2 MiB | [postgresql-18-pggraph_1.2.1-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~noble_arm64.deb) |
+| `postgresql-18-pggraph` | `1.2.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.4 MiB | [postgresql-18-pggraph_1.2.1-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pggraph` | `1.2.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.2 MiB | [postgresql-18-pggraph_1.2.1-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-18-pggraph_1.2.1-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -96,20 +119,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pggraph_17` | `1.2.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.3 MiB | [pggraph_17-1.2.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pggraph_17-1.2.1-1PGSTY.el8.x86_64.rpm) |
 | `pggraph_17` | `1.2.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 3.5 MiB | [pggraph_17-1.2.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pggraph_17-1.2.1-1PGSTY.el8.aarch64.rpm) |
-| `pggraph_17` | `1.2.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.2 MiB | [pggraph_17-1.2.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pggraph_17-1.2.1-1PGSTY.el9.x86_64.rpm) |
-| `pggraph_17` | `1.2.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.7 MiB | [pggraph_17-1.2.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pggraph_17-1.2.1-1PGSTY.el9.aarch64.rpm) |
-| `pggraph_17` | `1.2.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.2 MiB | [pggraph_17-1.2.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pggraph_17-1.2.1-1PGSTY.el10.x86_64.rpm) |
-| `pggraph_17` | `1.2.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.7 MiB | [pggraph_17-1.2.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pggraph_17-1.2.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pggraph` | `1.2.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.6 MiB | [postgresql-17-pggraph_1.2.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pggraph` | `1.2.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 3.0 MiB | [postgresql-17-pggraph_1.2.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pggraph` | `1.2.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.6 MiB | [postgresql-17-pggraph_1.2.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-pggraph` | `1.2.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 3.0 MiB | [postgresql-17-pggraph_1.2.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-pggraph` | `1.2.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 4.0 MiB | [postgresql-17-pggraph_1.2.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-pggraph` | `1.2.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.5 MiB | [postgresql-17-pggraph_1.2.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-pggraph` | `1.2.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.9 MiB | [postgresql-17-pggraph_1.2.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-pggraph` | `1.2.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.5 MiB | [postgresql-17-pggraph_1.2.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-pggraph` | `1.2.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.9 MiB | [postgresql-17-pggraph_1.2.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-pggraph` | `1.2.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.5 MiB | [postgresql-17-pggraph_1.2.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-1PGSTY~resolute_arm64.deb) |
+| `pggraph_17` | `1.2.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.5 MiB | [pggraph_17-1.2.1-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pggraph_17-1.2.1-2PGSTY.el9.x86_64.rpm) |
+| `pggraph_17` | `1.2.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.2 MiB | [pggraph_17-1.2.1-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pggraph_17-1.2.1-2PGSTY.el9.aarch64.rpm) |
+| `pggraph_17` | `1.2.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.5 MiB | [pggraph_17-1.2.1-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pggraph_17-1.2.1-2PGSTY.el10.x86_64.rpm) |
+| `pggraph_17` | `1.2.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.2 MiB | [pggraph_17-1.2.1-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pggraph_17-1.2.1-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-pggraph` | `1.2.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.2 MiB | [postgresql-17-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-pggraph` | `1.2.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.7 MiB | [postgresql-17-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-pggraph` | `1.2.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.2 MiB | [postgresql-17-pggraph_1.2.1-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~trixie_amd64.deb) |
+| `postgresql-17-pggraph` | `1.2.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.7 MiB | [postgresql-17-pggraph_1.2.1-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~trixie_arm64.deb) |
+| `postgresql-17-pggraph` | `1.2.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.5 MiB | [postgresql-17-pggraph_1.2.1-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~jammy_amd64.deb) |
+| `postgresql-17-pggraph` | `1.2.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.2 MiB | [postgresql-17-pggraph_1.2.1-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~jammy_arm64.deb) |
+| `postgresql-17-pggraph` | `1.2.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.4 MiB | [postgresql-17-pggraph_1.2.1-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~noble_amd64.deb) |
+| `postgresql-17-pggraph` | `1.2.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.2 MiB | [postgresql-17-pggraph_1.2.1-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~noble_arm64.deb) |
+| `postgresql-17-pggraph` | `1.2.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.4 MiB | [postgresql-17-pggraph_1.2.1-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~resolute_amd64.deb) |
+| `postgresql-17-pggraph` | `1.2.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.1 MiB | [postgresql-17-pggraph_1.2.1-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-17-pggraph_1.2.1-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -119,20 +142,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pggraph_16` | `1.2.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.3 MiB | [pggraph_16-1.2.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pggraph_16-1.2.1-1PGSTY.el8.x86_64.rpm) |
 | `pggraph_16` | `1.2.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 3.5 MiB | [pggraph_16-1.2.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pggraph_16-1.2.1-1PGSTY.el8.aarch64.rpm) |
-| `pggraph_16` | `1.2.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.2 MiB | [pggraph_16-1.2.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pggraph_16-1.2.1-1PGSTY.el9.x86_64.rpm) |
-| `pggraph_16` | `1.2.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.7 MiB | [pggraph_16-1.2.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pggraph_16-1.2.1-1PGSTY.el9.aarch64.rpm) |
-| `pggraph_16` | `1.2.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.2 MiB | [pggraph_16-1.2.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pggraph_16-1.2.1-1PGSTY.el10.x86_64.rpm) |
-| `pggraph_16` | `1.2.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.7 MiB | [pggraph_16-1.2.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pggraph_16-1.2.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-16-pggraph` | `1.2.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.6 MiB | [postgresql-16-pggraph_1.2.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-16-pggraph` | `1.2.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 3.0 MiB | [postgresql-16-pggraph_1.2.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-16-pggraph` | `1.2.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.6 MiB | [postgresql-16-pggraph_1.2.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-16-pggraph` | `1.2.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 3.0 MiB | [postgresql-16-pggraph_1.2.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-16-pggraph` | `1.2.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 4.0 MiB | [postgresql-16-pggraph_1.2.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-16-pggraph` | `1.2.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.5 MiB | [postgresql-16-pggraph_1.2.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-16-pggraph` | `1.2.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.9 MiB | [postgresql-16-pggraph_1.2.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-pggraph` | `1.2.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.5 MiB | [postgresql-16-pggraph_1.2.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-16-pggraph` | `1.2.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.9 MiB | [postgresql-16-pggraph_1.2.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-16-pggraph` | `1.2.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.5 MiB | [postgresql-16-pggraph_1.2.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-1PGSTY~resolute_arm64.deb) |
+| `pggraph_16` | `1.2.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.5 MiB | [pggraph_16-1.2.1-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pggraph_16-1.2.1-2PGSTY.el9.x86_64.rpm) |
+| `pggraph_16` | `1.2.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.2 MiB | [pggraph_16-1.2.1-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pggraph_16-1.2.1-2PGSTY.el9.aarch64.rpm) |
+| `pggraph_16` | `1.2.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.5 MiB | [pggraph_16-1.2.1-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pggraph_16-1.2.1-2PGSTY.el10.x86_64.rpm) |
+| `pggraph_16` | `1.2.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.2 MiB | [pggraph_16-1.2.1-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pggraph_16-1.2.1-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-pggraph` | `1.2.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.2 MiB | [postgresql-16-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-pggraph` | `1.2.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.7 MiB | [postgresql-16-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-pggraph` | `1.2.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.2 MiB | [postgresql-16-pggraph_1.2.1-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~trixie_amd64.deb) |
+| `postgresql-16-pggraph` | `1.2.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.7 MiB | [postgresql-16-pggraph_1.2.1-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~trixie_arm64.deb) |
+| `postgresql-16-pggraph` | `1.2.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.5 MiB | [postgresql-16-pggraph_1.2.1-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~jammy_amd64.deb) |
+| `postgresql-16-pggraph` | `1.2.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.2 MiB | [postgresql-16-pggraph_1.2.1-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~jammy_arm64.deb) |
+| `postgresql-16-pggraph` | `1.2.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.4 MiB | [postgresql-16-pggraph_1.2.1-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~noble_amd64.deb) |
+| `postgresql-16-pggraph` | `1.2.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.2 MiB | [postgresql-16-pggraph_1.2.1-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~noble_arm64.deb) |
+| `postgresql-16-pggraph` | `1.2.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.4 MiB | [postgresql-16-pggraph_1.2.1-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~resolute_amd64.deb) |
+| `postgresql-16-pggraph` | `1.2.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.1 MiB | [postgresql-16-pggraph_1.2.1-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-16-pggraph_1.2.1-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -142,43 +165,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pggraph_15` | `1.2.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.3 MiB | [pggraph_15-1.2.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pggraph_15-1.2.1-1PGSTY.el8.x86_64.rpm) |
 | `pggraph_15` | `1.2.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 3.5 MiB | [pggraph_15-1.2.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pggraph_15-1.2.1-1PGSTY.el8.aarch64.rpm) |
-| `pggraph_15` | `1.2.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.1 MiB | [pggraph_15-1.2.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pggraph_15-1.2.1-1PGSTY.el9.x86_64.rpm) |
-| `pggraph_15` | `1.2.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.7 MiB | [pggraph_15-1.2.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pggraph_15-1.2.1-1PGSTY.el9.aarch64.rpm) |
-| `pggraph_15` | `1.2.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.2 MiB | [pggraph_15-1.2.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pggraph_15-1.2.1-1PGSTY.el10.x86_64.rpm) |
-| `pggraph_15` | `1.2.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.7 MiB | [pggraph_15-1.2.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pggraph_15-1.2.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-15-pggraph` | `1.2.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.6 MiB | [postgresql-15-pggraph_1.2.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-15-pggraph` | `1.2.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 3.0 MiB | [postgresql-15-pggraph_1.2.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-15-pggraph` | `1.2.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.6 MiB | [postgresql-15-pggraph_1.2.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-15-pggraph` | `1.2.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 3.0 MiB | [postgresql-15-pggraph_1.2.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-15-pggraph` | `1.2.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.9 MiB | [postgresql-15-pggraph_1.2.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-15-pggraph` | `1.2.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.5 MiB | [postgresql-15-pggraph_1.2.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-15-pggraph` | `1.2.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.9 MiB | [postgresql-15-pggraph_1.2.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-15-pggraph` | `1.2.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.5 MiB | [postgresql-15-pggraph_1.2.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-15-pggraph` | `1.2.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.9 MiB | [postgresql-15-pggraph_1.2.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-15-pggraph` | `1.2.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.5 MiB | [postgresql-15-pggraph_1.2.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-1PGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pggraph_14` | `1.2.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.3 MiB | [pggraph_14-1.2.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pggraph_14-1.2.1-1PGSTY.el8.x86_64.rpm) |
-| `pggraph_14` | `1.2.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 3.5 MiB | [pggraph_14-1.2.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pggraph_14-1.2.1-1PGSTY.el8.aarch64.rpm) |
-| `pggraph_14` | `1.2.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.1 MiB | [pggraph_14-1.2.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pggraph_14-1.2.1-1PGSTY.el9.x86_64.rpm) |
-| `pggraph_14` | `1.2.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 3.7 MiB | [pggraph_14-1.2.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pggraph_14-1.2.1-1PGSTY.el9.aarch64.rpm) |
-| `pggraph_14` | `1.2.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.1 MiB | [pggraph_14-1.2.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pggraph_14-1.2.1-1PGSTY.el10.x86_64.rpm) |
-| `pggraph_14` | `1.2.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 3.7 MiB | [pggraph_14-1.2.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pggraph_14-1.2.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-14-pggraph` | `1.2.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.6 MiB | [postgresql-14-pggraph_1.2.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-14-pggraph_1.2.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-14-pggraph` | `1.2.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 3.0 MiB | [postgresql-14-pggraph_1.2.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-14-pggraph_1.2.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-14-pggraph` | `1.2.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.6 MiB | [postgresql-14-pggraph_1.2.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-14-pggraph_1.2.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-14-pggraph` | `1.2.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 3.0 MiB | [postgresql-14-pggraph_1.2.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-14-pggraph_1.2.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-14-pggraph` | `1.2.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.9 MiB | [postgresql-14-pggraph_1.2.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-14-pggraph_1.2.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-14-pggraph` | `1.2.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.5 MiB | [postgresql-14-pggraph_1.2.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-14-pggraph_1.2.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-14-pggraph` | `1.2.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.9 MiB | [postgresql-14-pggraph_1.2.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-14-pggraph_1.2.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-14-pggraph` | `1.2.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.5 MiB | [postgresql-14-pggraph_1.2.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-14-pggraph_1.2.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-14-pggraph` | `1.2.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.9 MiB | [postgresql-14-pggraph_1.2.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-14-pggraph_1.2.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-14-pggraph` | `1.2.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.5 MiB | [postgresql-14-pggraph_1.2.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-14-pggraph_1.2.1-1PGSTY~resolute_arm64.deb) |
+| `pggraph_15` | `1.2.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.5 MiB | [pggraph_15-1.2.1-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pggraph_15-1.2.1-2PGSTY.el9.x86_64.rpm) |
+| `pggraph_15` | `1.2.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.1 MiB | [pggraph_15-1.2.1-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pggraph_15-1.2.1-2PGSTY.el9.aarch64.rpm) |
+| `pggraph_15` | `1.2.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.5 MiB | [pggraph_15-1.2.1-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pggraph_15-1.2.1-2PGSTY.el10.x86_64.rpm) |
+| `pggraph_15` | `1.2.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.1 MiB | [pggraph_15-1.2.1-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pggraph_15-1.2.1-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-pggraph` | `1.2.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 3.2 MiB | [postgresql-15-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-pggraph` | `1.2.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 2.7 MiB | [postgresql-15-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-pggraph` | `1.2.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 3.2 MiB | [postgresql-15-pggraph_1.2.1-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~trixie_amd64.deb) |
+| `postgresql-15-pggraph` | `1.2.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 2.7 MiB | [postgresql-15-pggraph_1.2.1-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~trixie_arm64.deb) |
+| `postgresql-15-pggraph` | `1.2.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 3.5 MiB | [postgresql-15-pggraph_1.2.1-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~jammy_amd64.deb) |
+| `postgresql-15-pggraph` | `1.2.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 3.2 MiB | [postgresql-15-pggraph_1.2.1-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~jammy_arm64.deb) |
+| `postgresql-15-pggraph` | `1.2.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 3.4 MiB | [postgresql-15-pggraph_1.2.1-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~noble_amd64.deb) |
+| `postgresql-15-pggraph` | `1.2.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 3.1 MiB | [postgresql-15-pggraph_1.2.1-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~noble_arm64.deb) |
+| `postgresql-15-pggraph` | `1.2.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 3.4 MiB | [postgresql-15-pggraph_1.2.1-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~resolute_amd64.deb) |
+| `postgresql-15-pggraph` | `1.2.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 3.1 MiB | [postgresql-15-pggraph_1.2.1-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pggraph/postgresql-15-pggraph_1.2.1-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -187,7 +187,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/evokoa/pggraph" title="Repository" icon="github" subtitle="github.com/evokoa/pggraph" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pggraph-1.2.1.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pggraph-1.2.1.tar.gz" title="Source file" icon="clipboard-list" subtitle="pggraph-1.2.1.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -207,14 +207,14 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pggraph;		# install via package name, for the active PG version
-pig install graph;		# install by extension name, for the current active PG version
+pig install pggraph;		# install by package name
+pig install graph;		# install by extension name
 
+pig install graph -v 19;   # install for PG 19
 pig install graph -v 18;   # install for PG 18
 pig install graph -v 17;   # install for PG 17
 pig install graph -v 16;   # install for PG 16
 pig install graph -v 15;   # install for PG 15
-pig install graph -v 14;   # install for PG 14
 
 ```
 

@@ -3,14 +3,16 @@ title: "zhparser"
 linkTitle: "zhparser"
 description: "a parser for full-text search of Chinese"
 weight: 2140
+pgext_generated: true
 categories: ["FTS"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**zhparser**](https://github.com/amutu/zhparser) : a parser for full-text search of Chinese
+[**zhparser**](https://github.com/amutu/zhparser) · a parser for full-text search of Chinese
 
 
 ## Overview
@@ -36,54 +38,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.3` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `zhparser` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.3` | {{< bg "18" "zhparser_18" "green" >}} {{< bg "17" "zhparser_17" "green" >}} {{< bg "16" "zhparser_16" "green" >}} {{< bg "15" "zhparser_15" "green" >}} {{< bg "14" "zhparser_14" "green" >}} | `zhparser_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.3` | {{< bg "18" "postgresql-18-zhparser" "green" >}} {{< bg "17" "postgresql-17-zhparser" "green" >}} {{< bg "16" "postgresql-16-zhparser" "green" >}} {{< bg "15" "postgresql-15-zhparser" "green" >}} {{< bg "14" "postgresql-14-zhparser" "green" >}} | `postgresql-$v-zhparser` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.3` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `zhparser` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.3` | {{< bg "19" "zhparser_19" "green" >}} {{< bg "18" "zhparser_18" "green" >}} {{< bg "17" "zhparser_17" "green" >}} {{< bg "16" "zhparser_16" "green" >}} {{< bg "15" "zhparser_15" "green" >}} | `zhparser_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.3` | {{< bg "19" "postgresql-19-zhparser" "green" >}} {{< bg "18" "postgresql-18-zhparser" "green" >}} {{< bg "17" "postgresql-17-zhparser" "green" >}} {{< bg "16" "postgresql-16-zhparser" "green" >}} {{< bg "15" "postgresql-15-zhparser" "green" >}} | `postgresql-$v-zhparser` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 2.3" "zhparser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 2.3" "zhparser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 2.3" "zhparser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 2.3" "zhparser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 2.3" "zhparser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 2.3" "zhparser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-14-zhparser : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-14-zhparser : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-14-zhparser : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-14-zhparser : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-14-zhparser : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-14-zhparser : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-14-zhparser : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-14-zhparser : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-14-zhparser : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-14-zhparser : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "zhparser_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 2.3" "zhparser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "zhparser_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 2.3" "zhparser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 2.3" "zhparser_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 2.3" "zhparser_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 2.3" "zhparser_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 2.3" "zhparser_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "zhparser_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 2.3" "postgresql-19-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 2.3" "postgresql-19-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 2.3" "postgresql-19-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 2.3" "postgresql-19-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 2.3" "postgresql-19-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 2.3" "postgresql-19-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 2.3" "postgresql-19-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 2.3" "postgresql-19-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 2.3" "postgresql-19-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 2.3" "postgresql-19-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-18-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-17-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-16-zhparser : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.3" "postgresql-15-zhparser : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `zhparser_19` | `2.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.3 MiB | [zhparser_19-2.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/zhparser_19-2.3-1PGSTY.el9.x86_64.rpm) |
+| `zhparser_19` | `2.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.3 MiB | [zhparser_19-2.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/zhparser_19-2.3-1PGSTY.el9.aarch64.rpm) |
+| `zhparser_19` | `2.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.3 MiB | [zhparser_19-2.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/zhparser_19-2.3-1PGSTY.el10.x86_64.rpm) |
+| `zhparser_19` | `2.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.3 MiB | [zhparser_19-2.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/zhparser_19-2.3-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-zhparser` | `2.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.0 MiB | [postgresql-19-zhparser_2.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-19-zhparser_2.3-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-zhparser` | `2.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.0 MiB | [postgresql-19-zhparser_2.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-19-zhparser_2.3-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-zhparser` | `2.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.0 MiB | [postgresql-19-zhparser_2.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-19-zhparser_2.3-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-zhparser` | `2.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.0 MiB | [postgresql-19-zhparser_2.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-19-zhparser_2.3-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-zhparser` | `2.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 4.3 MiB | [postgresql-19-zhparser_2.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-19-zhparser_2.3-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-zhparser` | `2.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.3 MiB | [postgresql-19-zhparser_2.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-19-zhparser_2.3-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-zhparser` | `2.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 4.3 MiB | [postgresql-19-zhparser_2.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-19-zhparser_2.3-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-zhparser` | `2.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.3 MiB | [postgresql-19-zhparser_2.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-19-zhparser_2.3-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-zhparser` | `2.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 4.2 MiB | [postgresql-19-zhparser_2.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-19-zhparser_2.3-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-zhparser` | `2.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.2 MiB | [postgresql-19-zhparser_2.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-19-zhparser_2.3-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `zhparser_18` | `2.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.7 MiB | [zhparser_18-2.3-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/zhparser_18-2.3-1PIGSTY.el8.x86_64.rpm) |
-| `zhparser_18` | `2.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 4.7 MiB | [zhparser_18-2.3-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/zhparser_18-2.3-1PIGSTY.el8.aarch64.rpm) |
-| `zhparser_18` | `2.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.3 MiB | [zhparser_18-2.3-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/zhparser_18-2.3-1PIGSTY.el9.x86_64.rpm) |
-| `zhparser_18` | `2.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.3 MiB | [zhparser_18-2.3-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/zhparser_18-2.3-1PIGSTY.el9.aarch64.rpm) |
-| `zhparser_18` | `2.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.3 MiB | [zhparser_18-2.3-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/zhparser_18-2.3-1PIGSTY.el10.x86_64.rpm) |
-| `zhparser_18` | `2.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.3 MiB | [zhparser_18-2.3-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/zhparser_18-2.3-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-zhparser` | `2.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.0 MiB | [postgresql-18-zhparser_2.3-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-zhparser` | `2.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.0 MiB | [postgresql-18-zhparser_2.3-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-zhparser` | `2.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.0 MiB | [postgresql-18-zhparser_2.3-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-zhparser` | `2.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.0 MiB | [postgresql-18-zhparser_2.3-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-zhparser` | `2.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 4.3 MiB | [postgresql-18-zhparser_2.3-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-zhparser` | `2.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.3 MiB | [postgresql-18-zhparser_2.3-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-zhparser` | `2.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 4.3 MiB | [postgresql-18-zhparser_2.3-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PIGSTY~noble_amd64.deb) |
-| `postgresql-18-zhparser` | `2.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.3 MiB | [postgresql-18-zhparser_2.3-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PIGSTY~noble_arm64.deb) |
-| `postgresql-18-zhparser` | `2.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 4.2 MiB | [postgresql-18-zhparser_2.3-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-zhparser` | `2.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.2 MiB | [postgresql-18-zhparser_2.3-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PIGSTY~resolute_arm64.deb) |
+| `zhparser_18` | `2.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.8 MiB | [zhparser_18-2.3-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/zhparser_18-2.3-1PGSTY.el8.x86_64.rpm) |
+| `zhparser_18` | `2.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 4.8 MiB | [zhparser_18-2.3-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/zhparser_18-2.3-1PGSTY.el8.aarch64.rpm) |
+| `zhparser_18` | `2.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.3 MiB | [zhparser_18-2.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/zhparser_18-2.3-1PGSTY.el9.x86_64.rpm) |
+| `zhparser_18` | `2.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.3 MiB | [zhparser_18-2.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/zhparser_18-2.3-1PGSTY.el9.aarch64.rpm) |
+| `zhparser_18` | `2.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.3 MiB | [zhparser_18-2.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/zhparser_18-2.3-1PGSTY.el10.x86_64.rpm) |
+| `zhparser_18` | `2.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.3 MiB | [zhparser_18-2.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/zhparser_18-2.3-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-zhparser` | `2.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.0 MiB | [postgresql-18-zhparser_2.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-zhparser` | `2.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.0 MiB | [postgresql-18-zhparser_2.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-zhparser` | `2.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.0 MiB | [postgresql-18-zhparser_2.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-zhparser` | `2.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.0 MiB | [postgresql-18-zhparser_2.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-zhparser` | `2.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 4.3 MiB | [postgresql-18-zhparser_2.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-zhparser` | `2.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.3 MiB | [postgresql-18-zhparser_2.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-zhparser` | `2.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 4.3 MiB | [postgresql-18-zhparser_2.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-zhparser` | `2.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.3 MiB | [postgresql-18-zhparser_2.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-zhparser` | `2.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 4.2 MiB | [postgresql-18-zhparser_2.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-zhparser` | `2.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.2 MiB | [postgresql-18-zhparser_2.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-18-zhparser_2.3-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -91,22 +114,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `zhparser_17` | `2.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.7 MiB | [zhparser_17-2.3-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/zhparser_17-2.3-1PIGSTY.el8.x86_64.rpm) |
-| `zhparser_17` | `2.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 4.7 MiB | [zhparser_17-2.3-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/zhparser_17-2.3-1PIGSTY.el8.aarch64.rpm) |
-| `zhparser_17` | `2.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.3 MiB | [zhparser_17-2.3-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/zhparser_17-2.3-1PIGSTY.el9.x86_64.rpm) |
-| `zhparser_17` | `2.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.3 MiB | [zhparser_17-2.3-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/zhparser_17-2.3-1PIGSTY.el9.aarch64.rpm) |
-| `zhparser_17` | `2.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.3 MiB | [zhparser_17-2.3-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/zhparser_17-2.3-1PIGSTY.el10.x86_64.rpm) |
-| `zhparser_17` | `2.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.3 MiB | [zhparser_17-2.3-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/zhparser_17-2.3-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-zhparser` | `2.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.0 MiB | [postgresql-17-zhparser_2.3-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-zhparser` | `2.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.0 MiB | [postgresql-17-zhparser_2.3-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-zhparser` | `2.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.0 MiB | [postgresql-17-zhparser_2.3-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-17-zhparser` | `2.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.0 MiB | [postgresql-17-zhparser_2.3-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-17-zhparser` | `2.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 4.3 MiB | [postgresql-17-zhparser_2.3-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-zhparser` | `2.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.3 MiB | [postgresql-17-zhparser_2.3-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-zhparser` | `2.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 4.3 MiB | [postgresql-17-zhparser_2.3-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PIGSTY~noble_amd64.deb) |
-| `postgresql-17-zhparser` | `2.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.3 MiB | [postgresql-17-zhparser_2.3-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PIGSTY~noble_arm64.deb) |
-| `postgresql-17-zhparser` | `2.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 4.2 MiB | [postgresql-17-zhparser_2.3-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-17-zhparser` | `2.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.2 MiB | [postgresql-17-zhparser_2.3-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PIGSTY~resolute_arm64.deb) |
+| `zhparser_17` | `2.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.8 MiB | [zhparser_17-2.3-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/zhparser_17-2.3-1PGSTY.el8.x86_64.rpm) |
+| `zhparser_17` | `2.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 4.8 MiB | [zhparser_17-2.3-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/zhparser_17-2.3-1PGSTY.el8.aarch64.rpm) |
+| `zhparser_17` | `2.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.3 MiB | [zhparser_17-2.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/zhparser_17-2.3-1PGSTY.el9.x86_64.rpm) |
+| `zhparser_17` | `2.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.3 MiB | [zhparser_17-2.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/zhparser_17-2.3-1PGSTY.el9.aarch64.rpm) |
+| `zhparser_17` | `2.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.3 MiB | [zhparser_17-2.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/zhparser_17-2.3-1PGSTY.el10.x86_64.rpm) |
+| `zhparser_17` | `2.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.3 MiB | [zhparser_17-2.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/zhparser_17-2.3-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-zhparser` | `2.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.0 MiB | [postgresql-17-zhparser_2.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-zhparser` | `2.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.0 MiB | [postgresql-17-zhparser_2.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-zhparser` | `2.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.0 MiB | [postgresql-17-zhparser_2.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-zhparser` | `2.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.0 MiB | [postgresql-17-zhparser_2.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-zhparser` | `2.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 4.3 MiB | [postgresql-17-zhparser_2.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-zhparser` | `2.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.3 MiB | [postgresql-17-zhparser_2.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-zhparser` | `2.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 4.3 MiB | [postgresql-17-zhparser_2.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-zhparser` | `2.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.3 MiB | [postgresql-17-zhparser_2.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-zhparser` | `2.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 4.2 MiB | [postgresql-17-zhparser_2.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-zhparser` | `2.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.2 MiB | [postgresql-17-zhparser_2.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-17-zhparser_2.3-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -114,22 +137,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `zhparser_16` | `2.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.7 MiB | [zhparser_16-2.3-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/zhparser_16-2.3-1PIGSTY.el8.x86_64.rpm) |
-| `zhparser_16` | `2.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 4.7 MiB | [zhparser_16-2.3-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/zhparser_16-2.3-1PIGSTY.el8.aarch64.rpm) |
-| `zhparser_16` | `2.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.3 MiB | [zhparser_16-2.3-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/zhparser_16-2.3-1PIGSTY.el9.x86_64.rpm) |
-| `zhparser_16` | `2.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.3 MiB | [zhparser_16-2.3-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/zhparser_16-2.3-1PIGSTY.el9.aarch64.rpm) |
-| `zhparser_16` | `2.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.3 MiB | [zhparser_16-2.3-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/zhparser_16-2.3-1PIGSTY.el10.x86_64.rpm) |
-| `zhparser_16` | `2.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.3 MiB | [zhparser_16-2.3-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/zhparser_16-2.3-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-16-zhparser` | `2.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.0 MiB | [postgresql-16-zhparser_2.3-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-16-zhparser` | `2.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.0 MiB | [postgresql-16-zhparser_2.3-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-16-zhparser` | `2.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.0 MiB | [postgresql-16-zhparser_2.3-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-16-zhparser` | `2.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.0 MiB | [postgresql-16-zhparser_2.3-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-16-zhparser` | `2.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 4.3 MiB | [postgresql-16-zhparser_2.3-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-16-zhparser` | `2.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.3 MiB | [postgresql-16-zhparser_2.3-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-16-zhparser` | `2.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 4.3 MiB | [postgresql-16-zhparser_2.3-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PIGSTY~noble_amd64.deb) |
-| `postgresql-16-zhparser` | `2.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.3 MiB | [postgresql-16-zhparser_2.3-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PIGSTY~noble_arm64.deb) |
-| `postgresql-16-zhparser` | `2.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 4.2 MiB | [postgresql-16-zhparser_2.3-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-16-zhparser` | `2.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.2 MiB | [postgresql-16-zhparser_2.3-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PIGSTY~resolute_arm64.deb) |
+| `zhparser_16` | `2.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.8 MiB | [zhparser_16-2.3-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/zhparser_16-2.3-1PGSTY.el8.x86_64.rpm) |
+| `zhparser_16` | `2.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 4.8 MiB | [zhparser_16-2.3-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/zhparser_16-2.3-1PGSTY.el8.aarch64.rpm) |
+| `zhparser_16` | `2.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.3 MiB | [zhparser_16-2.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/zhparser_16-2.3-1PGSTY.el9.x86_64.rpm) |
+| `zhparser_16` | `2.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.3 MiB | [zhparser_16-2.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/zhparser_16-2.3-1PGSTY.el9.aarch64.rpm) |
+| `zhparser_16` | `2.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.3 MiB | [zhparser_16-2.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/zhparser_16-2.3-1PGSTY.el10.x86_64.rpm) |
+| `zhparser_16` | `2.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.3 MiB | [zhparser_16-2.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/zhparser_16-2.3-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-zhparser` | `2.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.0 MiB | [postgresql-16-zhparser_2.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-zhparser` | `2.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.0 MiB | [postgresql-16-zhparser_2.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-zhparser` | `2.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.1 MiB | [postgresql-16-zhparser_2.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-zhparser` | `2.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.0 MiB | [postgresql-16-zhparser_2.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-zhparser` | `2.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 4.3 MiB | [postgresql-16-zhparser_2.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-zhparser` | `2.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.3 MiB | [postgresql-16-zhparser_2.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-zhparser` | `2.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 4.3 MiB | [postgresql-16-zhparser_2.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-zhparser` | `2.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.3 MiB | [postgresql-16-zhparser_2.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-zhparser` | `2.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 4.2 MiB | [postgresql-16-zhparser_2.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-zhparser` | `2.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.2 MiB | [postgresql-16-zhparser_2.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-16-zhparser_2.3-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -137,45 +160,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `zhparser_15` | `2.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.7 MiB | [zhparser_15-2.3-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/zhparser_15-2.3-1PIGSTY.el8.x86_64.rpm) |
-| `zhparser_15` | `2.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 4.7 MiB | [zhparser_15-2.3-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/zhparser_15-2.3-1PIGSTY.el8.aarch64.rpm) |
-| `zhparser_15` | `2.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.3 MiB | [zhparser_15-2.3-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/zhparser_15-2.3-1PIGSTY.el9.x86_64.rpm) |
-| `zhparser_15` | `2.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.3 MiB | [zhparser_15-2.3-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/zhparser_15-2.3-1PIGSTY.el9.aarch64.rpm) |
-| `zhparser_15` | `2.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.3 MiB | [zhparser_15-2.3-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/zhparser_15-2.3-1PIGSTY.el10.x86_64.rpm) |
-| `zhparser_15` | `2.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.3 MiB | [zhparser_15-2.3-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/zhparser_15-2.3-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-15-zhparser` | `2.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.0 MiB | [postgresql-15-zhparser_2.3-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-15-zhparser` | `2.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.0 MiB | [postgresql-15-zhparser_2.3-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-15-zhparser` | `2.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.0 MiB | [postgresql-15-zhparser_2.3-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-15-zhparser` | `2.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.0 MiB | [postgresql-15-zhparser_2.3-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-15-zhparser` | `2.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 4.3 MiB | [postgresql-15-zhparser_2.3-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-15-zhparser` | `2.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.3 MiB | [postgresql-15-zhparser_2.3-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-15-zhparser` | `2.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 4.3 MiB | [postgresql-15-zhparser_2.3-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PIGSTY~noble_amd64.deb) |
-| `postgresql-15-zhparser` | `2.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.3 MiB | [postgresql-15-zhparser_2.3-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PIGSTY~noble_arm64.deb) |
-| `postgresql-15-zhparser` | `2.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 4.2 MiB | [postgresql-15-zhparser_2.3-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-15-zhparser` | `2.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.2 MiB | [postgresql-15-zhparser_2.3-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PIGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `zhparser_14` | `2.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.7 MiB | [zhparser_14-2.3-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/zhparser_14-2.3-1PIGSTY.el8.x86_64.rpm) |
-| `zhparser_14` | `2.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 4.7 MiB | [zhparser_14-2.3-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/zhparser_14-2.3-1PIGSTY.el8.aarch64.rpm) |
-| `zhparser_14` | `2.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.3 MiB | [zhparser_14-2.3-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/zhparser_14-2.3-1PIGSTY.el9.x86_64.rpm) |
-| `zhparser_14` | `2.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.3 MiB | [zhparser_14-2.3-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/zhparser_14-2.3-1PIGSTY.el9.aarch64.rpm) |
-| `zhparser_14` | `2.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.3 MiB | [zhparser_14-2.3-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/zhparser_14-2.3-1PIGSTY.el10.x86_64.rpm) |
-| `zhparser_14` | `2.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.3 MiB | [zhparser_14-2.3-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/zhparser_14-2.3-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-14-zhparser` | `2.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.0 MiB | [postgresql-14-zhparser_2.3-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-14-zhparser_2.3-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-14-zhparser` | `2.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.0 MiB | [postgresql-14-zhparser_2.3-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-14-zhparser_2.3-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-14-zhparser` | `2.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.0 MiB | [postgresql-14-zhparser_2.3-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-14-zhparser_2.3-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-14-zhparser` | `2.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.0 MiB | [postgresql-14-zhparser_2.3-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-14-zhparser_2.3-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-14-zhparser` | `2.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 4.3 MiB | [postgresql-14-zhparser_2.3-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-14-zhparser_2.3-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-14-zhparser` | `2.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.3 MiB | [postgresql-14-zhparser_2.3-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-14-zhparser_2.3-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-14-zhparser` | `2.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 4.3 MiB | [postgresql-14-zhparser_2.3-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-14-zhparser_2.3-1PIGSTY~noble_amd64.deb) |
-| `postgresql-14-zhparser` | `2.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.3 MiB | [postgresql-14-zhparser_2.3-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-14-zhparser_2.3-1PIGSTY~noble_arm64.deb) |
-| `postgresql-14-zhparser` | `2.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 4.2 MiB | [postgresql-14-zhparser_2.3-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-14-zhparser_2.3-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-14-zhparser` | `2.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.2 MiB | [postgresql-14-zhparser_2.3-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-14-zhparser_2.3-1PIGSTY~resolute_arm64.deb) |
+| `zhparser_15` | `2.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 4.8 MiB | [zhparser_15-2.3-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/zhparser_15-2.3-1PGSTY.el8.x86_64.rpm) |
+| `zhparser_15` | `2.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 4.8 MiB | [zhparser_15-2.3-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/zhparser_15-2.3-1PGSTY.el8.aarch64.rpm) |
+| `zhparser_15` | `2.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 4.3 MiB | [zhparser_15-2.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/zhparser_15-2.3-1PGSTY.el9.x86_64.rpm) |
+| `zhparser_15` | `2.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 4.3 MiB | [zhparser_15-2.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/zhparser_15-2.3-1PGSTY.el9.aarch64.rpm) |
+| `zhparser_15` | `2.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 4.3 MiB | [zhparser_15-2.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/zhparser_15-2.3-1PGSTY.el10.x86_64.rpm) |
+| `zhparser_15` | `2.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 4.3 MiB | [zhparser_15-2.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/zhparser_15-2.3-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-zhparser` | `2.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.0 MiB | [postgresql-15-zhparser_2.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-zhparser` | `2.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.0 MiB | [postgresql-15-zhparser_2.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-zhparser` | `2.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.0 MiB | [postgresql-15-zhparser_2.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-zhparser` | `2.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.0 MiB | [postgresql-15-zhparser_2.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-zhparser` | `2.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 4.3 MiB | [postgresql-15-zhparser_2.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-zhparser` | `2.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.3 MiB | [postgresql-15-zhparser_2.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-zhparser` | `2.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 4.3 MiB | [postgresql-15-zhparser_2.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-zhparser` | `2.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.3 MiB | [postgresql-15-zhparser_2.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-zhparser` | `2.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 4.2 MiB | [postgresql-15-zhparser_2.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-zhparser` | `2.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.2 MiB | [postgresql-15-zhparser_2.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/z/zhparser/postgresql-15-zhparser_2.3-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -184,7 +184,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/amutu/zhparser" title="Repository" icon="github" subtitle="github.com/amutu/zhparser" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="zhparser-2.3.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/zhparser-2.3.tar.gz" title="Source file" icon="clipboard-list" subtitle="zhparser-2.3.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -204,13 +204,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install zhparser;		# install via package name, for the active PG version
+pig install zhparser;		# install by package name
 
+pig install zhparser -v 19;   # install for PG 19
 pig install zhparser -v 18;   # install for PG 18
 pig install zhparser -v 17;   # install for PG 17
 pig install zhparser -v 16;   # install for PG 16
 pig install zhparser -v 15;   # install for PG 15
-pig install zhparser -v 14;   # install for PG 14
 
 ```
 

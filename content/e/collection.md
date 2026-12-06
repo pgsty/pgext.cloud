@@ -3,14 +3,16 @@ title: "collection"
 linkTitle: "collection"
 description: "Associative-array data types for high-performance PL/pgSQL workflows"
 weight: 3700
+pgext_generated: true
 categories: ["TYPE"]
+packaged: true
 languages: ["C"]
 licenses: ["Apache-2.0"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pgcollection**](https://github.com/aws/pgcollection) : Associative-array data types for high-performance PL/pgSQL workflows
+[**pgcollection**](https://github.com/aws/pgcollection) · Associative-array data types for high-performance PL/pgSQL workflows
 
 
 ## Overview
@@ -38,54 +40,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.1.3` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pgcollection` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.1.3` | {{< bg "18" "pgcollection_18" "green" >}} {{< bg "17" "pgcollection_17" "green" >}} {{< bg "16" "pgcollection_16" "green" >}} {{< bg "15" "pgcollection_15" "green" >}} {{< bg "14" "pgcollection_14" "green" >}} | `pgcollection_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.1.3` | {{< bg "18" "postgresql-18-collection" "green" >}} {{< bg "17" "postgresql-17-collection" "green" >}} {{< bg "16" "postgresql-16-collection" "green" >}} {{< bg "15" "postgresql-15-collection" "green" >}} {{< bg "14" "postgresql-14-collection" "green" >}} | `postgresql-$v-collection` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.1.3` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pgcollection` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.1.3` | {{< bg "19" "pgcollection_19" "green" >}} {{< bg "18" "pgcollection_18" "green" >}} {{< bg "17" "pgcollection_17" "green" >}} {{< bg "16" "pgcollection_16" "green" >}} {{< bg "15" "pgcollection_15" "green" >}} | `pgcollection_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.1.3` | {{< bg "19" "postgresql-19-collection" "green" >}} {{< bg "18" "postgresql-18-collection" "green" >}} {{< bg "17" "postgresql-17-collection" "green" >}} {{< bg "16" "postgresql-16-collection" "green" >}} {{< bg "15" "postgresql-15-collection" "green" >}} | `postgresql-$v-collection` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-14-collection : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-14-collection : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-14-collection : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-14-collection : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-14-collection : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-14-collection : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-14-collection : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-14-collection : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-14-collection : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-14-collection : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pgcollection_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pgcollection_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "pgcollection_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-19-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-19-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-19-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-19-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-19-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-19-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-19-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-19-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-19-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-19-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-18-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-17-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-16-collection : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.1.3" "postgresql-15-collection : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pgcollection_19` | `2.1.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 158.1 KiB | [pgcollection_19-2.1.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgcollection_19-2.1.3-1PGSTY.el9.x86_64.rpm) |
+| `pgcollection_19` | `2.1.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 156.4 KiB | [pgcollection_19-2.1.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgcollection_19-2.1.3-1PGSTY.el9.aarch64.rpm) |
+| `pgcollection_19` | `2.1.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 161.6 KiB | [pgcollection_19-2.1.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgcollection_19-2.1.3-1PGSTY.el10.x86_64.rpm) |
+| `pgcollection_19` | `2.1.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 159.0 KiB | [pgcollection_19-2.1.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgcollection_19-2.1.3-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-collection` | `2.1.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 143.5 KiB | [postgresql-19-collection_2.1.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/collection/postgresql-19-collection_2.1.3-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-collection` | `2.1.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 140.2 KiB | [postgresql-19-collection_2.1.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/collection/postgresql-19-collection_2.1.3-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-collection` | `2.1.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 144.2 KiB | [postgresql-19-collection_2.1.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/collection/postgresql-19-collection_2.1.3-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-collection` | `2.1.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 140.6 KiB | [postgresql-19-collection_2.1.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/collection/postgresql-19-collection_2.1.3-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-collection` | `2.1.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 159.3 KiB | [postgresql-19-collection_2.1.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/collection/postgresql-19-collection_2.1.3-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-collection` | `2.1.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 157.6 KiB | [postgresql-19-collection_2.1.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/collection/postgresql-19-collection_2.1.3-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-collection` | `2.1.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 152.1 KiB | [postgresql-19-collection_2.1.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/collection/postgresql-19-collection_2.1.3-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-collection` | `2.1.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 149.7 KiB | [postgresql-19-collection_2.1.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/collection/postgresql-19-collection_2.1.3-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-collection` | `2.1.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 150.1 KiB | [postgresql-19-collection_2.1.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/collection/postgresql-19-collection_2.1.3-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-collection` | `2.1.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 147.6 KiB | [postgresql-19-collection_2.1.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/collection/postgresql-19-collection_2.1.3-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgcollection_18` | `2.1.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 157.2 KiB | [pgcollection_18-2.1.3-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgcollection_18-2.1.3-1PGSTY.el8.x86_64.rpm) |
-| `pgcollection_18` | `2.1.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 155.3 KiB | [pgcollection_18-2.1.3-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgcollection_18-2.1.3-1PGSTY.el8.aarch64.rpm) |
-| `pgcollection_18` | `2.1.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 159.5 KiB | [pgcollection_18-2.1.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgcollection_18-2.1.3-1PGSTY.el9.x86_64.rpm) |
-| `pgcollection_18` | `2.1.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 158.9 KiB | [pgcollection_18-2.1.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgcollection_18-2.1.3-1PGSTY.el9.aarch64.rpm) |
-| `pgcollection_18` | `2.1.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 161.4 KiB | [pgcollection_18-2.1.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgcollection_18-2.1.3-1PGSTY.el10.x86_64.rpm) |
+| `pgcollection_18` | `2.1.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 153.2 KiB | [pgcollection_18-2.1.3-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgcollection_18-2.1.3-1PGSTY.el8.aarch64.rpm) |
+| `pgcollection_18` | `2.1.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 158.1 KiB | [pgcollection_18-2.1.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgcollection_18-2.1.3-1PGSTY.el9.x86_64.rpm) |
+| `pgcollection_18` | `2.1.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 156.7 KiB | [pgcollection_18-2.1.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgcollection_18-2.1.3-1PGSTY.el9.aarch64.rpm) |
+| `pgcollection_18` | `2.1.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 161.5 KiB | [pgcollection_18-2.1.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgcollection_18-2.1.3-1PGSTY.el10.x86_64.rpm) |
 | `pgcollection_18` | `2.1.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 159.1 KiB | [pgcollection_18-2.1.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgcollection_18-2.1.3-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-18-collection` | `2.1.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 143.9 KiB | [postgresql-18-collection_2.1.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/collection/postgresql-18-collection_2.1.3-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-18-collection` | `2.1.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 140.4 KiB | [postgresql-18-collection_2.1.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/collection/postgresql-18-collection_2.1.3-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-collection` | `2.1.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 144.6 KiB | [postgresql-18-collection_2.1.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/collection/postgresql-18-collection_2.1.3-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-collection` | `2.1.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 140.9 KiB | [postgresql-18-collection_2.1.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/collection/postgresql-18-collection_2.1.3-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-collection` | `2.1.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 159.3 KiB | [postgresql-18-collection_2.1.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/collection/postgresql-18-collection_2.1.3-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-collection` | `2.1.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 144.4 KiB | [postgresql-18-collection_2.1.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/collection/postgresql-18-collection_2.1.3-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-collection` | `2.1.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 140.8 KiB | [postgresql-18-collection_2.1.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/collection/postgresql-18-collection_2.1.3-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-collection` | `2.1.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 159.4 KiB | [postgresql-18-collection_2.1.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/collection/postgresql-18-collection_2.1.3-1PGSTY~jammy_amd64.deb) |
 | `postgresql-18-collection` | `2.1.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 158.1 KiB | [postgresql-18-collection_2.1.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/collection/postgresql-18-collection_2.1.3-1PGSTY~jammy_arm64.deb) |
 | `postgresql-18-collection` | `2.1.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 152.3 KiB | [postgresql-18-collection_2.1.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/collection/postgresql-18-collection_2.1.3-1PGSTY~noble_amd64.deb) |
 | `postgresql-18-collection` | `2.1.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 150.1 KiB | [postgresql-18-collection_2.1.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/collection/postgresql-18-collection_2.1.3-1PGSTY~noble_arm64.deb) |
 | `postgresql-18-collection` | `2.1.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 149.8 KiB | [postgresql-18-collection_2.1.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/collection/postgresql-18-collection_2.1.3-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-collection` | `2.1.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 147.5 KiB | [postgresql-18-collection_2.1.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/collection/postgresql-18-collection_2.1.3-1PGSTY~resolute_arm64.deb) |
+| `postgresql-18-collection` | `2.1.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 147.6 KiB | [postgresql-18-collection_2.1.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/collection/postgresql-18-collection_2.1.3-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -94,14 +117,14 @@ page_width: full
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgcollection_17` | `2.1.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 157.0 KiB | [pgcollection_17-2.1.3-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgcollection_17-2.1.3-1PGSTY.el8.x86_64.rpm) |
-| `pgcollection_17` | `2.1.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 155.1 KiB | [pgcollection_17-2.1.3-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgcollection_17-2.1.3-1PGSTY.el8.aarch64.rpm) |
-| `pgcollection_17` | `2.1.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 159.2 KiB | [pgcollection_17-2.1.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgcollection_17-2.1.3-1PGSTY.el9.x86_64.rpm) |
-| `pgcollection_17` | `2.1.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 158.6 KiB | [pgcollection_17-2.1.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgcollection_17-2.1.3-1PGSTY.el9.aarch64.rpm) |
+| `pgcollection_17` | `2.1.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 153.0 KiB | [pgcollection_17-2.1.3-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgcollection_17-2.1.3-1PGSTY.el8.aarch64.rpm) |
+| `pgcollection_17` | `2.1.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 158.0 KiB | [pgcollection_17-2.1.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgcollection_17-2.1.3-1PGSTY.el9.x86_64.rpm) |
+| `pgcollection_17` | `2.1.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 156.4 KiB | [pgcollection_17-2.1.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgcollection_17-2.1.3-1PGSTY.el9.aarch64.rpm) |
 | `pgcollection_17` | `2.1.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 161.3 KiB | [pgcollection_17-2.1.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgcollection_17-2.1.3-1PGSTY.el10.x86_64.rpm) |
 | `pgcollection_17` | `2.1.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 158.8 KiB | [pgcollection_17-2.1.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgcollection_17-2.1.3-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-17-collection` | `2.1.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 143.9 KiB | [postgresql-17-collection_2.1.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/collection/postgresql-17-collection_2.1.3-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-17-collection` | `2.1.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 140.3 KiB | [postgresql-17-collection_2.1.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/collection/postgresql-17-collection_2.1.3-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-collection` | `2.1.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 144.2 KiB | [postgresql-17-collection_2.1.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/collection/postgresql-17-collection_2.1.3-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-collection` | `2.1.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 144.1 KiB | [postgresql-17-collection_2.1.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/collection/postgresql-17-collection_2.1.3-1PGSTY~trixie_amd64.deb) |
 | `postgresql-17-collection` | `2.1.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 140.5 KiB | [postgresql-17-collection_2.1.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/collection/postgresql-17-collection_2.1.3-1PGSTY~trixie_arm64.deb) |
 | `postgresql-17-collection` | `2.1.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 175.6 KiB | [postgresql-17-collection_2.1.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/collection/postgresql-17-collection_2.1.3-1PGSTY~jammy_amd64.deb) |
 | `postgresql-17-collection` | `2.1.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 174.2 KiB | [postgresql-17-collection_2.1.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/collection/postgresql-17-collection_2.1.3-1PGSTY~jammy_arm64.deb) |
@@ -117,21 +140,21 @@ page_width: full
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgcollection_16` | `2.1.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 156.0 KiB | [pgcollection_16-2.1.3-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgcollection_16-2.1.3-1PGSTY.el8.x86_64.rpm) |
-| `pgcollection_16` | `2.1.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 153.8 KiB | [pgcollection_16-2.1.3-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgcollection_16-2.1.3-1PGSTY.el8.aarch64.rpm) |
-| `pgcollection_16` | `2.1.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 157.9 KiB | [pgcollection_16-2.1.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgcollection_16-2.1.3-1PGSTY.el9.x86_64.rpm) |
-| `pgcollection_16` | `2.1.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 157.4 KiB | [pgcollection_16-2.1.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgcollection_16-2.1.3-1PGSTY.el9.aarch64.rpm) |
+| `pgcollection_16` | `2.1.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 151.8 KiB | [pgcollection_16-2.1.3-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgcollection_16-2.1.3-1PGSTY.el8.aarch64.rpm) |
+| `pgcollection_16` | `2.1.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 156.7 KiB | [pgcollection_16-2.1.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgcollection_16-2.1.3-1PGSTY.el9.x86_64.rpm) |
+| `pgcollection_16` | `2.1.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 155.4 KiB | [pgcollection_16-2.1.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgcollection_16-2.1.3-1PGSTY.el9.aarch64.rpm) |
 | `pgcollection_16` | `2.1.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 160.3 KiB | [pgcollection_16-2.1.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgcollection_16-2.1.3-1PGSTY.el10.x86_64.rpm) |
 | `pgcollection_16` | `2.1.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 157.5 KiB | [pgcollection_16-2.1.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgcollection_16-2.1.3-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-16-collection` | `2.1.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 142.5 KiB | [postgresql-16-collection_2.1.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/collection/postgresql-16-collection_2.1.3-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-16-collection` | `2.1.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 139.0 KiB | [postgresql-16-collection_2.1.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/collection/postgresql-16-collection_2.1.3-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-16-collection` | `2.1.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 142.8 KiB | [postgresql-16-collection_2.1.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/collection/postgresql-16-collection_2.1.3-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-collection` | `2.1.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 142.9 KiB | [postgresql-16-collection_2.1.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/collection/postgresql-16-collection_2.1.3-1PGSTY~trixie_amd64.deb) |
 | `postgresql-16-collection` | `2.1.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 139.3 KiB | [postgresql-16-collection_2.1.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/collection/postgresql-16-collection_2.1.3-1PGSTY~trixie_arm64.deb) |
 | `postgresql-16-collection` | `2.1.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 173.6 KiB | [postgresql-16-collection_2.1.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/collection/postgresql-16-collection_2.1.3-1PGSTY~jammy_amd64.deb) |
 | `postgresql-16-collection` | `2.1.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 172.2 KiB | [postgresql-16-collection_2.1.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/collection/postgresql-16-collection_2.1.3-1PGSTY~jammy_arm64.deb) |
 | `postgresql-16-collection` | `2.1.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 150.8 KiB | [postgresql-16-collection_2.1.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/collection/postgresql-16-collection_2.1.3-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-collection` | `2.1.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 153.0 KiB | [postgresql-16-collection_2.1.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/collection/postgresql-16-collection_2.1.3-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-collection` | `2.1.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 148.4 KiB | [postgresql-16-collection_2.1.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/collection/postgresql-16-collection_2.1.3-1PGSTY~noble_arm64.deb) |
 | `postgresql-16-collection` | `2.1.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 148.5 KiB | [postgresql-16-collection_2.1.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/collection/postgresql-16-collection_2.1.3-1PGSTY~resolute_amd64.deb) |
-| `postgresql-16-collection` | `2.1.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 146.0 KiB | [postgresql-16-collection_2.1.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/collection/postgresql-16-collection_2.1.3-1PGSTY~resolute_arm64.deb) |
+| `postgresql-16-collection` | `2.1.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 146.1 KiB | [postgresql-16-collection_2.1.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/collection/postgresql-16-collection_2.1.3-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -140,13 +163,13 @@ page_width: full
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgcollection_15` | `2.1.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 156.6 KiB | [pgcollection_15-2.1.3-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgcollection_15-2.1.3-1PGSTY.el8.x86_64.rpm) |
-| `pgcollection_15` | `2.1.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 154.4 KiB | [pgcollection_15-2.1.3-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgcollection_15-2.1.3-1PGSTY.el8.aarch64.rpm) |
-| `pgcollection_15` | `2.1.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 158.6 KiB | [pgcollection_15-2.1.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgcollection_15-2.1.3-1PGSTY.el9.x86_64.rpm) |
-| `pgcollection_15` | `2.1.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 157.8 KiB | [pgcollection_15-2.1.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgcollection_15-2.1.3-1PGSTY.el9.aarch64.rpm) |
+| `pgcollection_15` | `2.1.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 152.4 KiB | [pgcollection_15-2.1.3-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgcollection_15-2.1.3-1PGSTY.el8.aarch64.rpm) |
+| `pgcollection_15` | `2.1.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 157.6 KiB | [pgcollection_15-2.1.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgcollection_15-2.1.3-1PGSTY.el9.x86_64.rpm) |
+| `pgcollection_15` | `2.1.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 156.0 KiB | [pgcollection_15-2.1.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgcollection_15-2.1.3-1PGSTY.el9.aarch64.rpm) |
 | `pgcollection_15` | `2.1.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 160.5 KiB | [pgcollection_15-2.1.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgcollection_15-2.1.3-1PGSTY.el10.x86_64.rpm) |
 | `pgcollection_15` | `2.1.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 157.9 KiB | [pgcollection_15-2.1.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgcollection_15-2.1.3-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-15-collection` | `2.1.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 143.4 KiB | [postgresql-15-collection_2.1.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/collection/postgresql-15-collection_2.1.3-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-15-collection` | `2.1.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 162.1 KiB | [postgresql-15-collection_2.1.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/collection/postgresql-15-collection_2.1.3-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-collection` | `2.1.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 143.3 KiB | [postgresql-15-collection_2.1.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/collection/postgresql-15-collection_2.1.3-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-collection` | `2.1.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 139.8 KiB | [postgresql-15-collection_2.1.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/collection/postgresql-15-collection_2.1.3-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-15-collection` | `2.1.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 143.8 KiB | [postgresql-15-collection_2.1.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/collection/postgresql-15-collection_2.1.3-1PGSTY~trixie_amd64.deb) |
 | `postgresql-15-collection` | `2.1.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 140.1 KiB | [postgresql-15-collection_2.1.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/collection/postgresql-15-collection_2.1.3-1PGSTY~trixie_arm64.deb) |
 | `postgresql-15-collection` | `2.1.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 174.1 KiB | [postgresql-15-collection_2.1.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/collection/postgresql-15-collection_2.1.3-1PGSTY~jammy_amd64.deb) |
@@ -157,36 +180,13 @@ page_width: full
 | `postgresql-15-collection` | `2.1.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 146.3 KiB | [postgresql-15-collection_2.1.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/collection/postgresql-15-collection_2.1.3-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pgcollection_14` | `2.1.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 156.4 KiB | [pgcollection_14-2.1.3-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgcollection_14-2.1.3-1PGSTY.el8.x86_64.rpm) |
-| `pgcollection_14` | `2.1.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 154.2 KiB | [pgcollection_14-2.1.3-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgcollection_14-2.1.3-1PGSTY.el8.aarch64.rpm) |
-| `pgcollection_14` | `2.1.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 158.4 KiB | [pgcollection_14-2.1.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgcollection_14-2.1.3-1PGSTY.el9.x86_64.rpm) |
-| `pgcollection_14` | `2.1.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 157.7 KiB | [pgcollection_14-2.1.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgcollection_14-2.1.3-1PGSTY.el9.aarch64.rpm) |
-| `pgcollection_14` | `2.1.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 160.4 KiB | [pgcollection_14-2.1.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgcollection_14-2.1.3-1PGSTY.el10.x86_64.rpm) |
-| `pgcollection_14` | `2.1.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 157.8 KiB | [pgcollection_14-2.1.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgcollection_14-2.1.3-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-14-collection` | `2.1.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 143.4 KiB | [postgresql-14-collection_2.1.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/collection/postgresql-14-collection_2.1.3-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-14-collection` | `2.1.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 140.0 KiB | [postgresql-14-collection_2.1.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/collection/postgresql-14-collection_2.1.3-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-14-collection` | `2.1.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 143.9 KiB | [postgresql-14-collection_2.1.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/collection/postgresql-14-collection_2.1.3-1PGSTY~trixie_amd64.deb) |
-| `postgresql-14-collection` | `2.1.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 140.2 KiB | [postgresql-14-collection_2.1.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/collection/postgresql-14-collection_2.1.3-1PGSTY~trixie_arm64.deb) |
-| `postgresql-14-collection` | `2.1.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 173.7 KiB | [postgresql-14-collection_2.1.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/collection/postgresql-14-collection_2.1.3-1PGSTY~jammy_amd64.deb) |
-| `postgresql-14-collection` | `2.1.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 172.6 KiB | [postgresql-14-collection_2.1.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/collection/postgresql-14-collection_2.1.3-1PGSTY~jammy_arm64.deb) |
-| `postgresql-14-collection` | `2.1.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 151.0 KiB | [postgresql-14-collection_2.1.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/collection/postgresql-14-collection_2.1.3-1PGSTY~noble_amd64.deb) |
-| `postgresql-14-collection` | `2.1.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 148.8 KiB | [postgresql-14-collection_2.1.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/collection/postgresql-14-collection_2.1.3-1PGSTY~noble_arm64.deb) |
-| `postgresql-14-collection` | `2.1.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 148.7 KiB | [postgresql-14-collection_2.1.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/collection/postgresql-14-collection_2.1.3-1PGSTY~resolute_amd64.deb) |
-| `postgresql-14-collection` | `2.1.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 146.3 KiB | [postgresql-14-collection_2.1.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/collection/postgresql-14-collection_2.1.3-1PGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
 {{< /tab >}}{{< /tabs >}}
 
 ## Source
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/aws/pgcollection" title="Repository" icon="github" subtitle="github.com/aws/pgcollection" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pgcollection-2.1.3.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pgcollection-2.1.3.tar.gz" title="Source file" icon="clipboard-list" subtitle="pgcollection-2.1.3.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -206,14 +206,14 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pgcollection;		# install via package name, for the active PG version
-pig install collection;		# install by extension name, for the current active PG version
+pig install pgcollection;		# install by package name
+pig install collection;		# install by extension name
 
+pig install collection -v 19;   # install for PG 19
 pig install collection -v 18;   # install for PG 18
 pig install collection -v 17;   # install for PG 17
 pig install collection -v 16;   # install for PG 16
 pig install collection -v 15;   # install for PG 15
-pig install collection -v 14;   # install for PG 14
 
 ```
 

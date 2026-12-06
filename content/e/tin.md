@@ -3,14 +3,16 @@ title: "tin"
 linkTitle: "tin"
 description: "TIN-compatible text search for development and testing"
 weight: 2310
+pgext_generated: true
 categories: ["FTS"]
+packaged: true
 languages: ["Rust"]
 licenses: ["AGPL-3.0-or-later"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**lead**](https://github.com/planetscale/lead) : TIN-compatible text search for development and testing
+[**lead**](https://github.com/planetscale/lead) · TIN-compatible text search for development and testing
 
 
 ## Overview
@@ -39,54 +41,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.6` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} {{< bg "14" "" "red" >}} | `lead` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.6` | {{< bg "18" "lead_18" "green" >}} {{< bg "17" "lead_17" "green" >}} {{< bg "16" "lead_16" "red" >}} {{< bg "15" "lead_15" "red" >}} {{< bg "14" "lead_14" "red" >}} | `lead_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.6` | {{< bg "18" "postgresql-18-lead" "green" >}} {{< bg "17" "postgresql-17-lead" "green" >}} {{< bg "16" "postgresql-16-lead" "red" >}} {{< bg "15" "postgresql-15-lead" "red" >}} {{< bg "14" "postgresql-14-lead" "red" >}} | `postgresql-$v-lead` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.6` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} | `lead` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.6` | {{< bg "19" "lead_19" "green" >}} {{< bg "18" "lead_18" "green" >}} {{< bg "17" "lead_17" "green" >}} {{< bg "16" "lead_16" "red" >}} {{< bg "15" "lead_15" "red" >}} | `lead_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.6` | {{< bg "19" "postgresql-19-lead" "green" >}} {{< bg "18" "postgresql-18-lead" "green" >}} {{< bg "17" "postgresql-17-lead" "green" >}} {{< bg "16" "postgresql-16-lead" "red" >}} {{< bg "15" "postgresql-15-lead" "red" >}} | `postgresql-$v-lead` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.0.6" "lead_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "lead_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "lead_16 : N/A 0" "gray" >}} | {{< bg "N/A" "lead_15 : N/A 0" "gray" >}} | {{< bg "N/A" "lead_14 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.0.6" "lead_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "lead_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "lead_16 : N/A 0" "gray" >}} | {{< bg "N/A" "lead_15 : N/A 0" "gray" >}} | {{< bg "N/A" "lead_14 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.6" "lead_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "lead_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "lead_16 : N/A 0" "gray" >}} | {{< bg "N/A" "lead_15 : N/A 0" "gray" >}} | {{< bg "N/A" "lead_14 : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.6" "lead_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "lead_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "lead_16 : N/A 0" "gray" >}} | {{< bg "N/A" "lead_15 : N/A 0" "gray" >}} | {{< bg "N/A" "lead_14 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.6" "lead_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "lead_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "lead_16 : N/A 0" "gray" >}} | {{< bg "N/A" "lead_15 : N/A 0" "gray" >}} | {{< bg "N/A" "lead_14 : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.6" "lead_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "lead_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "lead_16 : N/A 0" "gray" >}} | {{< bg "N/A" "lead_15 : N/A 0" "gray" >}} | {{< bg "N/A" "lead_14 : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-lead : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-lead : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-lead : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-lead : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-lead : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-lead : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-lead : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-lead : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-lead : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-lead : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "lead_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.6" "lead_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "lead_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "lead_16 : N/A 0" "gray" >}} | {{< bg "N/A" "lead_15 : N/A 0" "gray" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "lead_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.6" "lead_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "lead_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "lead_16 : N/A 0" "gray" >}} | {{< bg "N/A" "lead_15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.6" "lead_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "lead_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "lead_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "lead_16 : N/A 0" "gray" >}} | {{< bg "N/A" "lead_15 : N/A 0" "gray" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.6" "lead_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "lead_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "lead_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "lead_16 : N/A 0" "gray" >}} | {{< bg "N/A" "lead_15 : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.6" "lead_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "lead_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "lead_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "lead_16 : N/A 0" "gray" >}} | {{< bg "N/A" "lead_15 : N/A 0" "gray" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.6" "lead_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "lead_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "lead_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "lead_16 : N/A 0" "gray" >}} | {{< bg "N/A" "lead_15 : N/A 0" "gray" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-19-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-19-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-19-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-19-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-19-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-19-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-19-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-19-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-19-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-19-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-18-lead : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0.6" "postgresql-17-lead : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-lead : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-lead : N/A 0" "gray" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `lead_19` | `1.0.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.5 MiB | [lead_19-1.0.6-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/lead_19-1.0.6-2PGSTY.el9.x86_64.rpm) |
+| `lead_19` | `1.0.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 2.5 MiB | [lead_19-1.0.6-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/lead_19-1.0.6-2PGSTY.el9.aarch64.rpm) |
+| `lead_19` | `1.0.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.5 MiB | [lead_19-1.0.6-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/lead_19-1.0.6-2PGSTY.el10.x86_64.rpm) |
+| `lead_19` | `1.0.6` | [el10.aarch64](/os/el10.aarch64) | pigsty | 2.5 MiB | [lead_19-1.0.6-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/lead_19-1.0.6-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-lead` | `1.0.6` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.7 MiB | [postgresql-19-lead_1.0.6-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-lead` | `1.0.6` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.5 MiB | [postgresql-19-lead_1.0.6-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-lead` | `1.0.6` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.7 MiB | [postgresql-19-lead_1.0.6-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~trixie_amd64.deb) |
+| `postgresql-19-lead` | `1.0.6` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.6 MiB | [postgresql-19-lead_1.0.6-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~trixie_arm64.deb) |
+| `postgresql-19-lead` | `1.0.6` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.9 MiB | [postgresql-19-lead_1.0.6-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~jammy_amd64.deb) |
+| `postgresql-19-lead` | `1.0.6` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.9 MiB | [postgresql-19-lead_1.0.6-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~jammy_arm64.deb) |
+| `postgresql-19-lead` | `1.0.6` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.9 MiB | [postgresql-19-lead_1.0.6-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~noble_amd64.deb) |
+| `postgresql-19-lead` | `1.0.6` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.9 MiB | [postgresql-19-lead_1.0.6-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~noble_arm64.deb) |
+| `postgresql-19-lead` | `1.0.6` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.9 MiB | [postgresql-19-lead_1.0.6-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~resolute_amd64.deb) |
+| `postgresql-19-lead` | `1.0.6` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.8 MiB | [postgresql-19-lead_1.0.6-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/lead/postgresql-19-lead_1.0.6-2PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `lead_18` | `1.0.6` | [el8.x86_64](/os/el8.x86_64) | pigsty | 2.3 MiB | [lead_18-1.0.6-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/lead_18-1.0.6-1PGSTY.el8.x86_64.rpm) |
 | `lead_18` | `1.0.6` | [el8.aarch64](/os/el8.aarch64) | pigsty | 2.0 MiB | [lead_18-1.0.6-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/lead_18-1.0.6-1PGSTY.el8.aarch64.rpm) |
-| `lead_18` | `1.0.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.3 MiB | [lead_18-1.0.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/lead_18-1.0.6-1PGSTY.el9.x86_64.rpm) |
-| `lead_18` | `1.0.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 2.2 MiB | [lead_18-1.0.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/lead_18-1.0.6-1PGSTY.el9.aarch64.rpm) |
-| `lead_18` | `1.0.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.3 MiB | [lead_18-1.0.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/lead_18-1.0.6-1PGSTY.el10.x86_64.rpm) |
-| `lead_18` | `1.0.6` | [el10.aarch64](/os/el10.aarch64) | pigsty | 2.2 MiB | [lead_18-1.0.6-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/lead_18-1.0.6-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-lead` | `1.0.6` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.9 MiB | [postgresql-18-lead_1.0.6-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-lead` | `1.0.6` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.7 MiB | [postgresql-18-lead_1.0.6-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-lead` | `1.0.6` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.9 MiB | [postgresql-18-lead_1.0.6-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-lead` | `1.0.6` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.7 MiB | [postgresql-18-lead_1.0.6-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-lead` | `1.0.6` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.2 MiB | [postgresql-18-lead_1.0.6-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-lead` | `1.0.6` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.1 MiB | [postgresql-18-lead_1.0.6-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-lead` | `1.0.6` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.2 MiB | [postgresql-18-lead_1.0.6-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-lead` | `1.0.6` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.1 MiB | [postgresql-18-lead_1.0.6-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-lead` | `1.0.6` | [u26.x86_64](/os/u26.x86_64) | pigsty | 2.1 MiB | [postgresql-18-lead_1.0.6-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-lead` | `1.0.6` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.0 MiB | [postgresql-18-lead_1.0.6-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/lead/postgresql-18-lead_1.0.6-1PGSTY~resolute_arm64.deb) |
+| `lead_18` | `1.0.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.5 MiB | [lead_18-1.0.6-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/lead_18-1.0.6-2PGSTY.el9.x86_64.rpm) |
+| `lead_18` | `1.0.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 2.5 MiB | [lead_18-1.0.6-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/lead_18-1.0.6-2PGSTY.el9.aarch64.rpm) |
+| `lead_18` | `1.0.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.5 MiB | [lead_18-1.0.6-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/lead_18-1.0.6-2PGSTY.el10.x86_64.rpm) |
+| `lead_18` | `1.0.6` | [el10.aarch64](/os/el10.aarch64) | pigsty | 2.5 MiB | [lead_18-1.0.6-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/lead_18-1.0.6-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-lead` | `1.0.6` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.7 MiB | [postgresql-18-lead_1.0.6-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-lead` | `1.0.6` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.5 MiB | [postgresql-18-lead_1.0.6-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-lead` | `1.0.6` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.7 MiB | [postgresql-18-lead_1.0.6-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~trixie_amd64.deb) |
+| `postgresql-18-lead` | `1.0.6` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.6 MiB | [postgresql-18-lead_1.0.6-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~trixie_arm64.deb) |
+| `postgresql-18-lead` | `1.0.6` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.9 MiB | [postgresql-18-lead_1.0.6-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~jammy_amd64.deb) |
+| `postgresql-18-lead` | `1.0.6` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.9 MiB | [postgresql-18-lead_1.0.6-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~jammy_arm64.deb) |
+| `postgresql-18-lead` | `1.0.6` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.9 MiB | [postgresql-18-lead_1.0.6-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~noble_amd64.deb) |
+| `postgresql-18-lead` | `1.0.6` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.9 MiB | [postgresql-18-lead_1.0.6-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~noble_arm64.deb) |
+| `postgresql-18-lead` | `1.0.6` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.9 MiB | [postgresql-18-lead_1.0.6-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~resolute_amd64.deb) |
+| `postgresql-18-lead` | `1.0.6` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.8 MiB | [postgresql-18-lead_1.0.6-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/lead/postgresql-18-lead_1.0.6-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -96,20 +119,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `lead_17` | `1.0.6` | [el8.x86_64](/os/el8.x86_64) | pigsty | 2.3 MiB | [lead_17-1.0.6-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/lead_17-1.0.6-1PGSTY.el8.x86_64.rpm) |
 | `lead_17` | `1.0.6` | [el8.aarch64](/os/el8.aarch64) | pigsty | 2.0 MiB | [lead_17-1.0.6-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/lead_17-1.0.6-1PGSTY.el8.aarch64.rpm) |
-| `lead_17` | `1.0.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.3 MiB | [lead_17-1.0.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/lead_17-1.0.6-1PGSTY.el9.x86_64.rpm) |
-| `lead_17` | `1.0.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 2.2 MiB | [lead_17-1.0.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/lead_17-1.0.6-1PGSTY.el9.aarch64.rpm) |
-| `lead_17` | `1.0.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.3 MiB | [lead_17-1.0.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/lead_17-1.0.6-1PGSTY.el10.x86_64.rpm) |
-| `lead_17` | `1.0.6` | [el10.aarch64](/os/el10.aarch64) | pigsty | 2.2 MiB | [lead_17-1.0.6-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/lead_17-1.0.6-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-lead` | `1.0.6` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.9 MiB | [postgresql-17-lead_1.0.6-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-lead` | `1.0.6` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.7 MiB | [postgresql-17-lead_1.0.6-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-lead` | `1.0.6` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.9 MiB | [postgresql-17-lead_1.0.6-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-lead` | `1.0.6` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.7 MiB | [postgresql-17-lead_1.0.6-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-lead` | `1.0.6` | [u22.x86_64](/os/u22.x86_64) | pigsty | 2.2 MiB | [postgresql-17-lead_1.0.6-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-lead` | `1.0.6` | [u22.aarch64](/os/u22.aarch64) | pigsty | 2.0 MiB | [postgresql-17-lead_1.0.6-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-lead` | `1.0.6` | [u24.x86_64](/os/u24.x86_64) | pigsty | 2.2 MiB | [postgresql-17-lead_1.0.6-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-lead` | `1.0.6` | [u24.aarch64](/os/u24.aarch64) | pigsty | 2.0 MiB | [postgresql-17-lead_1.0.6-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-lead` | `1.0.6` | [u26.x86_64](/os/u26.x86_64) | pigsty | 2.1 MiB | [postgresql-17-lead_1.0.6-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-lead` | `1.0.6` | [u26.aarch64](/os/u26.aarch64) | pigsty | 2.0 MiB | [postgresql-17-lead_1.0.6-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/lead/postgresql-17-lead_1.0.6-1PGSTY~resolute_arm64.deb) |
+| `lead_17` | `1.0.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.5 MiB | [lead_17-1.0.6-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/lead_17-1.0.6-2PGSTY.el9.x86_64.rpm) |
+| `lead_17` | `1.0.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 2.5 MiB | [lead_17-1.0.6-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/lead_17-1.0.6-2PGSTY.el9.aarch64.rpm) |
+| `lead_17` | `1.0.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.5 MiB | [lead_17-1.0.6-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/lead_17-1.0.6-2PGSTY.el10.x86_64.rpm) |
+| `lead_17` | `1.0.6` | [el10.aarch64](/os/el10.aarch64) | pigsty | 2.5 MiB | [lead_17-1.0.6-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/lead_17-1.0.6-2PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-lead` | `1.0.6` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.7 MiB | [postgresql-17-lead_1.0.6-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-lead` | `1.0.6` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.6 MiB | [postgresql-17-lead_1.0.6-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-lead` | `1.0.6` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.7 MiB | [postgresql-17-lead_1.0.6-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~trixie_amd64.deb) |
+| `postgresql-17-lead` | `1.0.6` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.6 MiB | [postgresql-17-lead_1.0.6-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~trixie_arm64.deb) |
+| `postgresql-17-lead` | `1.0.6` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.9 MiB | [postgresql-17-lead_1.0.6-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~jammy_amd64.deb) |
+| `postgresql-17-lead` | `1.0.6` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.9 MiB | [postgresql-17-lead_1.0.6-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~jammy_arm64.deb) |
+| `postgresql-17-lead` | `1.0.6` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.9 MiB | [postgresql-17-lead_1.0.6-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~noble_amd64.deb) |
+| `postgresql-17-lead` | `1.0.6` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.9 MiB | [postgresql-17-lead_1.0.6-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~noble_arm64.deb) |
+| `postgresql-17-lead` | `1.0.6` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.9 MiB | [postgresql-17-lead_1.0.6-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~resolute_amd64.deb) |
+| `postgresql-17-lead` | `1.0.6` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.8 MiB | [postgresql-17-lead_1.0.6-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/l/lead/postgresql-17-lead_1.0.6-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -118,7 +141,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/planetscale/lead" title="Repository" icon="github" subtitle="github.com/planetscale/lead" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="lead-1.0.6.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/lead-1.0.6.tar.gz" title="Source file" icon="clipboard-list" subtitle="lead-1.0.6.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -138,9 +161,10 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install lead;		# install via package name, for the active PG version
-pig install tin;		# install by extension name, for the current active PG version
+pig install lead;		# install by package name
+pig install tin;		# install by extension name
 
+pig install tin -v 19;   # install for PG 19
 pig install tin -v 18;   # install for PG 18
 pig install tin -v 17;   # install for PG 17
 

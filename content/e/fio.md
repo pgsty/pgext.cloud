@@ -3,14 +3,16 @@ title: "fio"
 linkTitle: "fio"
 description: "PostgreSQL File I/O Functions"
 weight: 5230
+pgext_generated: true
 categories: ["ADMIN"]
+packaged: true
 languages: ["C"]
 licenses: ["BSD-3-Clause"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_fio**](https://github.com/csimsek/pgsql-fio) : PostgreSQL File I/O Functions
+[**pg_fio**](https://github.com/csimsek/pgsql-fio) · PostgreSQL File I/O Functions
 
 
 ## Overview
@@ -36,54 +38,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pg_fio` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0` | {{< bg "18" "pg_fio_18" "green" >}} {{< bg "17" "pg_fio_17" "green" >}} {{< bg "16" "pg_fio_16" "green" >}} {{< bg "15" "pg_fio_15" "green" >}} {{< bg "14" "pg_fio_14" "green" >}} | `pg_fio_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0` | {{< bg "18" "postgresql-18-pg-fio" "green" >}} {{< bg "17" "postgresql-17-pg-fio" "green" >}} {{< bg "16" "postgresql-16-pg-fio" "green" >}} {{< bg "15" "postgresql-15-pg-fio" "green" >}} {{< bg "14" "postgresql-14-pg-fio" "green" >}} | `postgresql-$v-pg-fio` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_fio` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0` | {{< bg "19" "pg_fio_19" "green" >}} {{< bg "18" "pg_fio_18" "green" >}} {{< bg "17" "pg_fio_17" "green" >}} {{< bg "16" "pg_fio_16" "green" >}} {{< bg "15" "pg_fio_15" "green" >}} | `pg_fio_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0` | {{< bg "19" "postgresql-19-pg-fio" "green" >}} {{< bg "18" "postgresql-18-pg-fio" "green" >}} {{< bg "17" "postgresql-17-pg-fio" "green" >}} {{< bg "16" "postgresql-16-pg-fio" "green" >}} {{< bg "15" "postgresql-15-pg-fio" "green" >}} | `postgresql-$v-pg-fio` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.0" "pg_fio_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.0" "pg_fio_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0" "pg_fio_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0" "pg_fio_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0" "pg_fio_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0" "pg_fio_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-pg-fio : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-pg-fio : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-pg-fio : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-pg-fio : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-pg-fio : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-pg-fio : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-pg-fio : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-pg-fio : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-pg-fio : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-14-pg-fio : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_fio_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0" "pg_fio_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_fio_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0" "pg_fio_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0" "pg_fio_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0" "pg_fio_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0" "pg_fio_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0" "pg_fio_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "pg_fio_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0" "postgresql-19-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-18-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-17-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-16-pg-fio : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.0" "postgresql-15-pg-fio : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_fio_19` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 31.0 KiB | [pg_fio_19-1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_fio_19-1.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_fio_19` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 30.8 KiB | [pg_fio_19-1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_fio_19-1.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_fio_19` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 31.3 KiB | [pg_fio_19-1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_fio_19-1.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_fio_19` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 31.0 KiB | [pg_fio_19-1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_fio_19-1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-pg-fio` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 23.1 KiB | [postgresql-19-pg-fio_1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-19-pg-fio_1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-pg-fio` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 23.0 KiB | [postgresql-19-pg-fio_1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-19-pg-fio_1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-pg-fio` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 23.1 KiB | [postgresql-19-pg-fio_1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-19-pg-fio_1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-pg-fio` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 23.0 KiB | [postgresql-19-pg-fio_1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-19-pg-fio_1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-pg-fio` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 24.7 KiB | [postgresql-19-pg-fio_1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-19-pg-fio_1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-pg-fio` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 24.2 KiB | [postgresql-19-pg-fio_1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-19-pg-fio_1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-pg-fio` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 24.2 KiB | [postgresql-19-pg-fio_1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-19-pg-fio_1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-pg-fio` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 24.0 KiB | [postgresql-19-pg-fio_1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-19-pg-fio_1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-pg-fio` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 24.3 KiB | [postgresql-19-pg-fio_1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-19-pg-fio_1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-pg-fio` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 24.2 KiB | [postgresql-19-pg-fio_1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-19-pg-fio_1.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_fio_18` | `1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 15.1 KiB | [pg_fio_18-1.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_fio_18-1.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_fio_18` | `1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 15.2 KiB | [pg_fio_18-1.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_fio_18-1.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_fio_18` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 14.5 KiB | [pg_fio_18-1.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_fio_18-1.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_fio_18` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 14.2 KiB | [pg_fio_18-1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_fio_18-1.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_fio_18` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 14.6 KiB | [pg_fio_18-1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_fio_18-1.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_fio_18` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 14.4 KiB | [pg_fio_18-1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_fio_18-1.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pg-fio` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 22.9 KiB | [postgresql-18-pg-fio_1.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pg-fio` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 22.8 KiB | [postgresql-18-pg-fio_1.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pg-fio` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 23.0 KiB | [postgresql-18-pg-fio_1.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-pg-fio` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 22.9 KiB | [postgresql-18-pg-fio_1.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-pg-fio` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 24.6 KiB | [postgresql-18-pg-fio_1.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-pg-fio` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 24.1 KiB | [postgresql-18-pg-fio_1.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-pg-fio` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 24.0 KiB | [postgresql-18-pg-fio_1.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-18-pg-fio` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 23.9 KiB | [postgresql-18-pg-fio_1.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-18-pg-fio` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 24.1 KiB | [postgresql-18-pg-fio_1.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-pg-fio` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 24.1 KiB | [postgresql-18-pg-fio_1.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PIGSTY~resolute_arm64.deb) |
+| `pg_fio_18` | `1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 30.8 KiB | [pg_fio_18-1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_fio_18-1.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_fio_18` | `1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 30.7 KiB | [pg_fio_18-1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_fio_18-1.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_fio_18` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 31.0 KiB | [pg_fio_18-1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_fio_18-1.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_fio_18` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 30.8 KiB | [pg_fio_18-1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_fio_18-1.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_fio_18` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 31.2 KiB | [pg_fio_18-1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_fio_18-1.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_fio_18` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 31.0 KiB | [pg_fio_18-1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_fio_18-1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-pg-fio` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 23.0 KiB | [postgresql-18-pg-fio_1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-pg-fio` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 22.9 KiB | [postgresql-18-pg-fio_1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pg-fio` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 23.1 KiB | [postgresql-18-pg-fio_1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-pg-fio` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 23.0 KiB | [postgresql-18-pg-fio_1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-pg-fio` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 24.7 KiB | [postgresql-18-pg-fio_1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pg-fio` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 24.2 KiB | [postgresql-18-pg-fio_1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pg-fio` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 24.1 KiB | [postgresql-18-pg-fio_1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-pg-fio` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 24.0 KiB | [postgresql-18-pg-fio_1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-pg-fio` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 24.3 KiB | [postgresql-18-pg-fio_1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pg-fio` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 24.2 KiB | [postgresql-18-pg-fio_1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-18-pg-fio_1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -91,22 +114,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_fio_17` | `1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 15.1 KiB | [pg_fio_17-1.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_fio_17-1.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_fio_17` | `1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 15.2 KiB | [pg_fio_17-1.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_fio_17-1.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_fio_17` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 14.6 KiB | [pg_fio_17-1.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_fio_17-1.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_fio_17` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 14.2 KiB | [pg_fio_17-1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_fio_17-1.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_fio_17` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 14.5 KiB | [pg_fio_17-1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_fio_17-1.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_fio_17` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 14.5 KiB | [pg_fio_17-1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_fio_17-1.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pg-fio` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 23.0 KiB | [postgresql-17-pg-fio_1.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pg-fio` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 22.9 KiB | [postgresql-17-pg-fio_1.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pg-fio` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 22.9 KiB | [postgresql-17-pg-fio_1.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-17-pg-fio` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 22.9 KiB | [postgresql-17-pg-fio_1.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-17-pg-fio` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 28.1 KiB | [postgresql-17-pg-fio_1.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-pg-fio` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 27.7 KiB | [postgresql-17-pg-fio_1.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-pg-fio` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 24.1 KiB | [postgresql-17-pg-fio_1.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-17-pg-fio` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 23.9 KiB | [postgresql-17-pg-fio_1.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-17-pg-fio` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 24.2 KiB | [postgresql-17-pg-fio_1.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-17-pg-fio` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 24.1 KiB | [postgresql-17-pg-fio_1.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PIGSTY~resolute_arm64.deb) |
+| `pg_fio_17` | `1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 30.7 KiB | [pg_fio_17-1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_fio_17-1.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_fio_17` | `1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 30.7 KiB | [pg_fio_17-1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_fio_17-1.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_fio_17` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 31.0 KiB | [pg_fio_17-1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_fio_17-1.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_fio_17` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 30.8 KiB | [pg_fio_17-1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_fio_17-1.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_fio_17` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 31.3 KiB | [pg_fio_17-1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_fio_17-1.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_fio_17` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 31.0 KiB | [pg_fio_17-1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_fio_17-1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-pg-fio` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 23.1 KiB | [postgresql-17-pg-fio_1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-pg-fio` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 23.0 KiB | [postgresql-17-pg-fio_1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-pg-fio` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 23.0 KiB | [postgresql-17-pg-fio_1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-pg-fio` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 23.0 KiB | [postgresql-17-pg-fio_1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-pg-fio` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 28.2 KiB | [postgresql-17-pg-fio_1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-pg-fio` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 27.8 KiB | [postgresql-17-pg-fio_1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-pg-fio` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 24.2 KiB | [postgresql-17-pg-fio_1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-pg-fio` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 24.0 KiB | [postgresql-17-pg-fio_1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-pg-fio` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 24.3 KiB | [postgresql-17-pg-fio_1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-pg-fio` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 24.3 KiB | [postgresql-17-pg-fio_1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-17-pg-fio_1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -114,22 +137,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_fio_16` | `1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 15.1 KiB | [pg_fio_16-1.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_fio_16-1.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_fio_16` | `1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 15.2 KiB | [pg_fio_16-1.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_fio_16-1.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_fio_16` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 14.6 KiB | [pg_fio_16-1.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_fio_16-1.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_fio_16` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 14.2 KiB | [pg_fio_16-1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_fio_16-1.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_fio_16` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 14.5 KiB | [pg_fio_16-1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_fio_16-1.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_fio_16` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 14.5 KiB | [pg_fio_16-1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_fio_16-1.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-16-pg-fio` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 22.9 KiB | [postgresql-16-pg-fio_1.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-16-pg-fio` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 22.9 KiB | [postgresql-16-pg-fio_1.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-16-pg-fio` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 23.0 KiB | [postgresql-16-pg-fio_1.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-16-pg-fio` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 22.9 KiB | [postgresql-16-pg-fio_1.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-16-pg-fio` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 28.1 KiB | [postgresql-16-pg-fio_1.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-16-pg-fio` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 27.6 KiB | [postgresql-16-pg-fio_1.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-16-pg-fio` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 24.0 KiB | [postgresql-16-pg-fio_1.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-16-pg-fio` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 23.9 KiB | [postgresql-16-pg-fio_1.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-16-pg-fio` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 24.2 KiB | [postgresql-16-pg-fio_1.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-16-pg-fio` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 24.1 KiB | [postgresql-16-pg-fio_1.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PIGSTY~resolute_arm64.deb) |
+| `pg_fio_16` | `1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 30.7 KiB | [pg_fio_16-1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_fio_16-1.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_fio_16` | `1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 30.7 KiB | [pg_fio_16-1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_fio_16-1.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_fio_16` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 31.0 KiB | [pg_fio_16-1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_fio_16-1.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_fio_16` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 30.8 KiB | [pg_fio_16-1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_fio_16-1.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_fio_16` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 31.3 KiB | [pg_fio_16-1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_fio_16-1.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_fio_16` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 31.0 KiB | [pg_fio_16-1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_fio_16-1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-pg-fio` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 23.0 KiB | [postgresql-16-pg-fio_1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-pg-fio` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 23.0 KiB | [postgresql-16-pg-fio_1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-pg-fio` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 23.0 KiB | [postgresql-16-pg-fio_1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-pg-fio` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 23.0 KiB | [postgresql-16-pg-fio_1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-pg-fio` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 28.2 KiB | [postgresql-16-pg-fio_1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-pg-fio` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 27.7 KiB | [postgresql-16-pg-fio_1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-pg-fio` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 24.1 KiB | [postgresql-16-pg-fio_1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-pg-fio` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 24.0 KiB | [postgresql-16-pg-fio_1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-pg-fio` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 24.3 KiB | [postgresql-16-pg-fio_1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-pg-fio` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 24.2 KiB | [postgresql-16-pg-fio_1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-16-pg-fio_1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -137,45 +160,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_fio_15` | `1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 15.1 KiB | [pg_fio_15-1.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_fio_15-1.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_fio_15` | `1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 15.3 KiB | [pg_fio_15-1.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_fio_15-1.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_fio_15` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 14.7 KiB | [pg_fio_15-1.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_fio_15-1.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_fio_15` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 14.3 KiB | [pg_fio_15-1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_fio_15-1.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_fio_15` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 14.6 KiB | [pg_fio_15-1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_fio_15-1.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_fio_15` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 14.6 KiB | [pg_fio_15-1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_fio_15-1.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-15-pg-fio` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 23.0 KiB | [postgresql-15-pg-fio_1.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-15-pg-fio` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 22.9 KiB | [postgresql-15-pg-fio_1.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-15-pg-fio` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 23.0 KiB | [postgresql-15-pg-fio_1.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-15-pg-fio` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 23.0 KiB | [postgresql-15-pg-fio_1.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-15-pg-fio` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 28.2 KiB | [postgresql-15-pg-fio_1.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-15-pg-fio` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 27.8 KiB | [postgresql-15-pg-fio_1.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-15-pg-fio` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 24.1 KiB | [postgresql-15-pg-fio_1.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-15-pg-fio` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 24.0 KiB | [postgresql-15-pg-fio_1.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-15-pg-fio` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 24.3 KiB | [postgresql-15-pg-fio_1.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-15-pg-fio` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 24.2 KiB | [postgresql-15-pg-fio_1.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PIGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_fio_14` | `1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 15.1 KiB | [pg_fio_14-1.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_fio_14-1.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_fio_14` | `1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 15.3 KiB | [pg_fio_14-1.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_fio_14-1.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_fio_14` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 14.7 KiB | [pg_fio_14-1.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_fio_14-1.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_fio_14` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 14.3 KiB | [pg_fio_14-1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_fio_14-1.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_fio_14` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 14.6 KiB | [pg_fio_14-1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_fio_14-1.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_fio_14` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 14.6 KiB | [pg_fio_14-1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_fio_14-1.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-14-pg-fio` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 23.0 KiB | [postgresql-14-pg-fio_1.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-14-pg-fio_1.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-14-pg-fio` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 22.8 KiB | [postgresql-14-pg-fio_1.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-14-pg-fio_1.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-14-pg-fio` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 23.0 KiB | [postgresql-14-pg-fio_1.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-14-pg-fio_1.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-14-pg-fio` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 22.9 KiB | [postgresql-14-pg-fio_1.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-14-pg-fio_1.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-14-pg-fio` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 28.1 KiB | [postgresql-14-pg-fio_1.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-14-pg-fio_1.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-14-pg-fio` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 27.7 KiB | [postgresql-14-pg-fio_1.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-14-pg-fio_1.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-14-pg-fio` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 24.1 KiB | [postgresql-14-pg-fio_1.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-14-pg-fio_1.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-14-pg-fio` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 24.0 KiB | [postgresql-14-pg-fio_1.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-14-pg-fio_1.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-14-pg-fio` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 24.2 KiB | [postgresql-14-pg-fio_1.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-14-pg-fio_1.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-14-pg-fio` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 24.2 KiB | [postgresql-14-pg-fio_1.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-14-pg-fio_1.0-1PIGSTY~resolute_arm64.deb) |
+| `pg_fio_15` | `1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 30.8 KiB | [pg_fio_15-1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_fio_15-1.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_fio_15` | `1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 30.7 KiB | [pg_fio_15-1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_fio_15-1.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_fio_15` | `1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 31.1 KiB | [pg_fio_15-1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_fio_15-1.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_fio_15` | `1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 31.0 KiB | [pg_fio_15-1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_fio_15-1.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_fio_15` | `1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 31.4 KiB | [pg_fio_15-1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_fio_15-1.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_fio_15` | `1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 31.1 KiB | [pg_fio_15-1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_fio_15-1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-pg-fio` | `1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 23.1 KiB | [postgresql-15-pg-fio_1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-pg-fio` | `1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 23.0 KiB | [postgresql-15-pg-fio_1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-pg-fio` | `1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 23.1 KiB | [postgresql-15-pg-fio_1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-pg-fio` | `1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 23.0 KiB | [postgresql-15-pg-fio_1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-pg-fio` | `1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 28.3 KiB | [postgresql-15-pg-fio_1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-pg-fio` | `1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 27.9 KiB | [postgresql-15-pg-fio_1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-pg-fio` | `1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 24.2 KiB | [postgresql-15-pg-fio_1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-pg-fio` | `1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 24.1 KiB | [postgresql-15-pg-fio_1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-pg-fio` | `1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 24.4 KiB | [postgresql-15-pg-fio_1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-pg-fio` | `1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 24.4 KiB | [postgresql-15-pg-fio_1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-fio/postgresql-15-pg-fio_1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -184,7 +184,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/csimsek/pgsql-fio" title="Repository" icon="github" subtitle="github.com/csimsek/pgsql-fio" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pg_fio-1.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_fio-1.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_fio-1.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -204,14 +204,14 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_fio;		# install via package name, for the active PG version
-pig install fio;		# install by extension name, for the current active PG version
+pig install pg_fio;		# install by package name
+pig install fio;		# install by extension name
 
+pig install fio -v 19;   # install for PG 19
 pig install fio -v 18;   # install for PG 18
 pig install fio -v 17;   # install for PG 17
 pig install fio -v 16;   # install for PG 16
 pig install fio -v 15;   # install for PG 15
-pig install fio -v 14;   # install for PG 14
 
 ```
 

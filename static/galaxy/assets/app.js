@@ -50,18 +50,15 @@
     language: ['#7ca7ff', '#f4b860', '#3de0ca', '#ff6b8a', '#a3e635', '#c084fc', '#67e8f9', '#fb923c'],
   };
   const zoomLimits = { min: 0.72, max: 8.2 };
-  const packageCoverageOrder = [
-    '80 slots',
-    ...Array.from({ length: 15 }, (_, index) => {
-      const low = 75 - index * 5;
-      return `${low}-${low + 4} slots`;
-    }),
-    '1-4 slots',
-    '0 slots',
-  ];
+  const slotsPerPackage = payload.summary.slotsPerPackage;
+  const packageCoverageOrder = [`${slotsPerPackage} slots`];
+  for (let low = Math.floor((slotsPerPackage - 1) / 5) * 5; low >= 5; low -= 5) {
+    packageCoverageOrder.push(`${low}-${low + 4} slots`);
+  }
+  packageCoverageOrder.push('1-4 slots', '0 slots');
   const orderedValues = {
     extensionType: ['Standard Extension', 'Pure SQL Extension', 'Preload Extension', 'Headless / Metadata', 'Unknown Type'],
-    catalogStatus: ['Catalog extension', 'Discovery candidate'],
+    catalogStatus: ['Packaged', 'Unpackaged'],
     packageAvailability: ['RPM + DEB', 'RPM only', 'DEB only', 'No package'],
     pgCoverage: ['5 PG majors', '4 PG majors', '3 PG majors', '2 PG majors', '1 PG major', 'No PG major metadata'],
     starTier: ['T0: 10,000+ stars', 'T1: 1,000-9,999 stars', 'T2: 100-999 stars', 'T3: 10-99 stars', 'T4: 0-9 stars'],
@@ -87,8 +84,8 @@
   };
   const quickFilters = [
     { key: 'all', label: 'ALL', test: () => true },
-    { key: 'wild', label: 'WILD', test: (ext) => ext.state !== 'available' },
-    { key: 'pgext', label: 'PGEXT', test: (ext) => ext.state === 'available' },
+    { key: 'wild', label: 'Unpackaged', test: (ext) => ext.state !== 'available' },
+    { key: 'pgext', label: 'Packaged', test: (ext) => ext.state === 'available' },
     { key: 'pgsty', label: 'PGSTY', test: (ext) => ext.repo === 'PIGSTY' || ext.repo === 'MIXED' },
     { key: 'pgdg', label: 'PGDG', test: (ext) => ext.repo === 'PGDG' || ext.repo === 'MIXED' },
     { key: 'contrib', label: 'CONTRIB', test: (ext) => ext.contrib === true },
@@ -915,7 +912,7 @@
         <dt>Vendor</dt><dd>${escapeHtml(vendor)}</dd>
         <dt>Kernel</dt><dd>${escapeHtml(kernel)}</dd>
         <dt>Binary</dt><dd>${escapeHtml(packageAvailability(ext))}</dd>
-        <dt>Coverage</dt><dd>${escapeHtml(`${formatNumber(ext.packageSlots || 0)} / 80 slots`)}</dd>
+        <dt>Coverage</dt><dd>${escapeHtml(`${formatNumber(ext.packageSlots || 0)} / ${payload.summary.slotsPerPackage} slots`)}</dd>
         <dt>Build</dt><dd>${escapeHtml(displayValueFor('sourceArchive', valueFor(ext, 'sourceArchive')))}</dd>
         <dt>PG</dt><dd>${escapeHtml((ext.pgVer || []).join(', ') || 'unknown')}</dd>
         ${dates.map(([label, value]) => `<dt>${label}</dt><dd>${escapeHtml(value)}</dd>`).join('')}
@@ -967,18 +964,18 @@
 
   function extensionLinks(ext) {
     const slug = extensionSlug(ext);
-    const pgextUrl = `https://ext.pgsty.com/e/${slug}/`;
+    const pgextUrl = `https://doc.pgext.cloud/e/${slug.toLowerCase()}/`;
     const pigstyIo = `https://pigsty.io/ext/e/${slug}/`;
     const url = normalizeLinkUrl(ext.url);
     const isAvailable = ext.state === 'available';
     const primaryLinks = [
-      { label: 'URL', url: url || (isAvailable ? pgextUrl : '#') },
+      { label: 'PGEXT.CLOUD', url: pgextUrl },
+      ...(url ? [{ label: 'Upstream', url }] : []),
     ];
     const quickLinks = [];
 
     if (isAvailable) {
       primaryLinks.push(
-        { label: 'PGEXT.CLOUD', url: pgextUrl },
         { label: 'Pigsty.IO', url: pigstyIo },
         { label: 'Pigsty.CC', url: `https://pigsty.cc/ext/e/${slug}/` },
       );
@@ -1199,11 +1196,11 @@
       'No client binary',
       'No shared library',
       'Superuser required',
-      'Discovery candidate',
+      'Unpackaged',
       'Alias / sub-extension',
     ].includes(text)) return semanticColors.negative;
     if ([
-      'Catalog extension',
+      'Packaged',
       'RPM + DEB',
       'Full RPM + DEB matrix',
       'Both',
@@ -1256,7 +1253,7 @@
       if (match) return `< ${match[2]} years`;
     }
     if (dimKey === 'packageCoverage') {
-      if (text === '80 slots') return '80 slots';
+      if (text === `${slotsPerPackage} slots`) return text;
       if (text === '0 slots' || text === '1-4 slots') return text;
       const match = text.match(/^(\d+)-(\d+) slots$/);
       if (match) return `≥${match[1]} slots`;

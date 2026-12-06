@@ -3,14 +3,16 @@ title: "pgjq"
 linkTitle: "pgjq"
 description: "Use jq in Postgres"
 weight: 4150
+pgext_generated: true
 categories: ["UTIL"]
+packaged: true
 languages: ["C"]
 licenses: ["MIT"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pgjq**](https://github.com/Florents-Tselai/pgJQ) : Use jq in Postgres
+[**pgjq**](https://github.com/Florents-Tselai/pgJQ) · Use jq in Postgres
 
 
 ## Overview
@@ -38,30 +40,30 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pgjq` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "18" "pgjq_18" "green" >}} {{< bg "17" "pgjq_17" "green" >}} {{< bg "16" "pgjq_16" "green" >}} {{< bg "15" "pgjq_15" "green" >}} {{< bg "14" "pgjq_14" "green" >}} | `pgjq_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "18" "postgresql-18-pgjq" "green" >}} {{< bg "17" "postgresql-17-pgjq" "green" >}} {{< bg "16" "postgresql-16-pgjq" "green" >}} {{< bg "15" "postgresql-15-pgjq" "green" >}} {{< bg "14" "postgresql-14-pgjq" "green" >}} | `postgresql-$v-pgjq` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "19" "" "red" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pgjq` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "19" "pgjq_19" "red" >}} {{< bg "18" "pgjq_18" "green" >}} {{< bg "17" "pgjq_17" "green" >}} {{< bg "16" "pgjq_16" "green" >}} {{< bg "15" "pgjq_15" "green" >}} | `pgjq_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "19" "postgresql-19-pgjq" "red" >}} {{< bg "18" "postgresql-18-pgjq" "green" >}} {{< bg "17" "postgresql-17-pgjq" "green" >}} {{< bg "16" "postgresql-16-pgjq" "green" >}} {{< bg "15" "postgresql-15-pgjq" "green" >}} | `postgresql-$v-pgjq` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-pgjq : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-pgjq : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-pgjq : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-pgjq : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-pgjq : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-pgjq : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-pgjq : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-pgjq : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-pgjq : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-14-pgjq : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pgjq_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pgjq_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "N/A" "pgjq_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "N/A" "pgjq_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "N/A" "pgjq_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "N/A" "pgjq_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "pgjq_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "N/A" "postgresql-19-pgjq : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "N/A" "postgresql-19-pgjq : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "N/A" "postgresql-19-pgjq : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "N/A" "postgresql-19-pgjq : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "N/A" "postgresql-19-pgjq : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "N/A" "postgresql-19-pgjq : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "N/A" "postgresql-19-pgjq : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "N/A" "postgresql-19-pgjq : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "N/A" "postgresql-19-pgjq : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "N/A" "postgresql-19-pgjq : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-pgjq : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-15-pgjq : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
@@ -76,16 +78,16 @@ page_width: full
 | `pgjq_18` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 18.0 KiB | [pgjq_18-0.1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgjq_18-0.1.0-1PIGSTY.el9.aarch64.rpm) |
 | `pgjq_18` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 18.1 KiB | [pgjq_18-0.1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgjq_18-0.1.0-1PIGSTY.el10.x86_64.rpm) |
 | `pgjq_18` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 18.1 KiB | [pgjq_18-0.1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgjq_18-0.1.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pgjq` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 18.5 KiB | [postgresql-18-pgjq_0.1.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pgjq` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 18.1 KiB | [postgresql-18-pgjq_0.1.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pgjq` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 18.5 KiB | [postgresql-18-pgjq_0.1.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-pgjq` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 18.1 KiB | [postgresql-18-pgjq_0.1.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-pgjq` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 19.1 KiB | [postgresql-18-pgjq_0.1.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-pgjq` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 18.9 KiB | [postgresql-18-pgjq_0.1.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-pgjq` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 19.5 KiB | [postgresql-18-pgjq_0.1.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-18-pgjq` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 18.9 KiB | [postgresql-18-pgjq_0.1.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-18-pgjq` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 19.4 KiB | [postgresql-18-pgjq_0.1.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-pgjq` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 19.1 KiB | [postgresql-18-pgjq_0.1.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PIGSTY~resolute_arm64.deb) |
+| `postgresql-18-pgjq` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 18.6 KiB | [postgresql-18-pgjq_0.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-pgjq` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 18.2 KiB | [postgresql-18-pgjq_0.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pgjq` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 18.6 KiB | [postgresql-18-pgjq_0.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-pgjq` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 18.2 KiB | [postgresql-18-pgjq_0.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-pgjq` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 19.2 KiB | [postgresql-18-pgjq_0.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pgjq` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 19.0 KiB | [postgresql-18-pgjq_0.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pgjq` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 19.6 KiB | [postgresql-18-pgjq_0.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-pgjq` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 19.0 KiB | [postgresql-18-pgjq_0.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-pgjq` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 19.5 KiB | [postgresql-18-pgjq_0.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pgjq` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 19.2 KiB | [postgresql-18-pgjq_0.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgjq/postgresql-18-pgjq_0.1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -93,22 +95,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pgjq_17` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 17.9 KiB | [pgjq_17-0.1.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgjq_17-0.1.0-1PIGSTY.el8.x86_64.rpm) |
-| `pgjq_17` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 17.9 KiB | [pgjq_17-0.1.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgjq_17-0.1.0-1PIGSTY.el8.aarch64.rpm) |
-| `pgjq_17` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 18.2 KiB | [pgjq_17-0.1.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgjq_17-0.1.0-1PIGSTY.el9.x86_64.rpm) |
-| `pgjq_17` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 18.0 KiB | [pgjq_17-0.1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgjq_17-0.1.0-1PIGSTY.el9.aarch64.rpm) |
-| `pgjq_17` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 18.1 KiB | [pgjq_17-0.1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgjq_17-0.1.0-1PIGSTY.el10.x86_64.rpm) |
-| `pgjq_17` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 18.1 KiB | [pgjq_17-0.1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgjq_17-0.1.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pgjq` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 18.5 KiB | [postgresql-17-pgjq_0.1.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pgjq` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 18.1 KiB | [postgresql-17-pgjq_0.1.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pgjq` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 18.5 KiB | [postgresql-17-pgjq_0.1.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-17-pgjq` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 18.1 KiB | [postgresql-17-pgjq_0.1.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-17-pgjq` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 20.1 KiB | [postgresql-17-pgjq_0.1.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-pgjq` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 19.8 KiB | [postgresql-17-pgjq_0.1.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-pgjq` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 19.5 KiB | [postgresql-17-pgjq_0.1.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-17-pgjq` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 18.8 KiB | [postgresql-17-pgjq_0.1.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-17-pgjq` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 19.3 KiB | [postgresql-17-pgjq_0.1.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-17-pgjq` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 19.1 KiB | [postgresql-17-pgjq_0.1.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PIGSTY~resolute_arm64.deb) |
+| `pgjq_17` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 26.8 KiB | [pgjq_17-0.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgjq_17-0.1.0-1PGSTY.el8.x86_64.rpm) |
+| `pgjq_17` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 26.9 KiB | [pgjq_17-0.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgjq_17-0.1.0-1PGSTY.el8.aarch64.rpm) |
+| `pgjq_17` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 27.5 KiB | [pgjq_17-0.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgjq_17-0.1.0-1PGSTY.el9.x86_64.rpm) |
+| `pgjq_17` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 27.3 KiB | [pgjq_17-0.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgjq_17-0.1.0-1PGSTY.el9.aarch64.rpm) |
+| `pgjq_17` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 27.6 KiB | [pgjq_17-0.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgjq_17-0.1.0-1PGSTY.el10.x86_64.rpm) |
+| `pgjq_17` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 27.5 KiB | [pgjq_17-0.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgjq_17-0.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-pgjq` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 18.6 KiB | [postgresql-17-pgjq_0.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-pgjq` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 18.1 KiB | [postgresql-17-pgjq_0.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-pgjq` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 18.6 KiB | [postgresql-17-pgjq_0.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-pgjq` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 18.2 KiB | [postgresql-17-pgjq_0.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-pgjq` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 20.1 KiB | [postgresql-17-pgjq_0.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-pgjq` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 19.9 KiB | [postgresql-17-pgjq_0.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-pgjq` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 19.6 KiB | [postgresql-17-pgjq_0.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-pgjq` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 19.0 KiB | [postgresql-17-pgjq_0.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-pgjq` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 19.4 KiB | [postgresql-17-pgjq_0.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-pgjq` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 19.2 KiB | [postgresql-17-pgjq_0.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgjq/postgresql-17-pgjq_0.1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -116,22 +118,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pgjq_16` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 17.8 KiB | [pgjq_16-0.1.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgjq_16-0.1.0-1PIGSTY.el8.x86_64.rpm) |
-| `pgjq_16` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 17.9 KiB | [pgjq_16-0.1.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgjq_16-0.1.0-1PIGSTY.el8.aarch64.rpm) |
-| `pgjq_16` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 18.2 KiB | [pgjq_16-0.1.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgjq_16-0.1.0-1PIGSTY.el9.x86_64.rpm) |
-| `pgjq_16` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 18.0 KiB | [pgjq_16-0.1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgjq_16-0.1.0-1PIGSTY.el9.aarch64.rpm) |
-| `pgjq_16` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 18.1 KiB | [pgjq_16-0.1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgjq_16-0.1.0-1PIGSTY.el10.x86_64.rpm) |
-| `pgjq_16` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 18.1 KiB | [pgjq_16-0.1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgjq_16-0.1.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-16-pgjq` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 18.5 KiB | [postgresql-16-pgjq_0.1.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-16-pgjq` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 18.1 KiB | [postgresql-16-pgjq_0.1.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-16-pgjq` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 18.5 KiB | [postgresql-16-pgjq_0.1.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-16-pgjq` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 18.1 KiB | [postgresql-16-pgjq_0.1.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-16-pgjq` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 20.1 KiB | [postgresql-16-pgjq_0.1.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-16-pgjq` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 19.8 KiB | [postgresql-16-pgjq_0.1.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-16-pgjq` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 19.5 KiB | [postgresql-16-pgjq_0.1.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-16-pgjq` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 18.9 KiB | [postgresql-16-pgjq_0.1.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-16-pgjq` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 19.3 KiB | [postgresql-16-pgjq_0.1.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-16-pgjq` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 19.1 KiB | [postgresql-16-pgjq_0.1.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PIGSTY~resolute_arm64.deb) |
+| `pgjq_16` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 26.8 KiB | [pgjq_16-0.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgjq_16-0.1.0-1PGSTY.el8.x86_64.rpm) |
+| `pgjq_16` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 26.9 KiB | [pgjq_16-0.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgjq_16-0.1.0-1PGSTY.el8.aarch64.rpm) |
+| `pgjq_16` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 27.5 KiB | [pgjq_16-0.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgjq_16-0.1.0-1PGSTY.el9.x86_64.rpm) |
+| `pgjq_16` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 27.3 KiB | [pgjq_16-0.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgjq_16-0.1.0-1PGSTY.el9.aarch64.rpm) |
+| `pgjq_16` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 27.6 KiB | [pgjq_16-0.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgjq_16-0.1.0-1PGSTY.el10.x86_64.rpm) |
+| `pgjq_16` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 27.5 KiB | [pgjq_16-0.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgjq_16-0.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-pgjq` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 18.6 KiB | [postgresql-16-pgjq_0.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-pgjq` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 18.1 KiB | [postgresql-16-pgjq_0.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-pgjq` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 18.6 KiB | [postgresql-16-pgjq_0.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-pgjq` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 18.2 KiB | [postgresql-16-pgjq_0.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-pgjq` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 20.1 KiB | [postgresql-16-pgjq_0.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-pgjq` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 19.9 KiB | [postgresql-16-pgjq_0.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-pgjq` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 19.6 KiB | [postgresql-16-pgjq_0.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-pgjq` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 19.0 KiB | [postgresql-16-pgjq_0.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-pgjq` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 19.4 KiB | [postgresql-16-pgjq_0.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-pgjq` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 19.2 KiB | [postgresql-16-pgjq_0.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgjq/postgresql-16-pgjq_0.1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -139,45 +141,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pgjq_15` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 17.9 KiB | [pgjq_15-0.1.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgjq_15-0.1.0-1PIGSTY.el8.x86_64.rpm) |
-| `pgjq_15` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 17.9 KiB | [pgjq_15-0.1.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgjq_15-0.1.0-1PIGSTY.el8.aarch64.rpm) |
-| `pgjq_15` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 18.2 KiB | [pgjq_15-0.1.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgjq_15-0.1.0-1PIGSTY.el9.x86_64.rpm) |
-| `pgjq_15` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 18.0 KiB | [pgjq_15-0.1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgjq_15-0.1.0-1PIGSTY.el9.aarch64.rpm) |
-| `pgjq_15` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 18.1 KiB | [pgjq_15-0.1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgjq_15-0.1.0-1PIGSTY.el10.x86_64.rpm) |
-| `pgjq_15` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 18.1 KiB | [pgjq_15-0.1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgjq_15-0.1.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-15-pgjq` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 18.5 KiB | [postgresql-15-pgjq_0.1.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-15-pgjq` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 18.1 KiB | [postgresql-15-pgjq_0.1.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-15-pgjq` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 18.5 KiB | [postgresql-15-pgjq_0.1.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-15-pgjq` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 18.1 KiB | [postgresql-15-pgjq_0.1.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-15-pgjq` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 20.1 KiB | [postgresql-15-pgjq_0.1.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-15-pgjq` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 19.8 KiB | [postgresql-15-pgjq_0.1.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-15-pgjq` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 19.5 KiB | [postgresql-15-pgjq_0.1.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-15-pgjq` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 18.9 KiB | [postgresql-15-pgjq_0.1.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-15-pgjq` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 19.4 KiB | [postgresql-15-pgjq_0.1.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-15-pgjq` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 19.1 KiB | [postgresql-15-pgjq_0.1.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PIGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pgjq_14` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 17.8 KiB | [pgjq_14-0.1.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgjq_14-0.1.0-1PIGSTY.el8.x86_64.rpm) |
-| `pgjq_14` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 17.9 KiB | [pgjq_14-0.1.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgjq_14-0.1.0-1PIGSTY.el8.aarch64.rpm) |
-| `pgjq_14` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 18.2 KiB | [pgjq_14-0.1.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgjq_14-0.1.0-1PIGSTY.el9.x86_64.rpm) |
-| `pgjq_14` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 18.0 KiB | [pgjq_14-0.1.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgjq_14-0.1.0-1PIGSTY.el9.aarch64.rpm) |
-| `pgjq_14` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 18.0 KiB | [pgjq_14-0.1.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgjq_14-0.1.0-1PIGSTY.el10.x86_64.rpm) |
-| `pgjq_14` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 18.1 KiB | [pgjq_14-0.1.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgjq_14-0.1.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-14-pgjq` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 18.5 KiB | [postgresql-14-pgjq_0.1.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgjq/postgresql-14-pgjq_0.1.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-14-pgjq` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 18.0 KiB | [postgresql-14-pgjq_0.1.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgjq/postgresql-14-pgjq_0.1.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-14-pgjq` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 18.4 KiB | [postgresql-14-pgjq_0.1.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgjq/postgresql-14-pgjq_0.1.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-14-pgjq` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 18.0 KiB | [postgresql-14-pgjq_0.1.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgjq/postgresql-14-pgjq_0.1.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-14-pgjq` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 20.0 KiB | [postgresql-14-pgjq_0.1.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgjq/postgresql-14-pgjq_0.1.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-14-pgjq` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 19.8 KiB | [postgresql-14-pgjq_0.1.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgjq/postgresql-14-pgjq_0.1.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-14-pgjq` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 19.5 KiB | [postgresql-14-pgjq_0.1.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgjq/postgresql-14-pgjq_0.1.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-14-pgjq` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 18.8 KiB | [postgresql-14-pgjq_0.1.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgjq/postgresql-14-pgjq_0.1.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-14-pgjq` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 19.3 KiB | [postgresql-14-pgjq_0.1.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgjq/postgresql-14-pgjq_0.1.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-14-pgjq` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 19.0 KiB | [postgresql-14-pgjq_0.1.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgjq/postgresql-14-pgjq_0.1.0-1PIGSTY~resolute_arm64.deb) |
+| `pgjq_15` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 26.8 KiB | [pgjq_15-0.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgjq_15-0.1.0-1PGSTY.el8.x86_64.rpm) |
+| `pgjq_15` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 26.9 KiB | [pgjq_15-0.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgjq_15-0.1.0-1PGSTY.el8.aarch64.rpm) |
+| `pgjq_15` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 27.5 KiB | [pgjq_15-0.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgjq_15-0.1.0-1PGSTY.el9.x86_64.rpm) |
+| `pgjq_15` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 27.3 KiB | [pgjq_15-0.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgjq_15-0.1.0-1PGSTY.el9.aarch64.rpm) |
+| `pgjq_15` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 27.6 KiB | [pgjq_15-0.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgjq_15-0.1.0-1PGSTY.el10.x86_64.rpm) |
+| `pgjq_15` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 27.5 KiB | [pgjq_15-0.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgjq_15-0.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-pgjq` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 18.6 KiB | [postgresql-15-pgjq_0.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-pgjq` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 18.1 KiB | [postgresql-15-pgjq_0.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-pgjq` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 18.6 KiB | [postgresql-15-pgjq_0.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-pgjq` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 18.2 KiB | [postgresql-15-pgjq_0.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-pgjq` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 20.1 KiB | [postgresql-15-pgjq_0.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-pgjq` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 19.9 KiB | [postgresql-15-pgjq_0.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-pgjq` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 19.6 KiB | [postgresql-15-pgjq_0.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-pgjq` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 19.0 KiB | [postgresql-15-pgjq_0.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-pgjq` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 19.4 KiB | [postgresql-15-pgjq_0.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-pgjq` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 19.2 KiB | [postgresql-15-pgjq_0.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgjq/postgresql-15-pgjq_0.1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -186,7 +165,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/Florents-Tselai/pgJQ" title="Repository" icon="github" subtitle="github.com/Florents-Tselai/pgJQ" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pgjq-0.1.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pgjq-0.1.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="pgjq-0.1.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -206,13 +185,12 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pgjq;		# install via package name, for the active PG version
+pig install pgjq;		# install by package name
 
 pig install pgjq -v 18;   # install for PG 18
 pig install pgjq -v 17;   # install for PG 17
 pig install pgjq -v 16;   # install for PG 16
 pig install pgjq -v 15;   # install for PG 15
-pig install pgjq -v 14;   # install for PG 14
 
 ```
 

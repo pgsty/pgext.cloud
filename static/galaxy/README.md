@@ -7,9 +7,9 @@ Static full-window visualization report for the PostgreSQL extension galaxy.
 - Database: `data`
 - Table: `pgext.universe`
 - Default unit: one node per extension, using `name`
-- Package mode: one node per package, using `lead = true` rows deduplicated by `pkg`
-- Star field: `star_cnt`
-- Watch/fork fields: `watch_cnt`, `fork_cnt`
+- Package mode: one node per package, using the lead extension (`name = lead_ext` in the current catalog) and deduplicating by `pkg`
+- Current catalog activity columns: `stars`, `watchers`, `forks`
+- Snapshot JSON fields: `starCnt` for the recorded star count, `stars` for display and ranking, `watchCnt` and `forkCnt` for watchers and forks
 
 The report keeps both a reusable JSON file and a JS wrapper. The HTML loads the JS wrapper so it works from `file://` without a local server.
 
@@ -61,10 +61,12 @@ The pgext.cloud report supports 32 color dimensions:
 - `data/pgext-universe.csv`: complete CSV snapshot from `pgext.universe`
 - `assets/pgsql.svg`: copied PostgreSQL logo source; the page also embeds this SVG inline in `index.html`
 
-## Regenerate Data
+## Snapshot maintenance
 
-```bash
-psql data -At -f tmp/data/sql/export_pgext_universe.sql > html/pgext-universe/data/pgext-universe-data.json
-{ printf 'window.PGEXT_UNIVERSE_DATA = '; cat html/pgext-universe/data/pgext-universe-data.json; printf ';\n'; } > html/pgext-universe/data/pgext-universe-data.js
-psql data -c "\\copy (select * from pgext.universe order by id, name) to '/Users/vonng/pgsty/e4e/html/pgext-universe/data/pgext-universe.csv' csv header"
+From the site root, run the catalog generator with the sibling CLI:
+
+```sh
+PGEXT_SITE_DIR="$PWD" make -C ../pgext gen
 ```
+
+The generator exports the Galaxy CSV, JSON and direct-open JavaScript wrapper together with the Hugo catalog CSVs in one read-only PostgreSQL snapshot. The Galaxy CSV matches `assets/db/universe.csv` byte for byte. The JSON projection and its dimension labels live in the CLI's `cli/assets/site_galaxy.sql` and `cli/assets/galaxy_dimensions.json`. Its snapshot date comes from the catalog and its package slots count published coordinates on active platforms.

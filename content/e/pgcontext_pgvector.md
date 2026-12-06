@@ -3,98 +3,30 @@ title: "pgcontext_pgvector"
 linkTitle: "pgcontext_pgvector"
 description: "Optional pgvector compatibility bridge for pgcontext HNSW indexes."
 weight: 1970
+pgext_generated: true
 categories: ["RAG"]
 languages: ["Rust"]
 licenses: ["Apache-2.0"]
 page_width: full
 ---
 
-[**pgcontext**](https://pgxn.org/dist/pgContext/0.2.0/) : Optional pgvector compatibility bridge for pgcontext HNSW indexes.
+[**pgcontext**](https://github.com/evokoa/pgcontext) · Optional pgvector compatibility bridge for pgcontext HNSW indexes.
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **1970** | {{< badge content="pgcontext_pgvector" link="https://pgxn.org/dist/pgContext/0.2.0/" >}} | {{< ext "pgcontext_pgvector" "pgcontext" >}} | `0.2.0` | {{< category "RAG" >}} | {{< license "Apache-2.0" >}} | {{< language "Rust" >}} |
+| **1970** | {{< badge content="pgcontext_pgvector" link="https://github.com/evokoa/pgcontext" >}} | {{< ext "pgcontext_pgvector" "pgcontext" >}} | `0.2.0` | {{< category "RAG" >}} | {{< license "Apache-2.0" >}} | {{< language "Rust" >}} |
 {.wide .expand}
 
-
-|  Attribute | Has Binary | Has Library | Need Load | Has DDL | Relocatable | Trusted |
-|:----------:|:----------:|:-----------:|:---------:|:-------:|:-----------:|:-------:|
-| {{< badge content="--s-d--" color="blue" >}} | {{< badge content="No" color="blue" >}} | {{< badge content="Yes" color="green" >}} | {{< badge content="No" color="blue" >}} | {{< badge content="Yes" color="green" >}} | {{< badge content="no" color="orange" >}} | {{< badge content="no" color="orange" >}} |
-{.wide .expand}
+PostgreSQL · 17
 
 
 | **Relationships** |   |
 |:-----------------:|:----|
 |   **Requires**    | {{< ext "pgcontext" >}} {{< ext "vector" >}} |
-|   **See Also**    | {{< ext "vector" >}} {{< ext "vchord" >}} {{< ext "vectorscale" >}} {{< ext "vectorize" >}} {{< ext "pg_rrf" >}} {{< ext "pg_search" >}} {{< ext "pg_bestmatch" >}} {{< ext "vchord_bm25" >}} {{< ext "pgml" >}} |
-|    **Siblings**   | {{< ext "pgcontext" >}} |
 
-> [!Note] Obsolete; retired in pgContext 0.3; use pgcontext.enable_pgvector_binding().
-
-
-## Packages
-
-| Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
-|:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="N/A" link="/repo/pgsql" >}} | `0.2.0` | {{< bg "18" "" "red" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} {{< bg "14" "" "red" >}} | `pgcontext` | `pgcontext`, `vector` |
-{.packages .wide .expand}
-
-
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
-|:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.2.0" "pgcontext_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "pgcontext_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgcontext_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgcontext_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgcontext_14 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.2.0" "pgcontext_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "pgcontext_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgcontext_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgcontext_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgcontext_14 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.2.0" "pgcontext_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "pgcontext_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgcontext_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgcontext_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgcontext_14 : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.2.0" "pgcontext_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "pgcontext_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgcontext_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgcontext_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgcontext_14 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.2.0" "pgcontext_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "pgcontext_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgcontext_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgcontext_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgcontext_14 : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.2.0" "pgcontext_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "pgcontext_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pgcontext_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pgcontext_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pgcontext_14 : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-pgcontext : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-17-pgcontext : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgcontext : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-pgcontext : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-17-pgcontext : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgcontext : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-pgcontext : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-17-pgcontext : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgcontext : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-pgcontext : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-17-pgcontext : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgcontext : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-pgcontext : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-17-pgcontext : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgcontext : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-pgcontext : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-17-pgcontext : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgcontext : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-pgcontext : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-17-pgcontext : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgcontext : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-pgcontext : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-17-pgcontext : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgcontext : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-pgcontext : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-17-pgcontext : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgcontext : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-pgcontext : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-17-pgcontext : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pgcontext : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pgcontext : N/A 0" "gray" >}} |
-{.matrix .wide .expand}
-
-
-## Source
-
-{{< cards cols=3 >}}
-{{< card link="https://pgxn.org/dist/pgContext/0.2.0/" title="Repository" icon="link" subtitle="pgxn.org/dist/pgContext/0.2.0/" />}}
-{{< /cards >}}
-
-
-## Install
-
-Make sure [**PGDG**](/repo/pgdg) and [**PIGSTY**](/repo/pgsql) repo available:
-
-```bash
-pig repo add pgsql -u   # add both repo and update cache
-```
-
-[**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
-
-```bash
-pig install pgcontext;		# install via package name, for the active PG version
-pig install pgcontext_pgvector;		# install by extension name, for the current active PG version
-
-pig install pgcontext_pgvector -v 17;   # install for PG 17
-
-```
-
-
-[**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
-
-```sql
-CREATE EXTENSION pgcontext_pgvector CASCADE; -- requires pgcontext, vector
-```
 
 ## Usage
 

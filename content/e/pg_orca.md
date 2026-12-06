@@ -3,21 +3,23 @@ title: "pg_orca"
 linkTitle: "pg_orca"
 description: "ORCA query optimizer as a PostgreSQL extension"
 weight: 2540
+pgext_generated: true
 categories: ["OLAP"]
+packaged: true
 languages: ["C++"]
 licenses: ["Apache-2.0"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_orca**](https://github.com/quantumiodb/pgorca) : ORCA query optimizer as a PostgreSQL extension
+[**pg_orca**](https://github.com/quantumiodb/pgorca) · ORCA query optimizer as a PostgreSQL extension
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **2540** | {{< badge content="pg_orca" link="https://github.com/quantumiodb/pgorca" >}} | {{< ext "pg_orca" >}} | `1.0.0` | {{< category "OLAP" >}} | {{< license "Apache-2.0" >}} | {{< language "C++" >}} |
+| **2540** | {{< badge content="pg_orca" link="https://github.com/quantumiodb/pgorca" >}} | {{< ext "pg_orca" >}} | `1.1.0` | {{< category "OLAP" >}} | {{< license "Apache-2.0" >}} | {{< language "C++" >}} |
 {.wide .expand}
 
 
@@ -31,61 +33,82 @@ page_width: full
 |:-----------------:|:----|
 |   **See Also**    | {{< ext "pg_hint_plan" >}} {{< ext "hypopg" >}} {{< ext "index_advisor" >}} {{< ext "online_advisor" >}} {{< ext "pg_qualstats" >}} {{< ext "pg_stat_plans" >}} {{< ext "plan_filter" >}} {{< ext "pg_track_optimizer" >}} {{< ext "pg_strom" >}} {{< ext "pg_regresql" >}} |
 
-> [!Note] PG18 only; use session_preload_libraries=pg_orca for automatic planner hook loading.
+> [!Note] Set session_preload_libraries=pg_orca for automatic planner hooks.
 
 
 ## Packages
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "red" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} {{< bg "14" "" "red" >}} | `pg_orca` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "18" "pg_orca_18" "green" >}} {{< bg "17" "pg_orca_17" "red" >}} {{< bg "16" "pg_orca_16" "red" >}} {{< bg "15" "pg_orca_15" "red" >}} {{< bg "14" "pg_orca_14" "red" >}} | `pg_orca_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.0` | {{< bg "18" "postgresql-18-pg-orca" "green" >}} {{< bg "17" "postgresql-17-pg-orca" "red" >}} {{< bg "16" "postgresql-16-pg-orca" "red" >}} {{< bg "15" "postgresql-15-pg-orca" "red" >}} {{< bg "14" "postgresql-14-pg-orca" "red" >}} | `postgresql-$v-pg-orca` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.1.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "red" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} | `pg_orca` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.1.0` | {{< bg "19" "pg_orca_19" "green" >}} {{< bg "18" "pg_orca_18" "green" >}} {{< bg "17" "pg_orca_17" "red" >}} {{< bg "16" "pg_orca_16" "red" >}} {{< bg "15" "pg_orca_15" "red" >}} | `pg_orca_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.1.0` | {{< bg "19" "postgresql-19-pg-orca" "green" >}} {{< bg "18" "postgresql-18-pg-orca" "green" >}} {{< bg "17" "postgresql-17-pg-orca" "red" >}} {{< bg "16" "postgresql-16-pg-orca" "red" >}} {{< bg "15" "postgresql-15-pg-orca" "red" >}} | `postgresql-$v-pg-orca` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "pg_orca_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_orca_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_14 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "pg_orca_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_orca_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_14 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "pg_orca_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_orca_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_14 : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "pg_orca_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_orca_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_14 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "pg_orca_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_orca_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_14 : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "pg_orca_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_orca_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_15 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_14 : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-orca : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-orca : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-orca : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-orca : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-orca : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-orca : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-orca : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-orca : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-orca : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.0.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-pg-orca : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_orca_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.1.0" "pg_orca_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_orca_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_15 : N/A 0" "gray" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_orca_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.1.0" "pg_orca_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_orca_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "pg_orca_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_orca_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_orca_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_15 : N/A 0" "gray" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "pg_orca_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_orca_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_orca_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_15 : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "pg_orca_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_orca_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_orca_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_15 : N/A 0" "gray" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "pg_orca_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "pg_orca_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_orca_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_orca_15 : N/A 0" "gray" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-orca : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-orca : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-orca : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-orca : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-orca : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-orca : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-orca : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-orca : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-orca : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-19-pg-orca : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.1.0" "postgresql-18-pg-orca : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-17-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-pg-orca : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-orca : N/A 0" "gray" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_orca_19` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1.9 MiB | [pg_orca_19-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_orca_19-1.1.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_orca_19` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.7 MiB | [pg_orca_19-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_orca_19-1.1.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_orca_19` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1.8 MiB | [pg_orca_19-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_orca_19-1.1.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_orca_19` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.6 MiB | [pg_orca_19-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_orca_19-1.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-pg-orca` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.7 MiB | [postgresql-19-pg-orca_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-orca/postgresql-19-pg-orca_1.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-pg-orca` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.5 MiB | [postgresql-19-pg-orca_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-orca/postgresql-19-pg-orca_1.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-pg-orca` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.7 MiB | [postgresql-19-pg-orca_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-orca/postgresql-19-pg-orca_1.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-pg-orca` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.5 MiB | [postgresql-19-pg-orca_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-orca/postgresql-19-pg-orca_1.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-pg-orca` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.7 MiB | [postgresql-19-pg-orca_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-orca/postgresql-19-pg-orca_1.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-pg-orca` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.6 MiB | [postgresql-19-pg-orca_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-orca/postgresql-19-pg-orca_1.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-pg-orca` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.7 MiB | [postgresql-19-pg-orca_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-orca/postgresql-19-pg-orca_1.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-pg-orca` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.6 MiB | [postgresql-19-pg-orca_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-orca/postgresql-19-pg-orca_1.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-pg-orca` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.7 MiB | [postgresql-19-pg-orca_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-orca/postgresql-19-pg-orca_1.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-pg-orca` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.6 MiB | [postgresql-19-pg-orca_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-orca/postgresql-19-pg-orca_1.1.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_orca_18` | `1.0.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 2.2 MiB | [pg_orca_18-1.0.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_orca_18-1.0.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_orca_18` | `1.0.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 2.0 MiB | [pg_orca_18-1.0.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_orca_18-1.0.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_orca_18` | `1.0.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 2.2 MiB | [pg_orca_18-1.0.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_orca_18-1.0.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_orca_18` | `1.0.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 2.0 MiB | [pg_orca_18-1.0.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_orca_18-1.0.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_orca_18` | `1.0.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 2.0 MiB | [pg_orca_18-1.0.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_orca_18-1.0.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_orca_18` | `1.0.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.8 MiB | [pg_orca_18-1.0.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_orca_18-1.0.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pg-orca` | `1.0.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.7 MiB | [postgresql-18-pg-orca_1.0.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-orca/postgresql-18-pg-orca_1.0.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pg-orca` | `1.0.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.5 MiB | [postgresql-18-pg-orca_1.0.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-orca/postgresql-18-pg-orca_1.0.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pg-orca` | `1.0.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.7 MiB | [postgresql-18-pg-orca_1.0.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-orca/postgresql-18-pg-orca_1.0.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-pg-orca` | `1.0.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.5 MiB | [postgresql-18-pg-orca_1.0.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-orca/postgresql-18-pg-orca_1.0.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-pg-orca` | `1.0.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.7 MiB | [postgresql-18-pg-orca_1.0.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-orca/postgresql-18-pg-orca_1.0.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-pg-orca` | `1.0.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.6 MiB | [postgresql-18-pg-orca_1.0.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-orca/postgresql-18-pg-orca_1.0.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-pg-orca` | `1.0.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.7 MiB | [postgresql-18-pg-orca_1.0.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-orca/postgresql-18-pg-orca_1.0.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-18-pg-orca` | `1.0.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.6 MiB | [postgresql-18-pg-orca_1.0.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-orca/postgresql-18-pg-orca_1.0.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-18-pg-orca` | `1.0.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.7 MiB | [postgresql-18-pg-orca_1.0.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-orca/postgresql-18-pg-orca_1.0.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-pg-orca` | `1.0.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.6 MiB | [postgresql-18-pg-orca_1.0.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-orca/postgresql-18-pg-orca_1.0.0-1PIGSTY~resolute_arm64.deb) |
+| `pg_orca_18` | `1.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 1.9 MiB | [pg_orca_18-1.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_orca_18-1.1.0-1PGSTY.el8.x86_64.rpm) |
+| `pg_orca_18` | `1.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 1.7 MiB | [pg_orca_18-1.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_orca_18-1.1.0-1PGSTY.el8.aarch64.rpm) |
+| `pg_orca_18` | `1.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 1.9 MiB | [pg_orca_18-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_orca_18-1.1.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_orca_18` | `1.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 1.7 MiB | [pg_orca_18-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_orca_18-1.1.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_orca_18` | `1.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 1.8 MiB | [pg_orca_18-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_orca_18-1.1.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_orca_18` | `1.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 1.6 MiB | [pg_orca_18-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_orca_18-1.1.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-pg-orca` | `1.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 1.7 MiB | [postgresql-18-pg-orca_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-orca/postgresql-18-pg-orca_1.1.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-pg-orca` | `1.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 1.5 MiB | [postgresql-18-pg-orca_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-orca/postgresql-18-pg-orca_1.1.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pg-orca` | `1.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 1.7 MiB | [postgresql-18-pg-orca_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-orca/postgresql-18-pg-orca_1.1.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-pg-orca` | `1.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 1.5 MiB | [postgresql-18-pg-orca_1.1.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-orca/postgresql-18-pg-orca_1.1.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-pg-orca` | `1.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 1.7 MiB | [postgresql-18-pg-orca_1.1.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-orca/postgresql-18-pg-orca_1.1.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pg-orca` | `1.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 1.6 MiB | [postgresql-18-pg-orca_1.1.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-orca/postgresql-18-pg-orca_1.1.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pg-orca` | `1.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 1.7 MiB | [postgresql-18-pg-orca_1.1.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-orca/postgresql-18-pg-orca_1.1.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-pg-orca` | `1.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 1.6 MiB | [postgresql-18-pg-orca_1.1.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-orca/postgresql-18-pg-orca_1.1.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-pg-orca` | `1.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 1.7 MiB | [postgresql-18-pg-orca_1.1.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-orca/postgresql-18-pg-orca_1.1.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pg-orca` | `1.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 1.6 MiB | [postgresql-18-pg-orca_1.1.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-orca/postgresql-18-pg-orca_1.1.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -94,7 +117,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/quantumiodb/pgorca" title="Repository" icon="github" subtitle="github.com/quantumiodb/pgorca" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pg_orca-1.0.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_orca-1.1.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_orca-1.1.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -114,8 +137,9 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_orca;		# install via package name, for the active PG version
+pig install pg_orca;		# install by package name
 
+pig install pg_orca -v 19;   # install for PG 19
 pig install pg_orca -v 18;   # install for PG 18
 
 ```

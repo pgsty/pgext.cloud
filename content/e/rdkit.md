@@ -3,21 +3,23 @@ title: "rdkit"
 linkTitle: "rdkit"
 description: "Cheminformatics functionality for PostgreSQL."
 weight: 2930
+pgext_generated: true
 categories: ["FEAT"]
+packaged: true
 languages: ["C++"]
 licenses: ["BSD-3-Clause"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**rdkit**](https://github.com/rdkit/rdkit) : Cheminformatics functionality for PostgreSQL.
+[**rdkit**](https://github.com/rdkit/rdkit) · Cheminformatics functionality for PostgreSQL.
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **2930** | {{< badge content="rdkit" link="https://github.com/rdkit/rdkit" >}} | {{< ext "rdkit" >}} | `202609.2` | {{< category "FEAT" >}} | {{< license "BSD-3-Clause" >}} | {{< language "C++" >}} |
+| **2930** | {{< badge content="rdkit" link="https://github.com/rdkit/rdkit" >}} | {{< ext "rdkit" >}} | `202609.3` | {{< category "FEAT" >}} | {{< license "BSD-3-Clause" >}} | {{< language "C++" >}} |
 {.wide .expand}
 
 
@@ -38,30 +40,30 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `202609.2` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `rdkit` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `202609.2` | {{< bg "18" "rdkit_18" "green" >}} {{< bg "17" "rdkit_17" "green" >}} {{< bg "16" "rdkit_16" "green" >}} {{< bg "15" "rdkit_15" "green" >}} {{< bg "14" "rdkit_14" "green" >}} | `rdkit_$v` | `rdkit` |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `202609.2` | {{< bg "18" "postgresql-18-rdkit" "green" >}} {{< bg "17" "postgresql-17-rdkit" "green" >}} {{< bg "16" "postgresql-16-rdkit" "green" >}} {{< bg "15" "postgresql-15-rdkit" "green" >}} {{< bg "14" "postgresql-14-rdkit" "green" >}} | `postgresql-$v-rdkit` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `202609.3` | {{< bg "19" "" "red" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `rdkit` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `202609.3` | {{< bg "19" "rdkit_19" "red" >}} {{< bg "18" "rdkit_18" "green" >}} {{< bg "17" "rdkit_17" "green" >}} {{< bg "16" "rdkit_16" "green" >}} {{< bg "15" "rdkit_15" "green" >}} | `rdkit_$v` | `rdkit` |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `202609.3` | {{< bg "19" "postgresql-19-rdkit" "red" >}} {{< bg "18" "postgresql-18-rdkit" "green" >}} {{< bg "17" "postgresql-17-rdkit" "green" >}} {{< bg "16" "postgresql-16-rdkit" "green" >}} {{< bg "15" "postgresql-15-rdkit" "green" >}} | `postgresql-$v-rdkit` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 202303.3" "rdkit_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "rdkit_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "rdkit_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "rdkit_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "rdkit_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 202303.3" "rdkit_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "rdkit_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "rdkit_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "rdkit_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "rdkit_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 202609.2" "rdkit_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "rdkit_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "rdkit_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "rdkit_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "rdkit_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 202609.2" "rdkit_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "rdkit_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "rdkit_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "rdkit_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "rdkit_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 202609.2" "rdkit_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "rdkit_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "rdkit_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "rdkit_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "rdkit_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 202609.2" "rdkit_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "rdkit_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "rdkit_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "rdkit_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "rdkit_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 202303.3" "postgresql-18-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "postgresql-17-rdkit : AVAIL 1" "green" >}} | {{< bg "PGDG 202303.3" "postgresql-16-rdkit : AVAIL 2" "blue" >}} | {{< bg "PGDG 202303.3" "postgresql-15-rdkit : AVAIL 2" "blue" >}} | {{< bg "PGDG 202303.3" "postgresql-14-rdkit : AVAIL 2" "blue" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 202303.3" "postgresql-18-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "postgresql-17-rdkit : AVAIL 1" "green" >}} | {{< bg "PGDG 202303.3" "postgresql-16-rdkit : AVAIL 2" "blue" >}} | {{< bg "PGDG 202303.3" "postgresql-15-rdkit : AVAIL 2" "blue" >}} | {{< bg "PGDG 202303.3" "postgresql-14-rdkit : AVAIL 2" "blue" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 202609.2" "postgresql-18-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-17-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-16-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-15-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-14-rdkit : AVAIL 2" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 202609.2" "postgresql-18-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-17-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-16-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-15-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-14-rdkit : AVAIL 2" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 202303.3" "postgresql-18-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "postgresql-17-rdkit : AVAIL 1" "green" >}} | {{< bg "PGDG 202303.3" "postgresql-16-rdkit : AVAIL 2" "blue" >}} | {{< bg "PGDG 202303.3" "postgresql-15-rdkit : AVAIL 2" "blue" >}} | {{< bg "PGDG 202303.3" "postgresql-14-rdkit : AVAIL 2" "blue" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 202303.3" "postgresql-18-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "postgresql-17-rdkit : AVAIL 1" "green" >}} | {{< bg "PGDG 202303.3" "postgresql-16-rdkit : AVAIL 2" "blue" >}} | {{< bg "PGDG 202303.3" "postgresql-15-rdkit : AVAIL 2" "blue" >}} | {{< bg "PGDG 202303.3" "postgresql-14-rdkit : AVAIL 2" "blue" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 202609.2" "postgresql-18-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-17-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-16-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-15-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-14-rdkit : AVAIL 2" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 202609.2" "postgresql-18-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-17-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-16-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-15-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-14-rdkit : AVAIL 2" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 202609.2" "postgresql-18-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-17-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-16-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-15-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-14-rdkit : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 202609.2" "postgresql-18-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-17-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-16-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-15-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.2" "postgresql-14-rdkit : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "rdkit_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 202303.3" "rdkit_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "rdkit_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "rdkit_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "rdkit_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "rdkit_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 202303.3" "rdkit_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "rdkit_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "rdkit_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "rdkit_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "N/A" "rdkit_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 202609.3" "rdkit_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.3" "rdkit_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.3" "rdkit_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.3" "rdkit_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "N/A" "rdkit_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 202609.3" "rdkit_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.3" "rdkit_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.3" "rdkit_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.3" "rdkit_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "N/A" "rdkit_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 202609.3" "rdkit_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.3" "rdkit_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.3" "rdkit_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.3" "rdkit_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "N/A" "rdkit_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 202609.3" "rdkit_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.3" "rdkit_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.3" "rdkit_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.3" "rdkit_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "N/A" "postgresql-19-rdkit : N/A 0" "gray" >}} | {{< bg "PIGSTY 202303.3" "postgresql-18-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "postgresql-17-rdkit : AVAIL 1" "green" >}} | {{< bg "PGDG 202303.3" "postgresql-16-rdkit : AVAIL 2" "blue" >}} | {{< bg "PGDG 202303.3" "postgresql-15-rdkit : AVAIL 2" "blue" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "N/A" "postgresql-19-rdkit : N/A 0" "gray" >}} | {{< bg "PIGSTY 202303.3" "postgresql-18-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "postgresql-17-rdkit : AVAIL 1" "green" >}} | {{< bg "PGDG 202303.3" "postgresql-16-rdkit : AVAIL 2" "blue" >}} | {{< bg "PGDG 202303.3" "postgresql-15-rdkit : AVAIL 2" "blue" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "N/A" "postgresql-19-rdkit : N/A 0" "gray" >}} | {{< bg "PIGSTY 202609.3" "postgresql-18-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.3" "postgresql-17-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.3" "postgresql-16-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.3" "postgresql-15-rdkit : AVAIL 2" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "N/A" "postgresql-19-rdkit : N/A 0" "gray" >}} | {{< bg "PIGSTY 202609.3" "postgresql-18-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.3" "postgresql-17-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.3" "postgresql-16-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.3" "postgresql-15-rdkit : AVAIL 2" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "N/A" "postgresql-19-rdkit : N/A 0" "gray" >}} | {{< bg "PIGSTY 202303.3" "postgresql-18-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "postgresql-17-rdkit : AVAIL 1" "green" >}} | {{< bg "PGDG 202303.3" "postgresql-16-rdkit : AVAIL 2" "blue" >}} | {{< bg "PGDG 202303.3" "postgresql-15-rdkit : AVAIL 2" "blue" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "N/A" "postgresql-19-rdkit : N/A 0" "gray" >}} | {{< bg "PIGSTY 202303.3" "postgresql-18-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202303.3" "postgresql-17-rdkit : AVAIL 1" "green" >}} | {{< bg "PGDG 202303.3" "postgresql-16-rdkit : AVAIL 2" "blue" >}} | {{< bg "PGDG 202303.3" "postgresql-15-rdkit : AVAIL 2" "blue" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "N/A" "postgresql-19-rdkit : N/A 0" "gray" >}} | {{< bg "PIGSTY 202609.3" "postgresql-18-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.3" "postgresql-17-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.3" "postgresql-16-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.3" "postgresql-15-rdkit : AVAIL 2" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "N/A" "postgresql-19-rdkit : N/A 0" "gray" >}} | {{< bg "PIGSTY 202609.3" "postgresql-18-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.3" "postgresql-17-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.3" "postgresql-16-rdkit : AVAIL 2" "green" >}} | {{< bg "PIGSTY 202609.3" "postgresql-15-rdkit : AVAIL 2" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "N/A" "postgresql-19-rdkit : N/A 0" "gray" >}} | {{< bg "PIGSTY 202609.3" "postgresql-18-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.3" "postgresql-17-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.3" "postgresql-16-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.3" "postgresql-15-rdkit : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "N/A" "postgresql-19-rdkit : N/A 0" "gray" >}} | {{< bg "PIGSTY 202609.3" "postgresql-18-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.3" "postgresql-17-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.3" "postgresql-16-rdkit : AVAIL 1" "green" >}} | {{< bg "PIGSTY 202609.3" "postgresql-15-rdkit : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
@@ -72,24 +74,24 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `rdkit_18` | `202303.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 165.8 KiB | [rdkit_18-202303.3-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/rdkit_18-202303.3-1PIGSTY.el8.x86_64.rpm) |
 | `rdkit_18` | `202303.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 158.8 KiB | [rdkit_18-202303.3-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/rdkit_18-202303.3-1PIGSTY.el8.aarch64.rpm) |
-| `rdkit_18` | `202609.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 131.8 KiB | [rdkit_18-202609.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/rdkit_18-202609.2-1PGSTY.el9.x86_64.rpm) |
-| `rdkit_18` | `202609.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 124.9 KiB | [rdkit_18-202609.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/rdkit_18-202609.2-1PGSTY.el9.aarch64.rpm) |
-| `rdkit_18` | `202609.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 140.2 KiB | [rdkit_18-202609.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/rdkit_18-202609.2-1PGSTY.el10.x86_64.rpm) |
-| `rdkit_18` | `202609.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 150.3 KiB | [rdkit_18-202609.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/rdkit_18-202609.2-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-rdkit` | `202303.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 74.5 KiB | [postgresql-18-rdkit_202303.3-4PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/rdkit/postgresql-18-rdkit_202303.3-4PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-rdkit` | `202303.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 67.1 KiB | [postgresql-18-rdkit_202303.3-4PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/rdkit/postgresql-18-rdkit_202303.3-4PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-rdkit` | `202609.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 113.6 KiB | [postgresql-18-rdkit_202609.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/rdkit/postgresql-18-rdkit_202609.2-1PGSTY~trixie_amd64.deb) |
+| `rdkit_18` | `202609.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 132.0 KiB | [rdkit_18-202609.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/rdkit_18-202609.3-1PGSTY.el9.x86_64.rpm) |
+| `rdkit_18` | `202609.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 125.2 KiB | [rdkit_18-202609.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/rdkit_18-202609.3-1PGSTY.el9.aarch64.rpm) |
+| `rdkit_18` | `202609.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 140.2 KiB | [rdkit_18-202609.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/rdkit_18-202609.3-1PGSTY.el10.x86_64.rpm) |
+| `rdkit_18` | `202609.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 132.6 KiB | [rdkit_18-202609.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/rdkit_18-202609.3-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-rdkit` | `202303.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 74.8 KiB | [postgresql-18-rdkit_202303.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/rdkit/postgresql-18-rdkit_202303.3-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-rdkit` | `202303.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 67.2 KiB | [postgresql-18-rdkit_202303.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/rdkit/postgresql-18-rdkit_202303.3-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-rdkit` | `202609.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 114.2 KiB | [postgresql-18-rdkit_202609.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/rdkit/postgresql-18-rdkit_202609.3-1PGSTY~trixie_amd64.deb) |
 | `postgresql-18-rdkit` | `202503.1` | [d13.x86_64](/os/d13.x86_64) | pgdg | 245.1 KiB | [postgresql-18-rdkit_202503.1-5.pgdg13+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-18-rdkit_202503.1-5.pgdg13+1_amd64.deb) |
-| `postgresql-18-rdkit` | `202609.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 104.4 KiB | [postgresql-18-rdkit_202609.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/rdkit/postgresql-18-rdkit_202609.2-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-rdkit` | `202609.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 104.7 KiB | [postgresql-18-rdkit_202609.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/rdkit/postgresql-18-rdkit_202609.3-1PGSTY~trixie_arm64.deb) |
 | `postgresql-18-rdkit` | `202503.1` | [d13.aarch64](/os/d13.aarch64) | pgdg | 237.6 KiB | [postgresql-18-rdkit_202503.1-5.pgdg13+1_arm64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-18-rdkit_202503.1-5.pgdg13+1_arm64.deb) |
-| `postgresql-18-rdkit` | `202303.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 81.8 KiB | [postgresql-18-rdkit_202303.3-4PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/rdkit/postgresql-18-rdkit_202303.3-4PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-rdkit` | `202303.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 77.1 KiB | [postgresql-18-rdkit_202303.3-4PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/rdkit/postgresql-18-rdkit_202303.3-4PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-rdkit` | `202609.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 123.6 KiB | [postgresql-18-rdkit_202609.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/rdkit/postgresql-18-rdkit_202609.2-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-rdkit` | `202303.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 81.7 KiB | [postgresql-18-rdkit_202303.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/rdkit/postgresql-18-rdkit_202303.3-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-rdkit` | `202303.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 77.2 KiB | [postgresql-18-rdkit_202303.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/rdkit/postgresql-18-rdkit_202303.3-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-rdkit` | `202609.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 123.7 KiB | [postgresql-18-rdkit_202609.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/rdkit/postgresql-18-rdkit_202609.3-1PGSTY~noble_amd64.deb) |
 | `postgresql-18-rdkit` | `202503.1` | [u24.x86_64](/os/u24.x86_64) | pgdg | 243.1 KiB | [postgresql-18-rdkit_202503.1-5.pgdg24.04+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-18-rdkit_202503.1-5.pgdg24.04+1_amd64.deb) |
-| `postgresql-18-rdkit` | `202609.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 119.4 KiB | [postgresql-18-rdkit_202609.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/rdkit/postgresql-18-rdkit_202609.2-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-rdkit` | `202609.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 118.3 KiB | [postgresql-18-rdkit_202609.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/rdkit/postgresql-18-rdkit_202609.3-1PGSTY~noble_arm64.deb) |
 | `postgresql-18-rdkit` | `202503.1` | [u24.aarch64](/os/u24.aarch64) | pgdg | 237.1 KiB | [postgresql-18-rdkit_202503.1-5.pgdg24.04+1_arm64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-18-rdkit_202503.1-5.pgdg24.04+1_arm64.deb) |
-| `postgresql-18-rdkit` | `202609.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 124.2 KiB | [postgresql-18-rdkit_202609.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/rdkit/postgresql-18-rdkit_202609.2-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-rdkit` | `202609.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 119.3 KiB | [postgresql-18-rdkit_202609.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/rdkit/postgresql-18-rdkit_202609.2-1PGSTY~resolute_arm64.deb) |
+| `postgresql-18-rdkit` | `202609.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 124.6 KiB | [postgresql-18-rdkit_202609.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/rdkit/postgresql-18-rdkit_202609.3-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-rdkit` | `202609.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 119.9 KiB | [postgresql-18-rdkit_202609.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/rdkit/postgresql-18-rdkit_202609.3-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -99,24 +101,24 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `rdkit_17` | `202303.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 165.8 KiB | [rdkit_17-202303.3-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/rdkit_17-202303.3-1PIGSTY.el8.x86_64.rpm) |
 | `rdkit_17` | `202303.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 158.8 KiB | [rdkit_17-202303.3-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/rdkit_17-202303.3-1PIGSTY.el8.aarch64.rpm) |
-| `rdkit_17` | `202609.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 132.3 KiB | [rdkit_17-202609.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/rdkit_17-202609.2-1PGSTY.el9.x86_64.rpm) |
-| `rdkit_17` | `202609.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 124.8 KiB | [rdkit_17-202609.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/rdkit_17-202609.2-1PGSTY.el9.aarch64.rpm) |
-| `rdkit_17` | `202609.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 140.1 KiB | [rdkit_17-202609.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/rdkit_17-202609.2-1PGSTY.el10.x86_64.rpm) |
-| `rdkit_17` | `202609.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 150.2 KiB | [rdkit_17-202609.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/rdkit_17-202609.2-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-rdkit` | `202303.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 74.4 KiB | [postgresql-17-rdkit_202303.3-4PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/rdkit/postgresql-17-rdkit_202303.3-4PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-rdkit` | `202303.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 67.1 KiB | [postgresql-17-rdkit_202303.3-4PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/rdkit/postgresql-17-rdkit_202303.3-4PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-rdkit` | `202609.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 113.8 KiB | [postgresql-17-rdkit_202609.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/rdkit/postgresql-17-rdkit_202609.2-1PGSTY~trixie_amd64.deb) |
+| `rdkit_17` | `202609.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 131.9 KiB | [rdkit_17-202609.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/rdkit_17-202609.3-1PGSTY.el9.x86_64.rpm) |
+| `rdkit_17` | `202609.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 125.2 KiB | [rdkit_17-202609.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/rdkit_17-202609.3-1PGSTY.el9.aarch64.rpm) |
+| `rdkit_17` | `202609.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 140.4 KiB | [rdkit_17-202609.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/rdkit_17-202609.3-1PGSTY.el10.x86_64.rpm) |
+| `rdkit_17` | `202609.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 132.5 KiB | [rdkit_17-202609.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/rdkit_17-202609.3-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-rdkit` | `202303.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 74.6 KiB | [postgresql-17-rdkit_202303.3-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/rdkit/postgresql-17-rdkit_202303.3-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-rdkit` | `202303.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 67.1 KiB | [postgresql-17-rdkit_202303.3-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/rdkit/postgresql-17-rdkit_202303.3-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-rdkit` | `202609.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 113.9 KiB | [postgresql-17-rdkit_202609.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/rdkit/postgresql-17-rdkit_202609.3-1PGSTY~trixie_amd64.deb) |
 | `postgresql-17-rdkit` | `202503.1` | [d13.x86_64](/os/d13.x86_64) | pgdg | 245.2 KiB | [postgresql-17-rdkit_202503.1-5.pgdg13+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-17-rdkit_202503.1-5.pgdg13+1_amd64.deb) |
-| `postgresql-17-rdkit` | `202609.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 104.8 KiB | [postgresql-17-rdkit_202609.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/rdkit/postgresql-17-rdkit_202609.2-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-rdkit` | `202609.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 104.7 KiB | [postgresql-17-rdkit_202609.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/rdkit/postgresql-17-rdkit_202609.3-1PGSTY~trixie_arm64.deb) |
 | `postgresql-17-rdkit` | `202503.1` | [d13.aarch64](/os/d13.aarch64) | pgdg | 237.5 KiB | [postgresql-17-rdkit_202503.1-5.pgdg13+1_arm64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-17-rdkit_202503.1-5.pgdg13+1_arm64.deb) |
-| `postgresql-17-rdkit` | `202303.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 81.8 KiB | [postgresql-17-rdkit_202303.3-4PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/rdkit/postgresql-17-rdkit_202303.3-4PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-rdkit` | `202303.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 77.1 KiB | [postgresql-17-rdkit_202303.3-4PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/rdkit/postgresql-17-rdkit_202303.3-4PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-rdkit` | `202609.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 123.9 KiB | [postgresql-17-rdkit_202609.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/rdkit/postgresql-17-rdkit_202609.2-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-rdkit` | `202303.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 81.7 KiB | [postgresql-17-rdkit_202303.3-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/rdkit/postgresql-17-rdkit_202303.3-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-rdkit` | `202303.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 77.1 KiB | [postgresql-17-rdkit_202303.3-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/rdkit/postgresql-17-rdkit_202303.3-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-rdkit` | `202609.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 124.0 KiB | [postgresql-17-rdkit_202609.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/rdkit/postgresql-17-rdkit_202609.3-1PGSTY~noble_amd64.deb) |
 | `postgresql-17-rdkit` | `202503.1` | [u24.x86_64](/os/u24.x86_64) | pgdg | 243.1 KiB | [postgresql-17-rdkit_202503.1-5.pgdg24.04+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-17-rdkit_202503.1-5.pgdg24.04+1_amd64.deb) |
-| `postgresql-17-rdkit` | `202609.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 119.7 KiB | [postgresql-17-rdkit_202609.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/rdkit/postgresql-17-rdkit_202609.2-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-rdkit` | `202609.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 120.3 KiB | [postgresql-17-rdkit_202609.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/rdkit/postgresql-17-rdkit_202609.3-1PGSTY~noble_arm64.deb) |
 | `postgresql-17-rdkit` | `202503.1` | [u24.aarch64](/os/u24.aarch64) | pgdg | 237.2 KiB | [postgresql-17-rdkit_202503.1-5.pgdg24.04+1_arm64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-17-rdkit_202503.1-5.pgdg24.04+1_arm64.deb) |
-| `postgresql-17-rdkit` | `202609.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 124.2 KiB | [postgresql-17-rdkit_202609.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/rdkit/postgresql-17-rdkit_202609.2-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-rdkit` | `202609.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 119.3 KiB | [postgresql-17-rdkit_202609.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/rdkit/postgresql-17-rdkit_202609.2-1PGSTY~resolute_arm64.deb) |
+| `postgresql-17-rdkit` | `202609.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 124.6 KiB | [postgresql-17-rdkit_202609.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/rdkit/postgresql-17-rdkit_202609.3-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-rdkit` | `202609.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 119.9 KiB | [postgresql-17-rdkit_202609.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/rdkit/postgresql-17-rdkit_202609.3-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -126,28 +128,28 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `rdkit_16` | `202303.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 165.8 KiB | [rdkit_16-202303.3-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/rdkit_16-202303.3-1PIGSTY.el8.x86_64.rpm) |
 | `rdkit_16` | `202303.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 158.7 KiB | [rdkit_16-202303.3-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/rdkit_16-202303.3-1PIGSTY.el8.aarch64.rpm) |
-| `rdkit_16` | `202609.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 131.8 KiB | [rdkit_16-202609.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/rdkit_16-202609.2-1PGSTY.el9.x86_64.rpm) |
-| `rdkit_16` | `202609.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 124.8 KiB | [rdkit_16-202609.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/rdkit_16-202609.2-1PGSTY.el9.aarch64.rpm) |
-| `rdkit_16` | `202609.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 140.2 KiB | [rdkit_16-202609.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/rdkit_16-202609.2-1PGSTY.el10.x86_64.rpm) |
-| `rdkit_16` | `202609.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 150.2 KiB | [rdkit_16-202609.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/rdkit_16-202609.2-1PGSTY.el10.aarch64.rpm) |
+| `rdkit_16` | `202609.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 132.0 KiB | [rdkit_16-202609.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/rdkit_16-202609.3-1PGSTY.el9.x86_64.rpm) |
+| `rdkit_16` | `202609.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 125.2 KiB | [rdkit_16-202609.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/rdkit_16-202609.3-1PGSTY.el9.aarch64.rpm) |
+| `rdkit_16` | `202609.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 140.6 KiB | [rdkit_16-202609.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/rdkit_16-202609.3-1PGSTY.el10.x86_64.rpm) |
+| `rdkit_16` | `202609.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 132.5 KiB | [rdkit_16-202609.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/rdkit_16-202609.3-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-16-rdkit` | `202303.3` | [d12.x86_64](/os/d12.x86_64) | pgdg | 393.5 KiB | [postgresql-16-rdkit_202303.3-3.pgdg120+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-16-rdkit_202303.3-3.pgdg120+1_amd64.deb) |
 | `postgresql-16-rdkit` | `202303.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 74.6 KiB | [postgresql-16-rdkit_202303.3-3PIGSTY~legacy_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/rdkit/postgresql-16-rdkit_202303.3-3PIGSTY~legacy_amd64.deb) |
 | `postgresql-16-rdkit` | `202303.3` | [d12.aarch64](/os/d12.aarch64) | pgdg | 384.8 KiB | [postgresql-16-rdkit_202303.3-3.pgdg120+1_arm64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-16-rdkit_202303.3-3.pgdg120+1_arm64.deb) |
 | `postgresql-16-rdkit` | `202303.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 66.9 KiB | [postgresql-16-rdkit_202303.3-3PIGSTY~legacy_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/rdkit/postgresql-16-rdkit_202303.3-3PIGSTY~legacy_arm64.deb) |
-| `postgresql-16-rdkit` | `202609.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 113.6 KiB | [postgresql-16-rdkit_202609.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/rdkit/postgresql-16-rdkit_202609.2-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-rdkit` | `202609.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 113.9 KiB | [postgresql-16-rdkit_202609.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/rdkit/postgresql-16-rdkit_202609.3-1PGSTY~trixie_amd64.deb) |
 | `postgresql-16-rdkit` | `202503.1` | [d13.x86_64](/os/d13.x86_64) | pgdg | 245.2 KiB | [postgresql-16-rdkit_202503.1-5.pgdg13+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-16-rdkit_202503.1-5.pgdg13+1_amd64.deb) |
-| `postgresql-16-rdkit` | `202609.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 104.3 KiB | [postgresql-16-rdkit_202609.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/rdkit/postgresql-16-rdkit_202609.2-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-rdkit` | `202609.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 104.6 KiB | [postgresql-16-rdkit_202609.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/rdkit/postgresql-16-rdkit_202609.3-1PGSTY~trixie_arm64.deb) |
 | `postgresql-16-rdkit` | `202503.1` | [d13.aarch64](/os/d13.aarch64) | pgdg | 237.5 KiB | [postgresql-16-rdkit_202503.1-5.pgdg13+1_arm64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-16-rdkit_202503.1-5.pgdg13+1_arm64.deb) |
 | `postgresql-16-rdkit` | `202303.3` | [u22.x86_64](/os/u22.x86_64) | pgdg | 395.8 KiB | [postgresql-16-rdkit_202303.3-3.pgdg22.04+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-16-rdkit_202303.3-3.pgdg22.04+1_amd64.deb) |
 | `postgresql-16-rdkit` | `202303.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 81.6 KiB | [postgresql-16-rdkit_202303.3-3PIGSTY~legacy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/rdkit/postgresql-16-rdkit_202303.3-3PIGSTY~legacy_amd64.deb) |
 | `postgresql-16-rdkit` | `202303.3` | [u22.aarch64](/os/u22.aarch64) | pgdg | 387.1 KiB | [postgresql-16-rdkit_202303.3-3.pgdg22.04+1_arm64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-16-rdkit_202303.3-3.pgdg22.04+1_arm64.deb) |
 | `postgresql-16-rdkit` | `202303.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 77.0 KiB | [postgresql-16-rdkit_202303.3-3PIGSTY~legacy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/rdkit/postgresql-16-rdkit_202303.3-3PIGSTY~legacy_arm64.deb) |
-| `postgresql-16-rdkit` | `202609.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 123.9 KiB | [postgresql-16-rdkit_202609.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/rdkit/postgresql-16-rdkit_202609.2-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-rdkit` | `202609.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 123.8 KiB | [postgresql-16-rdkit_202609.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/rdkit/postgresql-16-rdkit_202609.3-1PGSTY~noble_amd64.deb) |
 | `postgresql-16-rdkit` | `202503.1` | [u24.x86_64](/os/u24.x86_64) | pgdg | 243.2 KiB | [postgresql-16-rdkit_202503.1-5.pgdg24.04+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-16-rdkit_202503.1-5.pgdg24.04+1_amd64.deb) |
-| `postgresql-16-rdkit` | `202609.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 119.5 KiB | [postgresql-16-rdkit_202609.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/rdkit/postgresql-16-rdkit_202609.2-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-rdkit` | `202609.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 120.3 KiB | [postgresql-16-rdkit_202609.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/rdkit/postgresql-16-rdkit_202609.3-1PGSTY~noble_arm64.deb) |
 | `postgresql-16-rdkit` | `202503.1` | [u24.aarch64](/os/u24.aarch64) | pgdg | 237.0 KiB | [postgresql-16-rdkit_202503.1-5.pgdg24.04+1_arm64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-16-rdkit_202503.1-5.pgdg24.04+1_arm64.deb) |
-| `postgresql-16-rdkit` | `202609.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 124.4 KiB | [postgresql-16-rdkit_202609.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/rdkit/postgresql-16-rdkit_202609.2-1PGSTY~resolute_amd64.deb) |
-| `postgresql-16-rdkit` | `202609.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 119.3 KiB | [postgresql-16-rdkit_202609.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/rdkit/postgresql-16-rdkit_202609.2-1PGSTY~resolute_arm64.deb) |
+| `postgresql-16-rdkit` | `202609.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 124.6 KiB | [postgresql-16-rdkit_202609.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/rdkit/postgresql-16-rdkit_202609.3-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-rdkit` | `202609.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 119.8 KiB | [postgresql-16-rdkit_202609.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/rdkit/postgresql-16-rdkit_202609.3-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -157,59 +159,28 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `rdkit_15` | `202303.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 166.6 KiB | [rdkit_15-202303.3-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/rdkit_15-202303.3-1PIGSTY.el8.x86_64.rpm) |
 | `rdkit_15` | `202303.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 159.3 KiB | [rdkit_15-202303.3-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/rdkit_15-202303.3-1PIGSTY.el8.aarch64.rpm) |
-| `rdkit_15` | `202609.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 131.8 KiB | [rdkit_15-202609.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/rdkit_15-202609.2-1PGSTY.el9.x86_64.rpm) |
-| `rdkit_15` | `202609.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 142.3 KiB | [rdkit_15-202609.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/rdkit_15-202609.2-1PGSTY.el9.aarch64.rpm) |
-| `rdkit_15` | `202609.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 140.0 KiB | [rdkit_15-202609.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/rdkit_15-202609.2-1PGSTY.el10.x86_64.rpm) |
-| `rdkit_15` | `202609.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 150.3 KiB | [rdkit_15-202609.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/rdkit_15-202609.2-1PGSTY.el10.aarch64.rpm) |
+| `rdkit_15` | `202609.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 132.0 KiB | [rdkit_15-202609.3-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/rdkit_15-202609.3-1PGSTY.el9.x86_64.rpm) |
+| `rdkit_15` | `202609.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 125.2 KiB | [rdkit_15-202609.3-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/rdkit_15-202609.3-1PGSTY.el9.aarch64.rpm) |
+| `rdkit_15` | `202609.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 140.2 KiB | [rdkit_15-202609.3-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/rdkit_15-202609.3-1PGSTY.el10.x86_64.rpm) |
+| `rdkit_15` | `202609.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 132.5 KiB | [rdkit_15-202609.3-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/rdkit_15-202609.3-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-15-rdkit` | `202303.3` | [d12.x86_64](/os/d12.x86_64) | pgdg | 394.5 KiB | [postgresql-15-rdkit_202303.3-3.pgdg120+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-15-rdkit_202303.3-3.pgdg120+1_amd64.deb) |
 | `postgresql-15-rdkit` | `202303.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 75.5 KiB | [postgresql-15-rdkit_202303.3-3PIGSTY~legacy_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/rdkit/postgresql-15-rdkit_202303.3-3PIGSTY~legacy_amd64.deb) |
 | `postgresql-15-rdkit` | `202303.3` | [d12.aarch64](/os/d12.aarch64) | pgdg | 385.2 KiB | [postgresql-15-rdkit_202303.3-3.pgdg120+1_arm64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-15-rdkit_202303.3-3.pgdg120+1_arm64.deb) |
 | `postgresql-15-rdkit` | `202303.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 67.8 KiB | [postgresql-15-rdkit_202303.3-3PIGSTY~legacy_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/rdkit/postgresql-15-rdkit_202303.3-3PIGSTY~legacy_arm64.deb) |
-| `postgresql-15-rdkit` | `202609.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 113.7 KiB | [postgresql-15-rdkit_202609.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/rdkit/postgresql-15-rdkit_202609.2-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-rdkit` | `202609.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 113.9 KiB | [postgresql-15-rdkit_202609.3-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/rdkit/postgresql-15-rdkit_202609.3-1PGSTY~trixie_amd64.deb) |
 | `postgresql-15-rdkit` | `202503.1` | [d13.x86_64](/os/d13.x86_64) | pgdg | 245.2 KiB | [postgresql-15-rdkit_202503.1-5.pgdg13+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-15-rdkit_202503.1-5.pgdg13+1_amd64.deb) |
-| `postgresql-15-rdkit` | `202609.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 104.4 KiB | [postgresql-15-rdkit_202609.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/rdkit/postgresql-15-rdkit_202609.2-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-rdkit` | `202609.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 104.8 KiB | [postgresql-15-rdkit_202609.3-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/rdkit/postgresql-15-rdkit_202609.3-1PGSTY~trixie_arm64.deb) |
 | `postgresql-15-rdkit` | `202503.1` | [d13.aarch64](/os/d13.aarch64) | pgdg | 237.5 KiB | [postgresql-15-rdkit_202503.1-5.pgdg13+1_arm64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-15-rdkit_202503.1-5.pgdg13+1_arm64.deb) |
 | `postgresql-15-rdkit` | `202303.3` | [u22.x86_64](/os/u22.x86_64) | pgdg | 395.8 KiB | [postgresql-15-rdkit_202303.3-3.pgdg22.04+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-15-rdkit_202303.3-3.pgdg22.04+1_amd64.deb) |
 | `postgresql-15-rdkit` | `202303.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 82.2 KiB | [postgresql-15-rdkit_202303.3-3PIGSTY~legacy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/rdkit/postgresql-15-rdkit_202303.3-3PIGSTY~legacy_amd64.deb) |
 | `postgresql-15-rdkit` | `202303.3` | [u22.aarch64](/os/u22.aarch64) | pgdg | 387.0 KiB | [postgresql-15-rdkit_202303.3-3.pgdg22.04+1_arm64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-15-rdkit_202303.3-3.pgdg22.04+1_arm64.deb) |
 | `postgresql-15-rdkit` | `202303.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 77.1 KiB | [postgresql-15-rdkit_202303.3-3PIGSTY~legacy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/rdkit/postgresql-15-rdkit_202303.3-3PIGSTY~legacy_arm64.deb) |
-| `postgresql-15-rdkit` | `202609.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 123.8 KiB | [postgresql-15-rdkit_202609.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/rdkit/postgresql-15-rdkit_202609.2-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-rdkit` | `202609.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 123.6 KiB | [postgresql-15-rdkit_202609.3-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/rdkit/postgresql-15-rdkit_202609.3-1PGSTY~noble_amd64.deb) |
 | `postgresql-15-rdkit` | `202503.1` | [u24.x86_64](/os/u24.x86_64) | pgdg | 243.1 KiB | [postgresql-15-rdkit_202503.1-5.pgdg24.04+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-15-rdkit_202503.1-5.pgdg24.04+1_amd64.deb) |
-| `postgresql-15-rdkit` | `202609.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 119.5 KiB | [postgresql-15-rdkit_202609.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/rdkit/postgresql-15-rdkit_202609.2-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-rdkit` | `202609.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 118.3 KiB | [postgresql-15-rdkit_202609.3-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/rdkit/postgresql-15-rdkit_202609.3-1PGSTY~noble_arm64.deb) |
 | `postgresql-15-rdkit` | `202503.1` | [u24.aarch64](/os/u24.aarch64) | pgdg | 237.0 KiB | [postgresql-15-rdkit_202503.1-5.pgdg24.04+1_arm64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-15-rdkit_202503.1-5.pgdg24.04+1_arm64.deb) |
-| `postgresql-15-rdkit` | `202609.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 124.3 KiB | [postgresql-15-rdkit_202609.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/rdkit/postgresql-15-rdkit_202609.2-1PGSTY~resolute_amd64.deb) |
-| `postgresql-15-rdkit` | `202609.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 119.3 KiB | [postgresql-15-rdkit_202609.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/rdkit/postgresql-15-rdkit_202609.2-1PGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `rdkit_14` | `202303.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 166.6 KiB | [rdkit_14-202303.3-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/rdkit_14-202303.3-1PIGSTY.el8.x86_64.rpm) |
-| `rdkit_14` | `202303.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 159.4 KiB | [rdkit_14-202303.3-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/rdkit_14-202303.3-1PIGSTY.el8.aarch64.rpm) |
-| `rdkit_14` | `202609.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 131.8 KiB | [rdkit_14-202609.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/rdkit_14-202609.2-1PGSTY.el9.x86_64.rpm) |
-| `rdkit_14` | `202609.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 142.3 KiB | [rdkit_14-202609.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/rdkit_14-202609.2-1PGSTY.el9.aarch64.rpm) |
-| `rdkit_14` | `202609.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 140.0 KiB | [rdkit_14-202609.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/rdkit_14-202609.2-1PGSTY.el10.x86_64.rpm) |
-| `rdkit_14` | `202609.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 150.4 KiB | [rdkit_14-202609.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/rdkit_14-202609.2-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-14-rdkit` | `202303.3` | [d12.x86_64](/os/d12.x86_64) | pgdg | 394.1 KiB | [postgresql-14-rdkit_202303.3-3.pgdg120+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-14-rdkit_202303.3-3.pgdg120+1_amd64.deb) |
-| `postgresql-14-rdkit` | `202303.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 75.3 KiB | [postgresql-14-rdkit_202303.3-3PIGSTY~legacy_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/rdkit/postgresql-14-rdkit_202303.3-3PIGSTY~legacy_amd64.deb) |
-| `postgresql-14-rdkit` | `202303.3` | [d12.aarch64](/os/d12.aarch64) | pgdg | 385.2 KiB | [postgresql-14-rdkit_202303.3-3.pgdg120+1_arm64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-14-rdkit_202303.3-3.pgdg120+1_arm64.deb) |
-| `postgresql-14-rdkit` | `202303.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 67.7 KiB | [postgresql-14-rdkit_202303.3-3PIGSTY~legacy_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/r/rdkit/postgresql-14-rdkit_202303.3-3PIGSTY~legacy_arm64.deb) |
-| `postgresql-14-rdkit` | `202609.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 113.5 KiB | [postgresql-14-rdkit_202609.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/rdkit/postgresql-14-rdkit_202609.2-1PGSTY~trixie_amd64.deb) |
-| `postgresql-14-rdkit` | `202503.1` | [d13.x86_64](/os/d13.x86_64) | pgdg | 245.2 KiB | [postgresql-14-rdkit_202503.1-5.pgdg13+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-14-rdkit_202503.1-5.pgdg13+1_amd64.deb) |
-| `postgresql-14-rdkit` | `202609.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 104.7 KiB | [postgresql-14-rdkit_202609.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/r/rdkit/postgresql-14-rdkit_202609.2-1PGSTY~trixie_arm64.deb) |
-| `postgresql-14-rdkit` | `202503.1` | [d13.aarch64](/os/d13.aarch64) | pgdg | 237.2 KiB | [postgresql-14-rdkit_202503.1-5.pgdg13+1_arm64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-14-rdkit_202503.1-5.pgdg13+1_arm64.deb) |
-| `postgresql-14-rdkit` | `202303.3` | [u22.x86_64](/os/u22.x86_64) | pgdg | 395.5 KiB | [postgresql-14-rdkit_202303.3-3.pgdg22.04+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-14-rdkit_202303.3-3.pgdg22.04+1_amd64.deb) |
-| `postgresql-14-rdkit` | `202303.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 81.7 KiB | [postgresql-14-rdkit_202303.3-3PIGSTY~legacy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/rdkit/postgresql-14-rdkit_202303.3-3PIGSTY~legacy_amd64.deb) |
-| `postgresql-14-rdkit` | `202303.3` | [u22.aarch64](/os/u22.aarch64) | pgdg | 387.2 KiB | [postgresql-14-rdkit_202303.3-3.pgdg22.04+1_arm64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-14-rdkit_202303.3-3.pgdg22.04+1_arm64.deb) |
-| `postgresql-14-rdkit` | `202303.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 77.3 KiB | [postgresql-14-rdkit_202303.3-3PIGSTY~legacy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/r/rdkit/postgresql-14-rdkit_202303.3-3PIGSTY~legacy_arm64.deb) |
-| `postgresql-14-rdkit` | `202609.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 123.6 KiB | [postgresql-14-rdkit_202609.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/rdkit/postgresql-14-rdkit_202609.2-1PGSTY~noble_amd64.deb) |
-| `postgresql-14-rdkit` | `202503.1` | [u24.x86_64](/os/u24.x86_64) | pgdg | 242.9 KiB | [postgresql-14-rdkit_202503.1-5.pgdg24.04+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-14-rdkit_202503.1-5.pgdg24.04+1_amd64.deb) |
-| `postgresql-14-rdkit` | `202609.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 119.4 KiB | [postgresql-14-rdkit_202609.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/r/rdkit/postgresql-14-rdkit_202609.2-1PGSTY~noble_arm64.deb) |
-| `postgresql-14-rdkit` | `202503.1` | [u24.aarch64](/os/u24.aarch64) | pgdg | 237.0 KiB | [postgresql-14-rdkit_202503.1-5.pgdg24.04+1_arm64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/r/rdkit/postgresql-14-rdkit_202503.1-5.pgdg24.04+1_arm64.deb) |
-| `postgresql-14-rdkit` | `202609.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 124.2 KiB | [postgresql-14-rdkit_202609.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/rdkit/postgresql-14-rdkit_202609.2-1PGSTY~resolute_amd64.deb) |
-| `postgresql-14-rdkit` | `202609.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 119.3 KiB | [postgresql-14-rdkit_202609.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/rdkit/postgresql-14-rdkit_202609.2-1PGSTY~resolute_arm64.deb) |
+| `postgresql-15-rdkit` | `202609.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 124.6 KiB | [postgresql-15-rdkit_202609.3-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/rdkit/postgresql-15-rdkit_202609.3-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-rdkit` | `202609.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 119.8 KiB | [postgresql-15-rdkit_202609.3-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/r/rdkit/postgresql-15-rdkit_202609.3-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -218,7 +189,14 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/rdkit/rdkit" title="Repository" icon="github" subtitle="github.com/rdkit/rdkit" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="rdkit-Release_2026_09_2.tar.gz better-enums-0.11.3-enum.h RingDecomposerLib-1.1.3_rdkit.tar.gz rdkit_202303.3.orig.tar.xz rdkit_202303.3-3.pgdg120+1.dsc rdkit_202303.3-3.pgdg120+1.debian.tar.xz rdkit_202303.3-3.pgdg22.04+1.dsc rdkit_202303.3-3.pgdg22.04+1.debian.tar.xz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/rdkit-Release_2026_09_3.tar.gz" title="Source file" icon="clipboard-list" subtitle="rdkit-Release_2026_09_3.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/better-enums-0.11.3-enum.h" title="Source file" icon="clipboard-list" subtitle="better-enums-0.11.3-enum.h" />}}
+{{< card link="https://repo.pigsty.io/ext/src/RingDecomposerLib-1.1.3_rdkit.tar.gz" title="Source file" icon="clipboard-list" subtitle="RingDecomposerLib-1.1.3_rdkit.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/rdkit_202303.3.orig.tar.xz" title="Source file" icon="clipboard-list" subtitle="rdkit_202303.3.orig.tar.xz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/rdkit_202303.3-3.pgdg120+1.dsc" title="Source file" icon="clipboard-list" subtitle="rdkit_202303.3-3.pgdg120+1.dsc" />}}
+{{< card link="https://repo.pigsty.io/ext/src/rdkit_202303.3-3.pgdg120+1.debian.tar.xz" title="Source file" icon="clipboard-list" subtitle="rdkit_202303.3-3.pgdg120+1.debian.tar.xz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/rdkit_202303.3-3.pgdg22.04+1.dsc" title="Source file" icon="clipboard-list" subtitle="rdkit_202303.3-3.pgdg22.04+1.dsc" />}}
+{{< card link="https://repo.pigsty.io/ext/src/rdkit_202303.3-3.pgdg22.04+1.debian.tar.xz" title="Source file" icon="clipboard-list" subtitle="rdkit_202303.3-3.pgdg22.04+1.debian.tar.xz" />}}
 {{< /cards >}}
 
 
@@ -238,13 +216,12 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install rdkit;		# install via package name, for the active PG version
+pig install rdkit;		# install by package name
 
 pig install rdkit -v 18;   # install for PG 18
 pig install rdkit -v 17;   # install for PG 17
 pig install rdkit -v 16;   # install for PG 16
 pig install rdkit -v 15;   # install for PG 15
-pig install rdkit -v 14;   # install for PG 14
 
 ```
 

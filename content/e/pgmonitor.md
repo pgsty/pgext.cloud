@@ -3,14 +3,16 @@ title: "pgmonitor"
 linkTitle: "pgmonitor"
 description: "Collector-friendly metric views and background refresh worker"
 weight: 6070
+pgext_generated: true
 categories: ["STAT"]
+packaged: true
 languages: ["C"]
 licenses: ["Apache-2.0"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pgmonitor**](https://github.com/CrunchyData/pgmonitor-extension) : Collector-friendly metric views and background refresh worker
+[**pgmonitor**](https://github.com/CrunchyData/pgmonitor-extension) · Collector-friendly metric views and background refresh worker
 
 
 ## Overview
@@ -38,54 +40,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.2.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pgmonitor` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.2.0` | {{< bg "18" "pgmonitor_18" "green" >}} {{< bg "17" "pgmonitor_17" "green" >}} {{< bg "16" "pgmonitor_16" "green" >}} {{< bg "15" "pgmonitor_15" "green" >}} {{< bg "14" "pgmonitor_14" "green" >}} | `pgmonitor_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.2.0` | {{< bg "18" "postgresql-18-pgmonitor" "green" >}} {{< bg "17" "postgresql-17-pgmonitor" "green" >}} {{< bg "16" "postgresql-16-pgmonitor" "green" >}} {{< bg "15" "postgresql-15-pgmonitor" "green" >}} {{< bg "14" "postgresql-14-pgmonitor" "green" >}} | `postgresql-$v-pgmonitor` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.2.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pgmonitor` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.2.0` | {{< bg "19" "pgmonitor_19" "green" >}} {{< bg "18" "pgmonitor_18" "green" >}} {{< bg "17" "pgmonitor_17" "green" >}} {{< bg "16" "pgmonitor_16" "green" >}} {{< bg "15" "pgmonitor_15" "green" >}} | `pgmonitor_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.2.0` | {{< bg "19" "postgresql-19-pgmonitor" "green" >}} {{< bg "18" "postgresql-18-pgmonitor" "green" >}} {{< bg "17" "postgresql-17-pgmonitor" "green" >}} {{< bg "16" "postgresql-16-pgmonitor" "green" >}} {{< bg "15" "postgresql-15-pgmonitor" "green" >}} | `postgresql-$v-pgmonitor` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-14-pgmonitor : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-14-pgmonitor : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-14-pgmonitor : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-14-pgmonitor : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-14-pgmonitor : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-14-pgmonitor : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-14-pgmonitor : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-14-pgmonitor : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-14-pgmonitor : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-14-pgmonitor : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pgmonitor_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pgmonitor_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "pgmonitor_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-19-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-19-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-19-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-19-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-19-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-19-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-19-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-19-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-19-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-19-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-18-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-17-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-16-pgmonitor : AVAIL 1" "green" >}} | {{< bg "PIGSTY 2.2.0" "postgresql-15-pgmonitor : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pgmonitor_19` | `2.2.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 46.0 KiB | [pgmonitor_19-2.2.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmonitor_19-2.2.0-1PGSTY.el9.x86_64.rpm) |
+| `pgmonitor_19` | `2.2.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 45.7 KiB | [pgmonitor_19-2.2.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmonitor_19-2.2.0-1PGSTY.el9.aarch64.rpm) |
+| `pgmonitor_19` | `2.2.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 46.4 KiB | [pgmonitor_19-2.2.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmonitor_19-2.2.0-1PGSTY.el10.x86_64.rpm) |
+| `pgmonitor_19` | `2.2.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 45.7 KiB | [pgmonitor_19-2.2.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmonitor_19-2.2.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-pgmonitor` | `2.2.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 36.8 KiB | [postgresql-19-pgmonitor_2.2.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-19-pgmonitor_2.2.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-pgmonitor` | `2.2.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 36.6 KiB | [postgresql-19-pgmonitor_2.2.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-19-pgmonitor_2.2.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-pgmonitor` | `2.2.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 36.9 KiB | [postgresql-19-pgmonitor_2.2.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-19-pgmonitor_2.2.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-pgmonitor` | `2.2.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 36.7 KiB | [postgresql-19-pgmonitor_2.2.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-19-pgmonitor_2.2.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-pgmonitor` | `2.2.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 39.0 KiB | [postgresql-19-pgmonitor_2.2.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-19-pgmonitor_2.2.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-pgmonitor` | `2.2.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 38.5 KiB | [postgresql-19-pgmonitor_2.2.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-19-pgmonitor_2.2.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-pgmonitor` | `2.2.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 38.1 KiB | [postgresql-19-pgmonitor_2.2.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-19-pgmonitor_2.2.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-pgmonitor` | `2.2.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 38.0 KiB | [postgresql-19-pgmonitor_2.2.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-19-pgmonitor_2.2.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-pgmonitor` | `2.2.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 38.1 KiB | [postgresql-19-pgmonitor_2.2.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-19-pgmonitor_2.2.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-pgmonitor` | `2.2.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 37.9 KiB | [postgresql-19-pgmonitor_2.2.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-19-pgmonitor_2.2.0-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pgmonitor_18` | `2.2.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 32.1 KiB | [pgmonitor_18-2.2.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmonitor_18-2.2.0-1PIGSTY.el8.x86_64.rpm) |
-| `pgmonitor_18` | `2.2.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 32.3 KiB | [pgmonitor_18-2.2.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmonitor_18-2.2.0-1PIGSTY.el8.aarch64.rpm) |
-| `pgmonitor_18` | `2.2.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 31.8 KiB | [pgmonitor_18-2.2.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmonitor_18-2.2.0-1PIGSTY.el9.x86_64.rpm) |
-| `pgmonitor_18` | `2.2.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 31.5 KiB | [pgmonitor_18-2.2.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmonitor_18-2.2.0-1PIGSTY.el9.aarch64.rpm) |
-| `pgmonitor_18` | `2.2.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 32.0 KiB | [pgmonitor_18-2.2.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmonitor_18-2.2.0-1PIGSTY.el10.x86_64.rpm) |
-| `pgmonitor_18` | `2.2.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 31.9 KiB | [pgmonitor_18-2.2.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmonitor_18-2.2.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pgmonitor` | `2.2.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 36.7 KiB | [postgresql-18-pgmonitor_2.2.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pgmonitor` | `2.2.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 36.5 KiB | [postgresql-18-pgmonitor_2.2.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pgmonitor` | `2.2.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 36.8 KiB | [postgresql-18-pgmonitor_2.2.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-pgmonitor` | `2.2.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 36.6 KiB | [postgresql-18-pgmonitor_2.2.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-pgmonitor` | `2.2.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 38.9 KiB | [postgresql-18-pgmonitor_2.2.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-pgmonitor` | `2.2.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 38.4 KiB | [postgresql-18-pgmonitor_2.2.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-pgmonitor` | `2.2.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 38.0 KiB | [postgresql-18-pgmonitor_2.2.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-18-pgmonitor` | `2.2.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 37.8 KiB | [postgresql-18-pgmonitor_2.2.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-18-pgmonitor` | `2.2.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 38.2 KiB | [postgresql-18-pgmonitor_2.2.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-pgmonitor` | `2.2.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 37.9 KiB | [postgresql-18-pgmonitor_2.2.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PIGSTY~resolute_arm64.deb) |
+| `pgmonitor_18` | `2.2.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 45.8 KiB | [pgmonitor_18-2.2.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmonitor_18-2.2.0-1PGSTY.el8.x86_64.rpm) |
+| `pgmonitor_18` | `2.2.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 45.5 KiB | [pgmonitor_18-2.2.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmonitor_18-2.2.0-1PGSTY.el8.aarch64.rpm) |
+| `pgmonitor_18` | `2.2.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 46.1 KiB | [pgmonitor_18-2.2.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmonitor_18-2.2.0-1PGSTY.el9.x86_64.rpm) |
+| `pgmonitor_18` | `2.2.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 45.4 KiB | [pgmonitor_18-2.2.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmonitor_18-2.2.0-1PGSTY.el9.aarch64.rpm) |
+| `pgmonitor_18` | `2.2.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 46.3 KiB | [pgmonitor_18-2.2.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmonitor_18-2.2.0-1PGSTY.el10.x86_64.rpm) |
+| `pgmonitor_18` | `2.2.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 45.7 KiB | [pgmonitor_18-2.2.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmonitor_18-2.2.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-pgmonitor` | `2.2.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 36.7 KiB | [postgresql-18-pgmonitor_2.2.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-pgmonitor` | `2.2.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 36.6 KiB | [postgresql-18-pgmonitor_2.2.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pgmonitor` | `2.2.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 36.8 KiB | [postgresql-18-pgmonitor_2.2.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-pgmonitor` | `2.2.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 36.6 KiB | [postgresql-18-pgmonitor_2.2.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-pgmonitor` | `2.2.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 39.0 KiB | [postgresql-18-pgmonitor_2.2.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pgmonitor` | `2.2.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 38.5 KiB | [postgresql-18-pgmonitor_2.2.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pgmonitor` | `2.2.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 38.0 KiB | [postgresql-18-pgmonitor_2.2.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-pgmonitor` | `2.2.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 37.9 KiB | [postgresql-18-pgmonitor_2.2.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-pgmonitor` | `2.2.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 38.3 KiB | [postgresql-18-pgmonitor_2.2.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pgmonitor` | `2.2.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 38.0 KiB | [postgresql-18-pgmonitor_2.2.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-18-pgmonitor_2.2.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -93,22 +116,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pgmonitor_17` | `2.2.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 32.1 KiB | [pgmonitor_17-2.2.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmonitor_17-2.2.0-1PIGSTY.el8.x86_64.rpm) |
-| `pgmonitor_17` | `2.2.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 32.3 KiB | [pgmonitor_17-2.2.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmonitor_17-2.2.0-1PIGSTY.el8.aarch64.rpm) |
-| `pgmonitor_17` | `2.2.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 31.8 KiB | [pgmonitor_17-2.2.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmonitor_17-2.2.0-1PIGSTY.el9.x86_64.rpm) |
-| `pgmonitor_17` | `2.2.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 31.5 KiB | [pgmonitor_17-2.2.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmonitor_17-2.2.0-1PIGSTY.el9.aarch64.rpm) |
-| `pgmonitor_17` | `2.2.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 32.0 KiB | [pgmonitor_17-2.2.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmonitor_17-2.2.0-1PIGSTY.el10.x86_64.rpm) |
-| `pgmonitor_17` | `2.2.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 31.9 KiB | [pgmonitor_17-2.2.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmonitor_17-2.2.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pgmonitor` | `2.2.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 36.7 KiB | [postgresql-17-pgmonitor_2.2.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pgmonitor` | `2.2.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 36.5 KiB | [postgresql-17-pgmonitor_2.2.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pgmonitor` | `2.2.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 36.7 KiB | [postgresql-17-pgmonitor_2.2.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-17-pgmonitor` | `2.2.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 36.6 KiB | [postgresql-17-pgmonitor_2.2.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-17-pgmonitor` | `2.2.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 43.4 KiB | [postgresql-17-pgmonitor_2.2.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-pgmonitor` | `2.2.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 42.9 KiB | [postgresql-17-pgmonitor_2.2.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-pgmonitor` | `2.2.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 37.9 KiB | [postgresql-17-pgmonitor_2.2.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-17-pgmonitor` | `2.2.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 37.8 KiB | [postgresql-17-pgmonitor_2.2.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-17-pgmonitor` | `2.2.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 38.2 KiB | [postgresql-17-pgmonitor_2.2.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-17-pgmonitor` | `2.2.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 38.0 KiB | [postgresql-17-pgmonitor_2.2.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PIGSTY~resolute_arm64.deb) |
+| `pgmonitor_17` | `2.2.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 45.8 KiB | [pgmonitor_17-2.2.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmonitor_17-2.2.0-1PGSTY.el8.x86_64.rpm) |
+| `pgmonitor_17` | `2.2.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 45.5 KiB | [pgmonitor_17-2.2.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmonitor_17-2.2.0-1PGSTY.el8.aarch64.rpm) |
+| `pgmonitor_17` | `2.2.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 46.1 KiB | [pgmonitor_17-2.2.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmonitor_17-2.2.0-1PGSTY.el9.x86_64.rpm) |
+| `pgmonitor_17` | `2.2.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 45.4 KiB | [pgmonitor_17-2.2.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmonitor_17-2.2.0-1PGSTY.el9.aarch64.rpm) |
+| `pgmonitor_17` | `2.2.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 46.3 KiB | [pgmonitor_17-2.2.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmonitor_17-2.2.0-1PGSTY.el10.x86_64.rpm) |
+| `pgmonitor_17` | `2.2.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 45.7 KiB | [pgmonitor_17-2.2.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmonitor_17-2.2.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-pgmonitor` | `2.2.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 36.7 KiB | [postgresql-17-pgmonitor_2.2.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-pgmonitor` | `2.2.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 36.5 KiB | [postgresql-17-pgmonitor_2.2.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-pgmonitor` | `2.2.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 36.8 KiB | [postgresql-17-pgmonitor_2.2.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-pgmonitor` | `2.2.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 36.7 KiB | [postgresql-17-pgmonitor_2.2.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-pgmonitor` | `2.2.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 43.5 KiB | [postgresql-17-pgmonitor_2.2.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-pgmonitor` | `2.2.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 43.0 KiB | [postgresql-17-pgmonitor_2.2.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-pgmonitor` | `2.2.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 38.0 KiB | [postgresql-17-pgmonitor_2.2.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-pgmonitor` | `2.2.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 37.9 KiB | [postgresql-17-pgmonitor_2.2.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-pgmonitor` | `2.2.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 38.3 KiB | [postgresql-17-pgmonitor_2.2.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-pgmonitor` | `2.2.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 38.1 KiB | [postgresql-17-pgmonitor_2.2.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-17-pgmonitor_2.2.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -116,22 +139,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pgmonitor_16` | `2.2.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 32.1 KiB | [pgmonitor_16-2.2.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmonitor_16-2.2.0-1PIGSTY.el8.x86_64.rpm) |
-| `pgmonitor_16` | `2.2.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 32.2 KiB | [pgmonitor_16-2.2.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmonitor_16-2.2.0-1PIGSTY.el8.aarch64.rpm) |
-| `pgmonitor_16` | `2.2.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 31.8 KiB | [pgmonitor_16-2.2.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmonitor_16-2.2.0-1PIGSTY.el9.x86_64.rpm) |
-| `pgmonitor_16` | `2.2.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 31.5 KiB | [pgmonitor_16-2.2.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmonitor_16-2.2.0-1PIGSTY.el9.aarch64.rpm) |
-| `pgmonitor_16` | `2.2.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 32.0 KiB | [pgmonitor_16-2.2.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmonitor_16-2.2.0-1PIGSTY.el10.x86_64.rpm) |
-| `pgmonitor_16` | `2.2.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 31.9 KiB | [pgmonitor_16-2.2.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmonitor_16-2.2.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-16-pgmonitor` | `2.2.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 36.7 KiB | [postgresql-16-pgmonitor_2.2.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-16-pgmonitor` | `2.2.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 36.5 KiB | [postgresql-16-pgmonitor_2.2.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-16-pgmonitor` | `2.2.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 36.7 KiB | [postgresql-16-pgmonitor_2.2.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-16-pgmonitor` | `2.2.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 36.6 KiB | [postgresql-16-pgmonitor_2.2.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-16-pgmonitor` | `2.2.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 42.9 KiB | [postgresql-16-pgmonitor_2.2.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-16-pgmonitor` | `2.2.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 42.4 KiB | [postgresql-16-pgmonitor_2.2.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-16-pgmonitor` | `2.2.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 37.9 KiB | [postgresql-16-pgmonitor_2.2.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-16-pgmonitor` | `2.2.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 37.8 KiB | [postgresql-16-pgmonitor_2.2.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-16-pgmonitor` | `2.2.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 38.2 KiB | [postgresql-16-pgmonitor_2.2.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-16-pgmonitor` | `2.2.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 38.0 KiB | [postgresql-16-pgmonitor_2.2.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PIGSTY~resolute_arm64.deb) |
+| `pgmonitor_16` | `2.2.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 45.7 KiB | [pgmonitor_16-2.2.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmonitor_16-2.2.0-1PGSTY.el8.x86_64.rpm) |
+| `pgmonitor_16` | `2.2.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 45.4 KiB | [pgmonitor_16-2.2.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmonitor_16-2.2.0-1PGSTY.el8.aarch64.rpm) |
+| `pgmonitor_16` | `2.2.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 46.0 KiB | [pgmonitor_16-2.2.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmonitor_16-2.2.0-1PGSTY.el9.x86_64.rpm) |
+| `pgmonitor_16` | `2.2.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 45.4 KiB | [pgmonitor_16-2.2.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmonitor_16-2.2.0-1PGSTY.el9.aarch64.rpm) |
+| `pgmonitor_16` | `2.2.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 46.3 KiB | [pgmonitor_16-2.2.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmonitor_16-2.2.0-1PGSTY.el10.x86_64.rpm) |
+| `pgmonitor_16` | `2.2.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 45.7 KiB | [pgmonitor_16-2.2.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmonitor_16-2.2.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-16-pgmonitor` | `2.2.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 36.7 KiB | [postgresql-16-pgmonitor_2.2.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-pgmonitor` | `2.2.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 36.5 KiB | [postgresql-16-pgmonitor_2.2.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-pgmonitor` | `2.2.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 36.8 KiB | [postgresql-16-pgmonitor_2.2.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-pgmonitor` | `2.2.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 36.6 KiB | [postgresql-16-pgmonitor_2.2.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-pgmonitor` | `2.2.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 43.0 KiB | [postgresql-16-pgmonitor_2.2.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-pgmonitor` | `2.2.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 42.5 KiB | [postgresql-16-pgmonitor_2.2.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-pgmonitor` | `2.2.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 38.0 KiB | [postgresql-16-pgmonitor_2.2.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-pgmonitor` | `2.2.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 37.9 KiB | [postgresql-16-pgmonitor_2.2.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-pgmonitor` | `2.2.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 38.3 KiB | [postgresql-16-pgmonitor_2.2.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-pgmonitor` | `2.2.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 38.1 KiB | [postgresql-16-pgmonitor_2.2.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-16-pgmonitor_2.2.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -139,45 +162,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pgmonitor_15` | `2.2.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 32.1 KiB | [pgmonitor_15-2.2.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmonitor_15-2.2.0-1PIGSTY.el8.x86_64.rpm) |
-| `pgmonitor_15` | `2.2.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 32.2 KiB | [pgmonitor_15-2.2.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmonitor_15-2.2.0-1PIGSTY.el8.aarch64.rpm) |
-| `pgmonitor_15` | `2.2.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 31.8 KiB | [pgmonitor_15-2.2.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmonitor_15-2.2.0-1PIGSTY.el9.x86_64.rpm) |
-| `pgmonitor_15` | `2.2.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 31.5 KiB | [pgmonitor_15-2.2.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmonitor_15-2.2.0-1PIGSTY.el9.aarch64.rpm) |
-| `pgmonitor_15` | `2.2.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 32.0 KiB | [pgmonitor_15-2.2.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmonitor_15-2.2.0-1PIGSTY.el10.x86_64.rpm) |
-| `pgmonitor_15` | `2.2.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 31.9 KiB | [pgmonitor_15-2.2.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmonitor_15-2.2.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-15-pgmonitor` | `2.2.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 36.7 KiB | [postgresql-15-pgmonitor_2.2.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-15-pgmonitor` | `2.2.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 36.5 KiB | [postgresql-15-pgmonitor_2.2.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-15-pgmonitor` | `2.2.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 36.7 KiB | [postgresql-15-pgmonitor_2.2.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-15-pgmonitor` | `2.2.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 36.6 KiB | [postgresql-15-pgmonitor_2.2.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-15-pgmonitor` | `2.2.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 42.9 KiB | [postgresql-15-pgmonitor_2.2.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-15-pgmonitor` | `2.2.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 42.5 KiB | [postgresql-15-pgmonitor_2.2.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-15-pgmonitor` | `2.2.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 38.0 KiB | [postgresql-15-pgmonitor_2.2.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-15-pgmonitor` | `2.2.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 37.8 KiB | [postgresql-15-pgmonitor_2.2.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-15-pgmonitor` | `2.2.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 38.2 KiB | [postgresql-15-pgmonitor_2.2.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-15-pgmonitor` | `2.2.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 38.0 KiB | [postgresql-15-pgmonitor_2.2.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PIGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pgmonitor_14` | `2.2.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 32.1 KiB | [pgmonitor_14-2.2.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmonitor_14-2.2.0-1PIGSTY.el8.x86_64.rpm) |
-| `pgmonitor_14` | `2.2.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 32.2 KiB | [pgmonitor_14-2.2.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmonitor_14-2.2.0-1PIGSTY.el8.aarch64.rpm) |
-| `pgmonitor_14` | `2.2.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 31.9 KiB | [pgmonitor_14-2.2.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmonitor_14-2.2.0-1PIGSTY.el9.x86_64.rpm) |
-| `pgmonitor_14` | `2.2.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 31.6 KiB | [pgmonitor_14-2.2.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmonitor_14-2.2.0-1PIGSTY.el9.aarch64.rpm) |
-| `pgmonitor_14` | `2.2.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 32.0 KiB | [pgmonitor_14-2.2.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmonitor_14-2.2.0-1PIGSTY.el10.x86_64.rpm) |
-| `pgmonitor_14` | `2.2.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 31.9 KiB | [pgmonitor_14-2.2.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmonitor_14-2.2.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-14-pgmonitor` | `2.2.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 36.7 KiB | [postgresql-14-pgmonitor_2.2.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-14-pgmonitor_2.2.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-14-pgmonitor` | `2.2.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 36.5 KiB | [postgresql-14-pgmonitor_2.2.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-14-pgmonitor_2.2.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-14-pgmonitor` | `2.2.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 36.7 KiB | [postgresql-14-pgmonitor_2.2.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-14-pgmonitor_2.2.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-14-pgmonitor` | `2.2.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 36.5 KiB | [postgresql-14-pgmonitor_2.2.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-14-pgmonitor_2.2.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-14-pgmonitor` | `2.2.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 41.5 KiB | [postgresql-14-pgmonitor_2.2.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-14-pgmonitor_2.2.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-14-pgmonitor` | `2.2.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 41.1 KiB | [postgresql-14-pgmonitor_2.2.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-14-pgmonitor_2.2.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-14-pgmonitor` | `2.2.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 38.0 KiB | [postgresql-14-pgmonitor_2.2.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-14-pgmonitor_2.2.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-14-pgmonitor` | `2.2.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 37.8 KiB | [postgresql-14-pgmonitor_2.2.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-14-pgmonitor_2.2.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-14-pgmonitor` | `2.2.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 38.2 KiB | [postgresql-14-pgmonitor_2.2.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-14-pgmonitor_2.2.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-14-pgmonitor` | `2.2.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 38.0 KiB | [postgresql-14-pgmonitor_2.2.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-14-pgmonitor_2.2.0-1PIGSTY~resolute_arm64.deb) |
+| `pgmonitor_15` | `2.2.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 45.8 KiB | [pgmonitor_15-2.2.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pgmonitor_15-2.2.0-1PGSTY.el8.x86_64.rpm) |
+| `pgmonitor_15` | `2.2.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 45.4 KiB | [pgmonitor_15-2.2.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pgmonitor_15-2.2.0-1PGSTY.el8.aarch64.rpm) |
+| `pgmonitor_15` | `2.2.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 46.1 KiB | [pgmonitor_15-2.2.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgmonitor_15-2.2.0-1PGSTY.el9.x86_64.rpm) |
+| `pgmonitor_15` | `2.2.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 45.4 KiB | [pgmonitor_15-2.2.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pgmonitor_15-2.2.0-1PGSTY.el9.aarch64.rpm) |
+| `pgmonitor_15` | `2.2.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 46.3 KiB | [pgmonitor_15-2.2.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pgmonitor_15-2.2.0-1PGSTY.el10.x86_64.rpm) |
+| `pgmonitor_15` | `2.2.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 45.7 KiB | [pgmonitor_15-2.2.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pgmonitor_15-2.2.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-15-pgmonitor` | `2.2.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 36.7 KiB | [postgresql-15-pgmonitor_2.2.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-pgmonitor` | `2.2.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 36.6 KiB | [postgresql-15-pgmonitor_2.2.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-pgmonitor` | `2.2.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 36.8 KiB | [postgresql-15-pgmonitor_2.2.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-pgmonitor` | `2.2.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 36.6 KiB | [postgresql-15-pgmonitor_2.2.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-pgmonitor` | `2.2.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 43.0 KiB | [postgresql-15-pgmonitor_2.2.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-pgmonitor` | `2.2.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 42.6 KiB | [postgresql-15-pgmonitor_2.2.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-pgmonitor` | `2.2.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 38.0 KiB | [postgresql-15-pgmonitor_2.2.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-pgmonitor` | `2.2.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 37.9 KiB | [postgresql-15-pgmonitor_2.2.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-pgmonitor` | `2.2.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 38.3 KiB | [postgresql-15-pgmonitor_2.2.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-pgmonitor` | `2.2.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 38.0 KiB | [postgresql-15-pgmonitor_2.2.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pgmonitor/postgresql-15-pgmonitor_2.2.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -186,7 +186,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/CrunchyData/pgmonitor-extension" title="Repository" icon="github" subtitle="github.com/CrunchyData/pgmonitor-extension" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="pgmonitor-extension-2.2.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pgmonitor-extension-2.2.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="pgmonitor-extension-2.2.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -206,13 +206,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pgmonitor;		# install via package name, for the active PG version
+pig install pgmonitor;		# install by package name
 
+pig install pgmonitor -v 19;   # install for PG 19
 pig install pgmonitor -v 18;   # install for PG 18
 pig install pgmonitor -v 17;   # install for PG 17
 pig install pgmonitor -v 16;   # install for PG 16
 pig install pgmonitor -v 15;   # install for PG 15
-pig install pgmonitor -v 14;   # install for PG 14
 
 ```
 

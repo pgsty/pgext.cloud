@@ -3,14 +3,16 @@ title: "fbsql"
 linkTitle: "fbsql"
 description: "Closure-preserving formula-based statistical modeling in SQL"
 weight: 4705
+pgext_generated: true
 categories: ["FUNC"]
+packaged: true
 languages: ["SQL"]
 licenses: ["MIT"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**fbsql**](https://github.com/dsc-chiba-u/FbSQL) : Closure-preserving formula-based statistical modeling in SQL
+[**fbsql**](https://github.com/dsc-chiba-u/FbSQL) · Closure-preserving formula-based statistical modeling in SQL
 
 
 ## Overview
@@ -40,54 +42,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "red" >}} {{< bg "14" "" "red" >}} | `fbsql` | `plr` |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "18" "fbsql_18" "green" >}} {{< bg "17" "fbsql_17" "green" >}} {{< bg "16" "fbsql_16" "green" >}} {{< bg "15" "fbsql_15" "red" >}} {{< bg "14" "fbsql_14" "red" >}} | `fbsql_$v` | `plr_$v` |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "18" "postgresql-18-fbsql" "green" >}} {{< bg "17" "postgresql-17-fbsql" "green" >}} {{< bg "16" "postgresql-16-fbsql" "green" >}} {{< bg "15" "postgresql-15-fbsql" "red" >}} {{< bg "14" "postgresql-14-fbsql" "red" >}} | `postgresql-$v-fbsql` | `postgresql-$v-plr` |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "red" >}} | `fbsql` | `plr` |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "19" "fbsql_19" "green" >}} {{< bg "18" "fbsql_18" "green" >}} {{< bg "17" "fbsql_17" "green" >}} {{< bg "16" "fbsql_16" "green" >}} {{< bg "15" "fbsql_15" "red" >}} | `fbsql_$v` | `plr_$v` |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.1.0` | {{< bg "19" "postgresql-19-fbsql" "green" >}} {{< bg "18" "postgresql-18-fbsql" "green" >}} {{< bg "17" "postgresql-17-fbsql" "green" >}} {{< bg "16" "postgresql-16-fbsql" "green" >}} {{< bg "15" "postgresql-15-fbsql" "red" >}} | `postgresql-$v-fbsql` | `postgresql-$v-plr` |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "fbsql_15 : N/A 0" "gray" >}} | {{< bg "N/A" "fbsql_14 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "fbsql_15 : N/A 0" "gray" >}} | {{< bg "N/A" "fbsql_14 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "fbsql_15 : N/A 0" "gray" >}} | {{< bg "N/A" "fbsql_14 : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "fbsql_15 : N/A 0" "gray" >}} | {{< bg "N/A" "fbsql_14 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "fbsql_15 : N/A 0" "gray" >}} | {{< bg "N/A" "fbsql_14 : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "fbsql_15 : N/A 0" "gray" >}} | {{< bg "N/A" "fbsql_14 : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-fbsql : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-fbsql : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-fbsql : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-fbsql : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-fbsql : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-fbsql : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-fbsql : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-fbsql : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-fbsql : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-14-fbsql : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "fbsql_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "fbsql_15 : N/A 0" "gray" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "fbsql_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "fbsql_15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "fbsql_15 : N/A 0" "gray" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "fbsql_15 : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "fbsql_15 : N/A 0" "gray" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "fbsql_16 : AVAIL 1" "green" >}} | {{< bg "N/A" "fbsql_15 : N/A 0" "gray" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-19-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-18-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-17-fbsql : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.1.0" "postgresql-16-fbsql : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-15-fbsql : N/A 0" "gray" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `fbsql_19` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 19.5 KiB | [fbsql_19-0.1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/fbsql_19-0.1.0-1PGSTY.el9.noarch.rpm) |
+| `fbsql_19` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 19.5 KiB | [fbsql_19-0.1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/fbsql_19-0.1.0-1PGSTY.el9.noarch.rpm) |
+| `fbsql_19` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.7 KiB | [fbsql_19-0.1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/fbsql_19-0.1.0-1PGSTY.el10.noarch.rpm) |
+| `fbsql_19` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 19.7 KiB | [fbsql_19-0.1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/fbsql_19-0.1.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-19-fbsql` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 14.9 KiB | [postgresql-19-fbsql_0.1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/fbsql/postgresql-19-fbsql_0.1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-fbsql` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 14.9 KiB | [postgresql-19-fbsql_0.1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/fbsql/postgresql-19-fbsql_0.1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-fbsql` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 14.9 KiB | [postgresql-19-fbsql_0.1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/fbsql/postgresql-19-fbsql_0.1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-19-fbsql` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 14.9 KiB | [postgresql-19-fbsql_0.1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/fbsql/postgresql-19-fbsql_0.1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-19-fbsql` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 14.9 KiB | [postgresql-19-fbsql_0.1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/fbsql/postgresql-19-fbsql_0.1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-19-fbsql` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 14.9 KiB | [postgresql-19-fbsql_0.1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/fbsql/postgresql-19-fbsql_0.1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-19-fbsql` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 14.9 KiB | [postgresql-19-fbsql_0.1.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/fbsql/postgresql-19-fbsql_0.1.0-1PGSTY~noble_all.deb) |
+| `postgresql-19-fbsql` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 14.9 KiB | [postgresql-19-fbsql_0.1.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/fbsql/postgresql-19-fbsql_0.1.0-1PGSTY~noble_all.deb) |
+| `postgresql-19-fbsql` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 14.9 KiB | [postgresql-19-fbsql_0.1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/fbsql/postgresql-19-fbsql_0.1.0-1PGSTY~resolute_all.deb) |
+| `postgresql-19-fbsql` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.9 KiB | [postgresql-19-fbsql_0.1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/fbsql/postgresql-19-fbsql_0.1.0-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `fbsql_18` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.5 KiB | [fbsql_18-0.1.0-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/fbsql_18-0.1.0-1PIGSTY.el8.noarch.rpm) |
-| `fbsql_18` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 19.4 KiB | [fbsql_18-0.1.0-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/fbsql_18-0.1.0-1PIGSTY.el8.noarch.rpm) |
-| `fbsql_18` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 19.6 KiB | [fbsql_18-0.1.0-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/fbsql_18-0.1.0-1PIGSTY.el9.noarch.rpm) |
-| `fbsql_18` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 19.5 KiB | [fbsql_18-0.1.0-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/fbsql_18-0.1.0-1PIGSTY.el9.noarch.rpm) |
-| `fbsql_18` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.7 KiB | [fbsql_18-0.1.0-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/fbsql_18-0.1.0-1PIGSTY.el10.noarch.rpm) |
-| `fbsql_18` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 19.7 KiB | [fbsql_18-0.1.0-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/fbsql_18-0.1.0-1PIGSTY.el10.noarch.rpm) |
-| `postgresql-18-fbsql` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 14.9 KiB | [postgresql-18-fbsql_0.1.0-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PIGSTY~bookworm_all.deb) |
-| `postgresql-18-fbsql` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 14.9 KiB | [postgresql-18-fbsql_0.1.0-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PIGSTY~bookworm_all.deb) |
-| `postgresql-18-fbsql` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 14.8 KiB | [postgresql-18-fbsql_0.1.0-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PIGSTY~trixie_all.deb) |
-| `postgresql-18-fbsql` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 14.8 KiB | [postgresql-18-fbsql_0.1.0-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PIGSTY~trixie_all.deb) |
-| `postgresql-18-fbsql` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 14.9 KiB | [postgresql-18-fbsql_0.1.0-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PIGSTY~jammy_all.deb) |
-| `postgresql-18-fbsql` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 14.9 KiB | [postgresql-18-fbsql_0.1.0-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PIGSTY~jammy_all.deb) |
-| `postgresql-18-fbsql` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 14.9 KiB | [postgresql-18-fbsql_0.1.0-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PIGSTY~noble_all.deb) |
-| `postgresql-18-fbsql` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 14.9 KiB | [postgresql-18-fbsql_0.1.0-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PIGSTY~noble_all.deb) |
-| `postgresql-18-fbsql` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 14.9 KiB | [postgresql-18-fbsql_0.1.0-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PIGSTY~resolute_all.deb) |
-| `postgresql-18-fbsql` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.9 KiB | [postgresql-18-fbsql_0.1.0-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PIGSTY~resolute_all.deb) |
+| `fbsql_18` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.4 KiB | [fbsql_18-0.1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/fbsql_18-0.1.0-1PGSTY.el8.noarch.rpm) |
+| `fbsql_18` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 19.4 KiB | [fbsql_18-0.1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/fbsql_18-0.1.0-1PGSTY.el8.noarch.rpm) |
+| `fbsql_18` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 19.5 KiB | [fbsql_18-0.1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/fbsql_18-0.1.0-1PGSTY.el9.noarch.rpm) |
+| `fbsql_18` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 19.5 KiB | [fbsql_18-0.1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/fbsql_18-0.1.0-1PGSTY.el9.noarch.rpm) |
+| `fbsql_18` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.7 KiB | [fbsql_18-0.1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/fbsql_18-0.1.0-1PGSTY.el10.noarch.rpm) |
+| `fbsql_18` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 19.7 KiB | [fbsql_18-0.1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/fbsql_18-0.1.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-18-fbsql` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 14.9 KiB | [postgresql-18-fbsql_0.1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-fbsql` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 14.9 KiB | [postgresql-18-fbsql_0.1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-fbsql` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 14.9 KiB | [postgresql-18-fbsql_0.1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-18-fbsql` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 14.9 KiB | [postgresql-18-fbsql_0.1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-18-fbsql` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 14.9 KiB | [postgresql-18-fbsql_0.1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-18-fbsql` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 14.9 KiB | [postgresql-18-fbsql_0.1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-18-fbsql` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 14.9 KiB | [postgresql-18-fbsql_0.1.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PGSTY~noble_all.deb) |
+| `postgresql-18-fbsql` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 14.9 KiB | [postgresql-18-fbsql_0.1.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PGSTY~noble_all.deb) |
+| `postgresql-18-fbsql` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 14.9 KiB | [postgresql-18-fbsql_0.1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PGSTY~resolute_all.deb) |
+| `postgresql-18-fbsql` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.9 KiB | [postgresql-18-fbsql_0.1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/fbsql/postgresql-18-fbsql_0.1.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -95,22 +118,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `fbsql_17` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.5 KiB | [fbsql_17-0.1.0-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/fbsql_17-0.1.0-1PIGSTY.el8.noarch.rpm) |
-| `fbsql_17` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 19.4 KiB | [fbsql_17-0.1.0-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/fbsql_17-0.1.0-1PIGSTY.el8.noarch.rpm) |
-| `fbsql_17` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 19.6 KiB | [fbsql_17-0.1.0-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/fbsql_17-0.1.0-1PIGSTY.el9.noarch.rpm) |
-| `fbsql_17` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 19.5 KiB | [fbsql_17-0.1.0-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/fbsql_17-0.1.0-1PIGSTY.el9.noarch.rpm) |
-| `fbsql_17` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.7 KiB | [fbsql_17-0.1.0-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/fbsql_17-0.1.0-1PIGSTY.el10.noarch.rpm) |
-| `fbsql_17` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 19.7 KiB | [fbsql_17-0.1.0-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/fbsql_17-0.1.0-1PIGSTY.el10.noarch.rpm) |
-| `postgresql-17-fbsql` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 14.9 KiB | [postgresql-17-fbsql_0.1.0-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PIGSTY~bookworm_all.deb) |
-| `postgresql-17-fbsql` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 14.9 KiB | [postgresql-17-fbsql_0.1.0-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PIGSTY~bookworm_all.deb) |
-| `postgresql-17-fbsql` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 14.8 KiB | [postgresql-17-fbsql_0.1.0-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PIGSTY~trixie_all.deb) |
-| `postgresql-17-fbsql` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 14.8 KiB | [postgresql-17-fbsql_0.1.0-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PIGSTY~trixie_all.deb) |
-| `postgresql-17-fbsql` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 14.9 KiB | [postgresql-17-fbsql_0.1.0-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PIGSTY~jammy_all.deb) |
-| `postgresql-17-fbsql` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 14.9 KiB | [postgresql-17-fbsql_0.1.0-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PIGSTY~jammy_all.deb) |
-| `postgresql-17-fbsql` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 14.9 KiB | [postgresql-17-fbsql_0.1.0-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PIGSTY~noble_all.deb) |
-| `postgresql-17-fbsql` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 14.9 KiB | [postgresql-17-fbsql_0.1.0-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PIGSTY~noble_all.deb) |
-| `postgresql-17-fbsql` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 14.9 KiB | [postgresql-17-fbsql_0.1.0-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PIGSTY~resolute_all.deb) |
-| `postgresql-17-fbsql` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.9 KiB | [postgresql-17-fbsql_0.1.0-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PIGSTY~resolute_all.deb) |
+| `fbsql_17` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.4 KiB | [fbsql_17-0.1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/fbsql_17-0.1.0-1PGSTY.el8.noarch.rpm) |
+| `fbsql_17` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 19.4 KiB | [fbsql_17-0.1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/fbsql_17-0.1.0-1PGSTY.el8.noarch.rpm) |
+| `fbsql_17` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 19.5 KiB | [fbsql_17-0.1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/fbsql_17-0.1.0-1PGSTY.el9.noarch.rpm) |
+| `fbsql_17` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 19.5 KiB | [fbsql_17-0.1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/fbsql_17-0.1.0-1PGSTY.el9.noarch.rpm) |
+| `fbsql_17` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.7 KiB | [fbsql_17-0.1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/fbsql_17-0.1.0-1PGSTY.el10.noarch.rpm) |
+| `fbsql_17` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 19.7 KiB | [fbsql_17-0.1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/fbsql_17-0.1.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-17-fbsql` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 14.9 KiB | [postgresql-17-fbsql_0.1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-fbsql` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 14.9 KiB | [postgresql-17-fbsql_0.1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-fbsql` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 14.9 KiB | [postgresql-17-fbsql_0.1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-17-fbsql` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 14.9 KiB | [postgresql-17-fbsql_0.1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-17-fbsql` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 14.9 KiB | [postgresql-17-fbsql_0.1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-17-fbsql` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 14.9 KiB | [postgresql-17-fbsql_0.1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-17-fbsql` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 14.9 KiB | [postgresql-17-fbsql_0.1.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PGSTY~noble_all.deb) |
+| `postgresql-17-fbsql` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 14.9 KiB | [postgresql-17-fbsql_0.1.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PGSTY~noble_all.deb) |
+| `postgresql-17-fbsql` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 14.9 KiB | [postgresql-17-fbsql_0.1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PGSTY~resolute_all.deb) |
+| `postgresql-17-fbsql` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.9 KiB | [postgresql-17-fbsql_0.1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/fbsql/postgresql-17-fbsql_0.1.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -118,22 +141,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `fbsql_16` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.5 KiB | [fbsql_16-0.1.0-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/fbsql_16-0.1.0-1PIGSTY.el8.noarch.rpm) |
-| `fbsql_16` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 19.4 KiB | [fbsql_16-0.1.0-1PIGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/fbsql_16-0.1.0-1PIGSTY.el8.noarch.rpm) |
-| `fbsql_16` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 19.6 KiB | [fbsql_16-0.1.0-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/fbsql_16-0.1.0-1PIGSTY.el9.noarch.rpm) |
-| `fbsql_16` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 19.5 KiB | [fbsql_16-0.1.0-1PIGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/fbsql_16-0.1.0-1PIGSTY.el9.noarch.rpm) |
-| `fbsql_16` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.7 KiB | [fbsql_16-0.1.0-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/fbsql_16-0.1.0-1PIGSTY.el10.noarch.rpm) |
-| `fbsql_16` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 19.7 KiB | [fbsql_16-0.1.0-1PIGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/fbsql_16-0.1.0-1PIGSTY.el10.noarch.rpm) |
-| `postgresql-16-fbsql` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 14.9 KiB | [postgresql-16-fbsql_0.1.0-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PIGSTY~bookworm_all.deb) |
-| `postgresql-16-fbsql` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 14.9 KiB | [postgresql-16-fbsql_0.1.0-1PIGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PIGSTY~bookworm_all.deb) |
-| `postgresql-16-fbsql` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 14.8 KiB | [postgresql-16-fbsql_0.1.0-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PIGSTY~trixie_all.deb) |
-| `postgresql-16-fbsql` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 14.8 KiB | [postgresql-16-fbsql_0.1.0-1PIGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PIGSTY~trixie_all.deb) |
-| `postgresql-16-fbsql` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 14.9 KiB | [postgresql-16-fbsql_0.1.0-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PIGSTY~jammy_all.deb) |
-| `postgresql-16-fbsql` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 14.9 KiB | [postgresql-16-fbsql_0.1.0-1PIGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PIGSTY~jammy_all.deb) |
-| `postgresql-16-fbsql` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 14.9 KiB | [postgresql-16-fbsql_0.1.0-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PIGSTY~noble_all.deb) |
-| `postgresql-16-fbsql` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 14.9 KiB | [postgresql-16-fbsql_0.1.0-1PIGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PIGSTY~noble_all.deb) |
-| `postgresql-16-fbsql` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 14.9 KiB | [postgresql-16-fbsql_0.1.0-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PIGSTY~resolute_all.deb) |
-| `postgresql-16-fbsql` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.9 KiB | [postgresql-16-fbsql_0.1.0-1PIGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PIGSTY~resolute_all.deb) |
+| `fbsql_16` | `0.1.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.4 KiB | [fbsql_16-0.1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/fbsql_16-0.1.0-1PGSTY.el8.noarch.rpm) |
+| `fbsql_16` | `0.1.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 19.4 KiB | [fbsql_16-0.1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/fbsql_16-0.1.0-1PGSTY.el8.noarch.rpm) |
+| `fbsql_16` | `0.1.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 19.5 KiB | [fbsql_16-0.1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/fbsql_16-0.1.0-1PGSTY.el9.noarch.rpm) |
+| `fbsql_16` | `0.1.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 19.5 KiB | [fbsql_16-0.1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/fbsql_16-0.1.0-1PGSTY.el9.noarch.rpm) |
+| `fbsql_16` | `0.1.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.7 KiB | [fbsql_16-0.1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/fbsql_16-0.1.0-1PGSTY.el10.noarch.rpm) |
+| `fbsql_16` | `0.1.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 19.7 KiB | [fbsql_16-0.1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/fbsql_16-0.1.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-16-fbsql` | `0.1.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 14.9 KiB | [postgresql-16-fbsql_0.1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-fbsql` | `0.1.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 14.9 KiB | [postgresql-16-fbsql_0.1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-fbsql` | `0.1.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 14.9 KiB | [postgresql-16-fbsql_0.1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-16-fbsql` | `0.1.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 14.9 KiB | [postgresql-16-fbsql_0.1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-16-fbsql` | `0.1.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 14.9 KiB | [postgresql-16-fbsql_0.1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-16-fbsql` | `0.1.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 14.9 KiB | [postgresql-16-fbsql_0.1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-16-fbsql` | `0.1.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 14.9 KiB | [postgresql-16-fbsql_0.1.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PGSTY~noble_all.deb) |
+| `postgresql-16-fbsql` | `0.1.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 14.9 KiB | [postgresql-16-fbsql_0.1.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PGSTY~noble_all.deb) |
+| `postgresql-16-fbsql` | `0.1.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 14.9 KiB | [postgresql-16-fbsql_0.1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PGSTY~resolute_all.deb) |
+| `postgresql-16-fbsql` | `0.1.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 14.9 KiB | [postgresql-16-fbsql_0.1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/f/fbsql/postgresql-16-fbsql_0.1.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -142,7 +165,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/dsc-chiba-u/FbSQL" title="Repository" icon="github" subtitle="github.com/dsc-chiba-u/FbSQL" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="fbsql-0.1.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/fbsql-0.1.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="fbsql-0.1.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -162,8 +185,9 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install fbsql;		# install via package name, for the active PG version
+pig install fbsql;		# install by package name
 
+pig install fbsql -v 19;   # install for PG 19
 pig install fbsql -v 18;   # install for PG 18
 pig install fbsql -v 17;   # install for PG 17
 pig install fbsql -v 16;   # install for PG 16

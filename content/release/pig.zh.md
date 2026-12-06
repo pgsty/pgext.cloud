@@ -83,6 +83,7 @@ PIG `v1.10.4` 将内嵌 PostgreSQL 扩展目录从 **620 个条目更新到 626 
 | `pg_lion_citext` | `0.3.0` | 16–18 | 为 lion 索引提供大小写不敏感的 citext 运算符类 |
 | `pg_lion_vector` | `0.3.0` | 16–18 | 为 pgvector 的 vector 与 halfvec 提供带过滤的近邻索引 |
 | `opencc` | `0.1.0` | 14–18 | 基于 OpenCC 的简繁中文、地区用语与日文新字体转换 |
+{.wide .expand}
 
 实际可安装性取决于目标 PostgreSQL 大版本、操作系统、架构与已配置的软件源。
 
@@ -143,6 +144,7 @@ PIG `v1.10.3` 更新内嵌 PostgreSQL 扩展目录，从 **616 个条目增至 6
 | `pg_agent_gate` | `0.3.0` | 18 | 面向 Agent 角色的 SQL 提议、校验、受控执行与人工审批门 |
 | `pg_integrity_checksums` | `2.0.0` | 14–18 | 为 PostgreSQL 页面、行、表、索引和数据库提供物理与逻辑校验和 |
 | `pg_stat_tcpinfo` | `1.1` | 14–18 | Linux TCP 连接统计、延迟与重传观测 |
+{.wide}
 
 这些记录描述的是目录与软件包可用性；实际可安装性仍取决于目标 PostgreSQL
 大版本、操作系统、架构和软件仓库快照。
@@ -158,11 +160,11 @@ PIG `v1.10.3` 更新内嵌 PostgreSQL 扩展目录，从 **616 个条目增至 6
 ### 扩展目录口径
 
 目录现在包含 **620 个条目**：617 条可用记录和 3 条保留的已移除记录。
-[目录计数口径](/zh/zh/pig/cmd/ext/#catalog-count) 包含 SQL 工具与生命周期保留记录，
+[目录计数口径](/zh/pig/cmd/ext/#catalog-count) 包含 SQL 工具与生命周期保留记录，
 具体可用性仍取决于平台。
 
 Go 保持 `1.27.3`，内嵌 Pigsty 保持 `4.5.0`，默认 `cargo-pgrx` 保持 `0.19.3`。
-升级 PIG 请参阅 [安装文档](/zh/zh/pig/install/)。
+升级 PIG 请参阅 [安装文档](/zh/pig/install/)。
 
 
 ### 校验和

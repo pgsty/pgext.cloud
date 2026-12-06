@@ -3,14 +3,16 @@ title: "colnames"
 linkTitle: "colnames"
 description: "Return column names of a record or composite value"
 weight: 4360
+pgext_generated: true
 categories: ["UTIL"]
+packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**colnames**](https://github.com/theory/colnames) : Return column names of a record or composite value
+[**colnames**](https://github.com/theory/colnames) · Return column names of a record or composite value
 
 
 ## Overview
@@ -38,54 +40,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.7.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `colnames` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.7.1` | {{< bg "18" "colnames_18" "green" >}} {{< bg "17" "colnames_17" "green" >}} {{< bg "16" "colnames_16" "green" >}} {{< bg "15" "colnames_15" "green" >}} {{< bg "14" "colnames_14" "green" >}} | `colnames_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.7.1` | {{< bg "18" "postgresql-18-colnames" "green" >}} {{< bg "17" "postgresql-17-colnames" "green" >}} {{< bg "16" "postgresql-16-colnames" "green" >}} {{< bg "15" "postgresql-15-colnames" "green" >}} {{< bg "14" "postgresql-14-colnames" "green" >}} | `postgresql-$v-colnames` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.7.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `colnames` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.7.1` | {{< bg "19" "colnames_19" "green" >}} {{< bg "18" "colnames_18" "green" >}} {{< bg "17" "colnames_17" "green" >}} {{< bg "16" "colnames_16" "green" >}} {{< bg "15" "colnames_15" "green" >}} | `colnames_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.7.1` | {{< bg "19" "postgresql-19-colnames" "green" >}} {{< bg "18" "postgresql-18-colnames" "green" >}} {{< bg "17" "postgresql-17-colnames" "green" >}} {{< bg "16" "postgresql-16-colnames" "green" >}} {{< bg "15" "postgresql-15-colnames" "green" >}} | `postgresql-$v-colnames` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 1.7.1" "colnames_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 1.7.1" "colnames_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.7.1" "colnames_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.7.1" "colnames_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.7.1" "colnames_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.7.1" "colnames_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-14-colnames : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-14-colnames : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-14-colnames : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-14-colnames : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-14-colnames : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-14-colnames : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-14-colnames : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-14-colnames : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-14-colnames : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-14-colnames : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "colnames_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.7.1" "colnames_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "colnames_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.7.1" "colnames_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.7.1" "colnames_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.7.1" "colnames_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.7.1" "colnames_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.7.1" "colnames_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "colnames_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-19-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-19-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-19-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-19-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-19-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-19-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-19-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-19-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-19-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-19-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-18-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-17-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-16-colnames : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.7.1" "postgresql-15-colnames : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `colnames_19` | `1.7.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 19.5 KiB | [colnames_19-1.7.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/colnames_19-1.7.1-1PGSTY.el9.x86_64.rpm) |
+| `colnames_19` | `1.7.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 19.4 KiB | [colnames_19-1.7.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/colnames_19-1.7.1-1PGSTY.el9.aarch64.rpm) |
+| `colnames_19` | `1.7.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.5 KiB | [colnames_19-1.7.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/colnames_19-1.7.1-1PGSTY.el10.x86_64.rpm) |
+| `colnames_19` | `1.7.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 19.6 KiB | [colnames_19-1.7.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/colnames_19-1.7.1-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-colnames` | `1.7.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 11.5 KiB | [postgresql-19-colnames_1.7.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-19-colnames_1.7.1-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-colnames` | `1.7.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.5 KiB | [postgresql-19-colnames_1.7.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-19-colnames_1.7.1-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-colnames` | `1.7.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 11.5 KiB | [postgresql-19-colnames_1.7.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-19-colnames_1.7.1-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-colnames` | `1.7.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.5 KiB | [postgresql-19-colnames_1.7.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-19-colnames_1.7.1-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-colnames` | `1.7.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 11.7 KiB | [postgresql-19-colnames_1.7.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-19-colnames_1.7.1-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-colnames` | `1.7.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 11.7 KiB | [postgresql-19-colnames_1.7.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-19-colnames_1.7.1-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-colnames` | `1.7.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 11.8 KiB | [postgresql-19-colnames_1.7.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-19-colnames_1.7.1-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-colnames` | `1.7.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 11.6 KiB | [postgresql-19-colnames_1.7.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-19-colnames_1.7.1-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-colnames` | `1.7.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 11.9 KiB | [postgresql-19-colnames_1.7.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-19-colnames_1.7.1-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-colnames` | `1.7.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 12.0 KiB | [postgresql-19-colnames_1.7.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-19-colnames_1.7.1-1PGSTY~resolute_arm64.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `colnames_18` | `1.7.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.5 KiB | [colnames_18-1.7.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/colnames_18-1.7.1-1PGSTY.el8.x86_64.rpm) |
-| `colnames_18` | `1.7.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 19.7 KiB | [colnames_18-1.7.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/colnames_18-1.7.1-1PGSTY.el8.aarch64.rpm) |
-| `colnames_18` | `1.7.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 19.4 KiB | [colnames_18-1.7.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/colnames_18-1.7.1-1PGSTY.el9.x86_64.rpm) |
+| `colnames_18` | `1.7.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.4 KiB | [colnames_18-1.7.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/colnames_18-1.7.1-1PGSTY.el8.x86_64.rpm) |
+| `colnames_18` | `1.7.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 19.5 KiB | [colnames_18-1.7.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/colnames_18-1.7.1-1PGSTY.el8.aarch64.rpm) |
+| `colnames_18` | `1.7.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 19.5 KiB | [colnames_18-1.7.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/colnames_18-1.7.1-1PGSTY.el9.x86_64.rpm) |
 | `colnames_18` | `1.7.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 19.4 KiB | [colnames_18-1.7.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/colnames_18-1.7.1-1PGSTY.el9.aarch64.rpm) |
-| `colnames_18` | `1.7.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.4 KiB | [colnames_18-1.7.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/colnames_18-1.7.1-1PGSTY.el10.x86_64.rpm) |
+| `colnames_18` | `1.7.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.5 KiB | [colnames_18-1.7.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/colnames_18-1.7.1-1PGSTY.el10.x86_64.rpm) |
 | `colnames_18` | `1.7.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 19.6 KiB | [colnames_18-1.7.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/colnames_18-1.7.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-colnames` | `1.7.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 8.4 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-colnames` | `1.7.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 8.4 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-colnames` | `1.7.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 8.3 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-colnames` | `1.7.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 8.4 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-colnames` | `1.7.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 7.6 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-colnames` | `1.7.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 7.7 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-colnames` | `1.7.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.7 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-colnames` | `1.7.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.6 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-colnames` | `1.7.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.8 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-colnames` | `1.7.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 8.0 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~resolute_arm64.deb) |
+| `postgresql-18-colnames` | `1.7.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 11.5 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-colnames` | `1.7.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.5 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-colnames` | `1.7.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 11.5 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-colnames` | `1.7.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.5 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-colnames` | `1.7.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 11.7 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-colnames` | `1.7.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 11.7 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-colnames` | `1.7.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 11.8 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-colnames` | `1.7.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 11.6 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-colnames` | `1.7.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 11.9 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-colnames` | `1.7.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 12.0 KiB | [postgresql-18-colnames_1.7.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-18-colnames_1.7.1-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -93,22 +116,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `colnames_17` | `1.7.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.5 KiB | [colnames_17-1.7.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/colnames_17-1.7.1-1PGSTY.el8.x86_64.rpm) |
-| `colnames_17` | `1.7.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 19.7 KiB | [colnames_17-1.7.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/colnames_17-1.7.1-1PGSTY.el8.aarch64.rpm) |
-| `colnames_17` | `1.7.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 19.3 KiB | [colnames_17-1.7.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/colnames_17-1.7.1-1PGSTY.el9.x86_64.rpm) |
+| `colnames_17` | `1.7.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.3 KiB | [colnames_17-1.7.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/colnames_17-1.7.1-1PGSTY.el8.x86_64.rpm) |
+| `colnames_17` | `1.7.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 19.5 KiB | [colnames_17-1.7.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/colnames_17-1.7.1-1PGSTY.el8.aarch64.rpm) |
+| `colnames_17` | `1.7.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 19.5 KiB | [colnames_17-1.7.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/colnames_17-1.7.1-1PGSTY.el9.x86_64.rpm) |
 | `colnames_17` | `1.7.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 19.3 KiB | [colnames_17-1.7.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/colnames_17-1.7.1-1PGSTY.el9.aarch64.rpm) |
 | `colnames_17` | `1.7.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.4 KiB | [colnames_17-1.7.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/colnames_17-1.7.1-1PGSTY.el10.x86_64.rpm) |
 | `colnames_17` | `1.7.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 19.6 KiB | [colnames_17-1.7.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/colnames_17-1.7.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-colnames` | `1.7.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 8.3 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-colnames` | `1.7.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 8.3 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-colnames` | `1.7.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 8.3 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-colnames` | `1.7.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 8.4 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-colnames` | `1.7.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 8.0 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-colnames` | `1.7.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 7.9 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-colnames` | `1.7.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.7 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-colnames` | `1.7.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.6 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-colnames` | `1.7.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.8 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-colnames` | `1.7.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 8.0 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~resolute_arm64.deb) |
+| `postgresql-17-colnames` | `1.7.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 11.4 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-colnames` | `1.7.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.4 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-colnames` | `1.7.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 11.4 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-colnames` | `1.7.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.5 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-colnames` | `1.7.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 12.1 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-colnames` | `1.7.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 12.1 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-colnames` | `1.7.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 11.7 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-colnames` | `1.7.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 11.5 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-colnames` | `1.7.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 11.9 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-colnames` | `1.7.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 12.0 KiB | [postgresql-17-colnames_1.7.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-17-colnames_1.7.1-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -116,22 +139,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `colnames_16` | `1.7.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.5 KiB | [colnames_16-1.7.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/colnames_16-1.7.1-1PGSTY.el8.x86_64.rpm) |
-| `colnames_16` | `1.7.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 19.7 KiB | [colnames_16-1.7.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/colnames_16-1.7.1-1PGSTY.el8.aarch64.rpm) |
-| `colnames_16` | `1.7.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 19.3 KiB | [colnames_16-1.7.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/colnames_16-1.7.1-1PGSTY.el9.x86_64.rpm) |
+| `colnames_16` | `1.7.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.3 KiB | [colnames_16-1.7.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/colnames_16-1.7.1-1PGSTY.el8.x86_64.rpm) |
+| `colnames_16` | `1.7.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 19.5 KiB | [colnames_16-1.7.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/colnames_16-1.7.1-1PGSTY.el8.aarch64.rpm) |
+| `colnames_16` | `1.7.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 19.5 KiB | [colnames_16-1.7.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/colnames_16-1.7.1-1PGSTY.el9.x86_64.rpm) |
 | `colnames_16` | `1.7.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 19.3 KiB | [colnames_16-1.7.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/colnames_16-1.7.1-1PGSTY.el9.aarch64.rpm) |
 | `colnames_16` | `1.7.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.4 KiB | [colnames_16-1.7.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/colnames_16-1.7.1-1PGSTY.el10.x86_64.rpm) |
 | `colnames_16` | `1.7.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 19.6 KiB | [colnames_16-1.7.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/colnames_16-1.7.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-16-colnames` | `1.7.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 8.3 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-16-colnames` | `1.7.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 8.3 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-16-colnames` | `1.7.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 8.3 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-16-colnames` | `1.7.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 8.3 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-16-colnames` | `1.7.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 7.9 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-16-colnames` | `1.7.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 7.9 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-16-colnames` | `1.7.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.7 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-colnames` | `1.7.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.6 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-16-colnames` | `1.7.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.8 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-16-colnames` | `1.7.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 8.0 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~resolute_arm64.deb) |
+| `postgresql-16-colnames` | `1.7.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 11.4 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-colnames` | `1.7.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.4 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-colnames` | `1.7.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 11.4 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~trixie_amd64.deb) |
+| `postgresql-16-colnames` | `1.7.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.5 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~trixie_arm64.deb) |
+| `postgresql-16-colnames` | `1.7.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 12.1 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~jammy_amd64.deb) |
+| `postgresql-16-colnames` | `1.7.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 12.1 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~jammy_arm64.deb) |
+| `postgresql-16-colnames` | `1.7.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 11.7 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~noble_amd64.deb) |
+| `postgresql-16-colnames` | `1.7.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 11.5 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~noble_arm64.deb) |
+| `postgresql-16-colnames` | `1.7.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 11.9 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~resolute_amd64.deb) |
+| `postgresql-16-colnames` | `1.7.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 12.0 KiB | [postgresql-16-colnames_1.7.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-16-colnames_1.7.1-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -139,45 +162,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `colnames_15` | `1.7.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.5 KiB | [colnames_15-1.7.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/colnames_15-1.7.1-1PGSTY.el8.x86_64.rpm) |
-| `colnames_15` | `1.7.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 19.7 KiB | [colnames_15-1.7.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/colnames_15-1.7.1-1PGSTY.el8.aarch64.rpm) |
-| `colnames_15` | `1.7.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 19.3 KiB | [colnames_15-1.7.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/colnames_15-1.7.1-1PGSTY.el9.x86_64.rpm) |
+| `colnames_15` | `1.7.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.3 KiB | [colnames_15-1.7.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/colnames_15-1.7.1-1PGSTY.el8.x86_64.rpm) |
+| `colnames_15` | `1.7.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 19.5 KiB | [colnames_15-1.7.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/colnames_15-1.7.1-1PGSTY.el8.aarch64.rpm) |
+| `colnames_15` | `1.7.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 19.5 KiB | [colnames_15-1.7.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/colnames_15-1.7.1-1PGSTY.el9.x86_64.rpm) |
 | `colnames_15` | `1.7.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 19.3 KiB | [colnames_15-1.7.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/colnames_15-1.7.1-1PGSTY.el9.aarch64.rpm) |
-| `colnames_15` | `1.7.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.4 KiB | [colnames_15-1.7.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/colnames_15-1.7.1-1PGSTY.el10.x86_64.rpm) |
+| `colnames_15` | `1.7.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.5 KiB | [colnames_15-1.7.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/colnames_15-1.7.1-1PGSTY.el10.x86_64.rpm) |
 | `colnames_15` | `1.7.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 19.6 KiB | [colnames_15-1.7.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/colnames_15-1.7.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-15-colnames` | `1.7.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 8.4 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-15-colnames` | `1.7.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 8.3 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-15-colnames` | `1.7.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 8.4 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-15-colnames` | `1.7.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 8.4 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-15-colnames` | `1.7.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 8.0 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-15-colnames` | `1.7.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 8.0 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-15-colnames` | `1.7.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 7.7 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-15-colnames` | `1.7.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 7.6 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-15-colnames` | `1.7.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 7.8 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-15-colnames` | `1.7.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 8.0 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `colnames_14` | `1.7.1` | [el8.x86_64](/os/el8.x86_64) | pigsty | 19.5 KiB | [colnames_14-1.7.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/colnames_14-1.7.1-1PGSTY.el8.x86_64.rpm) |
-| `colnames_14` | `1.7.1` | [el8.aarch64](/os/el8.aarch64) | pigsty | 19.6 KiB | [colnames_14-1.7.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/colnames_14-1.7.1-1PGSTY.el8.aarch64.rpm) |
-| `colnames_14` | `1.7.1` | [el9.x86_64](/os/el9.x86_64) | pigsty | 19.3 KiB | [colnames_14-1.7.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/colnames_14-1.7.1-1PGSTY.el9.x86_64.rpm) |
-| `colnames_14` | `1.7.1` | [el9.aarch64](/os/el9.aarch64) | pigsty | 19.3 KiB | [colnames_14-1.7.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/colnames_14-1.7.1-1PGSTY.el9.aarch64.rpm) |
-| `colnames_14` | `1.7.1` | [el10.x86_64](/os/el10.x86_64) | pigsty | 19.4 KiB | [colnames_14-1.7.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/colnames_14-1.7.1-1PGSTY.el10.x86_64.rpm) |
-| `colnames_14` | `1.7.1` | [el10.aarch64](/os/el10.aarch64) | pigsty | 19.5 KiB | [colnames_14-1.7.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/colnames_14-1.7.1-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-14-colnames` | `1.7.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 11.4 KiB | [postgresql-14-colnames_1.7.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-14-colnames_1.7.1-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-14-colnames` | `1.7.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.4 KiB | [postgresql-14-colnames_1.7.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-14-colnames_1.7.1-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-14-colnames` | `1.7.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 11.4 KiB | [postgresql-14-colnames_1.7.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-14-colnames_1.7.1-1PGSTY~trixie_amd64.deb) |
-| `postgresql-14-colnames` | `1.7.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.4 KiB | [postgresql-14-colnames_1.7.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-14-colnames_1.7.1-1PGSTY~trixie_arm64.deb) |
-| `postgresql-14-colnames` | `1.7.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 12.0 KiB | [postgresql-14-colnames_1.7.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-14-colnames_1.7.1-1PGSTY~jammy_amd64.deb) |
-| `postgresql-14-colnames` | `1.7.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 12.0 KiB | [postgresql-14-colnames_1.7.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-14-colnames_1.7.1-1PGSTY~jammy_arm64.deb) |
-| `postgresql-14-colnames` | `1.7.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 11.7 KiB | [postgresql-14-colnames_1.7.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-14-colnames_1.7.1-1PGSTY~noble_amd64.deb) |
-| `postgresql-14-colnames` | `1.7.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 11.5 KiB | [postgresql-14-colnames_1.7.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-14-colnames_1.7.1-1PGSTY~noble_arm64.deb) |
-| `postgresql-14-colnames` | `1.7.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 11.8 KiB | [postgresql-14-colnames_1.7.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-14-colnames_1.7.1-1PGSTY~resolute_amd64.deb) |
-| `postgresql-14-colnames` | `1.7.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 12.0 KiB | [postgresql-14-colnames_1.7.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-14-colnames_1.7.1-1PGSTY~resolute_arm64.deb) |
+| `postgresql-15-colnames` | `1.7.1` | [d12.x86_64](/os/d12.x86_64) | pigsty | 11.5 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-colnames` | `1.7.1` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.4 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-colnames` | `1.7.1` | [d13.x86_64](/os/d13.x86_64) | pigsty | 11.5 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~trixie_amd64.deb) |
+| `postgresql-15-colnames` | `1.7.1` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.5 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~trixie_arm64.deb) |
+| `postgresql-15-colnames` | `1.7.1` | [u22.x86_64](/os/u22.x86_64) | pigsty | 12.1 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~jammy_amd64.deb) |
+| `postgresql-15-colnames` | `1.7.1` | [u22.aarch64](/os/u22.aarch64) | pigsty | 12.1 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~jammy_arm64.deb) |
+| `postgresql-15-colnames` | `1.7.1` | [u24.x86_64](/os/u24.x86_64) | pigsty | 11.8 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~noble_amd64.deb) |
+| `postgresql-15-colnames` | `1.7.1` | [u24.aarch64](/os/u24.aarch64) | pigsty | 11.5 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~noble_arm64.deb) |
+| `postgresql-15-colnames` | `1.7.1` | [u26.x86_64](/os/u26.x86_64) | pigsty | 11.9 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~resolute_amd64.deb) |
+| `postgresql-15-colnames` | `1.7.1` | [u26.aarch64](/os/u26.aarch64) | pigsty | 12.0 KiB | [postgresql-15-colnames_1.7.1-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/c/colnames/postgresql-15-colnames_1.7.1-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -186,7 +186,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/theory/colnames" title="Repository" icon="github" subtitle="github.com/theory/colnames" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="colnames-1.7.1.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/colnames-1.7.1.tar.gz" title="Source file" icon="clipboard-list" subtitle="colnames-1.7.1.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -206,13 +206,13 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install colnames;		# install via package name, for the active PG version
+pig install colnames;		# install by package name
 
+pig install colnames -v 19;   # install for PG 19
 pig install colnames -v 18;   # install for PG 18
 pig install colnames -v 17;   # install for PG 17
 pig install colnames -v 16;   # install for PG 16
 pig install colnames -v 15;   # install for PG 15
-pig install colnames -v 14;   # install for PG 14
 
 ```
 
@@ -258,6 +258,6 @@ The three calls return `{f1,f2,f3}`, `{id,name}`, and `{id,name}` respectively. 
 
 The extension has no runtime extension dependencies and needs no preload or restart. Its C library loads when the function is called. Creating the extension requires a superuser because the control file does not mark it trusted. It is relocatable and can be installed in a chosen schema or moved with `ALTER EXTENSION colnames SET SCHEMA`.
 
-Release `1.7.1` documents PostgreSQL 8.2–17 compatibility. The PGSTY package targets PostgreSQL 14–18; PostgreSQL 18 acceptance comes from package and regression testing rather than that release's compatibility statement.
+Release `1.7.1` documents PostgreSQL 8.2–17 compatibility. The PGSTY package targets PostgreSQL 15–19; PostgreSQL 18 acceptance comes from package and regression testing rather than that release's compatibility statement.
 
 PostgreSQL 9.3 and later also offer `row_to_json` with `json_object_keys` as a pure SQL alternative. If discovered names are used in dynamic SQL, quote identifiers and keep values parameterized.

@@ -9,9 +9,9 @@ page_width: full
 
 
 
-| {{< license "MIT" >}}      | {{< license "ISC" >}}        | {{< license "PostgreSQL" >}} | {{< license "0BSD" >}} | {{< license "BSD 2-Clause" >}} | {{< license "BSD 3-Clause" >}} |
+| {{< license "MIT" >}}      | {{< license "ISC" >}}        | {{< license "PostgreSQL" >}} | {{< license "0BSD" >}} | {{< license "BSD-2-Clause" >}} | {{< license "BSD-3-Clause" >}} |
 |:---------------------------|:-----------------------------|:-----------------------------|:-------------------------------|:-------------------------------|:-------------------------------|
-| {{< license "Artistic-2.0" >}} | {{< license "Apache-2.0" >}} | {{< license "MPL-2.0" >}}    |                                |                                |                                |
+| {{< license "Artistic-1.0" >}} | {{< license "Artistic-2.0" >}} | {{< license "Apache-2.0" >}} | {{< license "MPL-2.0" >}} | | |
 | {{< license "GPL-2.0" >}}  | {{< license "GPL-3.0" >}}    | {{< license "LGPL-2.1" >}}   | {{< license "LGPL-3.0" >}}     | {{< license "AGPL-3.0" >}}     | {{< license "Timescale" >}}    |
 {.wide .expand}
 
@@ -19,32 +19,27 @@ page_width: full
 
 | 许可证 | 数量 | 参考 | 描述 |
 |:--------|:-----:|:-------:|:-----------|
-| {{< license "PostgreSQL" >}} | 278 | [许可证文本](https://opensource.org/licenses/postgresql) | Very liberal license based on the BSD license, allowing almost unlimited freedom. |
-| {{< license "Apache-2.0" >}} | 114 | [许可证文本](https://opensource.org/licenses/Apache-2.0) | Permissive license with patent protection and attribution requirements. |
-| {{< license "MIT" >}} | 113 | [许可证文本](https://opensource.org/licenses/MIT) | A permissive license that allows commercial use, modification, and private use. |
-| {{< license "BSD-3-Clause" >}} | 28 | [许可证文本](#) | Unknown license |
+| {{< license "PostgreSQL" >}} | 282 | [许可证文本](https://opensource.org/licenses/postgresql) | Very liberal license based on the BSD license, allowing almost unlimited freedom. |
+| {{< license "Apache-2.0" >}} | 116 | [许可证文本](https://opensource.org/licenses/Apache-2.0) | Permissive license with patent protection and attribution requirements. |
+| {{< license "MIT" >}} | 116 | [许可证文本](https://opensource.org/licenses/MIT) | A permissive license that allows commercial use, modification, and private use. |
+| {{< license "BSD-3-Clause" >}} | 28 | [许可证文本](https://opensource.org/license/bsd-3-clause) | Permissive license with attribution and endorsement restriction clauses. |
 | {{< license "GPL-2.0" >}} | 19 | [许可证文本](https://opensource.org/licenses/GPL-2.0) | Strong copyleft license requiring derivative works to be open source. |
-| {{< license "BSD-2-Clause" >}} | 12 | [许可证文本](#) | Unknown license |
-| {{< license "GPL-3.0" >}} | 9 | [许可证文本](https://opensource.org/licenses/GPL-3.0) | Strong copyleft license with additional patent and hardware restrictions. |
-| {{< license "ISC" >}} | 9 | [许可证文本](https://opensource.org/licenses/ISC) | A permissive license similar to MIT, allowing commercial use and modification. |
+| {{< license "BSD-2-Clause" >}} | 13 | [许可证文本](https://opensource.org/license/bsd-2-clause) | Permissive license requiring attribution but allowing commercial use. |
+| {{< license "ISC" >}} | 10 | [许可证文本](https://opensource.org/licenses/ISC) | A permissive license similar to MIT, allowing commercial use and modification. |
+| {{< license "GPL-3.0" >}} | 8 | [许可证文本](https://opensource.org/licenses/GPL-3.0) | Strong copyleft license with additional patent and hardware restrictions. |
 | {{< license "AGPL-3.0" >}} | 7 | [许可证文本](https://opensource.org/licenses/AGPL-3.0) | Network copyleft license extending GPL to cover network-distributed software. |
+| {{< license "GPL-3.0-or-later" >}} | 6 | [许可证文本](https://spdx.org/licenses/GPL-3.0-or-later.html) | Strong copyleft license with additional patent and hardware restrictions. |
+| {{< license "AGPL-3.0-only" >}} | 5 | [许可证文本](https://spdx.org/licenses/AGPL-3.0-only.html) | Network copyleft license extending GPL to cover network-distributed software. |
 | {{< license "Unknown" >}} | 5 | [许可证文本](#) | Unknown license |
 | {{< license "LGPL-3.0" >}} | 4 | [许可证文本](https://opensource.org/licenses/LGPL-3.0) | Weak copyleft license with additional patent and hardware provisions. |
-| {{< license "AGPL-3.0-only" >}} | 4 | [许可证文本](#) | Unknown license |
-| {{< license "GPL-3.0-or-later" >}} | 4 | [许可证文本](#) | Unknown license |
+| {{< license "AGPL-3.0-or-later" >}} | 2 | [许可证文本](https://spdx.org/licenses/AGPL-3.0-or-later.html) | Network copyleft license extending GPL to cover network-distributed software. |
+| {{< license "Artistic-2.0" >}} | 2 | [许可证文本](https://opensource.org/license/artistic-2-0) | Artistic License 2.0 for distributing original or modified packages. |
 | {{< license "Timescale" >}} | 2 | [许可证文本](https://www.timescale.com/legal/licenses) | Proprietary license with restrictions on commercial use and distribution. |
 | {{< license "MPL-2.0" >}} | 2 | [许可证文本](https://opensource.org/licenses/MPL-2.0) | Weak copyleft license allowing proprietary combinations with file-level copyleft. |
-| {{< license "AGPL-3.0-or-later" >}} | 2 | [许可证文本](#) | Unknown license |
-| {{< license "MIT AND BSD-2-Clause" >}} | 2 | [许可证文本](#) | Unknown license |
-| {{< license "Artistic-2.0" >}} | 2 | [许可证文本](#) | Unknown license |
-| {{< license "Elastic-2.0" >}} | 2 | [许可证文本](#) | Unknown license |
+| {{< license "Elastic-2.0" >}} | 2 | [许可证文本](https://www.elastic.co/licensing/elastic-license) | Elastic License 2.0 restricts provision of a managed service. |
+| {{< license "Artistic-1.0" >}} | 1 | [许可证文本](https://spdx.org/licenses/Artistic-1.0.html) | Artistic License 1.0 for distributing original or modified packages. |
+| {{< license "0BSD" >}} | 1 | [许可证文本](https://opensource.org/license/0bsd) | Public domain equivalent license with no restrictions on use. |
 | {{< license "LGPL-2.1" >}} | 1 | [许可证文本](https://opensource.org/licenses/LGPL-2.1) | Weak copyleft license allowing proprietary applications to link dynamically. |
-| {{< license "MIT OR Apache-2.0" >}} | 1 | [许可证文本](#) | Unknown license |
-| {{< license "Apache-2.0 OR MIT" >}} | 1 | [许可证文本](#) | Unknown license |
-| {{< license "Apache-2.0 OR PostgreSQL" >}} | 1 | [许可证文本](#) | Unknown license |
-| {{< license "Artistic-1.0" >}} | 1 | [许可证文本](#) | Unknown license |
-| {{< license "Apache-2.0 AND BSD-2-Clause AND MIT" >}} | 1 | [许可证文本](#) | Unknown license |
-| {{< license "0BSD" >}} | 1 | [许可证文本](#) | Unknown license |
 {.wide .expand}
 
 ---------
@@ -53,7 +48,7 @@ page_width: full
 
 
 
-| {{< license "PostgreSQL" >}} | {{< badge content="278 个扩展" color="gray" icon="cube" >}}  |
+| {{< license "PostgreSQL" >}} | {{< badge content="282 个扩展" color="gray" icon="cube" >}}  |
 |:----|:---|
 | {{< badge content="许可证文本" color="gray" link="https://opensource.org/licenses/postgresql" icon="scale" >}} | Very liberal license based on the BSD license, allowing almost unlimited freedom. |
 
@@ -118,6 +113,9 @@ page_width: full
 | 2870 | {{< alias "pg_durable" >}} | PostgreSQL 内的 SQL 原生持久化工作流编排扩展 |
 | 2880 | {{< alias "pg_disorder" >}} | 扰动无 ORDER BY 查询的行序以暴露依赖隐式顺序的测试 |
 | 2895 | {{< alias "pg_kv" >}} | 共享内存键值缓存、令牌桶限流与有序集合。 |
+| 2910 | {{< alias "orioledb" >}} | OrioleDB，下一代事务处理引擎 |
+| 2988 | {{< alias "pg_plan_advice" >}} | 使用计划建议描述、复现并约束查询执行计划 |
+| 2989 | {{< alias "pg_stash_advice" >}} | 按查询 ID 存储并自动应用执行计划建议 |
 | 2990 | {{< alias "bloom" >}} | bloom 索引-基于指纹的索引 |
 | 3010 | {{< alias "plv8" >}} | PL/JavaScript (v8) 可信过程程序语言 |
 | 3011 | {{< alias "pljs" >}} | PL/JS 可信过程程序语言 |
@@ -223,6 +221,7 @@ page_width: full
 | 5080 | {{< alias "ddlx" "pg_ddlx" >}} | 提取数据库对象的DDL |
 | 5100 | {{< alias "prioritize" "pg_prioritize" >}} | 获取和设置 PostgreSQL 后端的优先级 |
 | 5110 | {{< alias "pg_checksums" >}} | 离线启用或禁用校验和，支持在线或离线校验 |
+| 5115 | {{< alias "pg_integrity_checksums" >}} | 为 PostgreSQL 页面、行、表、索引与数据库提供物理和逻辑校验和。 |
 | 5120 | {{< alias "pg_readonly" >}} | 将集群设置为只读 |
 | 5140 | {{< alias "pg_permissions" >}} | 查看对象权限并将其与期望状态进行比较 |
 | 5150 | {{< alias "pgautofailover" >}} | PG 自动故障迁移 |
@@ -343,7 +342,7 @@ page_width: full
 
 
 
-| {{< license "Apache-2.0" >}} | {{< badge content="114 个扩展" color="gray" icon="cube" >}}  |
+| {{< license "Apache-2.0" >}} | {{< badge content="116 个扩展" color="gray" icon="cube" >}}  |
 |:----|:---|
 | {{< badge content="许可证文本" color="gray" link="https://opensource.org/licenses/Apache-2.0" icon="scale" >}} | Permissive license with patent protection and attribution requirements. |
 
@@ -378,12 +377,11 @@ page_width: full
 | 2630 | {{< alias "graph" "pggraph" >}} | PostgreSQL 图查询与遍历扩展 |
 | 2645 | {{< alias "pg_warren" >}} | 基于 PostgreSQL 表的版本化图遍历与图计算 |
 | 2680 | {{< alias "ulak" >}} | 支持可靠异步投递的 PostgreSQL 事务型 Outbox 扩展 |
-| 2690 | {{< alias "fsm_core" >}} | PostgreSQL 有限状态机工具包 |
 | 2700 | {{< alias "hll" >}} | hyperloglog 数据类型 |
 | 2720 | {{< alias "pg_ai_query" >}} | AI驱动的 Postgres SQL 查询生成 |
 | 2740 | {{< alias "pg_graphql" >}} | PG内的GraphQL支持 |
 | 2750 | {{< alias "pg_jsonschema" >}} | 提供JSON Schema校验能力 |
-| 2860 | {{< alias "pg_trickle" >}} | 为 PostgreSQL 18 提供流式表与差分视图维护 |
+| 2860 | {{< alias "pg_trickle" >}} | 为 PostgreSQL 提供流式表与差分视图维护 |
 | 2940 | {{< alias "omni" "omnigres" >}} | PostgreSQL即平台，Omnigres主扩展与加载器 |
 | 2941 | {{< alias "omni_auth" "omnigres" >}} | Omnigres 基础会话认证管理模块 |
 | 2942 | {{< alias "omni_aws" "omnigres" >}} | Omnigres AWS S3 API封装 |
@@ -430,16 +428,19 @@ page_width: full
 | 3630 | {{< alias "roaringbitmap" "pg_roaringbitmap" >}} | 支持RoaringBitmap数据类型 |
 | 3700 | {{< alias "collection" "pgcollection" >}} | 面向高性能 PL/pgSQL 工作流的关联数组数据类型 |
 | 4080 | {{< alias "pg_net" >}} | 用 SQL 进行异步非阻塞HTTP/HTTPS 请求的扩展 (supabase) |
+| 4480 | {{< alias "opencc" "pg_opencc" >}} | 基于 OpenCC 的简繁中文、地区用语与日文新字体转换 |
 | 4500 | {{< alias "pg_idkit" >}} | 生成各式各样的唯一标识符：UUIDv6, ULID, KSUID |
 | 4700 | {{< alias "datasketches" >}} | PostgreSQL 近似分析摘要数据结构与聚合函数 |
 | 5070 | {{< alias "pg_cooldown" >}} | 从缓冲区中移除特定关系的页面 |
 | 5090 | {{< alias "pglinter" >}} | PG数据库规则检查插件 |
 | 5300 | {{< alias "pg_living_assertions" >}} | 保存可执行 SQL 检查、核验日期和断言变更历史 |
+| 5310 | {{< alias "pg_promise_guard" >}} | 从系统目录检查未生效的约束、无效索引和已禁用的触发器 |
 | 5815 | {{< alias "pg_circuit" >}} | 针对危险 SQL 语句提供运行时观察、告警和拦截 |
 | 6020 | {{< alias "pg_stat_ch" >}} | 将 PostgreSQL 查询遥测实时导出到 ClickHouse |
 | 6060 | {{< alias "pgfr_record" "pg_flight_recorder" >}} | 基于 pg_cron 的服务端 PostgreSQL 性能飞行记录器 |
 | 6061 | {{< alias "pgfr_analyze" "pg_flight_recorder" >}} | pgfr_record 采集数据的报告与性能分析函数 |
 | 6070 | {{< alias "pgmonitor" >}} | 面向外部采集器的指标视图与后台刷新工作进程 |
+| 6100 | {{< alias "pg_plan_guard" >}} | 捕获 PostgreSQL 查询计划基线并检测计划变化 |
 | 6450 | {{< alias "pgnodemx" >}} | 使用SQL查询获取操作系统指标 |
 | 6460 | {{< alias "pg_proctab" "pgnodemx" >}} | 通过SQL接口访问操作系统进程表 |
 | 7010 | {{< alias "supautils" >}} | 用于在云环境中确保数据库集群的安全 |
@@ -469,7 +470,7 @@ page_width: full
 
 
 
-| {{< license "MIT" >}} | {{< badge content="113 个扩展" color="gray" icon="cube" >}}  |
+| {{< license "MIT" >}} | {{< badge content="116 个扩展" color="gray" icon="cube" >}}  |
 |:----|:---|
 | {{< badge content="许可证文本" color="gray" link="https://opensource.org/licenses/MIT" icon="scale" >}} | A permissive license that allows commercial use, modification, and private use. |
 
@@ -477,6 +478,7 @@ page_width: full
 |:---:|:---|:---|
 | 1080 | {{< alias "pg_task" >}} | 在特定时间点在后台执行SQL命令 |
 | 1120 | {{< alias "pg_when" >}} | PostgreSQL 自然语言时间解析扩展 |
+| 1130 | {{< alias "edtf_postgres" >}} | EDTF 日期校验、规范化、边界计算与时态关系 |
 | 1150 | {{< alias "cron_utils" >}} | 解析 Cron 表达式并计算上一次或下一次触发时间 |
 | 1505 | {{< alias "address_standardizer" >}} | 地址标准化函数。 |
 | 1506 | {{< alias "address_standardizer_data_us" "address_standardizer" >}} | 地址标准化函数：美国数据集示例 |
@@ -490,11 +492,13 @@ page_width: full
 | 2180 | {{< alias "biscuit" "pg_biscuit" >}} | 使用IAM的高性能文本模式匹配 |
 | 2200 | {{< alias "pg_pinyin" >}} | PostgreSQL 拼音转写与检索辅助扩展 |
 | 2270 | {{< alias "addressing_dictionary" >}} | 面向地址缩写归一化的全文检索词典与配置 |
+| 2330 | {{< alias "pg_tre" >}} | 面向近似正则匹配的 PostgreSQL 原生索引访问方法 |
 | 2430 | {{< alias "pg_duckdb" >}} | 在PostgreSQL中的嵌入式DuckDB扩展 |
 | 2440 | {{< alias "pg_mooncake" >}} | PostgreSQL列式存储表 |
 | 2470 | {{< alias "duckdb_fdw" >}} | DuckDB 外部数据源包装器 |
 | 2490 | {{< alias "pg_ducklake" >}} | 基于 DuckDB 与 Parquet 的 DuckLake 湖仓一体扩展 |
 | 2570 | {{< alias "pg_table_range" >}} | 基于每个分区的数据范围在规划阶段裁剪分区，并支持非分区键列。 |
+| 2580 | {{< alias "pg_improv" >}} | 基于 PostgreSQL 表的增量多维模型与公式函数。 |
 | 2610 | {{< alias "pg_liquid" >}} | 受 Liquid 启发的 Datalog 图查询扩展 |
 | 2640 | {{< alias "pgrdf" >}} | PostgreSQL 内 RDF、SPARQL、SHACL 与 OWL 推理扩展 |
 | 2695 | {{< alias "pg_statecharts" >}} | 层次状态机与事务性事件处理 |
@@ -538,6 +542,7 @@ page_width: full
 | 4280 | {{< alias "floatfile" >}} | 将浮点数组存储到文件中而不是堆表中 |
 | 4290 | {{< alias "pg_render" >}} | 使用SQL渲染HTML页面 |
 | 4350 | {{< alias "pg_describe" >}} | 不执行查询即可报告其参数与结果列元数据 |
+| 4430 | {{< alias "xxhash" "pg_xxhash" >}} | xxhash哈希函数包 |
 | 4510 | {{< alias "pgx_ulid" >}} | ULID数据类型与函数 |
 | 4550 | {{< alias "pg_hashids" >}} | 加盐将整型ID转为短字符串ID |
 | 4560 | {{< alias "pg_slug_gen" >}} | 生成带时间戳的加密安全短标识 |
@@ -556,7 +561,6 @@ page_width: full
 | 4820 | {{< alias "base62" "pg_base62" >}} | Base62编码解码扩展 |
 | 4830 | {{< alias "pg_base58" >}} | Base58 编码/解码函数 |
 | 4850 | {{< alias "convert" "pg_convert" >}} | 用于空间里程等的公英制转换函数 |
-| 5115 | {{< alias "pg_integrity_checksums" >}} | 为 PostgreSQL 页面、行、表、索引与数据库提供物理和逻辑校验和。 |
 | 5130 | {{< alias "pgdd" >}} | 库内数据字典，通过标准 SQL 进行数据库内省 |
 | 5215 | {{< alias "macavity" >}} | 为 PostgreSQL 测试集群提供确定性的会话内故障注入 |
 | 5250 | {{< alias "pg_pathcheck" >}} | 校验 planner Path 树，诊断已释放或损坏的内存引用 |
@@ -596,7 +600,7 @@ page_width: full
 
 | {{< license "BSD-3-Clause" >}} | {{< badge content="28 个扩展" color="gray" icon="cube" >}}  |
 |:----|:---|
-| {{< badge content="许可证文本" color="gray" link="#" icon="scale" >}} | Unknown license |
+| {{< badge content="许可证文本" color="gray" link="https://opensource.org/license/bsd-3-clause" icon="scale" >}} | Permissive license with attribution and endorsement restriction clauses. |
 
 | ID | 扩展 | 描述 |
 |:---:|:---|:---|
@@ -665,9 +669,9 @@ page_width: full
 
 
 
-| {{< license "BSD-2-Clause" >}} | {{< badge content="12 个扩展" color="gray" icon="cube" >}}  |
+| {{< license "BSD-2-Clause" >}} | {{< badge content="13 个扩展" color="gray" icon="cube" >}}  |
 |:----|:---|
-| {{< badge content="许可证文本" color="gray" link="#" icon="scale" >}} | Unknown license |
+| {{< badge content="许可证文本" color="gray" link="https://opensource.org/license/bsd-2-clause" icon="scale" >}} | Permissive license requiring attribution but allowing commercial use. |
 
 | ID | 扩展 | 描述 |
 |:---:|:---|:---|
@@ -676,6 +680,7 @@ page_width: full
 | 3230 | {{< alias "pg_regresql" >}} | 用 pg_class 统计信息替代物理文件大小参与查询规划 |
 | 3540 | {{< alias "codesystem" >}} | 支持校验、层级导航与修订追踪的分类编码类型 |
 | 3610 | {{< alias "md5hash" >}} | 提供128位MD5的原生数据类型 |
+| 3815 | {{< alias "postcode" >}} | 英国及国际邮编类型，支持格式校验和前缀索引查询 |
 | 3820 | {{< alias "acl" "pg_acl" >}} | ACL数据类型 |
 | 4275 | {{< alias "byteamagic" "pg_byteamagic" >}} | 从 PostgreSQL bytea 值检测 MIME 类型与文件格式 |
 | 4460 | {{< alias "pguecc" "pg_ecdsa" >}} | PostgreSQL的uECC绑定，椭圆曲线加解密函数包 |
@@ -685,11 +690,33 @@ page_width: full
 | 6440 | {{< alias "meta" "pg_meta" >}} | 标准化，更友好的PostgreSQL系统目录视图 |
 {.wide .expand}
 
+## ISC
+
+
+
+| {{< license "ISC" >}} | {{< badge content="10 个扩展" color="gray" icon="cube" >}}  |
+|:----|:---|
+| {{< badge content="许可证文本" color="gray" link="https://opensource.org/licenses/ISC" icon="scale" >}} | A permissive license similar to MIT, allowing commercial use and modification. |
+
+| ID | 扩展 | 描述 |
+|:---:|:---|:---|
+| 2520 | {{< alias "plproxy" >}} | 作为过程语言实现的数据库分区 |
+| 2650 | {{< alias "pgq" >}} | 通用队列的PG实现 |
+| 2655 | {{< alias "pgq_node" >}} | 为级联 PgQ 队列注册节点并跟踪消费进度 |
+| 4030 | {{< alias "zstd" "pg_zstd" >}} | ZSTD压缩解压缩函数包 |
+| 5820 | {{< alias "safeupdate" >}} | 强制在 UPDATE 和 DELETE 时提供 Where 条件 |
+| 7460 | {{< alias "pg_kpart" >}} | 拒绝未使用分区键的全分区扫描查询 |
+| 9110 | {{< alias "pgtt" >}} | 类似Oracle的全局临时表功能 |
+| 9130 | {{< alias "pg_statement_rollback" >}} | 在服务端提供类似Oracle/DB2的语句级回滚能力 |
+| 9210 | {{< alias "plpgsql_wrap" >}} | Oracle WRAP 等价的 PL/pgSQL 语言处理器，以 AES-256-GCM 加密存储过程源码。 |
+| 9270 | {{< alias "pg_dbms_errlog" >}} | 模仿 Oracle DBMS_ERRLOG 模块来记录特定表的DML错误 |
+{.wide .expand}
+
 ## GPL-3.0
 
 
 
-| {{< license "GPL-3.0" >}} | {{< badge content="9 个扩展" color="gray" icon="cube" >}}  |
+| {{< license "GPL-3.0" >}} | {{< badge content="8 个扩展" color="gray" icon="cube" >}}  |
 |:----|:---|
 | {{< badge content="许可证文本" color="gray" link="https://opensource.org/licenses/GPL-3.0" icon="scale" >}} | Strong copyleft license with additional patent and hardware restrictions. |
 
@@ -702,29 +729,7 @@ page_width: full
 | 4670 | {{< alias "xicor" "pgxicor" >}} | 在PG中计算XI相关系数 |
 | 7360 | {{< alias "login_hook" >}} | 在用户登陆时执行login_hook.login()函数 |
 | 9120 | {{< alias "session_variable" >}} | Oracle兼容的会话变量/常量操作函数 |
-| 9420 | {{< alias "aux_mysql" "openhalo" >}} | MySQL兼容辅助扩展模块 |
 | 9710 | {{< alias "repmgr" >}} | PostgreSQL复制管理组件 |
-
-## ISC
-
-
-
-| {{< license "ISC" >}} | {{< badge content="9 个扩展" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="许可证文本" color="gray" link="https://opensource.org/licenses/ISC" icon="scale" >}} | A permissive license similar to MIT, allowing commercial use and modification. |
-
-| ID | 扩展 | 描述 |
-|:---:|:---|:---|
-| 2520 | {{< alias "plproxy" >}} | 作为过程语言实现的数据库分区 |
-| 2650 | {{< alias "pgq" >}} | 通用队列的PG实现 |
-| 4030 | {{< alias "zstd" "pg_zstd" >}} | ZSTD压缩解压缩函数包 |
-| 5820 | {{< alias "safeupdate" >}} | 强制在 UPDATE 和 DELETE 时提供 Where 条件 |
-| 7460 | {{< alias "pg_kpart" >}} | 拒绝未使用分区键的全分区扫描查询 |
-| 9110 | {{< alias "pgtt" >}} | 类似Oracle的全局临时表功能 |
-| 9130 | {{< alias "pg_statement_rollback" >}} | 在服务端提供类似Oracle/DB2的语句级回滚能力 |
-| 9210 | {{< alias "plpgsql_wrap" >}} | Oracle WRAP 等价的 PL/pgSQL 语言处理器，以 AES-256-GCM 加密存储过程源码。 |
-| 9270 | {{< alias "pg_dbms_errlog" >}} | 模仿 Oracle DBMS_ERRLOG 模块来记录特定表的DML错误 |
-{.wide .expand}
 
 ## AGPL-3.0
 
@@ -744,6 +749,39 @@ page_width: full
 | 4600 | {{< alias "topn" >}} | top-n JSONB 的类型 |
 | 7430 | {{< alias "noset" "pg_noset" >}} | 阻止非超级用户使用SET/RESET设置变量 |
 
+## GPL-3.0-or-later
+
+
+
+| {{< license "GPL-3.0-or-later" >}} | {{< badge content="6 个扩展" color="gray" icon="cube" >}}  |
+|:----|:---|
+| {{< badge content="许可证文本" color="gray" link="https://spdx.org/licenses/GPL-3.0-or-later.html" icon="scale" >}} | Strong copyleft license with additional patent and hardware restrictions. |
+
+| ID | 扩展 | 描述 |
+|:---:|:---|:---|
+| 3550 | {{< alias "unit" "pgunit" >}} | SI 国标单位扩展 |
+| 3685 | {{< alias "iban" >}} | 国际银行账号类型，支持格式与校验位验证 |
+| 3830 | {{< alias "debversion" >}} | Debian版本号数据类型 |
+| 5240 | {{< alias "qos" "pg_qos" >}} | PostgreSQL QoS 资源治理扩展（会话与查询限流/隔离） |
+| 7420 | {{< alias "libx509pq" >}} | 通过 OpenSSL 解析与检查 X.509 证书 |
+| 9420 | {{< alias "aux_mysql" "openhalo" >}} | MySQL兼容辅助扩展模块 |
+
+## AGPL-3.0-only
+
+
+
+| {{< license "AGPL-3.0-only" >}} | {{< badge content="5 个扩展" color="gray" icon="cube" >}}  |
+|:----|:---|
+| {{< badge content="许可证文本" color="gray" link="https://spdx.org/licenses/AGPL-3.0-only.html" icon="scale" >}} | Network copyleft license extending GPL to cover network-distributed software. |
+
+| ID | 扩展 | 描述 |
+|:---:|:---|:---|
+| 1810 | {{< alias "vchord" >}} | 使用Rust重写的高性能向量扩展 |
+| 2160 | {{< alias "vchord_bm25" >}} | BM25排序算法 |
+| 2400 | {{< alias "citus" >}} | 将 PostgreSQL 横向扩展为分布式数据库 |
+| 2401 | {{< alias "citus_columnar" "citus" >}} | Citus 列式存储引擎 |
+| 2690 | {{< alias "fsm_core" >}} | PostgreSQL 有限状态机工具包 |
+
 ## Unknown
 
 
@@ -758,7 +796,7 @@ page_width: full
 | 1860 | {{< alias "pg_summarize" >}} | 使用LLM对文本字段进行总结 |
 | 3810 | {{< alias "emailaddr" "pg_emailaddr" >}} | Email地址数据类型 |
 | 6540 | {{< alias "explain_ui" "pg_explain_ui" >}} | 快速跳转至PEV查阅可视化执行计划 |
-| 7180 | {{< alias "oidc_validator" "pg_oidc_validator_rust" >}} | 使用 Rust 与 pgrx 编写的 PostgreSQL 18 OIDC Bearer 令牌验证模块 |
+| 7180 | {{< alias "oidc_validator" "pg_oidc_validator_rust" >}} | 用于 PostgreSQL OAuth 认证的 OIDC Bearer 令牌验证模块 |
 
 ## LGPL-3.0
 
@@ -775,35 +813,31 @@ page_width: full
 | 7190 | {{< alias "pgmemento" >}} | 基于事务日志的审计追踪、模式版本管理与数据恢复 |
 | 8700 | {{< alias "mongo_fdw" >}} | MongoDB 外部数据包装器 |
 
-## AGPL-3.0-only
+## AGPL-3.0-or-later
 
 
 
-| {{< license "AGPL-3.0-only" >}} | {{< badge content="4 个扩展" color="gray" icon="cube" >}}  |
+| {{< license "AGPL-3.0-or-later" >}} | {{< badge content="2 个扩展" color="gray" icon="cube" >}}  |
 |:----|:---|
-| {{< badge content="许可证文本" color="gray" link="#" icon="scale" >}} | Unknown license |
+| {{< badge content="许可证文本" color="gray" link="https://spdx.org/licenses/AGPL-3.0-or-later.html" icon="scale" >}} | Network copyleft license extending GPL to cover network-distributed software. |
 
 | ID | 扩展 | 描述 |
 |:---:|:---|:---|
-| 1810 | {{< alias "vchord" >}} | 使用Rust重写的高性能向量扩展 |
-| 2160 | {{< alias "vchord_bm25" >}} | BM25排序算法 |
-| 2400 | {{< alias "citus" >}} | 将 PostgreSQL 横向扩展为分布式数据库 |
-| 2401 | {{< alias "citus_columnar" "citus" >}} | Citus 列式存储引擎 |
+| 2310 | {{< alias "tin" "lead" >}} | 用于开发测试的 TIN 兼容文本搜索扩展 |
+| 2320 | {{< alias "stannum" >}} | 提供 TINQL、BM25 与分段索引的实验性文本搜索扩展 |
 
-## GPL-3.0-or-later
+## Artistic-2.0
 
 
 
-| {{< license "GPL-3.0-or-later" >}} | {{< badge content="4 个扩展" color="gray" icon="cube" >}}  |
+| {{< license "Artistic-2.0" >}} | {{< badge content="2 个扩展" color="gray" icon="cube" >}}  |
 |:----|:---|
-| {{< badge content="许可证文本" color="gray" link="#" icon="scale" >}} | Unknown license |
+| {{< badge content="许可证文本" color="gray" link="https://opensource.org/license/artistic-2-0" icon="scale" >}} | Artistic License 2.0 for distributing original or modified packages. |
 
 | ID | 扩展 | 描述 |
 |:---:|:---|:---|
-| 3550 | {{< alias "unit" "pgunit" >}} | SI 国标单位扩展 |
-| 3830 | {{< alias "debversion" >}} | Debian版本号数据类型 |
-| 5240 | {{< alias "qos" "pg_qos" >}} | PostgreSQL QoS 资源治理扩展（会话与查询限流/隔离） |
-| 7420 | {{< alias "libx509pq" >}} | 通过 OpenSSL 解析与检查 X.509 证书 |
+| 3050 | {{< alias "pldbgapi" "pldebugger" >}} | 用于调试 PL/pgSQL 函数的服务器端支持 |
+| 3220 | {{< alias "dbt2" >}} | OSDL-DBT-2 测试组件 |
 
 ## Timescale
 
@@ -831,57 +865,42 @@ page_width: full
 | 2300 | {{< alias "pg_icu_parser" >}} | 使用 ICU 边界分析的全文搜索解析器 |
 | 4520 | {{< alias "pg_uuidv7" >}} | UUIDv7 支持 |
 
-## AGPL-3.0-or-later
-
-
-
-| {{< license "AGPL-3.0-or-later" >}} | {{< badge content="2 个扩展" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="许可证文本" color="gray" link="#" icon="scale" >}} | Unknown license |
-
-| ID | 扩展 | 描述 |
-|:---:|:---|:---|
-| 2310 | {{< alias "tin" "lead" >}} | 用于开发测试的 TIN 兼容文本搜索扩展 |
-| 2320 | {{< alias "stannum" >}} | 提供 TINQL、BM25 与分段索引的实验性文本搜索扩展 |
-
-## MIT AND BSD-2-Clause
-
-
-
-| {{< license "MIT AND BSD-2-Clause" >}} | {{< badge content="2 个扩展" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="许可证文本" color="gray" link="#" icon="scale" >}} | Unknown license |
-
-| ID | 扩展 | 描述 |
-|:---:|:---|:---|
-| 2330 | {{< alias "pg_tre" >}} | 面向近似正则匹配的 PostgreSQL 原生索引访问方法 |
-| 4430 | {{< alias "xxhash" "pg_xxhash" >}} | xxhash哈希函数包 |
-
-## Artistic-2.0
-
-
-
-| {{< license "Artistic-2.0" >}} | {{< badge content="2 个扩展" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="许可证文本" color="gray" link="#" icon="scale" >}} | Unknown license |
-
-| ID | 扩展 | 描述 |
-|:---:|:---|:---|
-| 3050 | {{< alias "pldbgapi" "pldebugger" >}} | 用于调试 PL/pgSQL 函数的服务器端支持 |
-| 3220 | {{< alias "dbt2" >}} | OSDL-DBT-2 测试组件 |
-
 ## Elastic-2.0
 
 
 
 | {{< license "Elastic-2.0" >}} | {{< badge content="2 个扩展" color="gray" icon="cube" >}}  |
 |:----|:---|
-| {{< badge content="许可证文本" color="gray" link="#" icon="scale" >}} | Unknown license |
+| {{< badge content="许可证文本" color="gray" link="https://www.elastic.co/licensing/elastic-license" icon="scale" >}} | Elastic License 2.0 restricts provision of a managed service. |
 
 | ID | 扩展 | 描述 |
 |:---:|:---|:---|
 | 9440 | {{< alias "kafgres" >}} | 在 PostgreSQL 中运行 Kafka 协议消息代理 |
 | 9620 | {{< alias "pgmqtt" >}} | PostgreSQL 的 CDC 到 MQTT 代理扩展 |
+
+## Artistic-1.0
+
+
+
+| {{< license "Artistic-1.0" >}} | {{< badge content="1 个扩展" color="gray" icon="cube" >}}  |
+|:----|:---|
+| {{< badge content="许可证文本" color="gray" link="https://spdx.org/licenses/Artistic-1.0.html" icon="scale" >}} | Artistic License 1.0 for distributing original or modified packages. |
+
+| ID | 扩展 | 描述 |
+|:---:|:---|:---|
+| 3070 | {{< alias "plprofiler" >}} | 剖析 PL/pgSQL 函数 |
+
+## 0BSD
+
+
+
+| {{< license "0BSD" >}} | {{< badge content="1 个扩展" color="gray" icon="cube" >}}  |
+|:----|:---|
+| {{< badge content="许可证文本" color="gray" link="https://opensource.org/license/0bsd" icon="scale" >}} | Public domain equivalent license with no restrictions on use. |
+
+| ID | 扩展 | 描述 |
+|:---:|:---|:---|
+| 9100 | {{< alias "orafce" >}} | 模拟 Oracle RDBMS 的一部分函数和包的函数和运算符 |
 
 ## LGPL-2.1
 
@@ -894,75 +913,3 @@ page_width: full
 | ID | 扩展 | 描述 |
 |:---:|:---|:---|
 | 7000 | {{< alias "passwordcheck_cracklib" >}} | 使用cracklib加固PG用户密码 |
-
-## MIT OR Apache-2.0
-
-
-
-| {{< license "MIT OR Apache-2.0" >}} | {{< badge content="1 个扩展" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="许可证文本" color="gray" link="#" icon="scale" >}} | Unknown license |
-
-| ID | 扩展 | 描述 |
-|:---:|:---|:---|
-| 1130 | {{< alias "edtf_postgres" >}} | EDTF 日期校验、规范化、边界计算与时态关系 |
-
-## Apache-2.0 OR MIT
-
-
-
-| {{< license "Apache-2.0 OR MIT" >}} | {{< badge content="1 个扩展" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="许可证文本" color="gray" link="#" icon="scale" >}} | Unknown license |
-
-| ID | 扩展 | 描述 |
-|:---:|:---|:---|
-| 2580 | {{< alias "pg_improv" >}} | 基于 PostgreSQL 表的增量多维模型与公式函数。 |
-
-## Apache-2.0 OR PostgreSQL
-
-
-
-| {{< license "Apache-2.0 OR PostgreSQL" >}} | {{< badge content="1 个扩展" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="许可证文本" color="gray" link="#" icon="scale" >}} | Unknown license |
-
-| ID | 扩展 | 描述 |
-|:---:|:---|:---|
-| 2910 | {{< alias "orioledb" >}} | OrioleDB，下一代事务处理引擎 |
-
-## Artistic-1.0
-
-
-
-| {{< license "Artistic-1.0" >}} | {{< badge content="1 个扩展" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="许可证文本" color="gray" link="#" icon="scale" >}} | Unknown license |
-
-| ID | 扩展 | 描述 |
-|:---:|:---|:---|
-| 3070 | {{< alias "plprofiler" >}} | 剖析 PL/pgSQL 函数 |
-
-## Apache-2.0 AND BSD-2-Clause AND MIT
-
-
-
-| {{< license "Apache-2.0 AND BSD-2-Clause AND MIT" >}} | {{< badge content="1 个扩展" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="许可证文本" color="gray" link="#" icon="scale" >}} | Unknown license |
-
-| ID | 扩展 | 描述 |
-|:---:|:---|:---|
-| 4480 | {{< alias "opencc" "pg_opencc" >}} | 基于 OpenCC 的简繁中文、地区用语与日文新字体转换 |
-
-## 0BSD
-
-
-
-| {{< license "0BSD" >}} | {{< badge content="1 个扩展" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="许可证文本" color="gray" link="#" icon="scale" >}} | Unknown license |
-
-| ID | 扩展 | 描述 |
-|:---:|:---|:---|
-| 9100 | {{< alias "orafce" >}} | 模拟 Oracle RDBMS 的一部分函数和包的函数和运算符 |

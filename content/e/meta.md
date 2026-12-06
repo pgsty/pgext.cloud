@@ -3,14 +3,16 @@ title: "meta"
 linkTitle: "meta"
 description: "Normalized, friendlier system catalog for PostgreSQL"
 weight: 6440
+pgext_generated: true
 categories: ["STAT"]
+packaged: true
 languages: ["SQL"]
 licenses: ["BSD-2-Clause"]
 repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_meta**](https://github.com/aquameta/meta) : Normalized, friendlier system catalog for PostgreSQL
+[**pg_meta**](https://github.com/aquameta/meta) · Normalized, friendlier system catalog for PostgreSQL
 
 
 ## Overview
@@ -37,54 +39,75 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.4.0` | {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} {{< bg "14" "" "green" >}} | `pg_meta` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.4.0` | {{< bg "18" "pg_meta_18" "green" >}} {{< bg "17" "pg_meta_17" "green" >}} {{< bg "16" "pg_meta_16" "green" >}} {{< bg "15" "pg_meta_15" "green" >}} {{< bg "14" "pg_meta_14" "green" >}} | `pg_meta_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.4.0` | {{< bg "18" "postgresql-18-pg-meta" "green" >}} {{< bg "17" "postgresql-17-pg-meta" "green" >}} {{< bg "16" "postgresql-16-pg-meta" "green" >}} {{< bg "15" "postgresql-15-pg-meta" "green" >}} {{< bg "14" "postgresql-14-pg-meta" "green" >}} | `postgresql-$v-pg-meta` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.4.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_meta` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.4.0` | {{< bg "19" "pg_meta_19" "green" >}} {{< bg "18" "pg_meta_18" "green" >}} {{< bg "17" "pg_meta_17" "green" >}} {{< bg "16" "pg_meta_16" "green" >}} {{< bg "15" "pg_meta_15" "green" >}} | `pg_meta_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.4.0` | {{< bg "19" "postgresql-19-pg-meta" "green" >}} {{< bg "18" "postgresql-18-pg-meta" "green" >}} {{< bg "17" "postgresql-17-pg-meta" "green" >}} {{< bg "16" "postgresql-16-pg-meta" "green" >}} {{< bg "15" "postgresql-15-pg-meta" "green" >}} | `postgresql-$v-pg-meta` | - |
 {.packages .wide .expand}
 
 
-| **Linux** / **PG** |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |                  **PG14**                   |
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_14 : AVAIL 1" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_14 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_14 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_15 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_14 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-pg-meta : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-pg-meta : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-pg-meta : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-pg-meta : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-pg-meta : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-pg-meta : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-pg-meta : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-pg-meta : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-pg-meta : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-14-pg-meta : AVAIL 1" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_meta_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_15 : AVAIL 1" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_meta_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "pg_meta_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-19-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-18-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-17-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-16-pg-meta : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.4.0" "postgresql-15-pg-meta : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_meta_19` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 15.7 KiB | [pg_meta_19-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_meta_19-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `pg_meta_19` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 15.7 KiB | [pg_meta_19-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_meta_19-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `pg_meta_19` | `0.4.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 15.9 KiB | [pg_meta_19-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_meta_19-0.4.0-1PGSTY.el10.noarch.rpm) |
+| `pg_meta_19` | `0.4.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 15.9 KiB | [pg_meta_19-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_meta_19-0.4.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-19-pg-meta` | `0.4.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 11.4 KiB | [postgresql-19-pg-meta_0.4.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-19-pg-meta_0.4.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-pg-meta` | `0.4.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.4 KiB | [postgresql-19-pg-meta_0.4.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-19-pg-meta_0.4.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-pg-meta` | `0.4.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 11.4 KiB | [postgresql-19-pg-meta_0.4.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-19-pg-meta_0.4.0-1PGSTY~trixie_all.deb) |
+| `postgresql-19-pg-meta` | `0.4.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.4 KiB | [postgresql-19-pg-meta_0.4.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-19-pg-meta_0.4.0-1PGSTY~trixie_all.deb) |
+| `postgresql-19-pg-meta` | `0.4.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 11.4 KiB | [postgresql-19-pg-meta_0.4.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-19-pg-meta_0.4.0-1PGSTY~jammy_all.deb) |
+| `postgresql-19-pg-meta` | `0.4.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 11.4 KiB | [postgresql-19-pg-meta_0.4.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-19-pg-meta_0.4.0-1PGSTY~jammy_all.deb) |
+| `postgresql-19-pg-meta` | `0.4.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 11.5 KiB | [postgresql-19-pg-meta_0.4.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-19-pg-meta_0.4.0-1PGSTY~noble_all.deb) |
+| `postgresql-19-pg-meta` | `0.4.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 11.5 KiB | [postgresql-19-pg-meta_0.4.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-19-pg-meta_0.4.0-1PGSTY~noble_all.deb) |
+| `postgresql-19-pg-meta` | `0.4.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 11.5 KiB | [postgresql-19-pg-meta_0.4.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-19-pg-meta_0.4.0-1PGSTY~resolute_all.deb) |
+| `postgresql-19-pg-meta` | `0.4.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 11.5 KiB | [postgresql-19-pg-meta_0.4.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-19-pg-meta_0.4.0-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_meta_18` | `0.4.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 16.4 KiB | [pg_meta_18-0.4.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_meta_18-0.4.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_meta_18` | `0.4.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 16.4 KiB | [pg_meta_18-0.4.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_meta_18-0.4.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_meta_18` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 15.8 KiB | [pg_meta_18-0.4.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_meta_18-0.4.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_meta_18` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 15.7 KiB | [pg_meta_18-0.4.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_meta_18-0.4.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_meta_18` | `0.4.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 15.9 KiB | [pg_meta_18-0.4.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_meta_18-0.4.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_meta_18` | `0.4.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 15.8 KiB | [pg_meta_18-0.4.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_meta_18-0.4.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pg-meta` | `0.4.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 11.4 KiB | [postgresql-18-pg-meta_0.4.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pg-meta` | `0.4.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.4 KiB | [postgresql-18-pg-meta_0.4.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pg-meta` | `0.4.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 11.4 KiB | [postgresql-18-pg-meta_0.4.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-18-pg-meta` | `0.4.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.4 KiB | [postgresql-18-pg-meta_0.4.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-18-pg-meta` | `0.4.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 11.4 KiB | [postgresql-18-pg-meta_0.4.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-18-pg-meta` | `0.4.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 11.4 KiB | [postgresql-18-pg-meta_0.4.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-18-pg-meta` | `0.4.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 11.4 KiB | [postgresql-18-pg-meta_0.4.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-18-pg-meta` | `0.4.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 11.4 KiB | [postgresql-18-pg-meta_0.4.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-18-pg-meta` | `0.4.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 11.4 KiB | [postgresql-18-pg-meta_0.4.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-18-pg-meta` | `0.4.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 11.4 KiB | [postgresql-18-pg-meta_0.4.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PIGSTY~resolute_arm64.deb) |
+| `pg_meta_18` | `0.4.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 16.3 KiB | [pg_meta_18-0.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_meta_18-0.4.0-1PGSTY.el8.noarch.rpm) |
+| `pg_meta_18` | `0.4.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 16.3 KiB | [pg_meta_18-0.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_meta_18-0.4.0-1PGSTY.el8.noarch.rpm) |
+| `pg_meta_18` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 15.7 KiB | [pg_meta_18-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_meta_18-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `pg_meta_18` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 15.7 KiB | [pg_meta_18-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_meta_18-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `pg_meta_18` | `0.4.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 15.9 KiB | [pg_meta_18-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_meta_18-0.4.0-1PGSTY.el10.noarch.rpm) |
+| `pg_meta_18` | `0.4.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 15.9 KiB | [pg_meta_18-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_meta_18-0.4.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-18-pg-meta` | `0.4.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 11.4 KiB | [postgresql-18-pg-meta_0.4.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-pg-meta` | `0.4.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.4 KiB | [postgresql-18-pg-meta_0.4.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-pg-meta` | `0.4.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 11.4 KiB | [postgresql-18-pg-meta_0.4.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PGSTY~trixie_all.deb) |
+| `postgresql-18-pg-meta` | `0.4.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.4 KiB | [postgresql-18-pg-meta_0.4.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PGSTY~trixie_all.deb) |
+| `postgresql-18-pg-meta` | `0.4.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 11.4 KiB | [postgresql-18-pg-meta_0.4.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PGSTY~jammy_all.deb) |
+| `postgresql-18-pg-meta` | `0.4.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 11.4 KiB | [postgresql-18-pg-meta_0.4.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PGSTY~jammy_all.deb) |
+| `postgresql-18-pg-meta` | `0.4.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 11.5 KiB | [postgresql-18-pg-meta_0.4.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PGSTY~noble_all.deb) |
+| `postgresql-18-pg-meta` | `0.4.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 11.5 KiB | [postgresql-18-pg-meta_0.4.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PGSTY~noble_all.deb) |
+| `postgresql-18-pg-meta` | `0.4.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 11.5 KiB | [postgresql-18-pg-meta_0.4.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PGSTY~resolute_all.deb) |
+| `postgresql-18-pg-meta` | `0.4.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 11.5 KiB | [postgresql-18-pg-meta_0.4.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-18-pg-meta_0.4.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -92,22 +115,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_meta_17` | `0.4.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 16.4 KiB | [pg_meta_17-0.4.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_meta_17-0.4.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_meta_17` | `0.4.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 16.4 KiB | [pg_meta_17-0.4.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_meta_17-0.4.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_meta_17` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 15.8 KiB | [pg_meta_17-0.4.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_meta_17-0.4.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_meta_17` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 15.7 KiB | [pg_meta_17-0.4.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_meta_17-0.4.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_meta_17` | `0.4.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 15.9 KiB | [pg_meta_17-0.4.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_meta_17-0.4.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_meta_17` | `0.4.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 15.8 KiB | [pg_meta_17-0.4.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_meta_17-0.4.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pg-meta` | `0.4.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 11.4 KiB | [postgresql-17-pg-meta_0.4.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pg-meta` | `0.4.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.4 KiB | [postgresql-17-pg-meta_0.4.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pg-meta` | `0.4.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 11.4 KiB | [postgresql-17-pg-meta_0.4.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-17-pg-meta` | `0.4.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.4 KiB | [postgresql-17-pg-meta_0.4.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-17-pg-meta` | `0.4.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 11.4 KiB | [postgresql-17-pg-meta_0.4.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-17-pg-meta` | `0.4.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 11.4 KiB | [postgresql-17-pg-meta_0.4.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-17-pg-meta` | `0.4.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 11.4 KiB | [postgresql-17-pg-meta_0.4.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-17-pg-meta` | `0.4.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 11.4 KiB | [postgresql-17-pg-meta_0.4.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-17-pg-meta` | `0.4.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 11.4 KiB | [postgresql-17-pg-meta_0.4.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-17-pg-meta` | `0.4.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 11.4 KiB | [postgresql-17-pg-meta_0.4.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PIGSTY~resolute_arm64.deb) |
+| `pg_meta_17` | `0.4.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 16.3 KiB | [pg_meta_17-0.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_meta_17-0.4.0-1PGSTY.el8.noarch.rpm) |
+| `pg_meta_17` | `0.4.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 16.3 KiB | [pg_meta_17-0.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_meta_17-0.4.0-1PGSTY.el8.noarch.rpm) |
+| `pg_meta_17` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 15.7 KiB | [pg_meta_17-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_meta_17-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `pg_meta_17` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 15.7 KiB | [pg_meta_17-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_meta_17-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `pg_meta_17` | `0.4.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 15.9 KiB | [pg_meta_17-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_meta_17-0.4.0-1PGSTY.el10.noarch.rpm) |
+| `pg_meta_17` | `0.4.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 15.9 KiB | [pg_meta_17-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_meta_17-0.4.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-17-pg-meta` | `0.4.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 11.4 KiB | [postgresql-17-pg-meta_0.4.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-pg-meta` | `0.4.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.4 KiB | [postgresql-17-pg-meta_0.4.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-pg-meta` | `0.4.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 11.4 KiB | [postgresql-17-pg-meta_0.4.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PGSTY~trixie_all.deb) |
+| `postgresql-17-pg-meta` | `0.4.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.4 KiB | [postgresql-17-pg-meta_0.4.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PGSTY~trixie_all.deb) |
+| `postgresql-17-pg-meta` | `0.4.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 11.4 KiB | [postgresql-17-pg-meta_0.4.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PGSTY~jammy_all.deb) |
+| `postgresql-17-pg-meta` | `0.4.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 11.4 KiB | [postgresql-17-pg-meta_0.4.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PGSTY~jammy_all.deb) |
+| `postgresql-17-pg-meta` | `0.4.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 11.5 KiB | [postgresql-17-pg-meta_0.4.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PGSTY~noble_all.deb) |
+| `postgresql-17-pg-meta` | `0.4.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 11.5 KiB | [postgresql-17-pg-meta_0.4.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PGSTY~noble_all.deb) |
+| `postgresql-17-pg-meta` | `0.4.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 11.4 KiB | [postgresql-17-pg-meta_0.4.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PGSTY~resolute_all.deb) |
+| `postgresql-17-pg-meta` | `0.4.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 11.4 KiB | [postgresql-17-pg-meta_0.4.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-17-pg-meta_0.4.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -115,22 +138,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_meta_16` | `0.4.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 16.4 KiB | [pg_meta_16-0.4.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_meta_16-0.4.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_meta_16` | `0.4.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 16.4 KiB | [pg_meta_16-0.4.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_meta_16-0.4.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_meta_16` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 15.8 KiB | [pg_meta_16-0.4.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_meta_16-0.4.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_meta_16` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 15.7 KiB | [pg_meta_16-0.4.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_meta_16-0.4.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_meta_16` | `0.4.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 15.9 KiB | [pg_meta_16-0.4.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_meta_16-0.4.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_meta_16` | `0.4.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 15.8 KiB | [pg_meta_16-0.4.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_meta_16-0.4.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-16-pg-meta` | `0.4.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 11.4 KiB | [postgresql-16-pg-meta_0.4.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-16-pg-meta` | `0.4.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.4 KiB | [postgresql-16-pg-meta_0.4.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-16-pg-meta` | `0.4.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 11.4 KiB | [postgresql-16-pg-meta_0.4.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-16-pg-meta` | `0.4.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.4 KiB | [postgresql-16-pg-meta_0.4.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-16-pg-meta` | `0.4.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 11.4 KiB | [postgresql-16-pg-meta_0.4.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-16-pg-meta` | `0.4.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 11.4 KiB | [postgresql-16-pg-meta_0.4.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-16-pg-meta` | `0.4.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 11.4 KiB | [postgresql-16-pg-meta_0.4.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-16-pg-meta` | `0.4.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 11.4 KiB | [postgresql-16-pg-meta_0.4.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-16-pg-meta` | `0.4.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 11.4 KiB | [postgresql-16-pg-meta_0.4.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-16-pg-meta` | `0.4.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 11.4 KiB | [postgresql-16-pg-meta_0.4.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PIGSTY~resolute_arm64.deb) |
+| `pg_meta_16` | `0.4.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 16.3 KiB | [pg_meta_16-0.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_meta_16-0.4.0-1PGSTY.el8.noarch.rpm) |
+| `pg_meta_16` | `0.4.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 16.3 KiB | [pg_meta_16-0.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_meta_16-0.4.0-1PGSTY.el8.noarch.rpm) |
+| `pg_meta_16` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 15.7 KiB | [pg_meta_16-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_meta_16-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `pg_meta_16` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 15.7 KiB | [pg_meta_16-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_meta_16-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `pg_meta_16` | `0.4.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 15.9 KiB | [pg_meta_16-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_meta_16-0.4.0-1PGSTY.el10.noarch.rpm) |
+| `pg_meta_16` | `0.4.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 15.9 KiB | [pg_meta_16-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_meta_16-0.4.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-16-pg-meta` | `0.4.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 11.4 KiB | [postgresql-16-pg-meta_0.4.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-pg-meta` | `0.4.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.4 KiB | [postgresql-16-pg-meta_0.4.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-pg-meta` | `0.4.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 11.4 KiB | [postgresql-16-pg-meta_0.4.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PGSTY~trixie_all.deb) |
+| `postgresql-16-pg-meta` | `0.4.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.4 KiB | [postgresql-16-pg-meta_0.4.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PGSTY~trixie_all.deb) |
+| `postgresql-16-pg-meta` | `0.4.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 11.4 KiB | [postgresql-16-pg-meta_0.4.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PGSTY~jammy_all.deb) |
+| `postgresql-16-pg-meta` | `0.4.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 11.4 KiB | [postgresql-16-pg-meta_0.4.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PGSTY~jammy_all.deb) |
+| `postgresql-16-pg-meta` | `0.4.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 11.5 KiB | [postgresql-16-pg-meta_0.4.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PGSTY~noble_all.deb) |
+| `postgresql-16-pg-meta` | `0.4.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 11.5 KiB | [postgresql-16-pg-meta_0.4.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PGSTY~noble_all.deb) |
+| `postgresql-16-pg-meta` | `0.4.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 11.5 KiB | [postgresql-16-pg-meta_0.4.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PGSTY~resolute_all.deb) |
+| `postgresql-16-pg-meta` | `0.4.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 11.5 KiB | [postgresql-16-pg-meta_0.4.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-16-pg-meta_0.4.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -138,45 +161,22 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_meta_15` | `0.4.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 16.4 KiB | [pg_meta_15-0.4.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_meta_15-0.4.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_meta_15` | `0.4.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 16.4 KiB | [pg_meta_15-0.4.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_meta_15-0.4.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_meta_15` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 15.8 KiB | [pg_meta_15-0.4.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_meta_15-0.4.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_meta_15` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 15.7 KiB | [pg_meta_15-0.4.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_meta_15-0.4.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_meta_15` | `0.4.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 15.9 KiB | [pg_meta_15-0.4.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_meta_15-0.4.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_meta_15` | `0.4.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 15.8 KiB | [pg_meta_15-0.4.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_meta_15-0.4.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-15-pg-meta` | `0.4.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 11.4 KiB | [postgresql-15-pg-meta_0.4.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-15-pg-meta` | `0.4.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.4 KiB | [postgresql-15-pg-meta_0.4.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-15-pg-meta` | `0.4.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 11.4 KiB | [postgresql-15-pg-meta_0.4.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-15-pg-meta` | `0.4.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.4 KiB | [postgresql-15-pg-meta_0.4.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-15-pg-meta` | `0.4.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 11.4 KiB | [postgresql-15-pg-meta_0.4.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-15-pg-meta` | `0.4.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 11.4 KiB | [postgresql-15-pg-meta_0.4.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-15-pg-meta` | `0.4.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 11.4 KiB | [postgresql-15-pg-meta_0.4.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-15-pg-meta` | `0.4.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 11.4 KiB | [postgresql-15-pg-meta_0.4.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-15-pg-meta` | `0.4.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 11.4 KiB | [postgresql-15-pg-meta_0.4.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-15-pg-meta` | `0.4.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 11.4 KiB | [postgresql-15-pg-meta_0.4.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PIGSTY~resolute_arm64.deb) |
-{.downloads .wide .expand}
-
-{{< /tab >}}
-{{< tab label="PG14" value="pg14" >}}
-
-| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
-|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_meta_14` | `0.4.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 16.4 KiB | [pg_meta_14-0.4.0-1PIGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_meta_14-0.4.0-1PIGSTY.el8.x86_64.rpm) |
-| `pg_meta_14` | `0.4.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 16.4 KiB | [pg_meta_14-0.4.0-1PIGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_meta_14-0.4.0-1PIGSTY.el8.aarch64.rpm) |
-| `pg_meta_14` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 15.8 KiB | [pg_meta_14-0.4.0-1PIGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_meta_14-0.4.0-1PIGSTY.el9.x86_64.rpm) |
-| `pg_meta_14` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 15.7 KiB | [pg_meta_14-0.4.0-1PIGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_meta_14-0.4.0-1PIGSTY.el9.aarch64.rpm) |
-| `pg_meta_14` | `0.4.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 15.9 KiB | [pg_meta_14-0.4.0-1PIGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_meta_14-0.4.0-1PIGSTY.el10.x86_64.rpm) |
-| `pg_meta_14` | `0.4.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 15.8 KiB | [pg_meta_14-0.4.0-1PIGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_meta_14-0.4.0-1PIGSTY.el10.aarch64.rpm) |
-| `postgresql-14-pg-meta` | `0.4.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 11.4 KiB | [postgresql-14-pg-meta_0.4.0-1PIGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-14-pg-meta_0.4.0-1PIGSTY~bookworm_amd64.deb) |
-| `postgresql-14-pg-meta` | `0.4.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.4 KiB | [postgresql-14-pg-meta_0.4.0-1PIGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-14-pg-meta_0.4.0-1PIGSTY~bookworm_arm64.deb) |
-| `postgresql-14-pg-meta` | `0.4.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 11.4 KiB | [postgresql-14-pg-meta_0.4.0-1PIGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-14-pg-meta_0.4.0-1PIGSTY~trixie_amd64.deb) |
-| `postgresql-14-pg-meta` | `0.4.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.4 KiB | [postgresql-14-pg-meta_0.4.0-1PIGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-14-pg-meta_0.4.0-1PIGSTY~trixie_arm64.deb) |
-| `postgresql-14-pg-meta` | `0.4.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 11.4 KiB | [postgresql-14-pg-meta_0.4.0-1PIGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-14-pg-meta_0.4.0-1PIGSTY~jammy_amd64.deb) |
-| `postgresql-14-pg-meta` | `0.4.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 11.4 KiB | [postgresql-14-pg-meta_0.4.0-1PIGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-14-pg-meta_0.4.0-1PIGSTY~jammy_arm64.deb) |
-| `postgresql-14-pg-meta` | `0.4.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 11.4 KiB | [postgresql-14-pg-meta_0.4.0-1PIGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-14-pg-meta_0.4.0-1PIGSTY~noble_amd64.deb) |
-| `postgresql-14-pg-meta` | `0.4.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 11.4 KiB | [postgresql-14-pg-meta_0.4.0-1PIGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-14-pg-meta_0.4.0-1PIGSTY~noble_arm64.deb) |
-| `postgresql-14-pg-meta` | `0.4.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 11.4 KiB | [postgresql-14-pg-meta_0.4.0-1PIGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-14-pg-meta_0.4.0-1PIGSTY~resolute_amd64.deb) |
-| `postgresql-14-pg-meta` | `0.4.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 11.4 KiB | [postgresql-14-pg-meta_0.4.0-1PIGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-14-pg-meta_0.4.0-1PIGSTY~resolute_arm64.deb) |
+| `pg_meta_15` | `0.4.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 16.3 KiB | [pg_meta_15-0.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_meta_15-0.4.0-1PGSTY.el8.noarch.rpm) |
+| `pg_meta_15` | `0.4.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 16.3 KiB | [pg_meta_15-0.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_meta_15-0.4.0-1PGSTY.el8.noarch.rpm) |
+| `pg_meta_15` | `0.4.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 15.7 KiB | [pg_meta_15-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_meta_15-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `pg_meta_15` | `0.4.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 15.7 KiB | [pg_meta_15-0.4.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_meta_15-0.4.0-1PGSTY.el9.noarch.rpm) |
+| `pg_meta_15` | `0.4.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 15.9 KiB | [pg_meta_15-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_meta_15-0.4.0-1PGSTY.el10.noarch.rpm) |
+| `pg_meta_15` | `0.4.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 15.9 KiB | [pg_meta_15-0.4.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_meta_15-0.4.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-15-pg-meta` | `0.4.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 11.4 KiB | [postgresql-15-pg-meta_0.4.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-15-pg-meta` | `0.4.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 11.4 KiB | [postgresql-15-pg-meta_0.4.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-15-pg-meta` | `0.4.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 11.4 KiB | [postgresql-15-pg-meta_0.4.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PGSTY~trixie_all.deb) |
+| `postgresql-15-pg-meta` | `0.4.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 11.4 KiB | [postgresql-15-pg-meta_0.4.0-1PGSTY~trixie_all.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PGSTY~trixie_all.deb) |
+| `postgresql-15-pg-meta` | `0.4.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 11.4 KiB | [postgresql-15-pg-meta_0.4.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PGSTY~jammy_all.deb) |
+| `postgresql-15-pg-meta` | `0.4.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 11.4 KiB | [postgresql-15-pg-meta_0.4.0-1PGSTY~jammy_all.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PGSTY~jammy_all.deb) |
+| `postgresql-15-pg-meta` | `0.4.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 11.5 KiB | [postgresql-15-pg-meta_0.4.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PGSTY~noble_all.deb) |
+| `postgresql-15-pg-meta` | `0.4.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 11.5 KiB | [postgresql-15-pg-meta_0.4.0-1PGSTY~noble_all.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PGSTY~noble_all.deb) |
+| `postgresql-15-pg-meta` | `0.4.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 11.5 KiB | [postgresql-15-pg-meta_0.4.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PGSTY~resolute_all.deb) |
+| `postgresql-15-pg-meta` | `0.4.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 11.5 KiB | [postgresql-15-pg-meta_0.4.0-1PGSTY~resolute_all.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-meta/postgresql-15-pg-meta_0.4.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -185,7 +185,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/aquameta/meta" title="Repository" icon="github" subtitle="github.com/aquameta/meta" />}}
-{{< card link="/list" title="Source Tarball" icon="clipboard-list" subtitle="meta-0.4.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/meta-0.4.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="meta-0.4.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -205,14 +205,14 @@ pig repo add pgsql -u   # add both repo and update cache
 [**Install**](https://pigsty.io/docs/pgsql/ext/install/) this extension with [**pig**](https://pig.pgsty.com):
 
 ```bash
-pig install pg_meta;		# install via package name, for the active PG version
-pig install meta;		# install by extension name, for the current active PG version
+pig install pg_meta;		# install by package name
+pig install meta;		# install by extension name
 
+pig install meta -v 19;   # install for PG 19
 pig install meta -v 18;   # install for PG 18
 pig install meta -v 17;   # install for PG 17
 pig install meta -v 16;   # install for PG 16
 pig install meta -v 15;   # install for PG 15
-pig install meta -v 14;   # install for PG 14
 
 ```
 
