@@ -1717,12 +1717,12 @@ Release: https://github.com/pgsty/pig/releases/tag/v0.6.1
 
 ## v0.6.0
 
-- New extension catalog: [https://ext.pgsty.com](https://ext.pgsty.com)
+- The extension catalog launched at `ext.pgsty.com`. [Current catalog](/list/)
 - New subcommand: `pig install` to simplify `pig ext install`
 - Add new kernel support: percona with pg_tde
 - Add new package: Google GenAI MCP toolbox for databases
 - Add new repo: percona repo and clickhouse repo
-- Change extension summary info links to https://ext.pgsty.com
+- Extension summaries began linking to the catalog at `ext.pgsty.com`.
 - fix orioledb broken on the Debian/Ubuntu system
 - fix epel repo on EL distributions
 - Bump golang to 1.24.5
@@ -2029,14 +2029,14 @@ Release: https://github.com/pgsty/pig/releases/tag/v0.3.1
 
 ## v0.3.0
 
-The [`pig`](https://pig.pgsty.com) project now has a new [homepage](https://pig.pgsty.com), along with the PostgreSQL Extension [Catalog](https://ext.pgsty.com/list).
+The [`pig`](https://pig.pgsty.com) project now has a new [homepage](https://pig.pgsty.com), along with the PostgreSQL Extension [Catalog](/list/).
 
 ```bash
 curl https://repo.pigsty.io/pig | bash    # cloudflare
 curl https://repo.pigsty.cc/pig | bash    # china cdn
 ```
 
-You can install PostgreSQL Kernels along with & [**404 extensions**](https://ext.pgsty.com/list) with a simple command. Besides,
+You can install PostgreSQL Kernels along with & [**404 extensions**](/list/) with a simple command. Besides,
 pig v0.3 is also embedded & shipped with the latest Pigsty [v3.3.0](https://doc.pgsty.com/release).
 
 **New Features**
@@ -2074,7 +2074,7 @@ And `pig` 0.3.0 is shipped with Pigsty [3.3.0](https://github.com/Vonng/pigsty/r
 
 **New Extensions**
 
-The [`ext.pgsty.com`](https://ext.pgsty.com/) catalog is moving to [`https://ext.pgsty.com/list`](https://ext.pgsty.com/list/) with more information!
+In this release, the catalog moved to `/list` on `ext.pgsty.com`. [Current catalog](/list/)
 
 [![ecosystem](/ecosystem.gif)](https://pigsty.io/ext/list/)
 
@@ -2215,17 +2215,17 @@ Release: https://github.com/pgsty/pig/releases/tag/v0.1.4
 
 v0.1.3, routine update, with 390 extensions available now!
 
-- New Extension(s): [`Omnigres`](https://ext.pgsty.com/e/omni) 33 extensions, postgres as platform
-- New Extension: [`pg_mooncake`](https://ext.pgsty.com/e/pg_mooncake): duckdb in postgres
-- New Extensions: [`pg_xxhash`](https://ext.pgsty.com/e/xxhash)
-- New Extension: [`timescaledb_toolkit`](https://ext.pgsty.com/e/timescaledb_toolkit)
-- New Extension: [`pg_xenophile`](https://ext.pgsty.com/e/pg_xenophile)
-- New Extension: [`pg_drop_events`](https://ext.pgsty.com/e/pg_drop_events)
-- New Extension: [`pg_incremental`](https://ext.pgsty.com/e/pg_incremental)
+- New Extension(s): [`Omnigres`](/e/omni/) 33 extensions, postgres as platform
+- New Extension: [`pg_mooncake`](/e/pg_mooncake/): duckdb in postgres
+- New Extensions: [`pg_xxhash`](/e/xxhash/)
+- New Extension: [`timescaledb_toolkit`](/e/timescaledb_toolkit/)
+- New Extension: [`pg_xenophile`](/e/pg_xenophile/)
+- New Extension: [`pg_drop_events`](/e/pg_drop_events/)
+- New Extension: [`pg_incremental`](/e/pg_incremental/)
 - Bump [`citus`](https://github.com/citusdata/citus/tree/v13.0.0) to 13.0.0 with PostgreSQL 17 support.
 - Bump [`pgml`](https://github.com/postgresml/postgresml/releases/tag/v2.10.0) to 2.10.0
-- Bump [`pg_extra_time`](https://ext.pgsty.com/e/pg_extra_time) to 2.0.0
-- Bump [`pg_vectorize`](https://ext.pgsty.com/e/vectorize/) to 0.20.0
+- Bump [`pg_extra_time`](/e/pg_extra_time/) to 2.0.0
+- Bump [`pg_vectorize`](/e/vectorize/) to 0.20.0
 
 ```bash
 curl https://repo.pigsty.io/pig | bash
@@ -2248,7 +2248,7 @@ Release: https://github.com/pgsty/pig/releases/tag/v0.1.3
 
 ## v0.1.2
 
-[**351**](https://ext.pgsty.com/list) PostgreSQL Extensions, including the powerful [postgresql-anonymizer 2.0](https://postgresql-anonymizer.readthedocs.io/en/stable/)
+[**351**](/list/) PostgreSQL Extensions, including the powerful [postgresql-anonymizer 2.0](https://postgresql-anonymizer.readthedocs.io/en/stable/)
 
 Now you can install pig with:
 
@@ -2451,7 +2451,7 @@ curl -fsSL https://repo.pigsty.io/pig | bash     # cloudflare, default
 curl -fsSL https://repo.pigsty.cc/pig | bash     # mainland china mirror
 ```
 
-Then it’s ready to use, assume you want to install the [`pg_duckdb`](https://ext.pgsty.com/e/pg_duckdb) extension:
+Then it’s ready to use, assume you want to install the [`pg_duckdb`](/e/pg_duckdb/) extension:
 
 ```bash
 $ pig repo add pigsty pgdg -u  # add pgdg & pigsty repo, update cache
@@ -2479,7 +2479,7 @@ pg_duckdb  0.2.0    OLAP  -dsl--  MIT      PIGSTY  pg_duckdb_17*  DuckDB Embedde
 (1 Rows) (Flags: b = HasBin, d = HasDDL, s = HasSolib, l = NeedLoad, t = Trusted, r = Relocatable, x = Unknown)
 ```
 
-Check the advanced usage for details and [list 340 available extensions](https://ext.pgsty.com/list).
+Check the advanced usage for details and [list 340 available extensions](/list/).
 
 
 **Installation**
@@ -2525,12 +2525,12 @@ sudo yum makecache; sudo yum install -y pig
 
 Here are some bad cases and limitations for the above distros:
 
-- [`citus`](https://ext.pgsty.com/e/citus) is not available on `aarch64` and ubuntu 24.04
-- [`pljava`](https://ext.pgsty.com/e/pljava) is missing on `el8`
-- [`jdbc_fdw`](https://ext.pgsty.com/e/jdbc_fdw) is missing on `el8.aarch64` and `el9.aarch64`
-- [`pllua`](https://ext.pgsty.com/e/pllua) is missing on `el8.aarch64` for pg 14,15
-- [`topn`](https://ext.pgsty.com/e/topn) is missing on `el8.aarch64` and `el9.aarch64` for pg14, and all `deb.aarch64`
-- [`pg_partman`](https://ext.pgsty.com/e/pg_partman) and [`timeseries`](https://ext.pgsty.com/e/timeseries) is missing on `u24` for pg14
+- [`citus`](/e/citus/) is not available on `aarch64` and ubuntu 24.04
+- [`pljava`](/e/pljava/) is missing on `el8`
+- [`jdbc_fdw`](/e/jdbc_fdw/) is missing on `el8.aarch64` and `el9.aarch64`
+- [`pllua`](/e/pllua/) is missing on `el8.aarch64` for pg 14,15
+- [`topn`](/e/topn/) is missing on `el8.aarch64` and `el9.aarch64` for pg14, and all `deb.aarch64`
+- [`pg_partman`](/e/pg_partman/) and [`timeseries`](/e/timeseries/) is missing on `u24` for pg14
 - [`wiltondb`](https://github.com/wiltondb/wiltondb) is missing on `d12`
 
 Release: https://github.com/pgsty/pig/releases/tag/v0.0.1

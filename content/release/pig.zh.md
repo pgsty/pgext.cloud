@@ -1631,12 +1631,12 @@ Release: https://github.com/pgsty/pig/releases/tag/v0.6.1
 
 ## v0.6.0
 
-- 新扩展目录：[https://ext.pgsty.com](https://ext.pgsty.com)
+- 扩展目录当时启用了 `ext.pgsty.com` 域名。[现行目录](/zh/list/)
 - 新子命令：`pig install` 简化 `pig ext install`
 - 添加新内核支持：带 pg_tde 的 percona
 - 添加新包：Google GenAI MCP 数据库工具箱
 - 添加新仓库：percona 仓库和 clickhouse 仓库
-- 将扩展摘要信息链接更改为 https://ext.pgsty.com
+- 当时扩展摘要中的链接改为指向 `ext.pgsty.com`。
 - 修复 orioledb 在 Debian/Ubuntu 系统上的问题
 - 修复 EL 发行版上的 epel 仓库
 - 将 golang 升级到 1.24.5
@@ -1943,14 +1943,14 @@ e38e8a21ed73a37d4588053f8c900f7c  pig_0.3.1-1_arm64.deb
 
 ## v0.3.0
 
-[`pig`](https://pig.pgsty.com/zh) 项目现在有了新的 [主页](https://pig.pgsty.com/zh)，以及 PostgreSQL 扩展 [目录](https://ext.pgsty.com/list)。
+[`pig`](https://pig.pgsty.com/zh) 项目现在有了新的 [主页](https://pig.pgsty.com/zh)，以及 PostgreSQL 扩展 [目录](/zh/list/)。
 
 ```bash
 curl https://repo.pigsty.io/pig | bash    # cloudflare
 curl https://repo.pigsty.cc/pig | bash    # 中国 cdn
 ```
 
-您可以使用简单的命令安装 PostgreSQL 内核以及 [**404 个扩展**](https://ext.pgsty.com/list)。此外，
+您可以使用简单的命令安装 PostgreSQL 内核以及 [**404 个扩展**](/zh/list/)。此外，
 pig v0.3 也嵌入并随最新的 Pigsty [v3.3.0](https://doc.pgsty.com/release) 一起发布。
 
 **新功能**
@@ -1988,7 +1988,7 @@ pig 0.3.0 随 Pigsty [3.3.0](https://github.com/Vonng/pigsty/releases/tag/v3.3.0
 
 **新扩展**
 
-[`ext.pgsty.com`](https://ext.pgsty.com/) 目录正在迁移到 [`https://ext.pgsty.com/list`](https://ext.pgsty.com/list/)，包含更多信息！
+这个版本将扩展目录迁到了 `ext.pgsty.com` 的 `/list` 路径。[现行目录](/zh/list/)
 
 **校验和**
 
@@ -2127,17 +2127,17 @@ d6778e628d82bddf3fae1e058e1e05e4  pig_0.1.4_arm64.deb
 
 v0.1.3，常规更新，现在可用 390 个扩展！
 
-- 新扩展：[`Omnigres`](https://ext.pgsty.com/e/omni) 33 个扩展，postgres 作为平台
-- 新扩展：[`pg_mooncake`](https://ext.pgsty.com/e/pg_mooncake)：postgres 中的 duckdb
-- 新扩展：[`pg_xxhash`](https://ext.pgsty.com/e/xxhash)
-- 新扩展：[`timescaledb_toolkit`](https://ext.pgsty.com/e/timescaledb_toolkit)
-- 新扩展：[`pg_xenophile`](https://ext.pgsty.com/e/pg_xenophile)
-- 新扩展：[`pg_drop_events`](https://ext.pgsty.com/e/pg_drop_events)
-- 新扩展：[`pg_incremental`](https://ext.pgsty.com/e/pg_incremental)
+- 新扩展：[`Omnigres`](/zh/e/omni/) 33 个扩展，postgres 作为平台
+- 新扩展：[`pg_mooncake`](/zh/e/pg_mooncake/)：postgres 中的 duckdb
+- 新扩展：[`pg_xxhash`](/zh/e/xxhash/)
+- 新扩展：[`timescaledb_toolkit`](/zh/e/timescaledb_toolkit/)
+- 新扩展：[`pg_xenophile`](/zh/e/pg_xenophile/)
+- 新扩展：[`pg_drop_events`](/zh/e/pg_drop_events/)
+- 新扩展：[`pg_incremental`](/zh/e/pg_incremental/)
 - 将 [`citus`](https://github.com/citusdata/citus/tree/v13.0.0) 升级到 13.0.0，支持 PostgreSQL 17。
 - 将 [`pgml`](https://github.com/postgresml/postgresml/releases/tag/v2.10.0) 升级到 2.10.0
-- 将 [`pg_extra_time`](https://ext.pgsty.com/e/pg_extra_time) 升级到 2.0.0
-- 将 [`pg_vectorize`](https://ext.pgsty.com/e/vectorize/) 升级到 0.20.0
+- 将 [`pg_extra_time`](/zh/e/pg_extra_time/) 升级到 2.0.0
+- 将 [`pg_vectorize`](/zh/e/vectorize/) 升级到 0.20.0
 
 ```bash
 curl https://repo.pigsty.io/pig | bash
@@ -2160,7 +2160,7 @@ cb376ef2c3512ad35ff43132942c0052  pig_0.1.3_amd64.deb
 
 ## v0.1.2
 
-[**351**](https://ext.pgsty.com/list) 个 PostgreSQL 扩展，包括强大的 [postgresql-anonymizer 2.0](https://postgresql-anonymizer.readthedocs.io/en/stable/)
+[**351**](/zh/list/) 个 PostgreSQL 扩展，包括强大的 [postgresql-anonymizer 2.0](https://postgresql-anonymizer.readthedocs.io/en/stable/)
 
 现在您可以使用以下方式安装 pig：
 
@@ -2362,7 +2362,7 @@ curl -fsSL https://repo.pigsty.io/pig | bash     # cloudflare，默认
 curl -fsSL https://repo.pigsty.cc/pig | bash     # 中国大陆镜像
 ```
 
-然后就可以使用了，假设您想安装 [`pg_duckdb`](https://ext.pgsty.com/e/pg_duckdb) 扩展：
+然后就可以使用了，假设您想安装 [`pg_duckdb`](/zh/e/pg_duckdb/) 扩展：
 
 ```bash
 $ pig repo add pigsty pgdg -u  # 添加 pgdg 和 pigsty 仓库，更新缓存
@@ -2390,7 +2390,7 @@ pg_duckdb  0.2.0    OLAP  -dsl--  MIT      PIGSTY  pg_duckdb_17*  DuckDB Embedde
 (1 Rows) (Flags: b = HasBin, d = HasDDL, s = HasSolib, l = NeedLoad, t = Trusted, r = Relocatable, x = Unknown)
 ```
 
-查看高级用法详情和 [列出 340 个可用扩展](https://ext.pgsty.com/list)。
+查看高级用法详情和 [列出 340 个可用扩展](/zh/list/)。
 
 
 **安装**
@@ -2436,12 +2436,12 @@ sudo yum makecache; sudo yum install -y pig
 
 以下是上述发行版的一些坏情况和限制：
 
-- [`citus`](https://ext.pgsty.com/e/citus) 在 `aarch64` 和 ubuntu 24.04 上不可用
-- [`pljava`](https://ext.pgsty.com/e/pljava) 在 `el8` 上缺失
-- [`jdbc_fdw`](https://ext.pgsty.com/e/jdbc_fdw) 在 `el8.aarch64` 和 `el9.aarch64` 上缺失
-- [`pllua`](https://ext.pgsty.com/e/pllua) 在 `el8.aarch64` 上对 pg 14,15 缺失
-- [`topn`](https://ext.pgsty.com/e/topn) 在 `el8.aarch64` 和 `el9.aarch64` 上对 pg14 缺失，以及所有 `deb.aarch64`
-- [`pg_partman`](https://ext.pgsty.com/e/pg_partman) 和 [`timeseries`](https://ext.pgsty.com/e/timeseries) 在 `u24` 上对 pg14 缺失
+- [`citus`](/zh/e/citus/) 在 `aarch64` 和 ubuntu 24.04 上不可用
+- [`pljava`](/zh/e/pljava/) 在 `el8` 上缺失
+- [`jdbc_fdw`](/zh/e/jdbc_fdw/) 在 `el8.aarch64` 和 `el9.aarch64` 上缺失
+- [`pllua`](/zh/e/pllua/) 在 `el8.aarch64` 上对 pg 14,15 缺失
+- [`topn`](/zh/e/topn/) 在 `el8.aarch64` 和 `el9.aarch64` 上对 pg14 缺失，以及所有 `deb.aarch64`
+- [`pg_partman`](/zh/e/pg_partman/) 和 [`timeseries`](/zh/e/timeseries/) 在 `u24` 上对 pg14 缺失
 - [`wiltondb`](https://github.com/wiltondb/wiltondb) 在 `d12` 上缺失
 
 发布：https://github.com/pgsty/pig/releases/tag/v0.0.1

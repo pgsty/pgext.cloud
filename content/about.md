@@ -12,6 +12,11 @@ breadcrumb: false
 public face of the repository that builds a large part of it into native Linux
 packages.
 
+The former catalog domain `ext.pgsty.com` has been repurposed. The live catalog
+and JSON API run at [pgext.cloud](https://pgext.cloud/). The static guides use
+`doc.pgext.cloud` as their canonical hostname and are also available on
+[Cloudflare Pages](https://doc-pgext-cloud.pages.dev/).
+
 It exists because the ecosystem's greatest strength — anyone can extend the
 database — is also what makes it hard to use. Extensions live on GitHub, on
 PGXN, on vendor sites, in university FTP directories and in tarballs attached

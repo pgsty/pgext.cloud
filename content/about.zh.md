@@ -10,6 +10,9 @@ breadcrumb: false
 
 **PGEXT.CLOUD** 是一份 PostgreSQL 扩展生态的目录，也是把其中相当一部分构建成原生 Linux 软件包的那个仓库的门面。
 
+原扩展目录域名 `ext.pgsty.com` 已改作他用。实时目录和 JSON API 位于 [pgext.cloud](https://pgext.cloud/)。
+静态文档的规范域名是 `doc.pgext.cloud`，当前部署也可从 [Cloudflare Pages 中文站](https://doc-pgext-cloud.pages.dev/zh/) 访问。
+
 它之所以存在，是因为这个生态最大的优点 —— 任何人都能扩展数据库 —— 同时也是它最难用的地方。扩展散落在 GitHub、PGXN、厂商站点、高校的 FTP 目录，以及十年前某封邮件列表帖子的附件里。搞清楚「有没有这个扩展」「它还能不能编译」「运行时需要什么」「有没有人为我的发行版打过包」，过去平均每个扩展要花掉一个下午。
 
 ## 它提供什么

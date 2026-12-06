@@ -1,6 +1,6 @@
 # PGEXT static catalog
 
-The bilingual PostgreSQL extension catalog at [doc.pgext.cloud](https://doc.pgext.cloud/) is built from this repository. The [pgext CLI and catalog](https://github.com/pgsty/pgext) maintain the data, usage guides and generators. The live API runs at [pgext.cloud](https://pgext.cloud/).
+This repository builds the bilingual static catalog with `doc.pgext.cloud` as its canonical hostname. The [pgext CLI](https://github.com/pgsty/pgext) maintains the catalog data, usage guides and generators. The live catalog and JSON API run at [pgext.cloud](https://pgext.cloud/). The former catalog domain `ext.pgsty.com` has been repurposed.
 
 ## Build and preview
 
@@ -15,7 +15,9 @@ The preview is available at <http://localhost:1313/>. Set `HUGO` to select a spe
 
 ## Publish
 
-Cloudflare Pages project `doc-pgext-cloud` builds the GitHub repository `pgsty/pgext.cloud`. A push to `main` publishes the static catalog at <https://doc.pgext.cloud/>. The build runs `make build` from the repository root and serves `public/`. Set `HUGO_VERSION=0.171.0` and `GO_VERSION=1.27.4` in the Pages build environment. The checked-in catalog and guides supply the entire build, including the package matrix and Galaxy downloads.
+Cloudflare Pages project `doc-pgext-cloud` deploys pushes to `main` at [doc-pgext-cloud.pages.dev](https://doc-pgext-cloud.pages.dev/). The build runs `make build` from the repository root and serves `public/`. Set `HUGO_VERSION=0.171.0` and `GO_VERSION=1.27.4` in the Pages build environment. The checked-in catalog and guides supply the entire build, including the package matrix and Galaxy downloads.
+
+On 2026-12-06, `doc.pgext.cloud` still served older content. Use the Pages address above to reach the current deployment. When verifying a hostname change, check the English and Chinese guides on both hosts and confirm that their canonical URLs use `doc.pgext.cloud`.
 
 GitHub Actions also checks the Hugo build on pull requests.
 
