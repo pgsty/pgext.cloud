@@ -40,7 +40,7 @@ page_width: full
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
 | **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `2.10.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `mysql_fdw` | - |
 | **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `2.10.0` | {{< bg "19" "mysql_fdw_19" "green" >}} {{< bg "18" "mysql_fdw_18" "green" >}} {{< bg "17" "mysql_fdw_17" "green" >}} {{< bg "16" "mysql_fdw_16" "green" >}} {{< bg "15" "mysql_fdw_15" "green" >}} | `mysql_fdw_$v` | - |
-| **DEB** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `2.10` | {{< bg "19" "postgresql-19-mysql-fdw" "green" >}} {{< bg "18" "postgresql-18-mysql-fdw" "green" >}} {{< bg "17" "postgresql-17-mysql-fdw" "green" >}} {{< bg "16" "postgresql-16-mysql-fdw" "green" >}} {{< bg "15" "postgresql-15-mysql-fdw" "green" >}} | `postgresql-$v-mysql-fdw` | - |
+| **DEB** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `2.10.0` | {{< bg "19" "postgresql-19-mysql-fdw" "green" >}} {{< bg "18" "postgresql-18-mysql-fdw" "green" >}} {{< bg "17" "postgresql-17-mysql-fdw" "green" >}} {{< bg "16" "postgresql-16-mysql-fdw" "green" >}} {{< bg "15" "postgresql-15-mysql-fdw" "green" >}} | `postgresql-$v-mysql-fdw` | - |
 {.packages .wide .expand}
 
 

@@ -40,7 +40,7 @@ page_width: full
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
 | **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `1.8.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_uuidv7` | - |
 | **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `1.8.0` | {{< bg "19" "pg_uuidv7_19" "green" >}} {{< bg "18" "pg_uuidv7_18" "green" >}} {{< bg "17" "pg_uuidv7_17" "green" >}} {{< bg "16" "pg_uuidv7_16" "green" >}} {{< bg "15" "pg_uuidv7_15" "green" >}} | `pg_uuidv7_$v` | - |
-| **DEB** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `1.7.0` | {{< bg "19" "postgresql-19-pg-uuidv7" "green" >}} {{< bg "18" "postgresql-18-pg-uuidv7" "green" >}} {{< bg "17" "postgresql-17-pg-uuidv7" "green" >}} {{< bg "16" "postgresql-16-pg-uuidv7" "green" >}} {{< bg "15" "postgresql-15-pg-uuidv7" "green" >}} | `postgresql-$v-pg-uuidv7` | - |
+| **DEB** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `1.8.0` | {{< bg "19" "postgresql-19-pg-uuidv7" "green" >}} {{< bg "18" "postgresql-18-pg-uuidv7" "green" >}} {{< bg "17" "postgresql-17-pg-uuidv7" "green" >}} {{< bg "16" "postgresql-16-pg-uuidv7" "green" >}} {{< bg "15" "postgresql-15-pg-uuidv7" "green" >}} | `postgresql-$v-pg-uuidv7` | - |
 {.packages .wide .expand}
 
 
