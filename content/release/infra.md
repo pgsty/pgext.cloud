@@ -4,14 +4,17 @@ description: The pigsty-infra repo change log and Observability packages release
 weight: 400
 ---
 
-Check [Infra Repo](/repo/infra) for usage instructions.
+See the [INFRA repository guide](/repo/infra/) for setup and usage.
 
-## 2026-12-05 {.update date="2026-12-05"}
+## 2026-12-06 {.update date="2026-12-06"}
+
+Of the 26 packages built, 25 await admission. Stalwart is on hold pending SELv2 redistribution authorization.
 
 | Name | Indexed | Built | Comment |
 | --- | --- | --- | --- |
 | [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.50.0) | 0.49.1 | 0.50.0 |  |
 | [barn](https://github.com/pgsty/barn/releases/tag/v1.5.0) | 1.4.0 | 1.5.0 |  |
+| [blackbox-exporter](https://github.com/prometheus/blackbox_exporter/releases/tag/v0.30.0) | 0.29.1 | 0.30.0 | TLS key exchange metric |
 | [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/main/binary-amd64/Packages.gz) | 2.1.333-1 | 2.1.337-1 |  |
 | [cloudflared](https://github.com/cloudflare/cloudflared/releases/tag/2026.12.0) | 2026.11.2 | 2026.12.0 |  |
 | [code](https://update.code.visualstudio.com/api/releases/stable) | 1.148.0 | 1.149.0 |  |
@@ -19,6 +22,7 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 | [crush](https://github.com/charmbracelet/crush/releases/tag/v0.105.0) | 0.104.0 | 0.105.0 |  |
 | [dblab](https://github.com/danvergara/dblab/releases/tag/v0.55.3) | 0.55.2 | 0.55.3 |  |
 | [grafana-plugins](https://grafana.com/api/plugins/marcusolsson-json-datasource) | 13.3.1 | 13.3.2 | Noarch, JSON datasource 1.4.6 |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.171.1) | 0.171.0 | 0.171.1 | Fixes shared page resource links |
 | [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_6.0) | 5.6 | 6.0 | PG 19.0. New package names ivorysql-6 (DEB) and ivorysql6 (RPM) |
 | [k3s](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1) | 1.37.2+k3s1 | 1.37.3+k3s1 |  |
 | [k3s-images](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1) | 1.37.2+k3s1 | 1.37.3+k3s1 | Requires the matching K3s build |
@@ -27,9 +31,12 @@ Check [Infra Repo](/repo/infra) for usage instructions.
 | [nginx-exporter](https://github.com/nginx/nginx-prometheus-exporter/releases/tag/v1.5.4) | 1.5.3 | 1.5.4 |  |
 | [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest/releases/tag/v4.2.0) | 4.1.0 | 4.2.0 |  |
 | [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.291) | 1.4.284 | 1.4.291 |  |
+| [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.7.0) | 1.6.1 | 1.7.0 | Optimizes statistics queries and handles two-part PgBouncer versions |
 | [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.8.0) | 1.7.0 | 1.8.0 |  |
+| [pig](https://github.com/pgsty/pig/releases/tag/v1.12.0) | 1.11.0 | 1.12.0 | PG 19 support, 632 extensions |
 | [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.7) | 16.6 | 16.7 |  |
 | [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.3) | 1.2.1 | 1.2.3 | Held pending SELv2 redistribution authorization |
+| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14) | 0.1.13 | 0.1.14 | Official DEBs, RPMs use the same payload |
 | [uv](https://github.com/astral-sh/uv/releases/tag/0.13.13) | 0.13.10 | 0.13.13 |  |
 {.wide .expand}
 
