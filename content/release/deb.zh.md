@@ -6,6 +6,54 @@ weight: 300
 
 参阅 [PGSQL 仓库](/zh/repo/pgsql)，了解如何使用 PGSQL APT 仓库。
 
+## 2026-12-08 {.update date="2026-12-08"}
+
+本批由 Pigsty 提供，覆盖 Debian 12、13 和 Ubuntu 22.04、24.04、26.04 上 PostgreSQL 19 的 amd64 和 arm64。
+
+| 名称 | 旧版本 | 新版本 | 说明 |
+| :--- | :---: | :---: | :--- |
+| pg_variables | - | 1.2.5-3 | 首次提供 PG19 DEB，复用 PG19 RPM 的记录类型转换补丁。 |
+
+## 2026-12-07 {.update date="2026-12-07"}
+
+覆盖 Debian 12、13 及 Ubuntu 22.04、24.04、26.04 的 amd64、arm64。
+
+| 名称 | 旧版本 | 新版本 | 说明 |
+| :--- | :---: | :---: | :--- |
+| pg_agent_gate | 0.4.4 | 0.4.5 | PG18–19。 |
+| pg_cardano | 1.2.1 | 1.2.3 | PG15–19。 |
+| pg_local_cache | 3.1.0 | 3.1.1 | PG15–19。 |
+| mobilitydb | 1.3.2 | 1.3.3 | PG15–19。 包含 mobilitydb_datagen。上游未提供 datagen 从 1.3.2 到 1.3.3 的 SQL 升级脚本。 |
+| pg_textsearch | 1.6.0 | 1.6.1 | PG17–19。 RPM 由 PGDG 供应 1.6.0。 |
+| pg_fts | 1.18.5 | 1.18.6 | PG17–19。 |
+| pg_tre | 4.6.6 | 4.6.7 | PG17–19。 |
+| pg_living_assertions | 0.5.11 | 0.5.12 | PG15–19。 |
+| pg_grammar_guard | 0.4.10 | 0.5.0 | PG15–19。 |
+| pg_promise_guard | 0.2.11 | 0.2.12 | PG15–19。 |
+| pg_plan_guard | 1.1.12 | 1.2.0 | PG19。 |
+| ivorysql-15 | - | 2.3-1 | PostgreSQL 15.3 (IvorySQL 2.3)，包含 PL/iSQL 和 orafce 3.18。 |
+| ivorysql-16 | - | 3.4-1 | PostgreSQL 16.4 (IvorySQL 3.4) |
+| ivorysql-17 | - | 4.6-1 | PostgreSQL 17.6 (IvorySQL 4.6) |
+| ivorysql-18 | 5.6-1 | 5.6-2 | PostgreSQL 18.6 (IvorySQL 5.6) |
+| ivorysql-19 | 6.0-1 | 6.0-2 | PostgreSQL 19.0 (IvorySQL 6.0) |
+| babelfish-17 | 5.7.0-1 | 5.7.0-2 | PostgreSQL 17.11 (Babelfish 5.7.0) |
+| babelfish-18 | 6.2.0-2 | 6.2.0-3 | PostgreSQL 18.6 (Babelfish 6.2.0) |
+| babelfish-19 | - | 7.0.0~alpha1-1 | PostgreSQL 19.0 (Babelfish 7.0.0-alpha1)，PGSTY 开发移植版。 |
+| pgedge-19 | - | 19.0-1 | PostgreSQL 19.0 (pgEdge 5.0.15) |
+| orioledb-16 | 1.10.3-1 | 1.10.3-2 | PostgreSQL 16.15 (OrioleDB 1.10.3) |
+| orioledb-17 | 1.10.3-1 | 1.10.3-2 | PostgreSQL 17.11 (OrioleDB 1.10.3) |
+| orioledb-18 | 1.10.3-1 | 1.10.3-2 | PostgreSQL 18.6 (OrioleDB 1.10.3) |
+| pgtde-18 | 18.7-1 | 18.7-2 | PostgreSQL 18.7 (Percona Server for PostgreSQL 18.7.1) |
+| pgtde-18-contrib | 18.7-1 | 18.7-2 | PostgreSQL 18.7 (Percona Server for PostgreSQL 18.7.1) 配套模块。 |
+| pgtde-19 | 19.0-1 | 19.0-2 | PostgreSQL 19.0 (Percona Server for PostgreSQL 19.0.1) |
+| pgtde-19-contrib | 19.0-1 | 19.0-2 | PostgreSQL 19.0 (Percona Server for PostgreSQL 19.0.1) 配套模块。 |
+| openhalodb-19 | 19.0.0-1 | 19.0.0-2 | PostgreSQL 19.0 (openHalo 19.0.0) |
+| mimus-19 | - | 19.0.1-1 | PostgreSQL 19.0 (Mimus 19.0.1) |
+| mimus-19-contrib | - | 19.0.1-1 | PostgreSQL 19.0 (Mimus 19.0.1) 配套模块。 |
+| mimus-19-dev | - | 19.0.1-1 | PostgreSQL 19.0 (Mimus 19.0.1) 开发头文件与 SDK。 |
+| polardb-17 | 17.12.1.0-1 | 17.12.1.0-2 | PostgreSQL 17.12 (PolarDB 17.12.1.0) |
+{.wide .expand}
+
 ## 2026-12-05 {.update date="2026-12-05"}
 
 Debian 12/13 和 Ubuntu 22.04/24.04/26.04，覆盖 amd64 与 arm64。

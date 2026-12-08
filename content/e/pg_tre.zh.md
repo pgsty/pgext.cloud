@@ -19,7 +19,7 @@ page_width: full
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **2330** | {{< badge content="pg_tre" link="https://codeberg.org/gregburd/pg_tre" >}} | {{< ext "pg_tre" >}} | `4.6.6` | {{< category "FTS" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
+| **2330** | {{< badge content="pg_tre" link="https://codeberg.org/gregburd/pg_tre" >}} | {{< ext "pg_tre" >}} | `4.6.7` | {{< category "FTS" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 
@@ -40,30 +40,30 @@ page_width: full
 
 | 类型 | 仓库 | 版本 | 兼容的 PostgreSQL 大版本 | 包名模式 | 依赖 |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `4.6.6` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} | `pg_tre` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `4.6.6` | {{< bg "19" "pg_tre_19" "green" >}} {{< bg "18" "pg_tre_18" "green" >}} {{< bg "17" "pg_tre_17" "green" >}} {{< bg "16" "pg_tre_16" "red" >}} {{< bg "15" "pg_tre_15" "red" >}} | `pg_tre_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `4.6.6` | {{< bg "19" "postgresql-19-pg-tre" "green" >}} {{< bg "18" "postgresql-18-pg-tre" "green" >}} {{< bg "17" "postgresql-17-pg-tre" "green" >}} {{< bg "16" "postgresql-16-pg-tre" "red" >}} {{< bg "15" "postgresql-15-pg-tre" "red" >}} | `postgresql-$v-pg-tre` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `4.6.7` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} | `pg_tre` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `4.6.7` | {{< bg "19" "pg_tre_19" "green" >}} {{< bg "18" "pg_tre_18" "green" >}} {{< bg "17" "pg_tre_17" "green" >}} {{< bg "16" "pg_tre_16" "red" >}} {{< bg "15" "pg_tre_15" "red" >}} | `pg_tre_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `4.6.7` | {{< bg "19" "postgresql-19-pg-tre" "green" >}} {{< bg "18" "postgresql-18-pg-tre" "green" >}} {{< bg "17" "postgresql-17-pg-tre" "green" >}} {{< bg "16" "postgresql-16-pg-tre" "red" >}} {{< bg "15" "postgresql-15-pg-tre" "red" >}} | `postgresql-$v-pg-tre` | - |
 {.packages .wide .expand}
 
 
 | **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_tre_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 4.6.5" "pg_tre_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.5" "pg_tre_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_tre_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_tre_15 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_tre_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 4.6.5" "pg_tre_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.5" "pg_tre_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_tre_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_tre_15 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 4.6.6" "pg_tre_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "pg_tre_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "pg_tre_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_tre_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_tre_15 : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 4.6.6" "pg_tre_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "pg_tre_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "pg_tre_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_tre_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_tre_15 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 4.6.6" "pg_tre_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "pg_tre_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "pg_tre_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_tre_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_tre_15 : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 4.6.6" "pg_tre_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "pg_tre_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "pg_tre_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_tre_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_tre_15 : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.6" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_tre_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 4.6.7" "pg_tre_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "pg_tre_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_tre_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_tre_15 : N/A 0" "gray" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_tre_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 4.6.7" "pg_tre_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "pg_tre_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_tre_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_tre_15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 4.6.7" "pg_tre_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "pg_tre_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "pg_tre_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_tre_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_tre_15 : N/A 0" "gray" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 4.6.7" "pg_tre_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "pg_tre_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "pg_tre_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_tre_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_tre_15 : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 4.6.7" "pg_tre_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "pg_tre_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "pg_tre_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_tre_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_tre_15 : N/A 0" "gray" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 4.6.7" "pg_tre_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "pg_tre_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "pg_tre_17 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_tre_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_tre_15 : N/A 0" "gray" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-19-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-18-pg-tre : AVAIL 1" "green" >}} | {{< bg "PIGSTY 4.6.7" "postgresql-17-pg-tre : AVAIL 1" "green" >}} | {{< bg "N/A" "postgresql-16-pg-tre : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-pg-tre : N/A 0" "gray" >}} |
 {.matrix .wide .expand}
 
 
@@ -72,20 +72,20 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_tre_19` | `4.6.6` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 576.6 KiB | [pg_tre_19-4.6.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tre_19-4.6.6-1PGSTY.el9.x86_64.rpm) |
-| `pg_tre_19` | `4.6.6` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 568.1 KiB | [pg_tre_19-4.6.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tre_19-4.6.6-1PGSTY.el9.aarch64.rpm) |
-| `pg_tre_19` | `4.6.6` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 586.3 KiB | [pg_tre_19-4.6.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tre_19-4.6.6-1PGSTY.el10.x86_64.rpm) |
-| `pg_tre_19` | `4.6.6` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 576.3 KiB | [pg_tre_19-4.6.6-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tre_19-4.6.6-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-19-pg-tre` | `4.6.6` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 601.0 KiB | [postgresql-19-pg-tre_4.6.6-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-19-pg-tre` | `4.6.6` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 578.5 KiB | [postgresql-19-pg-tre_4.6.6-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-19-pg-tre` | `4.6.6` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 603.7 KiB | [postgresql-19-pg-tre_4.6.6-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~trixie_amd64.deb) |
-| `postgresql-19-pg-tre` | `4.6.6` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 581.8 KiB | [postgresql-19-pg-tre_4.6.6-1PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~trixie_arm64.deb) |
-| `postgresql-19-pg-tre` | `4.6.6` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 599.2 KiB | [postgresql-19-pg-tre_4.6.6-1PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~jammy_amd64.deb) |
-| `postgresql-19-pg-tre` | `4.6.6` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 587.0 KiB | [postgresql-19-pg-tre_4.6.6-1PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~jammy_arm64.deb) |
-| `postgresql-19-pg-tre` | `4.6.6` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 590.8 KiB | [postgresql-19-pg-tre_4.6.6-1PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~noble_amd64.deb) |
-| `postgresql-19-pg-tre` | `4.6.6` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 580.2 KiB | [postgresql-19-pg-tre_4.6.6-1PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~noble_arm64.deb) |
-| `postgresql-19-pg-tre` | `4.6.6` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 586.3 KiB | [postgresql-19-pg-tre_4.6.6-1PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~resolute_amd64.deb) |
-| `postgresql-19-pg-tre` | `4.6.6` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 573.8 KiB | [postgresql-19-pg-tre_4.6.6-1PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.6-1PGSTY~resolute_arm64.deb) |
+| `pg_tre_19` | `4.6.7` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 581.7 KiB | [pg_tre_19-4.6.7-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tre_19-4.6.7-1PGSTY.el9.x86_64.rpm) |
+| `pg_tre_19` | `4.6.7` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 572.8 KiB | [pg_tre_19-4.6.7-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tre_19-4.6.7-1PGSTY.el9.aarch64.rpm) |
+| `pg_tre_19` | `4.6.7` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 587.9 KiB | [pg_tre_19-4.6.7-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tre_19-4.6.7-1PGSTY.el10.x86_64.rpm) |
+| `pg_tre_19` | `4.6.7` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 577.8 KiB | [pg_tre_19-4.6.7-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tre_19-4.6.7-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-pg-tre` | `4.6.7` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 607.1 KiB | [postgresql-19-pg-tre_4.6.7-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-pg-tre` | `4.6.7` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 584.4 KiB | [postgresql-19-pg-tre_4.6.7-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-pg-tre` | `4.6.7` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 609.7 KiB | [postgresql-19-pg-tre_4.6.7-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-pg-tre` | `4.6.7` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 588.1 KiB | [postgresql-19-pg-tre_4.6.7-1PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-pg-tre` | `4.6.7` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 604.2 KiB | [postgresql-19-pg-tre_4.6.7-1PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-pg-tre` | `4.6.7` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 591.4 KiB | [postgresql-19-pg-tre_4.6.7-1PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-pg-tre` | `4.6.7` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 596.3 KiB | [postgresql-19-pg-tre_4.6.7-1PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-pg-tre` | `4.6.7` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 585.5 KiB | [postgresql-19-pg-tre_4.6.7-1PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-pg-tre` | `4.6.7` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 591.2 KiB | [postgresql-19-pg-tre_4.6.7-1PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-pg-tre` | `4.6.7` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 579.0 KiB | [postgresql-19-pg-tre_4.6.7-1PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-19-pg-tre_4.6.7-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -93,22 +93,22 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_tre_18` | `4.6.5` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 621.3 KiB | [pg_tre_18-4.6.5-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_tre_18-4.6.5-1PGSTY.el8.x86_64.rpm) |
-| `pg_tre_18` | `4.6.5` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 599.1 KiB | [pg_tre_18-4.6.5-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_tre_18-4.6.5-1PGSTY.el8.aarch64.rpm) |
-| `pg_tre_18` | `4.6.6` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 578.2 KiB | [pg_tre_18-4.6.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tre_18-4.6.6-1PGSTY.el9.x86_64.rpm) |
-| `pg_tre_18` | `4.6.6` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 569.4 KiB | [pg_tre_18-4.6.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tre_18-4.6.6-1PGSTY.el9.aarch64.rpm) |
-| `pg_tre_18` | `4.6.6` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 588.5 KiB | [pg_tre_18-4.6.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tre_18-4.6.6-1PGSTY.el10.x86_64.rpm) |
-| `pg_tre_18` | `4.6.6` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 577.5 KiB | [pg_tre_18-4.6.6-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tre_18-4.6.6-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pg-tre` | `4.6.6` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 602.3 KiB | [postgresql-18-pg-tre_4.6.6-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pg-tre` | `4.6.6` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 579.2 KiB | [postgresql-18-pg-tre_4.6.6-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pg-tre` | `4.6.6` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 605.1 KiB | [postgresql-18-pg-tre_4.6.6-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-pg-tre` | `4.6.6` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 583.1 KiB | [postgresql-18-pg-tre_4.6.6-1PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-pg-tre` | `4.6.6` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 600.8 KiB | [postgresql-18-pg-tre_4.6.6-1PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-pg-tre` | `4.6.6` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 587.6 KiB | [postgresql-18-pg-tre_4.6.6-1PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-pg-tre` | `4.6.6` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 592.8 KiB | [postgresql-18-pg-tre_4.6.6-1PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-pg-tre` | `4.6.6` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 581.4 KiB | [postgresql-18-pg-tre_4.6.6-1PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-pg-tre` | `4.6.6` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 588.5 KiB | [postgresql-18-pg-tre_4.6.6-1PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-pg-tre` | `4.6.6` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 575.7 KiB | [postgresql-18-pg-tre_4.6.6-1PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.6-1PGSTY~resolute_arm64.deb) |
+| `pg_tre_18` | `4.6.7` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 624.7 KiB | [pg_tre_18-4.6.7-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_tre_18-4.6.7-1PGSTY.el8.x86_64.rpm) |
+| `pg_tre_18` | `4.6.7` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 606.1 KiB | [pg_tre_18-4.6.7-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_tre_18-4.6.7-1PGSTY.el8.aarch64.rpm) |
+| `pg_tre_18` | `4.6.7` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 583.0 KiB | [pg_tre_18-4.6.7-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tre_18-4.6.7-1PGSTY.el9.x86_64.rpm) |
+| `pg_tre_18` | `4.6.7` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 574.5 KiB | [pg_tre_18-4.6.7-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tre_18-4.6.7-1PGSTY.el9.aarch64.rpm) |
+| `pg_tre_18` | `4.6.7` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 589.5 KiB | [pg_tre_18-4.6.7-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tre_18-4.6.7-1PGSTY.el10.x86_64.rpm) |
+| `pg_tre_18` | `4.6.7` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 578.8 KiB | [pg_tre_18-4.6.7-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tre_18-4.6.7-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-pg-tre` | `4.6.7` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 608.6 KiB | [postgresql-18-pg-tre_4.6.7-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-pg-tre` | `4.6.7` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 585.2 KiB | [postgresql-18-pg-tre_4.6.7-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pg-tre` | `4.6.7` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 611.2 KiB | [postgresql-18-pg-tre_4.6.7-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-pg-tre` | `4.6.7` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 588.9 KiB | [postgresql-18-pg-tre_4.6.7-1PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-pg-tre` | `4.6.7` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 605.6 KiB | [postgresql-18-pg-tre_4.6.7-1PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pg-tre` | `4.6.7` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 592.2 KiB | [postgresql-18-pg-tre_4.6.7-1PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pg-tre` | `4.6.7` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 597.8 KiB | [postgresql-18-pg-tre_4.6.7-1PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-pg-tre` | `4.6.7` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 586.9 KiB | [postgresql-18-pg-tre_4.6.7-1PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-pg-tre` | `4.6.7` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 593.0 KiB | [postgresql-18-pg-tre_4.6.7-1PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pg-tre` | `4.6.7` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 580.4 KiB | [postgresql-18-pg-tre_4.6.7-1PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-18-pg-tre_4.6.7-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -116,22 +116,22 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_tre_17` | `4.6.5` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 622.0 KiB | [pg_tre_17-4.6.5-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_tre_17-4.6.5-1PGSTY.el8.x86_64.rpm) |
-| `pg_tre_17` | `4.6.5` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 599.9 KiB | [pg_tre_17-4.6.5-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_tre_17-4.6.5-1PGSTY.el8.aarch64.rpm) |
-| `pg_tre_17` | `4.6.6` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 579.3 KiB | [pg_tre_17-4.6.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tre_17-4.6.6-1PGSTY.el9.x86_64.rpm) |
-| `pg_tre_17` | `4.6.6` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 570.4 KiB | [pg_tre_17-4.6.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tre_17-4.6.6-1PGSTY.el9.aarch64.rpm) |
-| `pg_tre_17` | `4.6.6` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 589.4 KiB | [pg_tre_17-4.6.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tre_17-4.6.6-1PGSTY.el10.x86_64.rpm) |
-| `pg_tre_17` | `4.6.6` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 578.2 KiB | [pg_tre_17-4.6.6-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tre_17-4.6.6-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-17-pg-tre` | `4.6.6` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 603.1 KiB | [postgresql-17-pg-tre_4.6.6-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-pg-tre` | `4.6.6` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 579.9 KiB | [postgresql-17-pg-tre_4.6.6-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-pg-tre` | `4.6.6` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 605.9 KiB | [postgresql-17-pg-tre_4.6.6-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-pg-tre` | `4.6.6` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 584.2 KiB | [postgresql-17-pg-tre_4.6.6-1PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-pg-tre` | `4.6.6` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 659.3 KiB | [postgresql-17-pg-tre_4.6.6-1PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-pg-tre` | `4.6.6` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 642.8 KiB | [postgresql-17-pg-tre_4.6.6-1PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-pg-tre` | `4.6.6` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 593.8 KiB | [postgresql-17-pg-tre_4.6.6-1PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-pg-tre` | `4.6.6` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 582.1 KiB | [postgresql-17-pg-tre_4.6.6-1PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-pg-tre` | `4.6.6` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 588.7 KiB | [postgresql-17-pg-tre_4.6.6-1PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-pg-tre` | `4.6.6` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 577.0 KiB | [postgresql-17-pg-tre_4.6.6-1PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.6-1PGSTY~resolute_arm64.deb) |
+| `pg_tre_17` | `4.6.7` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 625.4 KiB | [pg_tre_17-4.6.7-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_tre_17-4.6.7-1PGSTY.el8.x86_64.rpm) |
+| `pg_tre_17` | `4.6.7` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 606.8 KiB | [pg_tre_17-4.6.7-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_tre_17-4.6.7-1PGSTY.el8.aarch64.rpm) |
+| `pg_tre_17` | `4.6.7` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 584.0 KiB | [pg_tre_17-4.6.7-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_tre_17-4.6.7-1PGSTY.el9.x86_64.rpm) |
+| `pg_tre_17` | `4.6.7` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 575.4 KiB | [pg_tre_17-4.6.7-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_tre_17-4.6.7-1PGSTY.el9.aarch64.rpm) |
+| `pg_tre_17` | `4.6.7` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 590.7 KiB | [pg_tre_17-4.6.7-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_tre_17-4.6.7-1PGSTY.el10.x86_64.rpm) |
+| `pg_tre_17` | `4.6.7` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 579.6 KiB | [pg_tre_17-4.6.7-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_tre_17-4.6.7-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-17-pg-tre` | `4.6.7` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 609.2 KiB | [postgresql-17-pg-tre_4.6.7-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-pg-tre` | `4.6.7` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 585.9 KiB | [postgresql-17-pg-tre_4.6.7-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-pg-tre` | `4.6.7` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 612.2 KiB | [postgresql-17-pg-tre_4.6.7-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~trixie_amd64.deb) |
+| `postgresql-17-pg-tre` | `4.6.7` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 590.3 KiB | [postgresql-17-pg-tre_4.6.7-1PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~trixie_arm64.deb) |
+| `postgresql-17-pg-tre` | `4.6.7` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 664.6 KiB | [postgresql-17-pg-tre_4.6.7-1PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~jammy_amd64.deb) |
+| `postgresql-17-pg-tre` | `4.6.7` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 648.1 KiB | [postgresql-17-pg-tre_4.6.7-1PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~jammy_arm64.deb) |
+| `postgresql-17-pg-tre` | `4.6.7` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 599.0 KiB | [postgresql-17-pg-tre_4.6.7-1PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~noble_amd64.deb) |
+| `postgresql-17-pg-tre` | `4.6.7` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 588.2 KiB | [postgresql-17-pg-tre_4.6.7-1PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~noble_arm64.deb) |
+| `postgresql-17-pg-tre` | `4.6.7` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 593.2 KiB | [postgresql-17-pg-tre_4.6.7-1PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~resolute_amd64.deb) |
+| `postgresql-17-pg-tre` | `4.6.7` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 581.1 KiB | [postgresql-17-pg-tre_4.6.7-1PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-tre/postgresql-17-pg-tre_4.6.7-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -140,7 +140,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://codeberg.org/gregburd/pg_tre" title="上游仓库" icon="link" subtitle="codeberg.org/gregburd/pg_tre" />}}
-{{< card link="https://repo.pigsty.cc/ext/src/pg_tre-4.6.6.tar.gz" title="源文件" icon="clipboard-list" subtitle="pg_tre-4.6.6.tar.gz" />}}
+{{< card link="https://repo.pigsty.cc/ext/src/pg_tre-4.6.7.tar.gz" title="源文件" icon="clipboard-list" subtitle="pg_tre-4.6.7.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -179,6 +179,9 @@ CREATE EXTENSION pg_tre;
 
 来源：
 
+- [CHANGELOG.md](https://api.pgxn.org/src/pg_tre/pg_tre-4.6.7/CHANGELOG.md)
+- [pg_tre.control](https://api.pgxn.org/src/pg_tre/pg_tre-4.6.7/pg_tre.control)
+- [pg_tre--4.6.6--4.6.7.sql](https://api.pgxn.org/src/pg_tre/pg_tre-4.6.7/sql/pg_tre--4.6.6--4.6.7.sql)
 - [README.md](https://api.pgxn.org/src/pg_tre/pg_tre-4.6.6/README.md)
 - [pg_tre.control](https://api.pgxn.org/src/pg_tre/pg_tre-4.6.6/pg_tre.control)
 - [CHANGELOG.md](https://api.pgxn.org/src/pg_tre/pg_tre-4.6.6/CHANGELOG.md)
@@ -198,7 +201,7 @@ CREATE EXTENSION pg_tre;
 - [.github/workflows/ci.yml](https://api.pgxn.org/src/pg_tre/pg_tre-4.6.2/.github/workflows/ci.yml)
 - [库初始化](https://api.pgxn.org/src/pg_tre/pg_tre-4.6.2/src/module.c)
 
-`pg_tre` 4.6.6 提供 `tre` 原生索引访问方法，对文本执行近似正则表达式匹配。上游支持 PostgreSQL 17–19。它利用码点三元组与倒排表缩小候选范围，再到堆表核对匹配。适合需要显式编辑代价的容错标识符、日志消息与词法模式检索。
+`pg_tre` 4.6.7 提供 `tre` 原生索引访问方法，对文本执行近似正则表达式匹配。上游支持 PostgreSQL 17–19。它利用码点三元组与倒排表缩小候选范围，再到堆表核对匹配。适合需要显式编辑代价的容错标识符、日志消息与词法模式检索。
 
 ### 启用与查询
 
@@ -287,3 +290,7 @@ SELECT E'a\nfoo' %~~ tre_pattern('(?n)^foo', 0) AS line_start,
 ### 4.6.6 修复重复字符类漏行
 
 4.6.0 至 4.6.5 在字符类位于重复表达式中时可能遗漏匹配行，例如 `a[bc]{2,5}d`。被索引提前排除的行不会进入堆表复核。4.6.6 修复了查询时的提取逻辑，磁盘格式不变，无需 REINDEX。安装匹配的文件后，执行 `ALTER EXTENSION pg_tre UPDATE TO '4.6.6';`。
+
+### 升级到 4.6.7
+
+本版更新内置的 sparsemap 实现以及 PostgreSQL 19 的构建与 CI 覆盖。安装匹配文件后执行 `ALTER EXTENSION pg_tre UPDATE TO '4.6.7'`。4.6.6 至 4.6.7 的磁盘格式未变，无需新增 REINDEX 操作。跨更早的格式版本仍应遵循上述重建要求。

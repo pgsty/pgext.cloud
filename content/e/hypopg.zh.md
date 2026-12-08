@@ -47,12 +47,12 @@ page_width: full
 
 | **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "N/A" "hypopg_19 : N/A 0" "gray" >}} | {{< bg "PGDG 1.4.5" "hypopg_18 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_17 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_16 : AVAIL 6" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_15 : AVAIL 7" "blue" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "N/A" "hypopg_19 : N/A 0" "gray" >}} | {{< bg "PGDG 1.4.5" "hypopg_18 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_17 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_16 : AVAIL 6" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_15 : AVAIL 7" "blue" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PGDG 1.4.5" "hypopg_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_18 : AVAIL 11" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_17 : AVAIL 11" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_16 : AVAIL 12" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_15 : AVAIL 13" "blue" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PGDG 1.4.5" "hypopg_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_18 : AVAIL 11" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_17 : AVAIL 11" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_16 : AVAIL 12" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_15 : AVAIL 13" "blue" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PGDG 1.4.5" "hypopg_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_18 : AVAIL 11" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_17 : AVAIL 11" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_16 : AVAIL 11" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_15 : AVAIL 11" "blue" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PGDG 1.4.5" "hypopg_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_18 : AVAIL 11" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_17 : AVAIL 11" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_16 : AVAIL 11" "blue" >}} | {{< bg "PGDG 1.4.5" "hypopg_15 : AVAIL 11" "blue" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "hypopg_19 : N/A 0" "gray" >}} | {{< bg "PGDG 1.4.6" "hypopg_18 : AVAIL 6" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_17 : AVAIL 6" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_16 : AVAIL 7" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_15 : AVAIL 8" "blue" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "hypopg_19 : N/A 0" "gray" >}} | {{< bg "PGDG 1.4.6" "hypopg_18 : AVAIL 6" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_17 : AVAIL 6" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_16 : AVAIL 7" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_15 : AVAIL 8" "blue" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PGDG 1.4.6" "hypopg_19 : AVAIL 4" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_18 : AVAIL 12" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_17 : AVAIL 12" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_16 : AVAIL 13" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_15 : AVAIL 14" "blue" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PGDG 1.4.6" "hypopg_19 : AVAIL 4" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_18 : AVAIL 12" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_17 : AVAIL 12" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_16 : AVAIL 13" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_15 : AVAIL 14" "blue" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PGDG 1.4.6" "hypopg_19 : AVAIL 4" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_18 : AVAIL 12" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_17 : AVAIL 12" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_16 : AVAIL 12" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_15 : AVAIL 12" "blue" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PGDG 1.4.6" "hypopg_19 : AVAIL 4" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_18 : AVAIL 12" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_17 : AVAIL 12" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_16 : AVAIL 12" "blue" >}} | {{< bg "PGDG 1.4.6" "hypopg_15 : AVAIL 12" "blue" >}} |
 | {{< os "d12.x86_64" >}} | {{< bg "PGDG 1.4.5" "postgresql-19-hypopg : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.4.5" "postgresql-18-hypopg : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.4.5" "postgresql-17-hypopg : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.4.5" "postgresql-16-hypopg : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.4.5" "postgresql-15-hypopg : AVAIL 3" "blue" >}} |
 | {{< os "d12.aarch64" >}} | {{< bg "PGDG 1.4.5" "postgresql-19-hypopg : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.4.5" "postgresql-18-hypopg : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.4.5" "postgresql-17-hypopg : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.4.5" "postgresql-16-hypopg : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.4.5" "postgresql-15-hypopg : AVAIL 3" "blue" >}} |
 | {{< os "d13.x86_64" >}} | {{< bg "PGDG 1.4.5" "postgresql-19-hypopg : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.4.5" "postgresql-18-hypopg : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.4.5" "postgresql-17-hypopg : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.4.5" "postgresql-16-hypopg : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.4.5" "postgresql-15-hypopg : AVAIL 3" "blue" >}} |
@@ -71,15 +71,19 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `hypopg_19` | `1.4.6` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 34.8 KiB | [hypopg_19-1.4.6-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/hypopg_19-1.4.6-1PGDG.rhel9.9.x86_64.rpm) |
 | `hypopg_19` | `1.4.5` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 33.9 KiB | [hypopg_19-1.4.5-2PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/hypopg_19-1.4.5-2PGDG.rhel9.9.x86_64.rpm) |
 | `hypopg_19` | `1.4.5` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 33.9 KiB | [hypopg_19-1.4.5-2PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/hypopg_19-1.4.5-2PGDG.rhel9.8.x86_64.rpm) |
 | `hypopg_19` | `1.4.5` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 33.9 KiB | [hypopg_19-1.4.5-2PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/hypopg_19-1.4.5-2PGDG.rhel9.7.x86_64.rpm) |
+| `hypopg_19` | `1.4.6` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 36.0 KiB | [hypopg_19-1.4.6-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/hypopg_19-1.4.6-1PGDG.rhel9.9.aarch64.rpm) |
 | `hypopg_19` | `1.4.5` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 35.2 KiB | [hypopg_19-1.4.5-2PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/hypopg_19-1.4.5-2PGDG.rhel9.9.aarch64.rpm) |
 | `hypopg_19` | `1.4.5` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 35.2 KiB | [hypopg_19-1.4.5-2PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/hypopg_19-1.4.5-2PGDG.rhel9.8.aarch64.rpm) |
 | `hypopg_19` | `1.4.5` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 35.2 KiB | [hypopg_19-1.4.5-2PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/hypopg_19-1.4.5-2PGDG.rhel9.7.aarch64.rpm) |
+| `hypopg_19` | `1.4.6` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 35.1 KiB | [hypopg_19-1.4.6-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/hypopg_19-1.4.6-1PGDG.rhel10.3.x86_64.rpm) |
 | `hypopg_19` | `1.4.5` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 34.2 KiB | [hypopg_19-1.4.5-2PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/hypopg_19-1.4.5-2PGDG.rhel10.3.x86_64.rpm) |
 | `hypopg_19` | `1.4.5` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 34.3 KiB | [hypopg_19-1.4.5-2PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/hypopg_19-1.4.5-2PGDG.rhel10.2.x86_64.rpm) |
 | `hypopg_19` | `1.4.5` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 34.3 KiB | [hypopg_19-1.4.5-2PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/hypopg_19-1.4.5-2PGDG.rhel10.1.x86_64.rpm) |
+| `hypopg_19` | `1.4.6` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 36.8 KiB | [hypopg_19-1.4.6-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/hypopg_19-1.4.6-1PGDG.rhel10.3.aarch64.rpm) |
 | `hypopg_19` | `1.4.5` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 35.9 KiB | [hypopg_19-1.4.5-2PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/hypopg_19-1.4.5-2PGDG.rhel10.3.aarch64.rpm) |
 | `hypopg_19` | `1.4.5` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 35.9 KiB | [hypopg_19-1.4.5-2PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/hypopg_19-1.4.5-2PGDG.rhel10.2.aarch64.rpm) |
 | `hypopg_19` | `1.4.5` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 35.9 KiB | [hypopg_19-1.4.5-2PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/hypopg_19-1.4.5-2PGDG.rhel10.1.aarch64.rpm) |
@@ -120,16 +124,19 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `hypopg_18` | `1.4.6` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 36.4 KiB | [hypopg_18-1.4.6-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/hypopg_18-1.4.6-1PGDG.rhel8.10.x86_64.rpm) |
 | `hypopg_18` | `1.4.5` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 35.5 KiB | [hypopg_18-1.4.5-2PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/hypopg_18-1.4.5-2PGDG.rhel8.10.x86_64.rpm) |
 | `hypopg_18` | `1.4.5` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 35.3 KiB | [hypopg_18-1.4.5-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/hypopg_18-1.4.5-1PGDG.rhel8.10.x86_64.rpm) |
 | `hypopg_18` | `1.4.4` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 34.9 KiB | [hypopg_18-1.4.4-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/hypopg_18-1.4.4-1PGDG.rhel8.10.x86_64.rpm) |
 | `hypopg_18` | `1.4.3` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 31.8 KiB | [hypopg_18-1.4.3-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/hypopg_18-1.4.3-1PGDG.rhel8.10.x86_64.rpm) |
 | `hypopg_18` | `1.4.2` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 31.1 KiB | [hypopg_18-1.4.2-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/hypopg_18-1.4.2-1PGDG.rhel8.x86_64.rpm) |
+| `hypopg_18` | `1.4.6` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 36.9 KiB | [hypopg_18-1.4.6-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/hypopg_18-1.4.6-1PGDG.rhel8.10.aarch64.rpm) |
 | `hypopg_18` | `1.4.5` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 36.1 KiB | [hypopg_18-1.4.5-2PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/hypopg_18-1.4.5-2PGDG.rhel8.10.aarch64.rpm) |
 | `hypopg_18` | `1.4.5` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 35.9 KiB | [hypopg_18-1.4.5-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/hypopg_18-1.4.5-1PGDG.rhel8.10.aarch64.rpm) |
 | `hypopg_18` | `1.4.4` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 35.3 KiB | [hypopg_18-1.4.4-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/hypopg_18-1.4.4-1PGDG.rhel8.10.aarch64.rpm) |
 | `hypopg_18` | `1.4.3` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 32.6 KiB | [hypopg_18-1.4.3-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/hypopg_18-1.4.3-1PGDG.rhel8.10.aarch64.rpm) |
 | `hypopg_18` | `1.4.2` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 31.8 KiB | [hypopg_18-1.4.2-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/hypopg_18-1.4.2-1PGDG.rhel8.aarch64.rpm) |
+| `hypopg_18` | `1.4.6` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 34.9 KiB | [hypopg_18-1.4.6-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/hypopg_18-1.4.6-1PGDG.rhel9.9.x86_64.rpm) |
 | `hypopg_18` | `1.4.5` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 33.8 KiB | [hypopg_18-1.4.5-2PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/hypopg_18-1.4.5-2PGDG.rhel9.9.x86_64.rpm) |
 | `hypopg_18` | `1.4.5` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 33.9 KiB | [hypopg_18-1.4.5-2PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/hypopg_18-1.4.5-2PGDG.rhel9.8.x86_64.rpm) |
 | `hypopg_18` | `1.4.5` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 34.0 KiB | [hypopg_18-1.4.5-2PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/hypopg_18-1.4.5-2PGDG.rhel9.7.x86_64.rpm) |
@@ -141,6 +148,7 @@ page_width: full
 | `hypopg_18` | `1.4.3` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 30.0 KiB | [hypopg_18-1.4.3-1PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/hypopg_18-1.4.3-1PGDG.rhel9.7.x86_64.rpm) |
 | `hypopg_18` | `1.4.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 29.7 KiB | [hypopg_18-1.4.2-3PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/hypopg_18-1.4.2-3PGDG.rhel9.8.x86_64.rpm) |
 | `hypopg_18` | `1.4.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 29.7 KiB | [hypopg_18-1.4.2-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/hypopg_18-1.4.2-1PGDG.rhel9.x86_64.rpm) |
+| `hypopg_18` | `1.4.6` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 36.0 KiB | [hypopg_18-1.4.6-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/hypopg_18-1.4.6-1PGDG.rhel9.9.aarch64.rpm) |
 | `hypopg_18` | `1.4.5` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 35.2 KiB | [hypopg_18-1.4.5-2PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/hypopg_18-1.4.5-2PGDG.rhel9.9.aarch64.rpm) |
 | `hypopg_18` | `1.4.5` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 35.2 KiB | [hypopg_18-1.4.5-2PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/hypopg_18-1.4.5-2PGDG.rhel9.8.aarch64.rpm) |
 | `hypopg_18` | `1.4.5` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 35.2 KiB | [hypopg_18-1.4.5-2PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/hypopg_18-1.4.5-2PGDG.rhel9.7.aarch64.rpm) |
@@ -152,6 +160,7 @@ page_width: full
 | `hypopg_18` | `1.4.3` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 31.5 KiB | [hypopg_18-1.4.3-1PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/hypopg_18-1.4.3-1PGDG.rhel9.7.aarch64.rpm) |
 | `hypopg_18` | `1.4.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 31.3 KiB | [hypopg_18-1.4.2-3PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/hypopg_18-1.4.2-3PGDG.rhel9.8.aarch64.rpm) |
 | `hypopg_18` | `1.4.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 31.1 KiB | [hypopg_18-1.4.2-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/hypopg_18-1.4.2-1PGDG.rhel9.aarch64.rpm) |
+| `hypopg_18` | `1.4.6` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 35.1 KiB | [hypopg_18-1.4.6-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/hypopg_18-1.4.6-1PGDG.rhel10.3.x86_64.rpm) |
 | `hypopg_18` | `1.4.5` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 34.2 KiB | [hypopg_18-1.4.5-2PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/hypopg_18-1.4.5-2PGDG.rhel10.3.x86_64.rpm) |
 | `hypopg_18` | `1.4.5` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 34.2 KiB | [hypopg_18-1.4.5-2PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/hypopg_18-1.4.5-2PGDG.rhel10.2.x86_64.rpm) |
 | `hypopg_18` | `1.4.5` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 34.3 KiB | [hypopg_18-1.4.5-2PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/hypopg_18-1.4.5-2PGDG.rhel10.1.x86_64.rpm) |
@@ -163,6 +172,7 @@ page_width: full
 | `hypopg_18` | `1.4.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 30.4 KiB | [hypopg_18-1.4.3-1PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/hypopg_18-1.4.3-1PGDG.rhel10.1.x86_64.rpm) |
 | `hypopg_18` | `1.4.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 30.1 KiB | [hypopg_18-1.4.2-3PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/hypopg_18-1.4.2-3PGDG.rhel10.2.x86_64.rpm) |
 | `hypopg_18` | `1.4.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 30.3 KiB | [hypopg_18-1.4.2-1PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/hypopg_18-1.4.2-1PGDG.rhel10.x86_64.rpm) |
+| `hypopg_18` | `1.4.6` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 36.7 KiB | [hypopg_18-1.4.6-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/hypopg_18-1.4.6-1PGDG.rhel10.3.aarch64.rpm) |
 | `hypopg_18` | `1.4.5` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 36.0 KiB | [hypopg_18-1.4.5-2PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/hypopg_18-1.4.5-2PGDG.rhel10.3.aarch64.rpm) |
 | `hypopg_18` | `1.4.5` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 36.0 KiB | [hypopg_18-1.4.5-2PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/hypopg_18-1.4.5-2PGDG.rhel10.2.aarch64.rpm) |
 | `hypopg_18` | `1.4.5` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 35.8 KiB | [hypopg_18-1.4.5-2PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/hypopg_18-1.4.5-2PGDG.rhel10.1.aarch64.rpm) |
@@ -211,16 +221,19 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `hypopg_17` | `1.4.6` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 36.4 KiB | [hypopg_17-1.4.6-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/hypopg_17-1.4.6-1PGDG.rhel8.10.x86_64.rpm) |
 | `hypopg_17` | `1.4.5` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 35.5 KiB | [hypopg_17-1.4.5-2PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/hypopg_17-1.4.5-2PGDG.rhel8.10.x86_64.rpm) |
 | `hypopg_17` | `1.4.5` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 35.3 KiB | [hypopg_17-1.4.5-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/hypopg_17-1.4.5-1PGDG.rhel8.10.x86_64.rpm) |
 | `hypopg_17` | `1.4.4` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 34.9 KiB | [hypopg_17-1.4.4-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/hypopg_17-1.4.4-1PGDG.rhel8.10.x86_64.rpm) |
 | `hypopg_17` | `1.4.3` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 31.8 KiB | [hypopg_17-1.4.3-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/hypopg_17-1.4.3-1PGDG.rhel8.10.x86_64.rpm) |
 | `hypopg_17` | `1.4.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 30.2 KiB | [hypopg_17-1.4.1-2PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/hypopg_17-1.4.1-2PGDG.rhel8.x86_64.rpm) |
+| `hypopg_17` | `1.4.6` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 36.9 KiB | [hypopg_17-1.4.6-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/hypopg_17-1.4.6-1PGDG.rhel8.10.aarch64.rpm) |
 | `hypopg_17` | `1.4.5` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 36.1 KiB | [hypopg_17-1.4.5-2PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/hypopg_17-1.4.5-2PGDG.rhel8.10.aarch64.rpm) |
 | `hypopg_17` | `1.4.5` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 35.8 KiB | [hypopg_17-1.4.5-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/hypopg_17-1.4.5-1PGDG.rhel8.10.aarch64.rpm) |
 | `hypopg_17` | `1.4.4` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 35.3 KiB | [hypopg_17-1.4.4-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/hypopg_17-1.4.4-1PGDG.rhel8.10.aarch64.rpm) |
 | `hypopg_17` | `1.4.3` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 32.6 KiB | [hypopg_17-1.4.3-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/hypopg_17-1.4.3-1PGDG.rhel8.10.aarch64.rpm) |
 | `hypopg_17` | `1.4.1` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 30.9 KiB | [hypopg_17-1.4.1-2PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/hypopg_17-1.4.1-2PGDG.rhel8.aarch64.rpm) |
+| `hypopg_17` | `1.4.6` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 34.7 KiB | [hypopg_17-1.4.6-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/hypopg_17-1.4.6-1PGDG.rhel9.9.x86_64.rpm) |
 | `hypopg_17` | `1.4.5` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 34.0 KiB | [hypopg_17-1.4.5-2PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/hypopg_17-1.4.5-2PGDG.rhel9.9.x86_64.rpm) |
 | `hypopg_17` | `1.4.5` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 33.8 KiB | [hypopg_17-1.4.5-2PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/hypopg_17-1.4.5-2PGDG.rhel9.8.x86_64.rpm) |
 | `hypopg_17` | `1.4.5` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 34.0 KiB | [hypopg_17-1.4.5-2PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/hypopg_17-1.4.5-2PGDG.rhel9.7.x86_64.rpm) |
@@ -232,6 +245,7 @@ page_width: full
 | `hypopg_17` | `1.4.3` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 30.0 KiB | [hypopg_17-1.4.3-1PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/hypopg_17-1.4.3-1PGDG.rhel9.7.x86_64.rpm) |
 | `hypopg_17` | `1.4.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 29.7 KiB | [hypopg_17-1.4.2-3PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/hypopg_17-1.4.2-3PGDG.rhel9.8.x86_64.rpm) |
 | `hypopg_17` | `1.4.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 29.1 KiB | [hypopg_17-1.4.1-2PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/hypopg_17-1.4.1-2PGDG.rhel9.x86_64.rpm) |
+| `hypopg_17` | `1.4.6` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 36.0 KiB | [hypopg_17-1.4.6-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/hypopg_17-1.4.6-1PGDG.rhel9.9.aarch64.rpm) |
 | `hypopg_17` | `1.4.5` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 35.2 KiB | [hypopg_17-1.4.5-2PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/hypopg_17-1.4.5-2PGDG.rhel9.9.aarch64.rpm) |
 | `hypopg_17` | `1.4.5` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 35.2 KiB | [hypopg_17-1.4.5-2PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/hypopg_17-1.4.5-2PGDG.rhel9.8.aarch64.rpm) |
 | `hypopg_17` | `1.4.5` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 35.2 KiB | [hypopg_17-1.4.5-2PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/hypopg_17-1.4.5-2PGDG.rhel9.7.aarch64.rpm) |
@@ -243,6 +257,7 @@ page_width: full
 | `hypopg_17` | `1.4.3` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 31.5 KiB | [hypopg_17-1.4.3-1PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/hypopg_17-1.4.3-1PGDG.rhel9.7.aarch64.rpm) |
 | `hypopg_17` | `1.4.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 31.3 KiB | [hypopg_17-1.4.2-3PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/hypopg_17-1.4.2-3PGDG.rhel9.8.aarch64.rpm) |
 | `hypopg_17` | `1.4.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 30.6 KiB | [hypopg_17-1.4.1-2PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/hypopg_17-1.4.1-2PGDG.rhel9.aarch64.rpm) |
+| `hypopg_17` | `1.4.6` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 35.2 KiB | [hypopg_17-1.4.6-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/hypopg_17-1.4.6-1PGDG.rhel10.3.x86_64.rpm) |
 | `hypopg_17` | `1.4.5` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 34.2 KiB | [hypopg_17-1.4.5-2PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/hypopg_17-1.4.5-2PGDG.rhel10.3.x86_64.rpm) |
 | `hypopg_17` | `1.4.5` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 34.2 KiB | [hypopg_17-1.4.5-2PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/hypopg_17-1.4.5-2PGDG.rhel10.2.x86_64.rpm) |
 | `hypopg_17` | `1.4.5` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 34.2 KiB | [hypopg_17-1.4.5-2PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/hypopg_17-1.4.5-2PGDG.rhel10.1.x86_64.rpm) |
@@ -254,6 +269,7 @@ page_width: full
 | `hypopg_17` | `1.4.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 30.4 KiB | [hypopg_17-1.4.3-1PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/hypopg_17-1.4.3-1PGDG.rhel10.1.x86_64.rpm) |
 | `hypopg_17` | `1.4.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 30.1 KiB | [hypopg_17-1.4.2-3PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/hypopg_17-1.4.2-3PGDG.rhel10.2.x86_64.rpm) |
 | `hypopg_17` | `1.4.1` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 30.1 KiB | [hypopg_17-1.4.1-3PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/hypopg_17-1.4.1-3PGDG.rhel10.x86_64.rpm) |
+| `hypopg_17` | `1.4.6` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 36.7 KiB | [hypopg_17-1.4.6-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/hypopg_17-1.4.6-1PGDG.rhel10.3.aarch64.rpm) |
 | `hypopg_17` | `1.4.5` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 35.8 KiB | [hypopg_17-1.4.5-2PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/hypopg_17-1.4.5-2PGDG.rhel10.3.aarch64.rpm) |
 | `hypopg_17` | `1.4.5` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 35.8 KiB | [hypopg_17-1.4.5-2PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/hypopg_17-1.4.5-2PGDG.rhel10.2.aarch64.rpm) |
 | `hypopg_17` | `1.4.5` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 35.8 KiB | [hypopg_17-1.4.5-2PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/hypopg_17-1.4.5-2PGDG.rhel10.1.aarch64.rpm) |
@@ -302,18 +318,21 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `hypopg_16` | `1.4.6` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 36.5 KiB | [hypopg_16-1.4.6-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/hypopg_16-1.4.6-1PGDG.rhel8.10.x86_64.rpm) |
 | `hypopg_16` | `1.4.5` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 35.6 KiB | [hypopg_16-1.4.5-2PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/hypopg_16-1.4.5-2PGDG.rhel8.10.x86_64.rpm) |
 | `hypopg_16` | `1.4.5` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 35.3 KiB | [hypopg_16-1.4.5-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/hypopg_16-1.4.5-1PGDG.rhel8.10.x86_64.rpm) |
 | `hypopg_16` | `1.4.4` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 35.0 KiB | [hypopg_16-1.4.4-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/hypopg_16-1.4.4-1PGDG.rhel8.10.x86_64.rpm) |
 | `hypopg_16` | `1.4.3` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 31.9 KiB | [hypopg_16-1.4.3-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/hypopg_16-1.4.3-1PGDG.rhel8.10.x86_64.rpm) |
 | `hypopg_16` | `1.4.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 30.1 KiB | [hypopg_16-1.4.1-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/hypopg_16-1.4.1-1PGDG.rhel8.x86_64.rpm) |
 | `hypopg_16` | `1.4.0` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 29.6 KiB | [hypopg_16-1.4.0-2PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/hypopg_16-1.4.0-2PGDG.rhel8.x86_64.rpm) |
+| `hypopg_16` | `1.4.6` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 36.9 KiB | [hypopg_16-1.4.6-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/hypopg_16-1.4.6-1PGDG.rhel8.10.aarch64.rpm) |
 | `hypopg_16` | `1.4.5` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 36.1 KiB | [hypopg_16-1.4.5-2PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/hypopg_16-1.4.5-2PGDG.rhel8.10.aarch64.rpm) |
 | `hypopg_16` | `1.4.5` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 35.9 KiB | [hypopg_16-1.4.5-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/hypopg_16-1.4.5-1PGDG.rhel8.10.aarch64.rpm) |
 | `hypopg_16` | `1.4.4` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 35.3 KiB | [hypopg_16-1.4.4-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/hypopg_16-1.4.4-1PGDG.rhel8.10.aarch64.rpm) |
 | `hypopg_16` | `1.4.3` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 32.6 KiB | [hypopg_16-1.4.3-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/hypopg_16-1.4.3-1PGDG.rhel8.10.aarch64.rpm) |
 | `hypopg_16` | `1.4.1` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 30.9 KiB | [hypopg_16-1.4.1-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/hypopg_16-1.4.1-1PGDG.rhel8.aarch64.rpm) |
 | `hypopg_16` | `1.4.0` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 30.3 KiB | [hypopg_16-1.4.0-2PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/hypopg_16-1.4.0-2PGDG.rhel8.aarch64.rpm) |
+| `hypopg_16` | `1.4.6` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 34.8 KiB | [hypopg_16-1.4.6-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/hypopg_16-1.4.6-1PGDG.rhel9.9.x86_64.rpm) |
 | `hypopg_16` | `1.4.5` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 33.9 KiB | [hypopg_16-1.4.5-2PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/hypopg_16-1.4.5-2PGDG.rhel9.9.x86_64.rpm) |
 | `hypopg_16` | `1.4.5` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 33.9 KiB | [hypopg_16-1.4.5-2PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/hypopg_16-1.4.5-2PGDG.rhel9.8.x86_64.rpm) |
 | `hypopg_16` | `1.4.5` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 33.9 KiB | [hypopg_16-1.4.5-2PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/hypopg_16-1.4.5-2PGDG.rhel9.7.x86_64.rpm) |
@@ -326,6 +345,7 @@ page_width: full
 | `hypopg_16` | `1.4.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 29.8 KiB | [hypopg_16-1.4.2-3PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/hypopg_16-1.4.2-3PGDG.rhel9.8.x86_64.rpm) |
 | `hypopg_16` | `1.4.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 28.9 KiB | [hypopg_16-1.4.1-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/hypopg_16-1.4.1-1PGDG.rhel9.x86_64.rpm) |
 | `hypopg_16` | `1.4.0` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 28.4 KiB | [hypopg_16-1.4.0-2PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/hypopg_16-1.4.0-2PGDG.rhel9.x86_64.rpm) |
+| `hypopg_16` | `1.4.6` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 36.0 KiB | [hypopg_16-1.4.6-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/hypopg_16-1.4.6-1PGDG.rhel9.9.aarch64.rpm) |
 | `hypopg_16` | `1.4.5` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 35.2 KiB | [hypopg_16-1.4.5-2PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/hypopg_16-1.4.5-2PGDG.rhel9.9.aarch64.rpm) |
 | `hypopg_16` | `1.4.5` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 35.2 KiB | [hypopg_16-1.4.5-2PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/hypopg_16-1.4.5-2PGDG.rhel9.8.aarch64.rpm) |
 | `hypopg_16` | `1.4.5` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 35.2 KiB | [hypopg_16-1.4.5-2PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/hypopg_16-1.4.5-2PGDG.rhel9.7.aarch64.rpm) |
@@ -338,6 +358,7 @@ page_width: full
 | `hypopg_16` | `1.4.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 31.3 KiB | [hypopg_16-1.4.2-3PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/hypopg_16-1.4.2-3PGDG.rhel9.8.aarch64.rpm) |
 | `hypopg_16` | `1.4.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 30.3 KiB | [hypopg_16-1.4.1-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/hypopg_16-1.4.1-1PGDG.rhel9.aarch64.rpm) |
 | `hypopg_16` | `1.4.0` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 29.7 KiB | [hypopg_16-1.4.0-2PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/hypopg_16-1.4.0-2PGDG.rhel9.aarch64.rpm) |
+| `hypopg_16` | `1.4.6` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 35.1 KiB | [hypopg_16-1.4.6-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/hypopg_16-1.4.6-1PGDG.rhel10.3.x86_64.rpm) |
 | `hypopg_16` | `1.4.5` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 34.2 KiB | [hypopg_16-1.4.5-2PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/hypopg_16-1.4.5-2PGDG.rhel10.3.x86_64.rpm) |
 | `hypopg_16` | `1.4.5` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 34.4 KiB | [hypopg_16-1.4.5-2PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/hypopg_16-1.4.5-2PGDG.rhel10.2.x86_64.rpm) |
 | `hypopg_16` | `1.4.5` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 34.3 KiB | [hypopg_16-1.4.5-2PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/hypopg_16-1.4.5-2PGDG.rhel10.1.x86_64.rpm) |
@@ -349,6 +370,7 @@ page_width: full
 | `hypopg_16` | `1.4.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 30.5 KiB | [hypopg_16-1.4.3-1PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/hypopg_16-1.4.3-1PGDG.rhel10.1.x86_64.rpm) |
 | `hypopg_16` | `1.4.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 30.2 KiB | [hypopg_16-1.4.2-3PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/hypopg_16-1.4.2-3PGDG.rhel10.2.x86_64.rpm) |
 | `hypopg_16` | `1.4.1` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 30.2 KiB | [hypopg_16-1.4.1-3PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/hypopg_16-1.4.1-3PGDG.rhel10.x86_64.rpm) |
+| `hypopg_16` | `1.4.6` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 36.7 KiB | [hypopg_16-1.4.6-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/hypopg_16-1.4.6-1PGDG.rhel10.3.aarch64.rpm) |
 | `hypopg_16` | `1.4.5` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 35.9 KiB | [hypopg_16-1.4.5-2PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/hypopg_16-1.4.5-2PGDG.rhel10.3.aarch64.rpm) |
 | `hypopg_16` | `1.4.5` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 35.9 KiB | [hypopg_16-1.4.5-2PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/hypopg_16-1.4.5-2PGDG.rhel10.2.aarch64.rpm) |
 | `hypopg_16` | `1.4.5` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 35.9 KiB | [hypopg_16-1.4.5-2PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/hypopg_16-1.4.5-2PGDG.rhel10.1.aarch64.rpm) |
@@ -397,6 +419,7 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `hypopg_15` | `1.4.6` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 36.9 KiB | [hypopg_15-1.4.6-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/hypopg_15-1.4.6-1PGDG.rhel8.10.x86_64.rpm) |
 | `hypopg_15` | `1.4.5` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 36.0 KiB | [hypopg_15-1.4.5-2PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/hypopg_15-1.4.5-2PGDG.rhel8.10.x86_64.rpm) |
 | `hypopg_15` | `1.4.5` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 35.7 KiB | [hypopg_15-1.4.5-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/hypopg_15-1.4.5-1PGDG.rhel8.10.x86_64.rpm) |
 | `hypopg_15` | `1.4.4` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 35.4 KiB | [hypopg_15-1.4.4-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/hypopg_15-1.4.4-1PGDG.rhel8.10.x86_64.rpm) |
@@ -404,6 +427,7 @@ page_width: full
 | `hypopg_15` | `1.4.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 30.5 KiB | [hypopg_15-1.4.1-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/hypopg_15-1.4.1-1PGDG.rhel8.x86_64.rpm) |
 | `hypopg_15` | `1.4.0` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 29.8 KiB | [hypopg_15-1.4.0-1.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/hypopg_15-1.4.0-1.rhel8.x86_64.rpm) |
 | `hypopg_15` | `1.3.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 74.8 KiB | [hypopg_15-1.3.1-1.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/hypopg_15-1.3.1-1.rhel8.x86_64.rpm) |
+| `hypopg_15` | `1.4.6` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 37.1 KiB | [hypopg_15-1.4.6-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/hypopg_15-1.4.6-1PGDG.rhel8.10.aarch64.rpm) |
 | `hypopg_15` | `1.4.5` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 36.4 KiB | [hypopg_15-1.4.5-2PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/hypopg_15-1.4.5-2PGDG.rhel8.10.aarch64.rpm) |
 | `hypopg_15` | `1.4.5` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 36.1 KiB | [hypopg_15-1.4.5-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/hypopg_15-1.4.5-1PGDG.rhel8.10.aarch64.rpm) |
 | `hypopg_15` | `1.4.4` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 35.6 KiB | [hypopg_15-1.4.4-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/hypopg_15-1.4.4-1PGDG.rhel8.10.aarch64.rpm) |
@@ -411,6 +435,7 @@ page_width: full
 | `hypopg_15` | `1.4.1` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 31.1 KiB | [hypopg_15-1.4.1-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/hypopg_15-1.4.1-1PGDG.rhel8.aarch64.rpm) |
 | `hypopg_15` | `1.4.0` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 30.3 KiB | [hypopg_15-1.4.0-1.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/hypopg_15-1.4.0-1.rhel8.aarch64.rpm) |
 | `hypopg_15` | `1.3.1` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 74.8 KiB | [hypopg_15-1.3.1-1.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/hypopg_15-1.3.1-1.rhel8.aarch64.rpm) |
+| `hypopg_15` | `1.4.6` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 35.8 KiB | [hypopg_15-1.4.6-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/hypopg_15-1.4.6-1PGDG.rhel9.9.x86_64.rpm) |
 | `hypopg_15` | `1.4.5` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 34.9 KiB | [hypopg_15-1.4.5-2PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/hypopg_15-1.4.5-2PGDG.rhel9.9.x86_64.rpm) |
 | `hypopg_15` | `1.4.5` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 34.9 KiB | [hypopg_15-1.4.5-2PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/hypopg_15-1.4.5-2PGDG.rhel9.8.x86_64.rpm) |
 | `hypopg_15` | `1.4.5` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 34.9 KiB | [hypopg_15-1.4.5-2PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/hypopg_15-1.4.5-2PGDG.rhel9.7.x86_64.rpm) |
@@ -424,6 +449,7 @@ page_width: full
 | `hypopg_15` | `1.4.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 29.8 KiB | [hypopg_15-1.4.1-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/hypopg_15-1.4.1-1PGDG.rhel9.x86_64.rpm) |
 | `hypopg_15` | `1.4.0` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 29.1 KiB | [hypopg_15-1.4.0-1.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/hypopg_15-1.4.0-1.rhel9.x86_64.rpm) |
 | `hypopg_15` | `1.3.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 75.6 KiB | [hypopg_15-1.3.1-1.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/hypopg_15-1.3.1-1.rhel9.x86_64.rpm) |
+| `hypopg_15` | `1.4.6` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 37.1 KiB | [hypopg_15-1.4.6-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/hypopg_15-1.4.6-1PGDG.rhel9.9.aarch64.rpm) |
 | `hypopg_15` | `1.4.5` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 36.3 KiB | [hypopg_15-1.4.5-2PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/hypopg_15-1.4.5-2PGDG.rhel9.9.aarch64.rpm) |
 | `hypopg_15` | `1.4.5` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 36.3 KiB | [hypopg_15-1.4.5-2PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/hypopg_15-1.4.5-2PGDG.rhel9.8.aarch64.rpm) |
 | `hypopg_15` | `1.4.5` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 36.3 KiB | [hypopg_15-1.4.5-2PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/hypopg_15-1.4.5-2PGDG.rhel9.7.aarch64.rpm) |
@@ -437,6 +463,7 @@ page_width: full
 | `hypopg_15` | `1.4.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 31.2 KiB | [hypopg_15-1.4.1-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/hypopg_15-1.4.1-1PGDG.rhel9.aarch64.rpm) |
 | `hypopg_15` | `1.4.0` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 30.5 KiB | [hypopg_15-1.4.0-1.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/hypopg_15-1.4.0-1.rhel9.aarch64.rpm) |
 | `hypopg_15` | `1.3.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 76.2 KiB | [hypopg_15-1.3.1-1.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/hypopg_15-1.3.1-1.rhel9.aarch64.rpm) |
+| `hypopg_15` | `1.4.6` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 36.1 KiB | [hypopg_15-1.4.6-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/hypopg_15-1.4.6-1PGDG.rhel10.3.x86_64.rpm) |
 | `hypopg_15` | `1.4.5` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 35.3 KiB | [hypopg_15-1.4.5-2PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/hypopg_15-1.4.5-2PGDG.rhel10.3.x86_64.rpm) |
 | `hypopg_15` | `1.4.5` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 35.3 KiB | [hypopg_15-1.4.5-2PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/hypopg_15-1.4.5-2PGDG.rhel10.2.x86_64.rpm) |
 | `hypopg_15` | `1.4.5` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 35.3 KiB | [hypopg_15-1.4.5-2PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/hypopg_15-1.4.5-2PGDG.rhel10.1.x86_64.rpm) |
@@ -448,6 +475,7 @@ page_width: full
 | `hypopg_15` | `1.4.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 31.4 KiB | [hypopg_15-1.4.3-1PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/hypopg_15-1.4.3-1PGDG.rhel10.1.x86_64.rpm) |
 | `hypopg_15` | `1.4.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 31.1 KiB | [hypopg_15-1.4.2-3PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/hypopg_15-1.4.2-3PGDG.rhel10.2.x86_64.rpm) |
 | `hypopg_15` | `1.4.1` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 31.1 KiB | [hypopg_15-1.4.1-3PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/hypopg_15-1.4.1-3PGDG.rhel10.x86_64.rpm) |
+| `hypopg_15` | `1.4.6` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 37.8 KiB | [hypopg_15-1.4.6-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/hypopg_15-1.4.6-1PGDG.rhel10.3.aarch64.rpm) |
 | `hypopg_15` | `1.4.5` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 36.9 KiB | [hypopg_15-1.4.5-2PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/hypopg_15-1.4.5-2PGDG.rhel10.3.aarch64.rpm) |
 | `hypopg_15` | `1.4.5` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 36.9 KiB | [hypopg_15-1.4.5-2PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/hypopg_15-1.4.5-2PGDG.rhel10.2.aarch64.rpm) |
 | `hypopg_15` | `1.4.5` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 37.0 KiB | [hypopg_15-1.4.5-2PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/hypopg_15-1.4.5-2PGDG.rhel10.1.aarch64.rpm) |
@@ -532,9 +560,11 @@ CREATE EXTENSION hypopg;
 
 来源：
 
-- [README.md](https://api.pgxn.org/src/hypopg/hypopg-1.4.5/README.md)
-- [hypopg.control](https://api.pgxn.org/src/hypopg/hypopg-1.4.5/hypopg.control)
-- [CHANGELOG.md](https://api.pgxn.org/src/hypopg/hypopg-1.4.5/CHANGELOG.md)
+- [hypopg--1.4.5--1.4.6.sql](https://api.pgxn.org/src/hypopg/hypopg-1.4.6/hypopg--1.4.5--1.4.6.sql)
+- [HypoPG SQL](https://api.pgxn.org/src/hypopg/hypopg-1.4.6/hypopg--1.4.6.sql)
+- [README.md](https://api.pgxn.org/src/hypopg/hypopg-1.4.6/README.md)
+- [hypopg.control](https://api.pgxn.org/src/hypopg/hypopg-1.4.6/hypopg.control)
+- [CHANGELOG.md](https://api.pgxn.org/src/hypopg/hypopg-1.4.6/CHANGELOG.md)
 
 
 HypoPG 允许创建仅存在于当前会话中的假想（虚拟）索引，这些索引可被 `EXPLAIN`（不带 `ANALYZE`）在查询规划时考虑。这使得无需实际创建索引即可测试索引对查询的影响。
@@ -595,8 +625,12 @@ SELECT * FROM hypopg_reset();
 
 ### 1.4.4 与升级边界
 
-上游 1.4.4 修复大 OID 下的假想索引名称、依赖对象失效、INCLUDE 列数量限制和 EXPLAIN 失败后的状态，并补充 PostgreSQL 19 兼容性修复。假想索引仍仅存在于单个后端，只影响不带 ANALYZE 的 EXPLAIN。项目不提供扩展升级脚本，安装匹配文件后需逐库删除并重新创建扩展。重连或重置后端可清除假想状态；上游发布不代表对应软件包已经提供。
+上游 1.4.4 修复大 OID 下的假想索引名称、依赖对象失效、INCLUDE 列数量限制和 EXPLAIN 失败后的状态，并补充 PostgreSQL 19 兼容性修复。假想索引仍仅存在于单个后端，只影响不带 ANALYZE 的 EXPLAIN。请根据已安装版本使用对应的 SQL 升级路径。重连或重置后端可清除假想状态；上游发布不代表对应软件包已经提供。
 
 ### 1.4.5 修复
 
-HypoPG 1.4.5 修复假想索引估算和涉及关系标识符的崩溃。上游仍不提供扩展升级脚本，继续采用上述替换流程。假想状态与 EXPLAIN 测试应留在同一后端，不使用 ANALYZE。
+HypoPG 1.4.5 修复假想索引估算和涉及关系标识符的崩溃。发行包提供从 1.4.4 升级的 SQL 路径。假想状态与 EXPLAIN 测试应留在同一后端，不使用 ANALYZE。
+
+### 升级到 1.4.6
+
+使用 1.4.6 时，`DISCARD ALL` 也会清除当前会话的假想索引。本版修正了大小估算和访问检查。安装匹配的库与 SQL，重新连接仍使用旧库的会话，再从 1.4.5 执行 `ALTER EXTENSION hypopg UPDATE TO '1.4.6'`。使用该路径前应核对软件包版本。

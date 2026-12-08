@@ -8,7 +8,7 @@ categories: ["TYPE"]
 packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
-repos: ["MIXED"]
+repos: ["PIGSTY"]
 page_width: full
 ---
 
@@ -40,7 +40,7 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="MIXED" link="/repo/pgsql" >}} | `1.20260630` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pguint` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.20260630` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pguint` | - |
 | **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.20260630` | {{< bg "19" "pguint_19" "green" >}} {{< bg "18" "pguint_18" "green" >}} {{< bg "17" "pguint_17" "green" >}} {{< bg "16" "pguint_16" "green" >}} {{< bg "15" "pguint_15" "green" >}} | `pguint_$v` | - |
 | **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.20260630` | {{< bg "19" "postgresql-19-pguint" "green" >}} {{< bg "18" "postgresql-18-pguint" "green" >}} {{< bg "17" "postgresql-17-pguint" "green" >}} {{< bg "16" "postgresql-16-pguint" "green" >}} {{< bg "15" "postgresql-15-pguint" "green" >}} | `postgresql-$v-pguint` | - |
 {.packages .wide .expand}

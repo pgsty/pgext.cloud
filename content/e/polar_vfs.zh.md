@@ -1,8 +1,8 @@
 ---
 title: "polar_vfs"
 linkTitle: "polar_vfs"
-description: "阿里云开发的基于PostgreSQL的云端数据库"
-weight: 101726
+description: "PolarDB 共享存储的虚拟文件系统"
+weight: 2911
 pgext_generated: true
 categories: ["FEAT"]
 languages: ["C"]
@@ -10,26 +10,30 @@ licenses: ["Apache-2.0"]
 page_width: full
 ---
 
-[**polar_vfs**](https://github.com/polardb/PolarDB-for-PostgreSQL) · 阿里云开发的基于PostgreSQL的云端数据库
+[**polardb**](https://github.com/polardb/PolarDB-for-PostgreSQL) · PolarDB 共享存储的虚拟文件系统
 
 
 ## 概览
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101726** | {{< badge content="polar_vfs" link="https://github.com/polardb/PolarDB-for-PostgreSQL" >}} | {{< ext "polar_vfs" >}} | `1.0` | {{< category "FEAT" >}} | {{< license "Apache-2.0" >}} | {{< language "C" >}} |
+| **2911** | {{< badge content="polar_vfs" link="https://github.com/polardb/PolarDB-for-PostgreSQL" >}} | {{< ext "polar_vfs" "polardb" >}} | `1.0` | {{< category "FEAT" >}} | {{< license "Apache-2.0" >}} | {{< language "C" >}} |
 {.wide .expand}
+
+PostgreSQL · 17
 
 
 ## 用法
 
 来源：
 
-- [官方上游 README](https://github.com/polardb/polardb-for-postgresql/blob/b5f78e9e5af18ea3ffb54b8d638208ed7648edca/README.md)
-- [官方扩展控制文件 (polar_vfs.control)](https://github.com/polardb/polardb-for-postgresql/blob/b5f78e9e5af18ea3ffb54b8d638208ed7648edca/src/polar_vfs/polar_vfs.control)
-- [官方扩展 SQL (polar_vfs--1.0.sql)](https://github.com/polardb/polardb-for-postgresql/blob/b5f78e9e5af18ea3ffb54b8d638208ed7648edca/src/polar_vfs/polar_vfs--1.0.sql)
+- [官方上游 README](https://github.com/polardb/polardb-for-postgresql/blob/479fdbb0983a8a53bc6c63247d6dfd266c9794db/README.md)
+- [官方扩展控制文件 (polar_vfs.control)](https://github.com/polardb/polardb-for-postgresql/blob/479fdbb0983a8a53bc6c63247d6dfd266c9794db/src/polar_vfs/polar_vfs.control)
+- [官方扩展 SQL (polar_vfs--1.0.sql)](https://github.com/polardb/polardb-for-postgresql/blob/479fdbb0983a8a53bc6c63247d6dfd266c9794db/src/polar_vfs/polar_vfs--1.0.sql)
 
 `polar_vfs` — 一个基于 PostgreSQL 开发的云原生数据库，由阿里云打造。当应用程序需要此特定数据库功能时，请使用它。使用上述链接的上游版本作为 API 边界，并在目标 PostgreSQL 构建中进行测试。
+
+Pigsty 在 `polardb-17` 包中提供 `polar_vfs` 1.0。将 `polar_vfs` 加入 `shared_preload_libraries` 并重启，使存储钩子生效。
 
 ### 核心工作流
 

@@ -1,24 +1,26 @@
 ---
 title: "pase"
 linkTitle: "pase"
-description: "PostgreSQL ultra-high dimensional approximate nearest neighbor search extension."
-weight: 101039
+description: "Approximate nearest-neighbor indexes for high-dimensional vectors"
+weight: 1985
 pgext_generated: true
 categories: ["RAG"]
 languages: ["C"]
-licenses: ["Unknown"]
+licenses: ["Apache-2.0"]
 page_width: full
 ---
 
-[**pase**](https://github.com/alipay/PASE) · PostgreSQL ultra-high dimensional approximate nearest neighbor search extension.
+[**pase**](https://github.com/alipay/PASE) · Approximate nearest-neighbor indexes for high-dimensional vectors
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101039** | {{< badge content="pase" link="https://github.com/alipay/PASE" >}} | {{< ext "pase" >}} | `0.0.1` | {{< category "RAG" >}} | {{< license "Unknown" >}} | {{< language "C" >}} |
+| **1985** | {{< badge content="pase" link="https://github.com/alipay/PASE" >}} | {{< ext "pase" >}} | `0.0.1` | {{< category "RAG" >}} | {{< license "Apache-2.0" >}} | {{< language "C" >}} |
 {.wide .expand}
+
+PostgreSQL · 17
 
 
 | **Relationships** |   |
@@ -33,8 +35,11 @@ Sources:
 - [Upstream README at the reviewed commit](https://github.com/alipay/PASE/blob/eec38006c17af8b00ab65d03132bc2ae1264e947/README.md)
 - [Version 0.0.1 SQL objects](https://github.com/alipay/PASE/blob/eec38006c17af8b00ab65d03132bc2ae1264e947/pase--0.0.1.sql)
 - [HNSW implementation](https://github.com/alipay/PASE/tree/eec38006c17af8b00ab65d03132bc2ae1264e947/hnsw)
+- [PolarDB 17 source](https://github.com/polardb/PolarDB-for-PostgreSQL/blob/479fdbb0983a8a53bc6c63247d6dfd266c9794db/external/pase/pase--0.0.1.sql)
 
 `pase` is an early approximate-nearest-neighbor extension for ultra-high-dimensional vectors. Version 0.0.1 defines a variable-length `pase` query type, distance operators, and `pase_hnsw` and `pase_ivfflat` index access methods for `float4[]` and textual vectors.
+
+Pigsty ships `pase` 0.0.1 inside `polardb-17` for PolarDB 17.
 
 ```sql
 CREATE EXTENSION pase;

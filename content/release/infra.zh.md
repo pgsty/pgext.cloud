@@ -6,11 +6,26 @@ weight: 400
 
 仓库配置与使用方法见 [INFRA 仓库](/zh/repo/infra/)。
 
-## 2026-12-06 {.update date="2026-12-06"}
+## 2026-12-08 {.update date="2026-12-08"}
 
-本批 26 个包已构建。25 个待入库。Stalwart 待确认 SELv2 分发授权，继续暂缓入库。
+12 月 8 日批次共更新 10 个包，已进入本地双架构 APT、YUM 仓库，待发布至 CDN。
 
-| 名称 | 当前仓库版本 | 构建版本 | 备注 |
+| 名称 | 旧版本 | 新版本 | 备注 |
+| --- | --- | --- | --- |
+| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/InRelease) | 2.1.337-1 | 2.1.339-1 | 两架构的官方 DEB 和 RPM |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.171.2) | 0.171.1 | 0.171.2 | Extended 版，修复构建失败后的页面重建 |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.297) | 1.4.294 | 1.4.297 | 官方桌面包，更新 Linux 安装脚本 |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.9.1) | 1.9.0 | 1.9.1 | 独立 1.9.0 目录库加载快照前须迁移 4 个 Universe ID |
+| [pig](https://github.com/pgsty/pig/releases/tag/v1.12.1) | 1.12.0 | 1.12.1 | 刷新 161 条扩展记录，补齐 26 个 PG 19 平台与架构组合 |
+| [seaweedfs](https://github.com/seaweedfs/seaweedfs/releases/tag/4.57) | 4.56 | 4.57 | RPM、DEB 包版本为 4.57.0-1PGSTY |
+| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15) | 0.1.14 | 0.1.15 | 官方 DEB，RPM 使用同一载荷 |
+| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0) | 1.157.0 | 1.158.0 | 含 victoria-metrics-cluster 和 vmutils。快照创建等写操作改用 POST |
+
+## 2026-12-07 {.update date="2026-12-07"}
+
+12 月 7 日批次共 32 个包已进入本地 APT、YUM 仓库，待发布至 CDN。Stalwart 1.2.3 继续暂缓，待确认 SELv2 分发授权。
+
+| 名称 | 旧版本 | 新版本 | 备注 |
 | --- | --- | --- | --- |
 | [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.50.0) | 0.49.1 | 0.50.0 |  |
 | [barn](https://github.com/pgsty/barn/releases/tag/v1.5.0) | 1.4.0 | 1.5.0 |  |
@@ -18,6 +33,7 @@ weight: 400
 | [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/main/binary-amd64/Packages.gz) | 2.1.333-1 | 2.1.337-1 |  |
 | [cloudflared](https://github.com/cloudflare/cloudflared/releases/tag/2026.12.0) | 2026.11.2 | 2026.12.0 |  |
 | [code](https://update.code.visualstudio.com/api/releases/stable) | 1.148.0 | 1.149.0 |  |
+| [code-server](https://github.com/coder/code-server/releases/tag/v4.149.0) | 4.146.0 | 4.149.0 | 升级至 Code 1.149.0，支持设置 Cookie 有效期 |
 | [codex](https://github.com/openai/codex/releases/tag/rust-v0.174.0) | 0.172.0 | 0.174.0 |  |
 | [crush](https://github.com/charmbracelet/crush/releases/tag/v0.105.0) | 0.104.0 | 0.105.0 |  |
 | [dblab](https://github.com/danvergara/dblab/releases/tag/v0.55.3) | 0.55.2 | 0.55.3 |  |
@@ -27,15 +43,21 @@ weight: 400
 | [k3s](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1) | 1.37.2+k3s1 | 1.37.3+k3s1 |  |
 | [k3s-images](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1) | 1.37.2+k3s1 | 1.37.3+k3s1 | 须配套本批 K3s |
 | [kafka-exporter](https://github.com/danielqsj/kafka_exporter/releases/tag/v1.12.0) | 1.11.0 | 1.12.0 |  |
+| [kes](https://github.com/pgsty/kes/releases/tag/RELEASE.2026-12-07T07-00-00Z) | 20261026000000.0.0 | 20261207070000.0.0 | 更新云 KMS SDK |
+| [mcli](https://github.com/pgsty/mc/releases/tag/RELEASE.2026-12-07T07-00-00Z) | 20261112000000.0.0 | 20261207070000.0.0 | 适配 SILO 20261207 |
 | [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.19.0) | 1.18.0 | 1.19.0 | 双架构源码构建，glibc ≥ 2.28 |
+| [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.5.0) | 3.4.23 | 3.5.0 | 新增 ipmatch() 函数 |
 | [nginx-exporter](https://github.com/nginx/nginx-prometheus-exporter/releases/tag/v1.5.4) | 1.5.3 | 1.5.4 |  |
 | [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest/releases/tag/v4.2.0) | 4.1.0 | 4.2.0 |  |
-| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.291) | 1.4.284 | 1.4.291 |  |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.294) | 1.4.284 | 1.4.294 | 多仓库源代码管理，修复工作树问题 |
 | [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.7.0) | 1.6.1 | 1.7.0 | 优化统计查询，支持两段式 PgBouncer 版本号 |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.9.0) | 1.8.0 | 1.9.0 | 收录 632 个包，旧目录导入前须迁移 ID |
 | [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.8.0) | 1.7.0 | 1.8.0 |  |
 | [pig](https://github.com/pgsty/pig/releases/tag/v1.12.0) | 1.11.0 | 1.12.0 | 支持 PG 19，扩展目录增至 632 项 |
 | [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.7) | 16.6 | 16.7 |  |
-| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.3) | 1.2.1 | 1.2.3 | 暂缓入库，待确认 SELv2 分发授权 |
+| [silo](https://github.com/pgsty/silo/releases/tag/RELEASE.2026-12-07T07-00-00Z) | 20261112000000.0.0 | 20261207070000.0.0 | 内置 Console 2.8.2 和 mcli 20261207 |
+| [silo-console](https://github.com/pgsty/silo-console/releases/tag/v2.8.2) | 2.7.2 | 2.8.2 | 适配 SILO 20261207 的独立控制台 |
+| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.3) | 1.2.1 | 1.2.1 | 1.2.3 暂缓入库，待确认 SELv2 分发授权 |
 | [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14) | 0.1.13 | 0.1.14 | 官方 DEB，RPM 复用其载荷 |
 | [uv](https://github.com/astral-sh/uv/releases/tag/0.13.13) | 0.13.10 | 0.13.13 |  |
 {.wide .expand}

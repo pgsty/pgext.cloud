@@ -8,7 +8,7 @@ categories: ["SEC"]
 packaged: true
 languages: ["C"]
 licenses: ["PostgreSQL"]
-repos: ["MIXED"]
+repos: ["PIGSTY"]
 page_width: full
 ---
 
@@ -41,7 +41,7 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="MIXED" link="/repo/pgsql" >}} | `0.85` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pgcryptokey` | `pgcrypto` |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.85` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pgcryptokey` | `pgcrypto` |
 | **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.85` | {{< bg "19" "pgcryptokey_19" "green" >}} {{< bg "18" "pgcryptokey_18" "green" >}} {{< bg "17" "pgcryptokey_17" "green" >}} {{< bg "16" "pgcryptokey_16" "green" >}} {{< bg "15" "pgcryptokey_15" "green" >}} | `pgcryptokey_$v` | - |
 | **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.85` | {{< bg "19" "postgresql-19-pgcryptokey" "green" >}} {{< bg "18" "postgresql-18-pgcryptokey" "green" >}} {{< bg "17" "postgresql-17-pgcryptokey" "green" >}} {{< bg "16" "postgresql-16-pgcryptokey" "green" >}} {{< bg "15" "postgresql-15-pgcryptokey" "green" >}} | `postgresql-$v-pgcryptokey` | - |
 {.packages .wide .expand}

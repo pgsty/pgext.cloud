@@ -1,24 +1,26 @@
 ---
 title: "pase"
 linkTitle: "pase"
-description: "PostgreSQL 超高维近似最近邻搜索扩展。"
-weight: 101039
+description: "高维向量的近似最近邻索引"
+weight: 1985
 pgext_generated: true
 categories: ["RAG"]
 languages: ["C"]
-licenses: ["Unknown"]
+licenses: ["Apache-2.0"]
 page_width: full
 ---
 
-[**pase**](https://github.com/alipay/PASE) · PostgreSQL 超高维近似最近邻搜索扩展。
+[**pase**](https://github.com/alipay/PASE) · 高维向量的近似最近邻索引
 
 
 ## 概览
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101039** | {{< badge content="pase" link="https://github.com/alipay/PASE" >}} | {{< ext "pase" >}} | `0.0.1` | {{< category "RAG" >}} | {{< license "Unknown" >}} | {{< language "C" >}} |
+| **1985** | {{< badge content="pase" link="https://github.com/alipay/PASE" >}} | {{< ext "pase" >}} | `0.0.1` | {{< category "RAG" >}} | {{< license "Apache-2.0" >}} | {{< language "C" >}} |
 {.wide .expand}
+
+PostgreSQL · 17
 
 
 | **关联** |   |
@@ -33,8 +35,11 @@ page_width: full
 - [已复核 commit 的上游 README](https://github.com/alipay/PASE/blob/eec38006c17af8b00ab65d03132bc2ae1264e947/README.md)
 - [0.0.1 版本 SQL 对象](https://github.com/alipay/PASE/blob/eec38006c17af8b00ab65d03132bc2ae1264e947/pase--0.0.1.sql)
 - [HNSW 实现](https://github.com/alipay/PASE/tree/eec38006c17af8b00ab65d03132bc2ae1264e947/hnsw)
+- [PolarDB 17 源码](https://github.com/polardb/PolarDB-for-PostgreSQL/blob/479fdbb0983a8a53bc6c63247d6dfd266c9794db/external/pase/pase--0.0.1.sql)
 
 `pase` 是用于超高维向量的早期近似最近邻扩展。0.0.1 版本定义可变长 `pase` 查询类型、距离操作符，以及适用于 `float4[]` 和文本向量的 `pase_hnsw` 与 `pase_ivfflat` 索引访问方法。
+
+Pigsty 在 PolarDB 17 的 `polardb-17` 包中提供 `pase` 0.0.1。
 
 ```sql
 CREATE EXTENSION pase;

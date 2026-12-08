@@ -10,9 +10,9 @@ comments: false
 
 | **分类** | **All** | **PGDG** | **PIGSTY** | **CONTRIB** | **MISS** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:---------|--------:|--------:|----------:|-----------:|--------:|--------:|--------:|--------:|--------:|--------:|
-| **ALL** | 632 | 171 | 467 | 73 | 0 | 548 | 624 | 608 | 589 | 558 |
-| **EL** | 631 | 170 | 467 | 73 | 1 | 540 | 623 | 607 | 591 | 562 |
-| **Debian** | 625 | 115 | 437 | 73 | 7 | 543 | 617 | 601 | 585 | 557 |
+| **ALL** | 632 | 170 | 467 | 73 | 0 | 555 | 624 | 613 | 593 | 559 |
+| **EL** | 631 | 169 | 467 | 73 | 1 | 554 | 623 | 612 | 595 | 563 |
+| **Debian** | 625 | 114 | 438 | 73 | 7 | 551 | 617 | 606 | 589 | 558 |
 {.wide .expand}
 
 ## 分类
@@ -404,7 +404,7 @@ comments: false
 | {{< ext "pg_slug_gen" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-d-r" color="blue" >}} | 生成带时间戳的加密安全短标识 |
 | {{< ext "sequential_uuids" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-d-r" color="blue" >}} | 生成连续生成的UUID |
 | {{< ext "typeid" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-d--" color="blue" >}} | PG原生TypeID类型与函数 |
-| {{< ext "snowflake" >}} | {{< pgver "19,18,17,16,15" "r,g,g,g,g" >}} | {{< badge content="--s-d--" color="blue" >}} | Snowflake 风格 64 位 ID 生成与序列工具 |
+| {{< ext "snowflake" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-d--" color="blue" >}} | Snowflake 风格 64 位 ID 生成与序列工具 |
 | {{< ext "topn" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-d--" color="blue" >}} | top-n JSONB 的类型 |
 | {{< ext "quantile" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-d-r" color="blue" >}} | Quantile聚合函数 |
 | {{< ext "lower_quantile" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-d-r" color="blue" >}} | Lower Quantile 聚合函数 |
@@ -631,11 +631,11 @@ comments: false
 | {{< ext "pgtt" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--sLd--" color="blue" >}} | 类似Oracle的全局临时表功能 |
 | {{< ext "session_variable" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-d--" color="blue" >}} | Oracle兼容的会话变量/常量操作函数 |
 | {{< ext "pg_statement_rollback" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--sL---" color="blue" >}} | 在服务端提供类似Oracle/DB2的语句级回滚能力 |
-| {{< ext "ivorysql_ora" >}} | {{< pgver "19,18,17,16,15" "g,g,r,r,r" >}} | {{< badge content="--s-d--" color="blue" >}} | Oracle 兼容扩展 |
-| {{< ext "ora_btree_gin" >}} | {{< pgver "19,18,17,16,15" "g,g,r,r,r" >}} | {{< badge content="--s-dt-" color="blue" >}} | Oracle 数据类型 GIN 索引支持 |
-| {{< ext "ora_btree_gist" >}} | {{< pgver "19,18,17,16,15" "g,g,r,r,r" >}} | {{< badge content="--s-dt-" color="blue" >}} | Oracle 数据类型 GiST 索引支持 |
-| {{< ext "pg_get_functiondef" >}} | {{< pgver "19,18,17,16,15" "g,g,r,r,r" >}} | {{< badge content="--s-dt-" color="blue" >}} | 获取函数定义 |
-| {{< ext "plisql" >}} | {{< pgver "19,18,17,16,15" "g,g,r,r,r" >}} | {{< badge content="--s-dt-" color="blue" >}} | PL/iSQL 过程语言 |
+| {{< ext "ivorysql_ora" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,r" >}} | {{< badge content="--s-d--" color="blue" >}} | Oracle 兼容扩展 |
+| {{< ext "ora_btree_gin" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,r" >}} | {{< badge content="--s-dt-" color="blue" >}} | Oracle 数据类型 GIN 索引支持 |
+| {{< ext "ora_btree_gist" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,r" >}} | {{< badge content="--s-dt-" color="blue" >}} | Oracle 数据类型 GiST 索引支持 |
+| {{< ext "pg_get_functiondef" >}} | {{< pgver "19,18,17,16,15" "g,g,g,r,r" >}} | {{< badge content="--s-dt-" color="blue" >}} | 获取函数定义 |
+| {{< ext "plisql" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-dt-" color="blue" >}} | PL/iSQL 过程语言 |
 | {{< ext "gb18030_2022" >}} | {{< pgver "19,18,17,16,15" "g,g,r,r,r" >}} | {{< badge content="--s-dt-" color="blue" >}} | 支持 GB18030-2022 与 UTF-8 编码转换 |
 | {{< ext "db2fce" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="----d--" color="blue" >}} | 为 PostgreSQL 提供 DB2 兼容函数、类型、操作符与 SYSIBM.SYSDUMMY1。 |
 | {{< ext "plpgsql_wrap" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-d--" color="blue" >}} | Oracle WRAP 等价的 PL/pgSQL 语言处理器，以 AES-256-GCM 加密存储过程源码。 |
@@ -645,10 +645,10 @@ comments: false
 | {{< ext "pg_dbms_job" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--sLd--" color="blue" >}} | 添加 Oracle DBMS_JOB 兼容性支持的扩展 |
 | {{< ext "pg_dbms_errlog" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--sLd--" color="blue" >}} | 模仿 Oracle DBMS_ERRLOG 模块来记录特定表的DML错误 |
 | {{< ext "pg_utl_smtp" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="----d--" color="blue" >}} | Oracle UTL_SMTP 兼容扩展（基于 plperlu） |
-| {{< ext "babelfishpg_common" >}} | {{< pgver "19,18,17,16,15" "r,g,g,r,r" >}} | {{< badge content="--s-d-r" color="blue" >}} | SQL Server 数据类型兼容扩展 |
-| {{< ext "babelfishpg_tsql" >}} | {{< pgver "19,18,17,16,15" "r,g,g,r,r" >}} | {{< badge content="--s-d-r" color="blue" >}} | SQL Server SQL语法兼容性扩展 |
-| {{< ext "babelfishpg_tds" >}} | {{< pgver "19,18,17,16,15" "r,g,g,r,r" >}} | {{< badge content="--sLd-r" color="blue" >}} | SQL Server TDS线缆协议兼容扩展 |
-| {{< ext "babelfishpg_money" >}} | {{< pgver "19,18,17,16,15" "r,g,g,r,r" >}} | {{< badge content="--s-d--" color="blue" >}} | SQL Server 货币数据类型兼容扩展 |
+| {{< ext "babelfishpg_common" >}} | {{< pgver "19,18,17,16,15" "g,g,g,r,r" >}} | {{< badge content="--s-d-r" color="blue" >}} | SQL Server 数据类型兼容扩展 |
+| {{< ext "babelfishpg_tsql" >}} | {{< pgver "19,18,17,16,15" "g,g,g,r,r" >}} | {{< badge content="--s-d-r" color="blue" >}} | SQL Server SQL语法兼容性扩展 |
+| {{< ext "babelfishpg_tds" >}} | {{< pgver "19,18,17,16,15" "g,g,g,r,r" >}} | {{< badge content="--sLd-r" color="blue" >}} | SQL Server TDS线缆协议兼容扩展 |
+| {{< ext "babelfishpg_money" >}} | {{< pgver "19,18,17,16,15" "g,g,g,r,r" >}} | {{< badge content="--s-d--" color="blue" >}} | SQL Server 货币数据类型兼容扩展 |
 | {{< ext "pgmemcache" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-d-r" color="blue" >}} | 为PG提供memcached兼容接口 |
 | {{< ext "aux_mysql" >}} | {{< pgver "19,18,17,16,15" "g,r,r,r,r" >}} | {{< badge content="--sLd--" color="blue" >}} | MySQL兼容辅助扩展模块 |
 | {{< ext "pgs3" >}} | {{< pgver "19,18,17,16,15" "g,g,g,r,r" >}} | {{< badge content="--sLd--" color="blue" >}} | 在 PostgreSQL 内实现的 S3 兼容对象存储端点 |
@@ -661,8 +661,8 @@ comments: false
 | {{< ext "pg_failover_slots" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--sL--r" color="blue" >}} | 在Failover过程中保留复制槽 |
 | {{< ext "db_migrator" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="----d-r" color="blue" >}} | 使用FDW从其他DBMS迁移到PostgreSQL |
 | {{< ext "pgactive" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="-bsLd--" color="blue" >}} | PostgreSQL多主逻辑复制 |
-| {{< ext "spock" >}} | {{< pgver "19,18,17,16,15" "r,g,g,g,g" >}} | {{< badge content="-bsLd--" color="blue" >}} | PostgreSQL 多主逻辑复制扩展 |
-| {{< ext "lolor" >}} | {{< pgver "19,18,17,16,15" "r,g,g,g,g" >}} | {{< badge content="--s-dt-" color="blue" >}} | 让 PostgreSQL 大对象兼容逻辑复制的扩展 |
+| {{< ext "spock" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="-bsLd--" color="blue" >}} | PostgreSQL 多主逻辑复制扩展 |
+| {{< ext "lolor" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-dt-" color="blue" >}} | 让 PostgreSQL 大对象兼容逻辑复制的扩展 |
 | {{< ext "pgclone" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--sLd--" color="blue" >}} | 在不同环境间克隆 PostgreSQL 数据库、模式、表和函数 |
 | {{< ext "pgmqtt" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--sLd--" color="blue" >}} | PostgreSQL 的 CDC 到 MQTT 代理扩展 |
 | {{< ext "wal2json" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s----" color="blue" >}} | 用逻辑解码捕获 JSON 格式的 CDC 变更 |

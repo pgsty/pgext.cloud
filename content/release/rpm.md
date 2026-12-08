@@ -6,6 +6,56 @@ weight: 200
 
 Check [PGSQL Repo](/repo/pgsql) to learn how to use the PGSQL YUM repo.
 
+## 2026-12-08 {.update date="2026-12-08"}
+
+Pigsty supplies these PostgreSQL 19 packages on EL9 and EL10 for x86_64 and aarch64. Each entry is the first build for these coordinates.
+
+| Name | Old | New | Comment |
+| :--- | :---: | :---: | :--- |
+| jsquery | - | 1.2-1 | PG19 gap build from upstream commit f43eabd. |
+| pllua | - | 2.0.12-1 | Adds PG19 for pllua, plluau and both hstore transforms. |
+| plprofiler | - | 4.2.5-1 | PG19 gap build with the upstream shared memory API fix. |
+| pg_failover_slots | - | 1.2.1-2 | PG19 gap build with replication slot API changes from upstream PR 68. |
+
+## 2026-12-07 {.update date="2026-12-07"}
+
+Extensions cover both architectures on EL8, EL9 and EL10, with stock PostgreSQL through PG18 on EL8. Kernels cover both architectures on EL9 and EL10.
+
+| Name | Old | New | Comment |
+| :--- | :---: | :---: | :--- |
+| pg_agent_gate | 0.4.4 | 0.4.5 | PG18–19. |
+| pg_cardano | 1.2.1 | 1.2.3 | PG15–19. |
+| pg_local_cache | 3.1.0 | 3.1.1 | PG15–19. |
+| mobilitydb | 1.3.2 | 1.3.3 | PG15–19. Includes mobilitydb_datagen. Upstream provides no datagen SQL upgrade script from 1.3.2 to 1.3.3. |
+| pg_fts | 1.18.5 | 1.18.6 | PG17–19. |
+| pg_tre | 4.6.6 | 4.6.7 | PG17–19. |
+| pg_living_assertions | 0.5.11 | 0.5.12 | PG15–19. |
+| pg_grammar_guard | 0.4.10 | 0.5.0 | PG15–19. |
+| pg_promise_guard | 0.2.11 | 0.2.12 | PG15–19. |
+| pg_plan_guard | 1.1.12 | 1.2.0 | PG19. |
+| ivorysql-15 | - | 2.3-1 | PostgreSQL 15.3 (IvorySQL 2.3) — includes PL/iSQL and orafce 3.18. |
+| ivorysql-16 | - | 3.4-1 | PostgreSQL 16.4 (IvorySQL 3.4) |
+| ivorysql-17 | - | 4.6-1 | PostgreSQL 17.6 (IvorySQL 4.6) |
+| ivorysql-18 | 5.6-1 | 5.6-2 | PostgreSQL 18.6 (IvorySQL 5.6) |
+| ivorysql-19 | 6.0-1 | 6.0-2 | PostgreSQL 19.0 (IvorySQL 6.0) |
+| babelfish-17 | 5.7.0-1 | 5.7.0-2 | PostgreSQL 17.11 (Babelfish 5.7.0) |
+| babelfish-18 | 6.2.0-2 | 6.2.0-3 | PostgreSQL 18.6 (Babelfish 6.2.0) |
+| babelfish-19 | - | 7.0.0~alpha1-1 | PostgreSQL 19.0 (Babelfish 7.0.0-alpha1) — PGSTY development port. |
+| pgedge-19 | - | 19.0-1 | PostgreSQL 19.0 (pgEdge 5.0.15) |
+| orioledb-16 | 1.10.3-1 | 1.10.3-2 | PostgreSQL 16.15 (OrioleDB 1.10.3) |
+| orioledb-17 | 1.10.3-1 | 1.10.3-2 | PostgreSQL 17.11 (OrioleDB 1.10.3) |
+| orioledb-18 | 1.10.3-1 | 1.10.3-2 | PostgreSQL 18.6 (OrioleDB 1.10.3) |
+| pgtde-18 | 18.7-1 | 18.7-2 | PostgreSQL 18.7 (Percona Server for PostgreSQL 18.7.1) |
+| pgtde-18-contrib | 18.7-1 | 18.7-2 | Companion modules for PostgreSQL 18.7 (Percona Server for PostgreSQL 18.7.1). |
+| pgtde-19 | 19.0-1 | 19.0-2 | PostgreSQL 19.0 (Percona Server for PostgreSQL 19.0.1) |
+| pgtde-19-contrib | 19.0-1 | 19.0-2 | Companion modules for PostgreSQL 19.0 (Percona Server for PostgreSQL 19.0.1). |
+| openhalodb-19 | 19.0.0-1 | 19.0.0-2 | PostgreSQL 19.0 (openHalo 19.0.0) |
+| mimus-19 | - | 19.0.1-1 | PostgreSQL 19.0 (Mimus 19.0.1) |
+| mimus-19-contrib | - | 19.0.1-1 | Companion modules for PostgreSQL 19.0 (Mimus 19.0.1). |
+| mimus-19-devel | - | 19.0.1-1 | Development headers and SDK for PostgreSQL 19.0 (Mimus 19.0.1). |
+| polardb-17 | 17.12.1.0-1 | 17.12.1.0-2 | PostgreSQL 17.12 (PolarDB 17.12.1.0) |
+{.wide .expand}
+
 ## 2026-12-05 {.update date="2026-12-05"}
 
 Rocky Linux 8, 9 and 10 on both architectures. EL8 provides stock PostgreSQL through PG18. The new PG19 IvorySQL kernel is independent. pg_lake and pg_stat_ch require EL9 or later.

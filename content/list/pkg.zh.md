@@ -12,9 +12,9 @@ comments: false
 
 | **分类** | **All** | **PGDG** | **PIGSTY** | **CONTRIB** | **MISS** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:---------|--------:|--------:|----------:|-----------:|--------:|--------:|--------:|--------:|--------:|--------:|
-| **ALL** | 462 | 158 | 378 | 0 | 0 | 425 | 458 | 449 | 432 | 411 |
-| **EL** | 461 | 157 | 378 | 0 | 64 | 420 | 457 | 448 | 433 | 414 |
-| **Debian** | 455 | 103 | 352 | 0 | 70 | 420 | 451 | 442 | 427 | 409 |
+| **ALL** | 462 | 157 | 378 | 0 | 0 | 429 | 458 | 450 | 433 | 411 |
+| **EL** | 461 | 156 | 378 | 0 | 64 | 428 | 457 | 449 | 434 | 414 |
+| **Debian** | 455 | 102 | 353 | 0 | 70 | 425 | 451 | 443 | 428 | 409 |
 {.wide .expand}
 
 ## 分类
@@ -74,7 +74,7 @@ comments: false
 | {{< ext "pg_eviltransform" >}} | `0.0.9` | {{< badge content="Link" link="https://github.com/aiyou178/pg_eviltransform" >}} | {{< category "GIS" >}} | `pg_eviltransform_$v` | `postgresql-$v-eviltransform` |
 | {{< ext "pg_geohash" >}} | `1.0` | {{< badge content="Link" link="https://github.com/jistok/pg_geohash" >}} | {{< category "GIS" >}} | `pg_geohash_$v` | `postgresql-$v-pg-geohash` |
 | {{< ext "pghydro" >}} | `6.6` | {{< badge content="Link" link="https://github.com/pghydro/pghydro" >}} | {{< category "GIS" >}} | `pghydro_$v` | `postgresql-$v-pghydro` |
-| {{< ext "mobilitydb" >}} | `1.3.2` | {{< badge content="Link" link="https://github.com/MobilityDB/MobilityDB" >}} | {{< category "GIS" >}} | `mobilitydb_$v` | `postgresql-$v-mobilitydb` |
+| {{< ext "mobilitydb" >}} | `1.3.3` | {{< badge content="Link" link="https://github.com/MobilityDB/MobilityDB" >}} | {{< category "GIS" >}} | `mobilitydb_$v` | `postgresql-$v-mobilitydb` |
 | {{< ext "tzf" "pg_tzf" >}} | `0.4.0` | {{< badge content="Link" link="https://github.com/ringsaturn/pg-tzf" >}} | {{< category "GIS" >}} | `pg_tzf_$v` | `postgresql-$v-tzf` |
 | {{< ext "earthdistance" >}} | `1.2` | {{< badge content="Link" link="https://www.postgresql.org/docs/current/earthdistance.html" >}} | {{< category "GIS" >}} | `postgresql$v-contrib` | `postgresql-$v` |
 | {{< ext "qdgc" >}} | `0.1.0` | {{< badge content="Link" link="https://pgxn.org/dist/qdgc/0.1.0/" >}} | {{< category "GIS" >}} | `qdgc_$v` | `postgresql-$v-qdgc` |
@@ -88,7 +88,7 @@ comments: false
 | {{< ext "pg_summarize" >}} | `0.0.1` | {{< badge content="Link" link="https://github.com/HexaCluster/pg_summarize" >}} | {{< category "RAG" >}} | `pg_summarize_$v` | `postgresql-$v-pg-summarize` |
 | {{< ext "pg_tiktoken" >}} | `0.0.1` | {{< badge content="Link" link="https://github.com/kelvich/pg_tiktoken" >}} | {{< category "RAG" >}} | `pg_tiktoken_$v` | `postgresql-$v-pg-tiktoken` |
 | {{< ext "pg_tiktoken_c" >}} | `1.1` | {{< badge content="Link" link="https://github.com/relytcloud/pg_tiktoken_c" >}} | {{< category "RAG" >}} | `pg_tiktoken_c_$v` | `postgresql-$v-pg-tiktoken-c` |
-| {{< ext "pg_grammar_guard" >}} | `0.4.10` | {{< badge content="Link" link="https://github.com/Manuelreyesbravo/pg_grammar_guard" >}} | {{< category "RAG" >}} | `pg_grammar_guard_$v` | `postgresql-$v-pg-grammar-guard` |
+| {{< ext "pg_grammar_guard" >}} | `0.5.0` | {{< badge content="Link" link="https://github.com/Manuelreyesbravo/pg_grammar_guard" >}} | {{< category "RAG" >}} | `pg_grammar_guard_$v` | `postgresql-$v-pg-grammar-guard` |
 | {{< ext "jev" >}} | `0.2.1` | {{< badge content="Link" link="https://github.com/realZachi/pg-jev" >}} | {{< category "RAG" >}} | `jev_$v` | `postgresql-$v-jev` |
 | {{< ext "pg4ml" >}} | `2.0` | {{< badge content="Link" link="https://gitee.com/guotiecheng/plpgsql_pg4ml" >}} | {{< category "RAG" >}} | `pg4ml_$v` | `postgresql-$v-pg4ml` |
 | {{< ext "pgml" >}} | `2.10.0` | {{< badge content="Link" link="https://github.com/postgresml/postgresml" >}} | {{< category "RAG" >}} | `pgml_$v` | `postgresql-$v-pgml` |
@@ -105,11 +105,11 @@ comments: false
 | {{< ext "vchord_bm25" >}} | `1.3.0` | {{< badge content="Link" link="https://vchord.pgsty.com/docs/bm25/" >}} | {{< category "FTS" >}} | `vchord_bm25_$v` | `postgresql-$v-vchord-bm25` |
 | {{< ext "pg_tokenizer" >}} | `1.3.0` | {{< badge content="Link" link="https://vchord.pgsty.com/docs/tokenizer" >}} | {{< category "FTS" >}} | `pg_tokenizer_$v` | `postgresql-$v-pg-tokenizer` |
 | {{< ext "biscuit" "pg_biscuit" >}} | `3.1.1` | {{< badge content="Link" link="https://github.com/CrystallineCore/Biscuit" >}} | {{< category "FTS" >}} | `biscuit_$v` | `postgresql-$v-biscuit` |
-| {{< ext "pg_textsearch" >}} | `1.6.0` | {{< badge content="Link" link="https://github.com/timescale/pg_textsearch" >}} | {{< category "FTS" >}} | `pg_textsearch_$v` | `postgresql-$v-textsearch` |
+| {{< ext "pg_textsearch" >}} | `1.6.1` | {{< badge content="Link" link="https://github.com/timescale/pg_textsearch" >}} | {{< category "FTS" >}} | `pg_textsearch_$v` | `postgresql-$v-textsearch` |
 | {{< ext "pg_pinyin" >}} | `0.0.10` | {{< badge content="Link" link="https://github.com/aiyou178/pg_pinyin" >}} | {{< category "FTS" >}} | `pg_pinyin_$v` | `postgresql-$v-pinyin` |
 | {{< ext "pg_kazsearch" >}} | `2.3.0` | {{< badge content="Link" link="https://github.com/darkhanakh/pg-kazsearch" >}} | {{< category "FTS" >}} | `pg_kazsearch_$v` | `postgresql-$v-pg-kazsearch` |
 | {{< ext "psql_bm25s" >}} | `0.4.14` | {{< badge content="Link" link="https://github.com/Intelligent-Internet/Evoke" >}} | {{< category "FTS" >}} | `psql_bm25s_$v` | `postgresql-$v-psql-bm25s` |
-| {{< ext "pg_fts" >}} | `1.18.5` | {{< badge content="Link" link="https://codeberg.org/gregburd/pg_fts" >}} | {{< category "FTS" >}} | `pg_fts_$v` | `postgresql-$v-pg-fts` |
+| {{< ext "pg_fts" >}} | `1.18.6` | {{< badge content="Link" link="https://codeberg.org/gregburd/pg_fts" >}} | {{< category "FTS" >}} | `pg_fts_$v` | `postgresql-$v-pg-fts` |
 | {{< ext "pg_cjk_parser" >}} | `0.1.0` | {{< badge content="Link" link="https://github.com/huangjimmy/pg_cjk_parser" >}} | {{< category "FTS" >}} | `pg_cjk_parser_$v` | `postgresql-$v-pg-cjk-parser` |
 | {{< ext "pg_jieba" >}} | `1.1.0` | {{< badge content="Link" link="https://github.com/jaiminpan/pg_jieba" >}} | {{< category "FTS" >}} | `pg_jieba_$v` | `postgresql-$v-pg-jieba` |
 | {{< ext "acdat" >}} | `0.1.1` | {{< badge content="Link" link="https://github.com/pgsty/acdat" >}} | {{< category "FTS" >}} | `acdat_$v` | `postgresql-$v-acdat` |
@@ -119,7 +119,7 @@ comments: false
 | {{< ext "pg_icu_parser" >}} | `1.0` | {{< badge content="Link" link="https://github.com/IgKh/pg_icu_parser" >}} | {{< category "FTS" >}} | `pg_icu_parser_$v` | `postgresql-$v-pg-icu-parser` |
 | {{< ext "tin" "lead" >}} | `1.0.6` | {{< badge content="Link" link="https://github.com/planetscale/lead" >}} | {{< category "FTS" >}} | `lead_$v` | `postgresql-$v-lead` |
 | {{< ext "stannum" >}} | `0.1.0` | {{< badge content="Link" link="https://github.com/TeamSpringbird/stannum" >}} | {{< category "FTS" >}} | `stannum_$v` | `postgresql-$v-stannum` |
-| {{< ext "pg_tre" >}} | `4.6.6` | {{< badge content="Link" link="https://codeberg.org/gregburd/pg_tre" >}} | {{< category "FTS" >}} | `pg_tre_$v` | `postgresql-$v-pg-tre` |
+| {{< ext "pg_tre" >}} | `4.6.7` | {{< badge content="Link" link="https://codeberg.org/gregburd/pg_tre" >}} | {{< category "FTS" >}} | `pg_tre_$v` | `postgresql-$v-pg-tre` |
 | {{< ext "fuzzystrmatch" >}} | `1.2` | {{< badge content="Link" link="https://www.postgresql.org/docs/current/fuzzystrmatch.html" >}} | {{< category "FTS" >}} | `postgresql$v-contrib` | `postgresql-$v` |
 | {{< ext "pg_trgm" >}} | `1.6` | {{< badge content="Link" link="https://www.postgresql.org/docs/current/pgtrgm.html" >}} | {{< category "FTS" >}} | `postgresql$v-contrib` | `postgresql-$v` |
 | {{< ext "citus" >}} | `15.0.0` | {{< badge content="Link" link="https://github.com/citusdata/citus" >}} | {{< category "OLAP" >}} | `citus_$v` | `postgresql-$v-citus` |
@@ -175,11 +175,11 @@ comments: false
 | {{< ext "pg_trickle" >}} | `0.108.3` | {{< badge content="Link" link="https://github.com/trickle-labs/pg-trickle" >}} | {{< category "FEAT" >}} | `pg_trickle_$v` | `postgresql-$v-pg-trickle` |
 | {{< ext "pg_durable" >}} | `0.2.9` | {{< badge content="Link" link="https://github.com/microsoft/pg_durable" >}} | {{< category "FEAT" >}} | `pg_durable_$v` | `postgresql-$v-pg-durable` |
 | {{< ext "pg_disorder" >}} | `0.1.0` | {{< badge content="Link" link="https://github.com/viralpraxis/pg_disorder" >}} | {{< category "FEAT" >}} | `pg_disorder_$v` | `postgresql-$v-pg-disorder` |
-| {{< ext "pg_local_cache" >}} | `3.1.0` | {{< badge content="Link" link="https://github.com/profundium/pg_local_cache" >}} | {{< category "FEAT" >}} | `pg_local_cache_$v` | `postgresql-$v-pg-local-cache` |
+| {{< ext "pg_local_cache" >}} | `3.1.1` | {{< badge content="Link" link="https://github.com/profundium/pg_local_cache" >}} | {{< category "FEAT" >}} | `pg_local_cache_$v` | `postgresql-$v-pg-local-cache` |
 | {{< ext "pg_kv" >}} | `0.1.0` | {{< badge content="Link" link="https://github.com/Murat7Ay/pg_kv" >}} | {{< category "FEAT" >}} | `pg_kv_$v` | `postgresql-$v-pg-kv` |
 | {{< ext "provsql" >}} | `1.14.1` | {{< badge content="Link" link="https://github.com/PierreSenellart/provsql" >}} | {{< category "FEAT" >}} | `provsql_$v` | `postgresql-$v-provsql` |
 | {{< ext "orioledb" >}} | `1.10` | {{< badge content="Link" link="https://github.com/orioledb/orioledb" >}} | {{< category "FEAT" >}} | `orioledb-$v` | `orioledb-$v` |
-| {{< ext "pg_cardano" >}} | `1.2.1` | {{< badge content="Link" link="https://github.com/cardano-community/pg_cardano" >}} | {{< category "FEAT" >}} | `pg_cardano_$v` | `postgresql-$v-pg-cardano` |
+| {{< ext "pg_cardano" >}} | `1.2.3` | {{< badge content="Link" link="https://github.com/cardano-community/pg_cardano" >}} | {{< category "FEAT" >}} | `pg_cardano_$v` | `postgresql-$v-pg-cardano` |
 | {{< ext "rdkit" >}} | `202609.3` | {{< badge content="Link" link="https://github.com/rdkit/rdkit" >}} | {{< category "FEAT" >}} | `rdkit_$v` | `postgresql-$v-rdkit` |
 | {{< ext "omni" "omnigres" >}} | `0.2.14` | {{< badge content="Link" link="https://github.com/omnigres/omnigres" >}} | {{< category "FEAT" >}} | `omnigres_$v` | `postgresql-$v-omnigres` |
 | {{< ext "pg_mentat" >}} | `1.22.0` | {{< badge content="Link" link="https://codeberg.org/gregburd/mentat" >}} | {{< category "FEAT" >}} | `pg_mentat_$v` | `postgresql-$v-pg-mentat` |
@@ -393,8 +393,8 @@ comments: false
 | {{< ext "online_advisor" >}} | `1.0` | {{< badge content="Link" link="https://github.com/knizhnik/online_advisor" >}} | {{< category "ADMIN" >}} | `online_advisor_$v` | `postgresql-$v-online-advisor` |
 | {{< ext "pg_column_tetris" >}} | `0.1.0` | {{< badge content="Link" link="https://github.com/rogerwelin/pg_column_tetris" >}} | {{< category "ADMIN" >}} | `pg_column_tetris_$v` | `postgresql-$v-pg-column-tetris` |
 | {{< ext "cat_tools" >}} | `0.4.0` | {{< badge content="Link" link="https://github.com/Postgres-Extensions/cat_tools" >}} | {{< category "ADMIN" >}} | `cat_tools_$v` | `postgresql-$v-cat-tools` |
-| {{< ext "pg_living_assertions" >}} | `0.5.11` | {{< badge content="Link" link="https://github.com/Manuelreyesbravo/pg_living_assertions" >}} | {{< category "ADMIN" >}} | `pg_living_assertions_$v` | `postgresql-$v-pg-living-assertions` |
-| {{< ext "pg_promise_guard" >}} | `0.2.11` | {{< badge content="Link" link="https://github.com/Manuelreyesbravo/pg_promise_guard" >}} | {{< category "ADMIN" >}} | `pg_promise_guard_$v` | `postgresql-$v-pg-promise-guard` |
+| {{< ext "pg_living_assertions" >}} | `0.5.12` | {{< badge content="Link" link="https://github.com/Manuelreyesbravo/pg_living_assertions" >}} | {{< category "ADMIN" >}} | `pg_living_assertions_$v` | `postgresql-$v-pg-living-assertions` |
+| {{< ext "pg_promise_guard" >}} | `0.2.12` | {{< badge content="Link" link="https://github.com/Manuelreyesbravo/pg_promise_guard" >}} | {{< category "ADMIN" >}} | `pg_promise_guard_$v` | `postgresql-$v-pg-promise-guard` |
 | {{< ext "pg_savior" >}} | `0.1.0` | {{< badge content="Link" link="https://github.com/viggy28/pg_savior" >}} | {{< category "ADMIN" >}} | `pg_savior_$v` | `postgresql-$v-pg-savior` |
 | {{< ext "pg_circuit" >}} | `0.1.0` | {{< badge content="Link" link="https://github.com/PG-Circuit/pg-circuit" >}} | {{< category "ADMIN" >}} | `pg_circuit_$v` | `postgresql-$v-pg-circuit` |
 | {{< ext "safeupdate" >}} | `1.7` | {{< badge content="Link" link="https://github.com/eradman/pg-safeupdate" >}} | {{< category "ADMIN" >}} | `safeupdate_$v` | `postgresql-$v-pg-safeupdate` |
@@ -422,7 +422,7 @@ comments: false
 | {{< ext "pgmonitor" >}} | `2.2.0` | {{< badge content="Link" link="https://github.com/CrunchyData/pgmonitor-extension" >}} | {{< category "STAT" >}} | `pgmonitor_$v` | `postgresql-$v-pgmonitor` |
 | {{< ext "pgtelemetry" >}} | `1.7` | {{< badge content="Link" link="https://github.com/adjust/pg-telemetry" >}} | {{< category "STAT" >}} | `pgtelemetry_$v` | `postgresql-$v-pgtelemetry` |
 | {{< ext "pg_statviz" >}} | `1.2` | {{< badge content="Link" link="https://github.com/vyruss/pg_statviz" >}} | {{< category "STAT" >}} | `pg_statviz_extension_$v` | `postgresql-$v-statviz` |
-| {{< ext "pg_plan_guard" >}} | `1.1.12` | {{< badge content="Link" link="https://github.com/Manuelreyesbravo/pg_plan_guard" >}} | {{< category "STAT" >}} | `pg_plan_guard_$v` | `postgresql-$v-pg-plan-guard` |
+| {{< ext "pg_plan_guard" >}} | `1.2.0` | {{< badge content="Link" link="https://github.com/Manuelreyesbravo/pg_plan_guard" >}} | {{< category "STAT" >}} | `pg_plan_guard_$v` | `postgresql-$v-pg-plan-guard` |
 | {{< ext "pg_show_plans" >}} | `2.1.8` | {{< badge content="Link" link="https://github.com/cybertec-postgresql/pg_show_plans" >}} | {{< category "STAT" >}} | `pg_show_plans_$v` | `postgresql-$v-show-plans` |
 | {{< ext "pg_stat_kcache" >}} | `2.3.2` | {{< badge content="Link" link="https://github.com/powa-team/pg_stat_kcache" >}} | {{< category "STAT" >}} | `pg_stat_kcache_$v` | `postgresql-$v-pg-stat-kcache` |
 | {{< ext "pg_rusage" >}} | `1.0` | {{< badge content="Link" link="https://github.com/michaelpq/pg_plugins/tree/ae57c1f3df697fb942f4576f873a655187193ace/pg_rusage" >}} | {{< category "STAT" >}} | `pg_rusage_$v` | `postgresql-$v-pg-rusage` |
@@ -495,7 +495,7 @@ comments: false
 | {{< ext "block_copy_command" >}} | `0.1.5` | {{< badge content="Link" link="https://github.com/rustwizard/block_copy_command" >}} | {{< category "SEC" >}} | `block_copy_command_$v` | `postgresql-$v-block-copy-command` |
 | {{< ext "pg_policy" >}} | `0.1.0` | {{< badge content="Link" link="https://github.com/rahiakil/pg-policy" >}} | {{< category "SEC" >}} | `pg_policy_$v` | `postgresql-$v-pg-policy` |
 | {{< ext "pg_kpart" >}} | `2.0` | {{< badge content="Link" link="https://github.com/hexacluster/pg_kpart" >}} | {{< category "SEC" >}} | `pg_kpart_$v` | `postgresql-$v-pg-kpart` |
-| {{< ext "pg_agent_gate" >}} | `0.4.4` | {{< badge content="Link" link="https://github.com/Manuelreyesbravo/pg_agent_gate" >}} | {{< category "SEC" >}} | `pg_agent_gate_$v` | `postgresql-$v-pg-agent-gate` |
+| {{< ext "pg_agent_gate" >}} | `0.4.5` | {{< badge content="Link" link="https://github.com/Manuelreyesbravo/pg_agent_gate" >}} | {{< category "SEC" >}} | `pg_agent_gate_$v` | `postgresql-$v-pg-agent-gate` |
 | {{< ext "pg_tde" >}} | `2.3.0` | {{< badge content="Link" link="https://github.com/percona/pg_tde" >}} | {{< category "SEC" >}} | `pgtde-$v` | `pgtde-$v` |
 | {{< ext "pg_vault_tde" >}} | `1.7.2` | {{< badge content="Link" link="https://github.com/labmiriade/pg_vault_tde" >}} | {{< category "SEC" >}} | `pg_vault_tde_$v` | `postgresql-$v-pg-vault-tde` |
 | {{< ext "sepgsql" >}} | `-` | {{< badge content="Link" link="https://www.postgresql.org/docs/current/sepgsql.html" >}} | {{< category "SEC" >}} | `postgresql$v-contrib` | `postgresql-$v` |
@@ -544,7 +544,7 @@ comments: false
 | {{< ext "pg_dbms_job" >}} | `2.1.0` | {{< badge content="Link" link="https://github.com/HexaCluster/pg_dbms_job" >}} | {{< category "SIM" >}} | `pg_dbms_job_$v` | `postgresql-$v-pg-dbms-job` |
 | {{< ext "pg_dbms_errlog" >}} | `2.4` | {{< badge content="Link" link="https://github.com/HexaCluster/pg_dbms_errlog" >}} | {{< category "SIM" >}} | `pg_dbms_errlog_$v` | `postgresql-$v-pg-dbms-errlog` |
 | {{< ext "pg_utl_smtp" >}} | `2.0.0` | {{< badge content="Link" link="https://github.com/hexacluster/pg_utl_smtp" >}} | {{< category "SIM" >}} | `pg_utl_smtp_$v` | `postgresql-$v-utl-smtp` |
-| {{< ext "babelfishpg_common" "babelfish" >}} | `6.2.0` | {{< badge content="Link" link="https://babelfishpg.org/" >}} | {{< category "SIM" >}} | `babelfish-$v` | `babelfish-$v` |
+| {{< ext "babelfishpg_common" "babelfish" >}} | `7.0.0` | {{< badge content="Link" link="https://babelfishpg.org/" >}} | {{< category "SIM" >}} | `babelfish-$v` | `babelfish-$v` |
 | {{< ext "pgmemcache" >}} | `2.3.0` | {{< badge content="Link" link="https://github.com/ohmu/pgmemcache" >}} | {{< category "SIM" >}} | `pgmemcache_$v` | `postgresql-$v-pgmemcache` |
 | {{< ext "aux_mysql" "openhalo" >}} | `2.0` | {{< badge content="Link" link="https://github.com/pgsty/openhalo" >}} | {{< category "SIM" >}} | `openhalodb-19` | `openhalodb-19` |
 | {{< ext "pgs3" >}} | `0.1.2` | {{< badge content="Link" link="https://github.com/pgsty/pgs3" >}} | {{< category "SIM" >}} | `pgs3_$v` | `postgresql-$v-pgs3` |

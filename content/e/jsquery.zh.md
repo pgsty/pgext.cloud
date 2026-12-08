@@ -39,7 +39,7 @@ page_width: full
 | 类型 | 仓库 | 版本 | 兼容的 PostgreSQL 大版本 | 包名模式 | 依赖 |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
 | **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `1.2` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `jsquery` | - |
-| **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `1.2` | {{< bg "19" "jsquery_19" "red" >}} {{< bg "18" "jsquery_18" "green" >}} {{< bg "17" "jsquery_17" "green" >}} {{< bg "16" "jsquery_16" "green" >}} {{< bg "15" "jsquery_15" "green" >}} | `jsquery_$v` | - |
+| **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `1.2` | {{< bg "19" "jsquery_19" "green" >}} {{< bg "18" "jsquery_18" "green" >}} {{< bg "17" "jsquery_17" "green" >}} {{< bg "16" "jsquery_16" "green" >}} {{< bg "15" "jsquery_15" "green" >}} | `jsquery_$v` | - |
 | **DEB** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `1.2` | {{< bg "19" "postgresql-19-jsquery" "green" >}} {{< bg "18" "postgresql-18-jsquery" "green" >}} {{< bg "17" "postgresql-17-jsquery" "green" >}} {{< bg "16" "postgresql-16-jsquery" "green" >}} {{< bg "15" "postgresql-15-jsquery" "green" >}} | `postgresql-$v-jsquery` | - |
 {.packages .wide .expand}
 
@@ -48,10 +48,10 @@ page_width: full
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
 | {{< os "el8.x86_64" >}} | {{< bg "N/A" "jsquery_19 : N/A 0" "gray" >}} | {{< bg "PGDG 1.2" "jsquery_18 : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_17 : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_16 : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_15 : AVAIL 2" "blue" >}} |
 | {{< os "el8.aarch64" >}} | {{< bg "N/A" "jsquery_19 : N/A 0" "gray" >}} | {{< bg "PGDG 1.2" "jsquery_18 : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_17 : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_16 : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_15 : AVAIL 2" "blue" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "MISS" "jsquery_19 : MISS 0" "red" >}} | {{< bg "PGDG 1.2" "jsquery_18 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_17 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_16 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_15 : AVAIL 5" "blue" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "MISS" "jsquery_19 : MISS 0" "red" >}} | {{< bg "PGDG 1.2" "jsquery_18 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_17 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_16 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_15 : AVAIL 5" "blue" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "MISS" "jsquery_19 : MISS 0" "red" >}} | {{< bg "PGDG 1.2" "jsquery_18 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_17 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_16 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_15 : AVAIL 5" "blue" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "MISS" "jsquery_19 : MISS 0" "red" >}} | {{< bg "PGDG 1.2" "jsquery_18 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_17 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_16 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_15 : AVAIL 5" "blue" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.2" "jsquery_19 : AVAIL 1" "green" >}} | {{< bg "PGDG 1.2" "jsquery_18 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_17 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_16 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_15 : AVAIL 5" "blue" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.2" "jsquery_19 : AVAIL 1" "green" >}} | {{< bg "PGDG 1.2" "jsquery_18 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_17 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_16 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_15 : AVAIL 5" "blue" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.2" "jsquery_19 : AVAIL 1" "green" >}} | {{< bg "PGDG 1.2" "jsquery_18 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_17 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_16 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_15 : AVAIL 5" "blue" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.2" "jsquery_19 : AVAIL 1" "green" >}} | {{< bg "PGDG 1.2" "jsquery_18 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_17 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_16 : AVAIL 5" "blue" >}} | {{< bg "PGDG 1.2" "jsquery_15 : AVAIL 5" "blue" >}} |
 | {{< os "d12.x86_64" >}} | {{< bg "PGDG 1.2" "postgresql-19-jsquery : AVAIL 1" "blue" >}} | {{< bg "PGDG 1.2" "postgresql-18-jsquery : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.2" "postgresql-17-jsquery : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.2" "postgresql-16-jsquery : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.2" "postgresql-15-jsquery : AVAIL 3" "blue" >}} |
 | {{< os "d12.aarch64" >}} | {{< bg "PGDG 1.2" "postgresql-19-jsquery : AVAIL 1" "blue" >}} | {{< bg "PGDG 1.2" "postgresql-18-jsquery : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.2" "postgresql-17-jsquery : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.2" "postgresql-16-jsquery : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.2" "postgresql-15-jsquery : AVAIL 3" "blue" >}} |
 | {{< os "d13.x86_64" >}} | {{< bg "PGDG 1.2" "postgresql-19-jsquery : AVAIL 1" "blue" >}} | {{< bg "PGDG 1.2" "postgresql-18-jsquery : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.2" "postgresql-17-jsquery : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.2" "postgresql-16-jsquery : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.2" "postgresql-15-jsquery : AVAIL 3" "blue" >}} |
@@ -70,6 +70,10 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `jsquery_19` | `1.2` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 126.3 KiB | [jsquery_19-1.2-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/jsquery_19-1.2-1PGSTY.el9.x86_64.rpm) |
+| `jsquery_19` | `1.2` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 124.8 KiB | [jsquery_19-1.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/jsquery_19-1.2-1PGSTY.el9.aarch64.rpm) |
+| `jsquery_19` | `1.2` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 127.4 KiB | [jsquery_19-1.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/jsquery_19-1.2-1PGSTY.el10.x86_64.rpm) |
+| `jsquery_19` | `1.2` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 125.8 KiB | [jsquery_19-1.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/jsquery_19-1.2-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-19-jsquery` | `1.2` | [d12.x86_64](/zh/os/d12.x86_64) | pgdg | 118.5 KiB | [postgresql-19-jsquery_1.2-4.pgdg12+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/j/jsquery/postgresql-19-jsquery_1.2-4.pgdg12+1_amd64.deb) |
 | `postgresql-19-jsquery` | `1.2` | [d12.aarch64](/zh/os/d12.aarch64) | pgdg | 115.4 KiB | [postgresql-19-jsquery_1.2-4.pgdg12+1_arm64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/j/jsquery/postgresql-19-jsquery_1.2-4.pgdg12+1_arm64.deb) |
 | `postgresql-19-jsquery` | `1.2` | [d13.x86_64](/zh/os/d13.x86_64) | pgdg | 118.7 KiB | [postgresql-19-jsquery_1.2-4.pgdg13+1_amd64.deb](https://mirrors.cloud.tencent.com/postgresql/repos/apt/pool/main/j/jsquery/postgresql-19-jsquery_1.2-4.pgdg13+1_amd64.deb) |
@@ -332,7 +336,13 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/postgrespro/jsquery" title="上游仓库" icon="github" subtitle="github.com/postgrespro/jsquery" />}}
+{{< card link="https://repo.pigsty.cc/ext/src/jsquery-1.2-f43eabd.tar.gz" title="源文件" icon="clipboard-list" subtitle="jsquery-1.2-f43eabd.tar.gz" />}}
 {{< /cards >}}
+
+
+```bash
+pig build pkg jsquery;		# build rpm
+```
 
 
 ## 安装

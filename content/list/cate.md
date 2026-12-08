@@ -69,8 +69,8 @@ GeoSpatial Data Types, Operators, and Indexes, Hexagonal Indexing, OGR Data FDW,
 | 1604 | {{< alias "pgh_output_en_au" "pghydro" >}} | 6.6 | Australian English output pack for PgHydro |
 | 1605 | {{< alias "pgh_output_pt_br" "pghydro" >}} | 6.6 | Brazilian Portuguese output pack for PgHydro |
 | 1606 | {{< alias "pgh_consistency" "pghydro" >}} | 6.6 | Pfafstetter consistency checks for PgHydro |
-| 1650 | {{< alias "mobilitydb" >}} | 1.3.2 | MobilityDB geospatial trajectory data management & analysis platform |
-| 1651 | {{< alias "mobilitydb_datagen" "mobilitydb" >}} | 1.3.2 | MobilityDB random data generator functions |
+| 1650 | {{< alias "mobilitydb" >}} | 1.3.3 | MobilityDB geospatial trajectory data management & analysis platform |
+| 1651 | {{< alias "mobilitydb_datagen" "mobilitydb" >}} | 1.3.3 | MobilityDB random data generator functions |
 | 1680 | {{< alias "tzf" "pg_tzf" >}} | 0.4.0 | Fast lookup timezone name by GPS coordinates |
 | 1690 | {{< alias "earthdistance" >}} | 1.2 | calculate great-circle distances on the surface of the Earth |
 | 1700 | {{< alias "qdgc" >}} | 0.1.0 | Encode, decode, navigate, and fill Extended Quarter Degree Grid Cell codes in pure SQL. |
@@ -93,7 +93,7 @@ Vector Database with Ivfflat, HNSW, DiskANN Indexes, AI & ML in SQL interface, S
 | 1860 | {{< alias "pg_summarize" >}} | 0.0.1 | Text Summarization using LLMs. Built using pgrx |
 | 1870 | {{< alias "pg_tiktoken" >}} | 0.0.1 | tiktoken tokenizer for use with OpenAI models in postgres |
 | 1880 | {{< alias "pg_tiktoken_c" >}} | 1.1 | Fast tiktoken BPE tokenizer for PostgreSQL implemented in C |
-| 1890 | {{< alias "pg_grammar_guard" >}} | 0.4.10 | Catalog-derived grammars and approved grammar drift checks |
+| 1890 | {{< alias "pg_grammar_guard" >}} | 0.5.0 | Catalog-derived grammars and approved grammar drift checks |
 | 1900 | {{< alias "jev" >}} | 0.2.1 | Natural-language row filtering, ranking and classification through a Jev-compatible API |
 | 1930 | {{< alias "pg4ml" >}} | 2.0 | Machine learning framework for PostgreSQL |
 | 1940 | {{< alias "pgml" >}} | 2.10.0 | Run AI/ML workloads with SQL interface |
@@ -119,11 +119,11 @@ ElasticSearch Alternative with BM25, 2-gram/3-gram Fuzzy Search, Zhparser & Huns
 | 2160 | {{< alias "vchord_bm25" >}} | 1.3.0 | A postgresql extension for bm25 ranking algorithm |
 | 2170 | {{< alias "pg_tokenizer" >}} | 1.3.0 | Tokenizers for full-text search |
 | 2180 | {{< alias "biscuit" "pg_biscuit" >}} | 3.1.1 | IAM-LIKE pattern matching with bitmap indexing |
-| 2190 | {{< alias "pg_textsearch" >}} | 1.6.0 | Full-text search with BM25 ranking |
+| 2190 | {{< alias "pg_textsearch" >}} | 1.6.1 | Full-text search with BM25 ranking |
 | 2200 | {{< alias "pg_pinyin" >}} | 0.0.10 | Pinyin romanization and search helpers for PostgreSQL |
 | 2210 | {{< alias "pg_kazsearch" >}} | 2.3.0 | Kazakh full-text search extension for PostgreSQL |
 | 2220 | {{< alias "psql_bm25s" >}} | 0.4.14 | PostgreSQL extension for BM25-family lexical retrieval |
-| 2230 | {{< alias "pg_fts" >}} | 1.18.5 | Full-text search with BM25 and BM25F ranking |
+| 2230 | {{< alias "pg_fts" >}} | 1.18.6 | Full-text search with BM25 and BM25F ranking |
 | 2240 | {{< alias "pg_cjk_parser" >}} | 0.1.0 | CJK bigram parser derived from PostgreSQL full-text search |
 | 2250 | {{< alias "pg_jieba" >}} | 1.1.0 | Chinese full-text search parser based on cppjieba |
 | 2260 | {{< alias "acdat" >}} | 0.1.1 | Compiled Aho-Corasick double-array machines for exact multi-pattern matching and replacement in PostgreSQL |
@@ -142,7 +142,7 @@ ElasticSearch Alternative with BM25, 2-gram/3-gram Fuzzy Search, Zhparser & Huns
 | 2300 | {{< alias "pg_icu_parser" >}} | 1.0 | Full text search parser using ICU boundary analysis |
 | 2310 | {{< alias "tin" "lead" >}} | 1.0.6 | TIN-compatible text search for development and testing |
 | 2320 | {{< alias "stannum" >}} | 0.1.0 | Experimental TINQL text search with BM25 and segmented indexes |
-| 2330 | {{< alias "pg_tre" >}} | 4.6.6 | Native PostgreSQL index access method for approximate regular-expression matching |
+| 2330 | {{< alias "pg_tre" >}} | 4.6.7 | Native PostgreSQL index access method for approximate regular-expression matching |
 | 2380 | {{< alias "fuzzystrmatch" >}} | 1.2 | determine similarities and distance between strings |
 | 2390 | {{< alias "pg_trgm" >}} | 1.6 | text similarity measurement and index searching based on trigrams |
 {.wide .expand}
@@ -225,11 +225,11 @@ OpenCypher with AGE, GraphQL, JsonSchema, Hints & Hypo Index, HLL, Rum, IVM, Che
 | 2860 | {{< alias "pg_trickle" >}} | 0.108.3 | Streaming tables and differential view maintenance for PostgreSQL |
 | 2870 | {{< alias "pg_durable" >}} | 0.2.9 | SQL-native durable orchestrations for PostgreSQL |
 | 2880 | {{< alias "pg_disorder" >}} | 0.1.0 | Perturb unordered SELECT row order to expose order-dependent tests |
-| 2890 | {{< alias "pg_local_cache" >}} | 3.1.0 | Transaction-aware shared-memory cache serving PostgreSQL primary-key rows over RESP2 MGET |
+| 2890 | {{< alias "pg_local_cache" >}} | 3.1.1 | Transaction-aware shared-memory cache serving PostgreSQL primary-key rows over RESP2 MGET |
 | 2895 | {{< alias "pg_kv" >}} | 0.1.0 | Shared-memory key/value cache, token-bucket rate limits and sorted sets. |
 | 2900 | {{< alias "provsql" >}} | 1.14.1 | Semiring provenance and probability management for PostgreSQL |
 | 2910 | {{< alias "orioledb" >}} | 1.10 | OrioleDB, the next generation transactional engine |
-| 2920 | {{< alias "pg_cardano" >}} | 1.2.1 | A suite of Cardano-related tools |
+| 2920 | {{< alias "pg_cardano" >}} | 1.2.3 | A suite of Cardano-related tools |
 | 2930 | {{< alias "rdkit" >}} | 202609.3 | Cheminformatics functionality for PostgreSQL. |
 | 2940 | {{< alias "omni" "omnigres" >}} | 0.2.14 | Advanced adapter for Postgres extensions |
 | 2941 | {{< alias "omni_auth" "omnigres" >}} | 0.1.3 | Basic session management |
@@ -540,8 +540,8 @@ Utilities for Bloat Control, DirtyRead, BufferInspect, DDL Generate, ChecksumVer
 | 5270 | {{< alias "online_advisor" >}} | 1.0 | Suggest missing indexes and extended statistics online |
 | 5280 | {{< alias "pg_column_tetris" >}} | 0.1.0 | Enforce optimal column alignment to minimize row padding |
 | 5290 | {{< alias "cat_tools" >}} | 0.4.0 | Tools for interfacing with the PostgreSQL catalog |
-| 5300 | {{< alias "pg_living_assertions" >}} | 0.5.11 | Executable SQL checks with verdict dates and assertion history |
-| 5310 | {{< alias "pg_promise_guard" >}} | 0.2.11 | Detect unenforced constraints, invalid indexes and disabled triggers in the PostgreSQL catalogs |
+| 5300 | {{< alias "pg_living_assertions" >}} | 0.5.12 | Executable SQL checks with verdict dates and assertion history |
+| 5310 | {{< alias "pg_promise_guard" >}} | 0.2.12 | Detect unenforced constraints, invalid indexes and disabled triggers in the PostgreSQL catalogs |
 | 5810 | {{< alias "pg_savior" >}} | 0.1.0 | Prevent accidental data loss and risky schema changes |
 | 5815 | {{< alias "pg_circuit" >}} | 0.1.0 | Runtime observation, warnings and blocking for dangerous SQL statements |
 | 5820 | {{< alias "safeupdate" >}} | 1.7 | Require criteria for UPDATE and DELETE |
@@ -580,7 +580,7 @@ Observability Catalogs, Monitoring Metrics & Views, Statistics, Query Plans, Wai
 | 6070 | {{< alias "pgmonitor" >}} | 2.2.0 | Collector-friendly metric views and background refresh worker |
 | 6080 | {{< alias "pgtelemetry" >}} | 1.7 | SQL monitoring views for database activity, WAL, replication, and storage |
 | 6090 | {{< alias "pg_statviz" >}} | 1.2 | Capture PostgreSQL statistics snapshots for time-series analysis and visualization |
-| 6100 | {{< alias "pg_plan_guard" >}} | 1.1.12 | Detect drift from captured PostgreSQL query plan baselines |
+| 6100 | {{< alias "pg_plan_guard" >}} | 1.2.0 | Detect drift from captured PostgreSQL query plan baselines |
 | 6210 | {{< alias "pg_show_plans" >}} | 2.1.8 | show query plans of all currently running SQL statements |
 | 6220 | {{< alias "pg_stat_kcache" >}} | 2.3.2 | Kernel statistics gathering |
 | 6230 | {{< alias "pg_rusage" >}} | 1.0 | Measure backend CPU usage between explicit reset and print calls |
@@ -662,7 +662,7 @@ Auditing Logs, Enforce Passwords, Keep Secrets, TDE, SM Algorithm, Login Hooks, 
 | 7440 | {{< alias "block_copy_command" >}} | 0.1.5 | Block COPY commands via a configurable ProcessUtility hook |
 | 7450 | {{< alias "pg_policy" >}} | 0.1.0 | Agentic policy language for PostgreSQL with guardrails, guidance, and session-aware controls |
 | 7460 | {{< alias "pg_kpart" >}} | 2.0 | Reject full partition scans that omit the partition key |
-| 7470 | {{< alias "pg_agent_gate" >}} | 0.4.4 | SQL proposal, verification and execution gate with human approval for agent roles. |
+| 7470 | {{< alias "pg_agent_gate" >}} | 0.4.5 | SQL proposal, verification and execution gate with human approval for agent roles. |
 | 7500 | {{< alias "pg_tde" >}} | 2.3.0 | Percona pg_tde access method |
 | 7510 | {{< alias "pg_vault_tde" >}} | 1.7.2 | Transparent Data Encryption for PostgreSQL through custom table and index access methods |
 | 7960 | {{< alias "sepgsql" >}} | - | label-based mandatory access control (MAC) based on SELinux security policy. |
@@ -734,8 +734,8 @@ Protocol Simulation & heterogeneous DBMS Compatibility: Oracle, MSSQL, DB2, MySQ
 | 9260 | {{< alias "pg_dbms_job" >}} | 2.1.0 | Extension to add Oracle DBMS_JOB full compatibility to PostgreSQL |
 | 9270 | {{< alias "pg_dbms_errlog" >}} | 2.4 | Emulate DBMS_ERRLOG Oracle module to log DML errors in a dedicated table. |
 | 9290 | {{< alias "pg_utl_smtp" >}} | 2.0.0 | Oracle UTL_SMTP compatibility extension for PostgreSQL |
-| 9300 | {{< alias "babelfishpg_common" "babelfish" >}} | 6.2.0 | SQL Server Transact SQL Datatype Support |
-| 9310 | {{< alias "babelfishpg_tsql" "babelfish" >}} | 6.2.0 | SQL Server Transact SQL compatibility |
+| 9300 | {{< alias "babelfishpg_common" "babelfish" >}} | 7.0.0 | SQL Server Transact SQL Datatype Support |
+| 9310 | {{< alias "babelfishpg_tsql" "babelfish" >}} | 7.0.0 | SQL Server Transact SQL compatibility |
 | 9320 | {{< alias "babelfishpg_tds" "babelfish" >}} | 1.0.0 | SQL Server TDS protocol extension |
 | 9330 | {{< alias "babelfishpg_money" "babelfish" >}} | 1.1.0 | SQL Server Money Data Type |
 | 9410 | {{< alias "pgmemcache" >}} | 2.3.0 | memcached interface |

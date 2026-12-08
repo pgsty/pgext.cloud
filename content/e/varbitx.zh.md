@@ -1,26 +1,26 @@
 ---
 title: "varbitx"
 linkTitle: "varbitx"
-description: "阿里云 ApsaraDB RDS for PostgreSQL 的位图函数扩展，为 varbit 增加切片、批量置位、位置查找和计数操作。"
-weight: 101197
+description: "位串切片、修改与计数函数"
+weight: 4685
 pgext_generated: true
 categories: ["FUNC"]
 languages: ["C"]
-licenses: ["Unknown"]
+licenses: ["Apache-2.0"]
 page_width: full
 ---
 
-[**varbitx**](https://www.alibabacloud.com/help/en/rds/apsaradb-rds-for-postgresql/use-the-varbitx-plug-in) · 阿里云 ApsaraDB RDS for PostgreSQL 的位图函数扩展，为 varbit 增加切片、批量置位、位置查找和计数操作。
+[**varbitx**](https://github.com/polardb/PolarDB-for-PostgreSQL) · 位串切片、修改与计数函数
 
 
 ## 概览
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101197** | {{< badge content="varbitx" link="https://www.alibabacloud.com/help/en/rds/apsaradb-rds-for-postgresql/use-the-varbitx-plug-in" >}} | {{< ext "varbitx" >}} | `1.0` | {{< category "FUNC" >}} | {{< license "Unknown" >}} | {{< language "C" >}} |
+| **4685** | {{< badge content="varbitx" link="https://github.com/polardb/PolarDB-for-PostgreSQL" >}} | {{< ext "varbitx" >}} | `1.1` | {{< category "FUNC" >}} | {{< license "Apache-2.0" >}} | {{< language "C" >}} |
 {.wide .expand}
 
-PostgreSQL · 10, 11
+PostgreSQL · 10, 11, 17
 
 
 ## 用法
@@ -28,8 +28,11 @@ PostgreSQL · 10, 11
 来源：
 
 - [阿里云 RDS varbitx 文档](https://www.alibabacloud.com/help/en/rds/apsaradb-rds-for-postgresql/use-the-varbitx-plug-in)
+- [PolarDB 17 源码](https://github.com/polardb/PolarDB-for-PostgreSQL/blob/479fdbb0983a8a53bc6c63247d6dfd266c9794db/external/varbitx/varbitx--1.0--1.1.sql)
 
-`varbitx` 版本 `1.0` 是阿里云 ApsaraDB RDS for PostgreSQL 扩展，为变长位串增加切片、批量修改、位置查找、生成和计数函数。它是供应商托管功能，并没有被文档描述为可移植的社区软件包。
+`varbitx` 版本 `1.0` 是阿里云 ApsaraDB RDS for PostgreSQL 扩展，为变长位串增加切片、批量修改、位置查找、生成和计数函数。
+
+PolarDB 17 的 `polardb-17` 包也提供 `varbitx` 1.1。从 1.0 升至 1.1 后，位串函数可用于并行查询。
 
 ### 核心流程
 

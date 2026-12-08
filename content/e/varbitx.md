@@ -1,26 +1,26 @@
 ---
 title: "varbitx"
 linkTitle: "varbitx"
-description: "Alibaba Cloud RDS bitmap function extension for additional varbit operations"
-weight: 101197
+description: "Bit-string slicing, mutation and counting functions"
+weight: 4685
 pgext_generated: true
 categories: ["FUNC"]
 languages: ["C"]
-licenses: ["Unknown"]
+licenses: ["Apache-2.0"]
 page_width: full
 ---
 
-[**varbitx**](https://www.alibabacloud.com/help/en/rds/apsaradb-rds-for-postgresql/use-the-varbitx-plug-in) · Alibaba Cloud RDS bitmap function extension for additional varbit operations
+[**varbitx**](https://github.com/polardb/PolarDB-for-PostgreSQL) · Bit-string slicing, mutation and counting functions
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101197** | {{< badge content="varbitx" link="https://www.alibabacloud.com/help/en/rds/apsaradb-rds-for-postgresql/use-the-varbitx-plug-in" >}} | {{< ext "varbitx" >}} | `1.0` | {{< category "FUNC" >}} | {{< license "Unknown" >}} | {{< language "C" >}} |
+| **4685** | {{< badge content="varbitx" link="https://github.com/polardb/PolarDB-for-PostgreSQL" >}} | {{< ext "varbitx" >}} | `1.1` | {{< category "FUNC" >}} | {{< license "Apache-2.0" >}} | {{< language "C" >}} |
 {.wide .expand}
 
-PostgreSQL · 10, 11
+PostgreSQL · 10, 11, 17
 
 
 ## Usage
@@ -28,8 +28,11 @@ PostgreSQL · 10, 11
 Sources:
 
 - [Alibaba Cloud RDS varbitx documentation](https://www.alibabacloud.com/help/en/rds/apsaradb-rds-for-postgresql/use-the-varbitx-plug-in)
+- [PolarDB 17 source](https://github.com/polardb/PolarDB-for-PostgreSQL/blob/479fdbb0983a8a53bc6c63247d6dfd266c9794db/external/varbitx/varbitx--1.0--1.1.sql)
 
-`varbitx` version `1.0` is an Alibaba Cloud ApsaraDB RDS for PostgreSQL extension that adds slicing, bulk mutation, position lookup, generation, and counting functions for variable-length bit strings. It is a provider-managed feature, not a documented portable community package.
+`varbitx` version `1.0` is an Alibaba Cloud ApsaraDB RDS for PostgreSQL extension that adds slicing, bulk mutation, position lookup, generation, and counting functions for variable-length bit strings.
+
+PolarDB 17 also ships `varbitx` 1.1 in `polardb-17`. The update from 1.0 marks the bit-string functions parallel-safe.
 
 ### Core Workflow
 

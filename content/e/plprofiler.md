@@ -39,7 +39,7 @@ page_width: full
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
 | **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `4.2.5` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `plprofiler` | - |
-| **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `4.2.5` | {{< bg "19" "plprofiler_19" "red" >}} {{< bg "18" "plprofiler_18" "green" >}} {{< bg "17" "plprofiler_17" "green" >}} {{< bg "16" "plprofiler_16" "green" >}} {{< bg "15" "plprofiler_15" "green" >}} | `plprofiler_$v` | - |
+| **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `4.2.5` | {{< bg "19" "plprofiler_19" "green" >}} {{< bg "18" "plprofiler_18" "green" >}} {{< bg "17" "plprofiler_17" "green" >}} {{< bg "16" "plprofiler_16" "green" >}} {{< bg "15" "plprofiler_15" "green" >}} | `plprofiler_$v` | - |
 | **DEB** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `4.2.5` | {{< bg "19" "postgresql-19-plprofiler" "green" >}} {{< bg "18" "postgresql-18-plprofiler" "green" >}} {{< bg "17" "postgresql-17-plprofiler" "green" >}} {{< bg "16" "postgresql-16-plprofiler" "green" >}} {{< bg "15" "postgresql-15-plprofiler" "green" >}} | `postgresql-$v-plprofiler` | - |
 {.packages .wide .expand}
 
@@ -48,10 +48,10 @@ page_width: full
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
 | {{< os "el8.x86_64" >}} | {{< bg "N/A" "plprofiler_19 : N/A 0" "gray" >}} | {{< bg "PGDG 4.2.5" "plprofiler_18 : AVAIL 2" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_17 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_16 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_15 : AVAIL 5" "blue" >}} |
 | {{< os "el8.aarch64" >}} | {{< bg "N/A" "plprofiler_19 : N/A 0" "gray" >}} | {{< bg "PGDG 4.2.5" "plprofiler_18 : AVAIL 2" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_17 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_16 : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_15 : AVAIL 5" "blue" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "MISS" "plprofiler_19 : MISS 0" "red" >}} | {{< bg "PGDG 4.2.5" "plprofiler_18 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_17 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_16 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_15 : AVAIL 9" "blue" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "MISS" "plprofiler_19 : MISS 0" "red" >}} | {{< bg "PGDG 4.2.5" "plprofiler_18 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_17 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_16 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_15 : AVAIL 9" "blue" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "MISS" "plprofiler_19 : MISS 0" "red" >}} | {{< bg "PGDG 4.2.5" "plprofiler_18 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_17 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_16 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_15 : AVAIL 7" "blue" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "MISS" "plprofiler_19 : MISS 0" "red" >}} | {{< bg "PGDG 4.2.5" "plprofiler_18 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_17 : AVAIL 6" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_16 : AVAIL 6" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_15 : AVAIL 6" "blue" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 4.2.5" "plprofiler_19 : AVAIL 1" "green" >}} | {{< bg "PGDG 4.2.5" "plprofiler_18 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_17 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_16 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_15 : AVAIL 9" "blue" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 4.2.5" "plprofiler_19 : AVAIL 1" "green" >}} | {{< bg "PGDG 4.2.5" "plprofiler_18 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_17 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_16 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_15 : AVAIL 9" "blue" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 4.2.5" "plprofiler_19 : AVAIL 1" "green" >}} | {{< bg "PGDG 4.2.5" "plprofiler_18 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_17 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_16 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_15 : AVAIL 7" "blue" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 4.2.5" "plprofiler_19 : AVAIL 1" "green" >}} | {{< bg "PGDG 4.2.5" "plprofiler_18 : AVAIL 7" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_17 : AVAIL 6" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_16 : AVAIL 6" "blue" >}} | {{< bg "PGDG 4.2.5" "plprofiler_15 : AVAIL 6" "blue" >}} |
 | {{< os "d12.x86_64" >}} | {{< bg "PGDG 4.2.5" "postgresql-19-plprofiler : AVAIL 1" "blue" >}} | {{< bg "PGDG 4.2.5" "postgresql-18-plprofiler : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.2.5" "postgresql-17-plprofiler : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.2.5" "postgresql-16-plprofiler : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.2.5" "postgresql-15-plprofiler : AVAIL 3" "blue" >}} |
 | {{< os "d12.aarch64" >}} | {{< bg "PGDG 4.2.5" "postgresql-19-plprofiler : AVAIL 1" "blue" >}} | {{< bg "PGDG 4.2.5" "postgresql-18-plprofiler : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.2.5" "postgresql-17-plprofiler : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.2.5" "postgresql-16-plprofiler : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.2.5" "postgresql-15-plprofiler : AVAIL 3" "blue" >}} |
 | {{< os "d13.x86_64" >}} | {{< bg "PGDG 4.2.5" "postgresql-19-plprofiler : AVAIL 1" "blue" >}} | {{< bg "PGDG 4.2.5" "postgresql-18-plprofiler : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.2.5" "postgresql-17-plprofiler : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.2.5" "postgresql-16-plprofiler : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.2.5" "postgresql-15-plprofiler : AVAIL 3" "blue" >}} |
@@ -70,6 +70,10 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `plprofiler_19` | `4.2.5` | [el9.x86_64](/os/el9.x86_64) | pigsty | 37.8 KiB | [plprofiler_19-4.2.5-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/plprofiler_19-4.2.5-1PGSTY.el9.x86_64.rpm) |
+| `plprofiler_19` | `4.2.5` | [el9.aarch64](/os/el9.aarch64) | pigsty | 36.7 KiB | [plprofiler_19-4.2.5-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/plprofiler_19-4.2.5-1PGSTY.el9.aarch64.rpm) |
+| `plprofiler_19` | `4.2.5` | [el10.x86_64](/os/el10.x86_64) | pigsty | 37.9 KiB | [plprofiler_19-4.2.5-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/plprofiler_19-4.2.5-1PGSTY.el10.x86_64.rpm) |
+| `plprofiler_19` | `4.2.5` | [el10.aarch64](/os/el10.aarch64) | pigsty | 36.8 KiB | [plprofiler_19-4.2.5-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/plprofiler_19-4.2.5-1PGSTY.el10.aarch64.rpm) |
 | `postgresql-19-plprofiler` | `4.2.5` | [d12.x86_64](/os/d12.x86_64) | pgdg | 46.1 KiB | [postgresql-19-plprofiler_4.2.5-6.pgdg12+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/p/plprofiler/postgresql-19-plprofiler_4.2.5-6.pgdg12+1_amd64.deb) |
 | `postgresql-19-plprofiler` | `4.2.5` | [d12.aarch64](/os/d12.aarch64) | pgdg | 44.9 KiB | [postgresql-19-plprofiler_4.2.5-6.pgdg12+1_arm64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/p/plprofiler/postgresql-19-plprofiler_4.2.5-6.pgdg12+1_arm64.deb) |
 | `postgresql-19-plprofiler` | `4.2.5` | [d13.x86_64](/os/d13.x86_64) | pgdg | 46.3 KiB | [postgresql-19-plprofiler_4.2.5-6.pgdg13+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/p/plprofiler/postgresql-19-plprofiler_4.2.5-6.pgdg13+1_amd64.deb) |
@@ -375,7 +379,13 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/bigsql/plprofiler" title="Repository" icon="github" subtitle="github.com/bigsql/plprofiler" />}}
+{{< card link="https://repo.pigsty.io/ext/src/plprofiler-4.2.5.tar.gz" title="Source file" icon="clipboard-list" subtitle="plprofiler-4.2.5.tar.gz" />}}
 {{< /cards >}}
+
+
+```bash
+pig build pkg plprofiler;		# build rpm
+```
 
 
 ## Install

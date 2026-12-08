@@ -69,8 +69,8 @@ page_width: full
 | 1604 | {{< alias "pgh_output_en_au" "pghydro" >}} | 6.6 | PgHydro 澳式英语输出扩展 |
 | 1605 | {{< alias "pgh_output_pt_br" "pghydro" >}} | 6.6 | PgHydro 巴西葡语输出扩展 |
 | 1606 | {{< alias "pgh_consistency" "pghydro" >}} | 6.6 | PgHydro Pfafstetter 一致性检查扩展 |
-| 1650 | {{< alias "mobilitydb" >}} | 1.3.2 | MobilityDB 地理空间轨迹数据管理与分析平台 |
-| 1651 | {{< alias "mobilitydb_datagen" "mobilitydb" >}} | 1.3.2 | MobilityDB随机数据生成函数 |
+| 1650 | {{< alias "mobilitydb" >}} | 1.3.3 | MobilityDB 地理空间轨迹数据管理与分析平台 |
+| 1651 | {{< alias "mobilitydb_datagen" "mobilitydb" >}} | 1.3.3 | MobilityDB随机数据生成函数 |
 | 1680 | {{< alias "tzf" "pg_tzf" >}} | 0.4.0 | 快速根据GPS经纬度坐标查找时区 |
 | 1690 | {{< alias "earthdistance" >}} | 1.2 | 计算地球表面上的大圆距离 |
 | 1700 | {{< alias "qdgc" >}} | 0.1.0 | 用纯 SQL 编码、解码、遍历和填充扩展四分之一度网格单元（QDGC）编码。 |
@@ -93,7 +93,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 1860 | {{< alias "pg_summarize" >}} | 0.0.1 | 使用LLM对文本字段进行总结 |
 | 1870 | {{< alias "pg_tiktoken" >}} | 0.0.1 | 在PostgreSQL中计算OpenAI使用的Token数 |
 | 1880 | {{< alias "pg_tiktoken_c" >}} | 1.1 | 使用 C 实现的 PostgreSQL 高性能 tiktoken BPE 分词扩展 |
-| 1890 | {{< alias "pg_grammar_guard" >}} | 0.4.10 | 根据实时目录生成语法并检测已批准语法的漂移 |
+| 1890 | {{< alias "pg_grammar_guard" >}} | 0.5.0 | 根据实时目录生成语法并检测已批准语法的漂移 |
 | 1900 | {{< alias "jev" >}} | 0.2.1 | 通过兼容 Jev 的 API 实现自然语言行过滤、排序和分类 |
 | 1930 | {{< alias "pg4ml" >}} | 2.0 | PG4ML是一个机器学习框架 |
 | 1940 | {{< alias "pgml" >}} | 2.10.0 | PostgresML：用SQL运行机器学习算法并训练模型 |
@@ -119,11 +119,11 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 2160 | {{< alias "vchord_bm25" >}} | 1.3.0 | BM25排序算法 |
 | 2170 | {{< alias "pg_tokenizer" >}} | 1.3.0 | 用于全文检索的分词器 |
 | 2180 | {{< alias "biscuit" "pg_biscuit" >}} | 3.1.1 | 使用IAM的高性能文本模式匹配 |
-| 2190 | {{< alias "pg_textsearch" >}} | 1.6.0 | 带有BM25排序的全文搜索扩展 |
+| 2190 | {{< alias "pg_textsearch" >}} | 1.6.1 | 带有BM25排序的全文搜索扩展 |
 | 2200 | {{< alias "pg_pinyin" >}} | 0.0.10 | PostgreSQL 拼音转写与检索辅助扩展 |
 | 2210 | {{< alias "pg_kazsearch" >}} | 2.3.0 | PostgreSQL 哈萨克语全文检索扩展 |
 | 2220 | {{< alias "psql_bm25s" >}} | 0.4.14 | PostgreSQL BM25 系列全文检索扩展，提供原生索引访问方法和 BM25 排序 |
-| 2230 | {{< alias "pg_fts" >}} | 1.18.5 | 提供 BM25、BM25F 排序与专用倒排索引的全文检索扩展 |
+| 2230 | {{< alias "pg_fts" >}} | 1.18.6 | 提供 BM25、BM25F 排序与专用倒排索引的全文检索扩展 |
 | 2240 | {{< alias "pg_cjk_parser" >}} | 0.1.0 | 基于 PostgreSQL 默认解析器的中日韩二字组全文检索分词器 |
 | 2250 | {{< alias "pg_jieba" >}} | 1.1.0 | 基于 cppjieba 的中文全文检索分词器 |
 | 2260 | {{< alias "acdat" >}} | 0.1.1 | 在 PostgreSQL 中编译 Aho-Corasick 双数组机，实现精确多模式匹配与替换 |
@@ -142,7 +142,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 2300 | {{< alias "pg_icu_parser" >}} | 1.0 | 使用 ICU 边界分析的全文搜索解析器 |
 | 2310 | {{< alias "tin" "lead" >}} | 1.0.6 | 用于开发测试的 TIN 兼容文本搜索扩展 |
 | 2320 | {{< alias "stannum" >}} | 0.1.0 | 提供 TINQL、BM25 与分段索引的实验性文本搜索扩展 |
-| 2330 | {{< alias "pg_tre" >}} | 4.6.6 | 面向近似正则匹配的 PostgreSQL 原生索引访问方法 |
+| 2330 | {{< alias "pg_tre" >}} | 4.6.7 | 面向近似正则匹配的 PostgreSQL 原生索引访问方法 |
 | 2380 | {{< alias "fuzzystrmatch" >}} | 1.2 | 确定字符串之间的相似性和距离 |
 | 2390 | {{< alias "pg_trgm" >}} | 1.6 | 文本相似度测量函数与模糊检索 |
 {.wide .expand}
@@ -225,11 +225,11 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 2860 | {{< alias "pg_trickle" >}} | 0.108.3 | 为 PostgreSQL 提供流式表与差分视图维护 |
 | 2870 | {{< alias "pg_durable" >}} | 0.2.9 | PostgreSQL 内的 SQL 原生持久化工作流编排扩展 |
 | 2880 | {{< alias "pg_disorder" >}} | 0.1.0 | 扰动无 ORDER BY 查询的行序以暴露依赖隐式顺序的测试 |
-| 2890 | {{< alias "pg_local_cache" >}} | 3.1.0 | 通过 RESP2 MGET 提供 PostgreSQL 主键整行读取的事务感知共享内存缓存 |
+| 2890 | {{< alias "pg_local_cache" >}} | 3.1.1 | 通过 RESP2 MGET 提供 PostgreSQL 主键整行读取的事务感知共享内存缓存 |
 | 2895 | {{< alias "pg_kv" >}} | 0.1.0 | 共享内存键值缓存、令牌桶限流与有序集合。 |
 | 2900 | {{< alias "provsql" >}} | 1.14.1 | PostgreSQL 半环溯源、概率与不确定性管理扩展 |
 | 2910 | {{< alias "orioledb" >}} | 1.10 | OrioleDB，下一代事务处理引擎 |
-| 2920 | {{< alias "pg_cardano" >}} | 1.2.1 | Cardano相关工具包：加密函数，地址编解码，区块链处理 |
+| 2920 | {{< alias "pg_cardano" >}} | 1.2.3 | Cardano相关工具包：加密函数，地址编解码，区块链处理 |
 | 2930 | {{< alias "rdkit" >}} | 202609.3 | 在PostgreSQL化学领域数据管理功能 |
 | 2940 | {{< alias "omni" "omnigres" >}} | 0.2.14 | PostgreSQL即平台，Omnigres主扩展与加载器 |
 | 2941 | {{< alias "omni_auth" "omnigres" >}} | 0.1.3 | Omnigres 基础会话认证管理模块 |
@@ -540,8 +540,8 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 5270 | {{< alias "online_advisor" >}} | 1.0 | 在线建议缺失索引、扩展统计信息与预备语句 |
 | 5280 | {{< alias "pg_column_tetris" >}} | 0.1.0 | 强制采用最优列对齐顺序，以减少 PostgreSQL 行数据中的填充浪费。 |
 | 5290 | {{< alias "cat_tools" >}} | 0.4.0 | 用于操作 PostgreSQL 系统目录的工具集 |
-| 5300 | {{< alias "pg_living_assertions" >}} | 0.5.11 | 保存可执行 SQL 检查、核验日期和断言变更历史 |
-| 5310 | {{< alias "pg_promise_guard" >}} | 0.2.11 | 从系统目录检查未生效的约束、无效索引和已禁用的触发器 |
+| 5300 | {{< alias "pg_living_assertions" >}} | 0.5.12 | 保存可执行 SQL 检查、核验日期和断言变更历史 |
+| 5310 | {{< alias "pg_promise_guard" >}} | 0.2.12 | 从系统目录检查未生效的约束、无效索引和已禁用的触发器 |
 | 5810 | {{< alias "pg_savior" >}} | 0.1.0 | 拦截无 WHERE 的 UPDATE/DELETE 与高风险 DDL，防止误操作导致数据丢失 |
 | 5815 | {{< alias "pg_circuit" >}} | 0.1.0 | 针对危险 SQL 语句提供运行时观察、告警和拦截 |
 | 5820 | {{< alias "safeupdate" >}} | 1.7 | 强制在 UPDATE 和 DELETE 时提供 Where 条件 |
@@ -580,7 +580,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 6070 | {{< alias "pgmonitor" >}} | 2.2.0 | 面向外部采集器的指标视图与后台刷新工作进程 |
 | 6080 | {{< alias "pgtelemetry" >}} | 1.7 | 监控数据库活动、WAL、复制与存储的 SQL 视图 |
 | 6090 | {{< alias "pg_statviz" >}} | 1.2 | 采集 PostgreSQL 统计快照，用于时序分析与可视化 |
-| 6100 | {{< alias "pg_plan_guard" >}} | 1.1.12 | 捕获 PostgreSQL 查询计划基线并检测计划变化 |
+| 6100 | {{< alias "pg_plan_guard" >}} | 1.2.0 | 捕获 PostgreSQL 查询计划基线并检测计划变化 |
 | 6210 | {{< alias "pg_show_plans" >}} | 2.1.8 | 打印所有当前正在运行查询的执行计划 |
 | 6220 | {{< alias "pg_stat_kcache" >}} | 2.3.2 | 内核统计信息收集 |
 | 6230 | {{< alias "pg_rusage" >}} | 1.0 | 通过显式重置与输出调用测量当前后端的 CPU 消耗 |
@@ -662,7 +662,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 7440 | {{< alias "block_copy_command" >}} | 0.1.5 | 通过可配置的 ProcessUtility hook 阻止 COPY 命令 |
 | 7450 | {{< alias "pg_policy" >}} | 0.1.0 | 面向 AI 智能体的 PostgreSQL 策略语言，提供护栏、软性引导与会话级控制 |
 | 7460 | {{< alias "pg_kpart" >}} | 2.0 | 拒绝未使用分区键的全分区扫描查询 |
-| 7470 | {{< alias "pg_agent_gate" >}} | 0.4.4 | 为 Agent 数据库角色提供 SQL 提议、校验、受控执行与人工审批。 |
+| 7470 | {{< alias "pg_agent_gate" >}} | 0.4.5 | 为 Agent 数据库角色提供 SQL 提议、校验、受控执行与人工审批。 |
 | 7500 | {{< alias "pg_tde" >}} | 2.3.0 | Percona 透明加密存储引擎 |
 | 7510 | {{< alias "pg_vault_tde" >}} | 1.7.2 | 通过自定义表与索引访问方法为 PostgreSQL 提供透明数据加密 |
 | 7960 | {{< alias "sepgsql" >}} | - | 基于SELinux标签的强制访问控制 |
@@ -734,8 +734,8 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 9260 | {{< alias "pg_dbms_job" >}} | 2.1.0 | 添加 Oracle DBMS_JOB 兼容性支持的扩展 |
 | 9270 | {{< alias "pg_dbms_errlog" >}} | 2.4 | 模仿 Oracle DBMS_ERRLOG 模块来记录特定表的DML错误 |
 | 9290 | {{< alias "pg_utl_smtp" >}} | 2.0.0 | Oracle UTL_SMTP 兼容扩展（基于 plperlu） |
-| 9300 | {{< alias "babelfishpg_common" "babelfish" >}} | 6.2.0 | SQL Server 数据类型兼容扩展 |
-| 9310 | {{< alias "babelfishpg_tsql" "babelfish" >}} | 6.2.0 | SQL Server SQL语法兼容性扩展 |
+| 9300 | {{< alias "babelfishpg_common" "babelfish" >}} | 7.0.0 | SQL Server 数据类型兼容扩展 |
+| 9310 | {{< alias "babelfishpg_tsql" "babelfish" >}} | 7.0.0 | SQL Server SQL语法兼容性扩展 |
 | 9320 | {{< alias "babelfishpg_tds" "babelfish" >}} | 1.0.0 | SQL Server TDS线缆协议兼容扩展 |
 | 9330 | {{< alias "babelfishpg_money" "babelfish" >}} | 1.1.0 | SQL Server 货币数据类型兼容扩展 |
 | 9410 | {{< alias "pgmemcache" >}} | 2.3.0 | 为PG提供memcached兼容接口 |
