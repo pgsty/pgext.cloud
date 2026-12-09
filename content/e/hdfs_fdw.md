@@ -33,7 +33,7 @@ page_width: full
 |:-----------------:|:----|
 |   **See Also**    | {{< ext "aws_s3" >}} {{< ext "duckdb_fdw" >}} {{< ext "kafka_fdw" >}} {{< ext "pg_clickhouse" >}} {{< ext "pg_parquet" >}} {{< ext "file_fdw" >}} {{< ext "pg_lake" >}} {{< ext "pg_bulkload" >}} {{< ext "pg_duckdb" >}} {{< ext "pg_ducklake" >}} |
 
-> [!Note] Package/source version 2.3.3; SQL extension version 2.0.5. Live queries require a compatible Hive JDBC driver and Hadoop/Hive service.
+> [!Note] Requires a compatible JDBC driver and a reachable HiveServer2 or Spark SQL service.
 
 
 ## Packages

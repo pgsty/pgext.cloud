@@ -705,7 +705,7 @@ PostgreSQL extension categorized by license.
 | 2655 | {{< alias "pgq_node" >}} | Node registration and watermark tracking for cascaded PgQ queues |
 | 4030 | {{< alias "zstd" "pg_zstd" >}} | Zstandard compression algorithm implementation in PostgreSQL |
 | 5820 | {{< alias "safeupdate" >}} | Require criteria for UPDATE and DELETE |
-| 7460 | {{< alias "pg_kpart" >}} | Reject full partition scans that omit the partition key |
+| 7460 | {{< alias "pg_kpart" >}} | Guard full partition scans and restrict partition creation windows |
 | 9110 | {{< alias "pgtt" >}} | Extension to add Global Temporary Tables feature to PostgreSQL |
 | 9130 | {{< alias "pg_statement_rollback" >}} | Server side rollback at statement level for PostgreSQL like Oracle or DB2 |
 | 9210 | {{< alias "plpgsql_wrap" >}} | Oracle WRAP-equivalent PL/pgSQL language handler storing AES-256-GCM encrypted procedure source. |

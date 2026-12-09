@@ -661,7 +661,7 @@ Auditing Logs, Enforce Passwords, Keep Secrets, TDE, SM Algorithm, Login Hooks, 
 | 7430 | {{< alias "noset" "pg_noset" >}} | 0.3.0 | Module for blocking SET variables for non-super users. |
 | 7440 | {{< alias "block_copy_command" >}} | 0.1.5 | Block COPY commands via a configurable ProcessUtility hook |
 | 7450 | {{< alias "pg_policy" >}} | 0.1.0 | Agentic policy language for PostgreSQL with guardrails, guidance, and session-aware controls |
-| 7460 | {{< alias "pg_kpart" >}} | 2.0 | Reject full partition scans that omit the partition key |
+| 7460 | {{< alias "pg_kpart" >}} | 2.0 | Guard full partition scans and restrict partition creation windows |
 | 7470 | {{< alias "pg_agent_gate" >}} | 0.4.5 | SQL proposal, verification and execution gate with human approval for agent roles. |
 | 7500 | {{< alias "pg_tde" >}} | 2.3.0 | Percona pg_tde access method |
 | 7510 | {{< alias "pg_vault_tde" >}} | 1.7.2 | Transparent Data Encryption for PostgreSQL through custom table and index access methods |
@@ -685,7 +685,7 @@ Wrappers & Multicorn for FDW Development, Access other DBMS: MySQL, Mongo, SQLit
 | 8600 | {{< alias "mysql_fdw" >}} | 2.10.0 | Foreign data wrapper for querying a MySQL server |
 | 8610 | {{< alias "oracle_fdw" >}} | 2.9.0 | foreign data wrapper for Oracle access |
 | 8620 | {{< alias "tds_fdw" >}} | 2.0.6 | Foreign data wrapper for querying a TDS database (Sybase or Microsoft SQL Server) |
-| 8630 | {{< alias "db2_fdw" >}} | 18.2.0 | foreign data wrapper for DB2 access |
+| 8630 | {{< alias "db2_fdw" >}} | 19.0.0 | foreign data wrapper for DB2 access |
 | 8640 | {{< alias "sqlite_fdw" >}} | 2.5.0 | SQLite Foreign Data Wrapper |
 | 8650 | {{< alias "pgbouncer_fdw" >}} | 1.4.0 | Extension for querying PgBouncer stats from normal SQL views & running pgbouncer commands from normal SQL functions |
 | 8660 | {{< alias "etcd_fdw" >}} | 0.0.1 | Foreign data wrapper for etcd |

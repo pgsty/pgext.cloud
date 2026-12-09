@@ -42,7 +42,7 @@ page_width: full
 | 类型 | 仓库 | 版本 | 兼容的 PostgreSQL 大版本 | 包名模式 | 依赖 |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
 | **EXT** | {{< badge content="MIXED" link="/repo/pgsql" >}} | `2.1.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_dbms_job` | - |
-| **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `2.0` | {{< bg "19" "pg_dbms_job_19" "green" >}} {{< bg "18" "pg_dbms_job_18" "green" >}} {{< bg "17" "pg_dbms_job_17" "green" >}} {{< bg "16" "pg_dbms_job_16" "green" >}} {{< bg "15" "pg_dbms_job_15" "green" >}} | `pg_dbms_job_$v` | - |
+| **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `2.1` | {{< bg "19" "pg_dbms_job_19" "green" >}} {{< bg "18" "pg_dbms_job_18" "green" >}} {{< bg "17" "pg_dbms_job_17" "green" >}} {{< bg "16" "pg_dbms_job_16" "green" >}} {{< bg "15" "pg_dbms_job_15" "green" >}} | `pg_dbms_job_$v` | - |
 | **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.1` | {{< bg "19" "postgresql-19-pg-dbms-job" "green" >}} {{< bg "18" "postgresql-18-pg-dbms-job" "green" >}} {{< bg "17" "postgresql-17-pg-dbms-job" "green" >}} {{< bg "16" "postgresql-16-pg-dbms-job" "green" >}} {{< bg "15" "postgresql-15-pg-dbms-job" "green" >}} | `postgresql-$v-pg-dbms-job` | `libpq5` |
 {.packages .wide .expand}
 

@@ -10,8 +10,8 @@ comments: false
 
 | **Category** | **All** | **PGDG** | **PIGSTY** | **CONTRIB** | **MISS** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:---------|--------:|--------:|----------:|-----------:|--------:|--------:|--------:|--------:|--------:|--------:|
-| **ALL** | 632 | 170 | 467 | 73 | 0 | 556 | 624 | 613 | 593 | 559 |
-| **EL** | 631 | 169 | 467 | 73 | 1 | 555 | 623 | 612 | 595 | 563 |
+| **ALL** | 632 | 170 | 467 | 73 | 0 | 557 | 624 | 613 | 593 | 559 |
+| **EL** | 631 | 169 | 467 | 73 | 1 | 556 | 623 | 612 | 595 | 563 |
 | **Debian** | 625 | 114 | 438 | 73 | 7 | 552 | 617 | 606 | 589 | 558 |
 {.wide .expand}
 
@@ -588,7 +588,7 @@ There are 632 packaged PostgreSQL extensions:
 | {{< ext "noset" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--sLd--" color="blue" >}} | Module for blocking SET variables for non-super users. |
 | {{< ext "block_copy_command" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--sLd--" color="blue" >}} | Block COPY commands via a configurable ProcessUtility hook |
 | {{< ext "pg_policy" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="----d--" color="blue" >}} | Agentic policy language for PostgreSQL with guardrails, guidance, and session-aware controls |
-| {{< ext "pg_kpart" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--sL--r" color="blue" >}} | Reject full partition scans that omit the partition key |
+| {{< ext "pg_kpart" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--sL--r" color="blue" >}} | Guard full partition scans and restrict partition creation windows |
 | {{< ext "pg_agent_gate" >}} | {{< pgver "19,18,17,16,15" "g,g,r,r,r" >}} | {{< badge content="--sLd--" color="blue" >}} | SQL proposal, verification and execution gate with human approval for agent roles. |
 | {{< ext "pg_tde" >}} | {{< pgver "19,18,17,16,15" "g,g,r,r,r" >}} | {{< badge content="--sLd--" color="blue" >}} | Percona pg_tde access method |
 | {{< ext "pg_vault_tde" >}} | {{< pgver "19,18,17,16,15" "r,g,g,r,r" >}} | {{< badge content="-bsLd--" color="blue" >}} | Transparent Data Encryption for PostgreSQL through custom table and index access methods |
@@ -604,7 +604,7 @@ There are 632 packaged PostgreSQL extensions:
 | {{< ext "mysql_fdw" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-d-r" color="blue" >}} | Foreign data wrapper for querying a MySQL server |
 | {{< ext "oracle_fdw" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-d-r" color="blue" >}} | foreign data wrapper for Oracle access |
 | {{< ext "tds_fdw" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-d-r" color="blue" >}} | Foreign data wrapper for querying a TDS database (Sybase or Microsoft SQL Server) |
-| {{< ext "db2_fdw" >}} | {{< pgver "19,18,17,16,15" "r,g,g,g,g" >}} | {{< badge content="--s-d-r" color="blue" >}} | foreign data wrapper for DB2 access |
+| {{< ext "db2_fdw" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-d-r" color="blue" >}} | foreign data wrapper for DB2 access |
 | {{< ext "sqlite_fdw" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-d-r" color="blue" >}} | SQLite Foreign Data Wrapper |
 | {{< ext "pgbouncer_fdw" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="----d--" color="blue" >}} | Extension for querying PgBouncer stats from normal SQL views & running pgbouncer commands from normal SQL functions |
 | {{< ext "etcd_fdw" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-d--" color="blue" >}} | Foreign data wrapper for etcd |

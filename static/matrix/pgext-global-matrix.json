@@ -57,8 +57,8 @@
     "Cells": 36960,
     "Counts": {
       ".": 3237,
-      "B": 9087,
-      "G": 24636
+      "B": 9084,
+      "G": 24639
     },
     "pgdg_counts": {
       ".": 3237,
@@ -16477,11 +16477,11 @@
         "d13.aarch64": "GGGGG",
         "d13.x86_64": "GGGGG",
         "el10.aarch64": "BBBBG",
-        "el10.x86_64": "GGBGG",
+        "el10.x86_64": "GGGGG",
         "el8.aarch64": "BBBB.",
         "el8.x86_64": "BBBB.",
-        "el9.aarch64": "BGBGG",
-        "el9.x86_64": "BGBGG",
+        "el9.aarch64": "BGGGG",
+        "el9.x86_64": "GGBGG",
         "u22.aarch64": "GGGGG",
         "u22.x86_64": "GGGGG",
         "u24.aarch64": "GGGGG",

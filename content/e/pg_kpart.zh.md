@@ -1,7 +1,7 @@
 ---
 title: "pg_kpart"
 linkTitle: "pg_kpart"
-description: "拒绝未使用分区键的全分区扫描查询"
+description: "防止全分区扫描并限制创建分区的时间窗口"
 weight: 7460
 pgext_generated: true
 categories: ["SEC"]
@@ -12,7 +12,7 @@ repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_kpart**](https://github.com/hexacluster/pg_kpart) · 拒绝未使用分区键的全分区扫描查询
+[**pg_kpart**](https://github.com/hexacluster/pg_kpart) · 防止全分区扫描并限制创建分区的时间窗口
 
 
 ## 概览

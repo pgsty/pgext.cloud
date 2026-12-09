@@ -705,7 +705,7 @@ page_width: full
 | 2655 | {{< alias "pgq_node" >}} | 为级联 PgQ 队列注册节点并跟踪消费进度 |
 | 4030 | {{< alias "zstd" "pg_zstd" >}} | ZSTD压缩解压缩函数包 |
 | 5820 | {{< alias "safeupdate" >}} | 强制在 UPDATE 和 DELETE 时提供 Where 条件 |
-| 7460 | {{< alias "pg_kpart" >}} | 拒绝未使用分区键的全分区扫描查询 |
+| 7460 | {{< alias "pg_kpart" >}} | 防止全分区扫描并限制创建分区的时间窗口 |
 | 9110 | {{< alias "pgtt" >}} | 类似Oracle的全局临时表功能 |
 | 9130 | {{< alias "pg_statement_rollback" >}} | 在服务端提供类似Oracle/DB2的语句级回滚能力 |
 | 9210 | {{< alias "plpgsql_wrap" >}} | Oracle WRAP 等价的 PL/pgSQL 语言处理器，以 AES-256-GCM 加密存储过程源码。 |

@@ -661,7 +661,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 7430 | {{< alias "noset" "pg_noset" >}} | 0.3.0 | 阻止非超级用户使用SET/RESET设置变量 |
 | 7440 | {{< alias "block_copy_command" >}} | 0.1.5 | 通过可配置的 ProcessUtility hook 阻止 COPY 命令 |
 | 7450 | {{< alias "pg_policy" >}} | 0.1.0 | 面向 AI 智能体的 PostgreSQL 策略语言，提供护栏、软性引导与会话级控制 |
-| 7460 | {{< alias "pg_kpart" >}} | 2.0 | 拒绝未使用分区键的全分区扫描查询 |
+| 7460 | {{< alias "pg_kpart" >}} | 2.0 | 防止全分区扫描并限制创建分区的时间窗口 |
 | 7470 | {{< alias "pg_agent_gate" >}} | 0.4.5 | 为 Agent 数据库角色提供 SQL 提议、校验、受控执行与人工审批。 |
 | 7500 | {{< alias "pg_tde" >}} | 2.3.0 | Percona 透明加密存储引擎 |
 | 7510 | {{< alias "pg_vault_tde" >}} | 1.7.2 | 通过自定义表与索引访问方法为 PostgreSQL 提供透明数据加密 |
@@ -685,7 +685,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 8600 | {{< alias "mysql_fdw" >}} | 2.10.0 | MySQL外部数据包装器 |
 | 8610 | {{< alias "oracle_fdw" >}} | 2.9.0 | 提供对Oracle的外部数据源包装器 |
 | 8620 | {{< alias "tds_fdw" >}} | 2.0.6 | TDS 数据库（Sybase/SQL Server）外部数据包装器 |
-| 8630 | {{< alias "db2_fdw" >}} | 18.2.0 | 提供对DB2的外部数据源包装器 |
+| 8630 | {{< alias "db2_fdw" >}} | 19.0.0 | 提供对DB2的外部数据源包装器 |
 | 8640 | {{< alias "sqlite_fdw" >}} | 2.5.0 | SQLite 外部数据包装器 |
 | 8650 | {{< alias "pgbouncer_fdw" >}} | 1.4.0 | 用SQL查询pgbouncer统计信息，并执行pgbouncer命令 |
 | 8660 | {{< alias "etcd_fdw" >}} | 0.0.1 | etcd分布式键值存储外部数据包装器 |

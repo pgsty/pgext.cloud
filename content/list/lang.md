@@ -404,7 +404,7 @@ The traditional PostgreSQL extension language
 | 7410 | {{< alias "sslutils" >}} | A Postgres extension for managing SSL certificates through SQL |
 | 7420 | {{< alias "libx509pq" >}} | X.509 certificate parsing and inspection through OpenSSL |
 | 7430 | {{< alias "noset" "pg_noset" >}} | Module for blocking SET variables for non-super users. |
-| 7460 | {{< alias "pg_kpart" >}} | Reject full partition scans that omit the partition key |
+| 7460 | {{< alias "pg_kpart" >}} | Guard full partition scans and restrict partition creation windows |
 | 7500 | {{< alias "pg_tde" >}} | Percona pg_tde access method |
 | 7510 | {{< alias "pg_vault_tde" >}} | Transparent Data Encryption for PostgreSQL through custom table and index access methods |
 | 7960 | {{< alias "sepgsql" >}} | label-based mandatory access control (MAC) based on SELinux security policy. |

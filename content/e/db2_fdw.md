@@ -19,7 +19,7 @@ page_width: full
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **8630** | {{< badge content="db2_fdw" link="https://github.com/pg-fdw/db2_fdw" >}} | {{< ext "db2_fdw" >}} | `18.2.0` | {{< category "FDW" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
+| **8630** | {{< badge content="db2_fdw" link="https://github.com/pg-fdw/db2_fdw" >}} | {{< ext "db2_fdw" >}} | `19.0.0` | {{< category "FDW" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 
@@ -33,26 +33,26 @@ page_width: full
 |:-----------------:|:----|
 |   **See Also**    | {{< ext "db_migrator" >}} {{< ext "db2fce" >}} {{< ext "pg_statement_rollback" >}} {{< ext "mysql_fdw" >}} {{< ext "orafce" >}} {{< ext "postgres_fdw" >}} {{< ext "tds_fdw" >}} {{< ext "oracle_fdw" >}} {{< ext "sqlite_fdw" >}} {{< ext "informix_fdw" >}} |
 
-> [!Note] Latest PGDG RPM/catalog version is 18.2.0; no DEB package is available.
+> [!Note] Requires IBM Db2 client.
 
 
 ## Packages
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `18.2.0` | {{< bg "19" "" "red" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `db2_fdw` | - |
-| **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `18.2.0` | {{< bg "19" "db2_fdw_19" "red" >}} {{< bg "18" "db2_fdw_18" "green" >}} {{< bg "17" "db2_fdw_17" "green" >}} {{< bg "16" "db2_fdw_16" "green" >}} {{< bg "15" "db2_fdw_15" "green" >}} | `db2_fdw_$v` | - |
+| **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `19.0.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `db2_fdw` | - |
+| **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `19.0.0` | {{< bg "19" "db2_fdw_19" "green" >}} {{< bg "18" "db2_fdw_18" "green" >}} {{< bg "17" "db2_fdw_17" "green" >}} {{< bg "16" "db2_fdw_16" "green" >}} {{< bg "15" "db2_fdw_15" "green" >}} | `db2_fdw_$v` | - |
 {.packages .wide .expand}
 
 
 | **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_18 : AVAIL 5" "blue" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_17 : AVAIL 6" "blue" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_16 : AVAIL 7" "blue" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_15 : AVAIL 7" "blue" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_18 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_17 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_16 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_15 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_18 : AVAIL 2" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_17 : AVAIL 2" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_16 : AVAIL 2" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_15 : AVAIL 2" "blue" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_18 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_17 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_16 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_15 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_18 : AVAIL 2" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_17 : AVAIL 2" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_16 : AVAIL 2" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_15 : AVAIL 2" "blue" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_18 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_17 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_16 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_15 : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "db2_fdw_19 : N/A 0" "gray" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_18 : AVAIL 5" "blue" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_17 : AVAIL 6" "blue" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_16 : AVAIL 7" "blue" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_15 : AVAIL 7" "blue" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "db2_fdw_19 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_18 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_17 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_16 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_19 : AVAIL 1" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_18 : AVAIL 2" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_17 : AVAIL 2" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_16 : AVAIL 2" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_15 : AVAIL 2" "blue" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "N/A" "db2_fdw_19 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_18 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_17 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_16 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_15 : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_19 : AVAIL 1" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_18 : AVAIL 2" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_17 : AVAIL 2" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_16 : AVAIL 2" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_15 : AVAIL 2" "blue" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "N/A" "db2_fdw_19 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_18 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_17 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_16 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_15 : N/A 0" "gray" >}} |
 | {{< os "d12.x86_64" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} |
 | {{< os "d12.aarch64" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} |
 | {{< os "d13.x86_64" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} |
@@ -67,6 +67,15 @@ page_width: full
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `db2_fdw_19` | `19.0.0` | [el9.x86_64](/os/el9.x86_64) | pgdg | 120.5 KiB | [db2_fdw_19-19.0.0-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/19/redhat/rhel-9.9-x86_64/db2_fdw_19-19.0.0-1PGDG.rhel9.9.x86_64.rpm) |
+| `db2_fdw_19` | `19.0.0` | [el10.x86_64](/os/el10.x86_64) | pgdg | 123.2 KiB | [db2_fdw_19-19.0.0-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/19/redhat/rhel-10.3-x86_64/db2_fdw_19-19.0.0-1PGDG.rhel10.3.x86_64.rpm) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
@@ -157,6 +166,7 @@ pig repo add pgdg -u    # add pgdg repo and update cache
 ```bash
 pig install db2_fdw;		# install by package name
 
+pig install db2_fdw -v 19;   # install for PG 19
 pig install db2_fdw -v 18;   # install for PG 18
 pig install db2_fdw -v 17;   # install for PG 17
 pig install db2_fdw -v 16;   # install for PG 16

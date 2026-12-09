@@ -12,8 +12,8 @@ comments: false
 
 | **分类** | **All** | **PGDG** | **PIGSTY** | **CONTRIB** | **MISS** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:---------|--------:|--------:|----------:|-----------:|--------:|--------:|--------:|--------:|--------:|--------:|
-| **ALL** | 462 | 157 | 378 | 0 | 0 | 430 | 458 | 450 | 433 | 411 |
-| **EL** | 461 | 156 | 378 | 0 | 64 | 429 | 457 | 449 | 434 | 414 |
+| **ALL** | 462 | 157 | 378 | 0 | 0 | 431 | 458 | 450 | 433 | 411 |
+| **EL** | 461 | 156 | 378 | 0 | 64 | 430 | 457 | 449 | 434 | 414 |
 | **Debian** | 455 | 102 | 353 | 0 | 70 | 426 | 451 | 443 | 428 | 409 |
 {.wide .expand}
 
@@ -58,7 +58,7 @@ comments: false
 | {{< ext "pg_dispatch" >}} | `0.1.5` | {{< badge content="Link" link="https://github.com/Snehil-Shah/pg_dispatch" >}} | {{< category "TIME" >}} | `pg_dispatch_$v` | `postgresql-$v-pg-dispatch` |
 | {{< ext "pg_background" >}} | `2.0.5` | {{< badge content="Link" link="https://github.com/vibhorkum/pg_background" >}} | {{< category "TIME" >}} | `pg_background_$v` | `postgresql-$v-pg-background` |
 | {{< ext "pg_when" >}} | `0.1.11` | {{< badge content="Link" link="https://github.com/frectonz/pg-when" >}} | {{< category "TIME" >}} | `pg_when_$v` | `postgresql-$v-pg-when` |
-| {{< ext "edtf_postgres" >}} | `2.0.1` | {{< badge content="Link" link="https://github.com/monumental-archive/edtf/tree/v2.0.0/crates/edtf-postgres" >}} | {{< category "TIME" >}} | `edtf_postgres_$v` | `postgresql-$v-edtf-postgres` |
+| {{< ext "edtf_postgres" >}} | `2.0.1` | {{< badge content="Link" link="https://github.com/monumental-archive/edtf/tree/v2.0.1/crates/edtf-postgres" >}} | {{< category "TIME" >}} | `edtf_postgres_$v` | `postgresql-$v-edtf-postgres` |
 | {{< ext "pg_stl" >}} | `1.0.0` | {{< badge content="Link" link="https://github.com/nadyaloseva/pg_ts_analysis" >}} | {{< category "TIME" >}} | `pg_stl_$v` | `postgresql-$v-pg-stl` |
 | {{< ext "cron_utils" >}} | `0.1.0` | {{< badge content="Link" link="https://github.com/Myshkouski/pg-cron-utils" >}} | {{< category "TIME" >}} | `cron_utils_$v` | `postgresql-$v-cron-utils` |
 | {{< ext "postgis" >}} | `3.7.0` | {{< badge content="Link" link="https://git.osgeo.org/gitea/postgis/postgis" >}} | {{< category "GIS" >}} | `postgis37_$v` | `postgresql-$v-postgis-3` |
@@ -510,7 +510,7 @@ comments: false
 | {{< ext "mysql_fdw" >}} | `2.10.0` | {{< badge content="Link" link="https://github.com/EnterpriseDB/mysql_fdw" >}} | {{< category "FDW" >}} | `mysql_fdw_$v` | `postgresql-$v-mysql-fdw` |
 | {{< ext "oracle_fdw" >}} | `2.9.0` | {{< badge content="Link" link="https://github.com/laurenz/oracle_fdw" >}} | {{< category "FDW" >}} | `oracle_fdw_$v` | `postgresql-$v-oracle-fdw` |
 | {{< ext "tds_fdw" >}} | `2.0.6` | {{< badge content="Link" link="https://github.com/tds-fdw/tds_fdw" >}} | {{< category "FDW" >}} | `tds_fdw_$v` | `postgresql-$v-tds-fdw` |
-| {{< ext "db2_fdw" >}} | `18.2.0` | {{< badge content="Link" link="https://github.com/pg-fdw/db2_fdw" >}} | {{< category "FDW" >}} | `db2_fdw_$v` | - |
+| {{< ext "db2_fdw" >}} | `19.0.0` | {{< badge content="Link" link="https://github.com/pg-fdw/db2_fdw" >}} | {{< category "FDW" >}} | `db2_fdw_$v` | - |
 | {{< ext "sqlite_fdw" >}} | `2.5.0` | {{< badge content="Link" link="https://github.com/pgspider/sqlite_fdw" >}} | {{< category "FDW" >}} | `sqlite_fdw_$v` | `postgresql-$v-sqlite-fdw` |
 | {{< ext "pgbouncer_fdw" >}} | `1.4.0` | {{< badge content="Link" link="https://github.com/CrunchyData/pgbouncer_fdw" >}} | {{< category "FDW" >}} | `pgbouncer_fdw_$v` | `postgresql-$v-pgbouncer-fdw` |
 | {{< ext "etcd_fdw" >}} | `0.0.1` | {{< badge content="Link" link="https://github.com/cybertec-postgresql/etcd_fdw" >}} | {{< category "FDW" >}} | `etcd_fdw_$v` | `postgresql-$v-etcd-fdw` |

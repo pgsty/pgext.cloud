@@ -404,7 +404,7 @@ weight: 200
 | 7410 | {{< alias "sslutils" >}} | 使用SQL管理SSL证书 |
 | 7420 | {{< alias "libx509pq" >}} | 通过 OpenSSL 解析与检查 X.509 证书 |
 | 7430 | {{< alias "noset" "pg_noset" >}} | 阻止非超级用户使用SET/RESET设置变量 |
-| 7460 | {{< alias "pg_kpart" >}} | 拒绝未使用分区键的全分区扫描查询 |
+| 7460 | {{< alias "pg_kpart" >}} | 防止全分区扫描并限制创建分区的时间窗口 |
 | 7500 | {{< alias "pg_tde" >}} | Percona 透明加密存储引擎 |
 | 7510 | {{< alias "pg_vault_tde" >}} | 通过自定义表与索引访问方法为 PostgreSQL 提供透明数据加密 |
 | 7960 | {{< alias "sepgsql" >}} | 基于SELinux标签的强制访问控制 |

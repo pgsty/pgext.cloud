@@ -1,7 +1,7 @@
 ---
 title: "pg_kpart"
 linkTitle: "pg_kpart"
-description: "Reject full partition scans that omit the partition key"
+description: "Guard full partition scans and restrict partition creation windows"
 weight: 7460
 pgext_generated: true
 categories: ["SEC"]
@@ -12,7 +12,7 @@ repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_kpart**](https://github.com/hexacluster/pg_kpart) · Reject full partition scans that omit the partition key
+[**pg_kpart**](https://github.com/hexacluster/pg_kpart) · Guard full partition scans and restrict partition creation windows
 
 
 ## Overview
