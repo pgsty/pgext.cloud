@@ -221,7 +221,7 @@ pig install plv8 -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION plv8;
+CREATE EXTENSION "plv8";
 ```
 
 ## 用法

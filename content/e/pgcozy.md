@@ -219,7 +219,7 @@ pig install pgcozy -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pgcozy CASCADE; -- requires pg_buffercache, pg_prewarm
+CREATE EXTENSION "pgcozy" CASCADE; -- requires pg_buffercache, pg_prewarm
 ```
 
 

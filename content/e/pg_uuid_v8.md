@@ -221,7 +221,7 @@ pig install pg_uuid_v8 -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pg_uuid_v8;
+CREATE EXTENSION "pg_uuid_v8";
 ```
 
 ## Usage

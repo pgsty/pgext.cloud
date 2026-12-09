@@ -614,7 +614,7 @@ pig install q3c -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION q3c;
+CREATE EXTENSION "q3c";
 ```
 
 ## Usage

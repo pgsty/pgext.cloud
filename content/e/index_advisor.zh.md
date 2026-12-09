@@ -221,7 +221,7 @@ pig install index_advisor -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION index_advisor CASCADE; -- requires hypopg
+CREATE EXTENSION "index_advisor" CASCADE; -- requires hypopg
 ```
 
 ## 用法

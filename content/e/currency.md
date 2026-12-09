@@ -220,7 +220,7 @@ pig install currency -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION currency CASCADE; -- requires plpgsql
+CREATE EXTENSION "currency" CASCADE; -- requires plpgsql
 ```
 
 

@@ -218,7 +218,7 @@ pig install url_encode -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION url_encode;
+CREATE EXTENSION "url_encode";
 ```
 
 

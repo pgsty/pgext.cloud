@@ -220,7 +220,7 @@ pig install textsearch_intl -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION textsearch_intl CASCADE; -- requires unaccent
+CREATE EXTENSION "textsearch_intl" CASCADE; -- requires unaccent
 ```
 
 ## Usage

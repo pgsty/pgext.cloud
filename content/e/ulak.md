@@ -221,14 +221,14 @@ pig install ulak -v 15;   # install for PG 15
 [**Config**](https://pigsty.io/docs/pgsql/ext/config/) this extension to [**`shared_preload_libraries`**](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES):
 
 ```ini
-shared_preload_libraries = 'ulak';
+shared_preload_libraries = 'ulak'
 ```
 
 
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION ulak;
+CREATE EXTENSION "ulak";
 ```
 
 ## Usage

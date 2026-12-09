@@ -218,7 +218,7 @@ pig install pg_math -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pg_math;
+CREATE EXTENSION "pg_math";
 ```
 
 

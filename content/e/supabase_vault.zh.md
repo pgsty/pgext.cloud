@@ -222,7 +222,7 @@ pig install supabase_vault -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION supabase_vault;
+CREATE EXTENSION "supabase_vault";
 ```
 
 ## 用法

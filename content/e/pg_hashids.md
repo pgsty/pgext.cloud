@@ -218,7 +218,7 @@ pig install pg_hashids -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pg_hashids;
+CREATE EXTENSION "pg_hashids";
 ```
 
 

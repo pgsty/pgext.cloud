@@ -273,14 +273,14 @@ pig install documentdb -v 15;   # install for PG 15
 [**Config**](https://pigsty.io/docs/pgsql/ext/config/) this extension to [**`shared_preload_libraries`**](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES):
 
 ```ini
-shared_preload_libraries = 'pg_documentdb_core, pg_cron, pg_documentdb';
+shared_preload_libraries = 'pg_documentdb_core, pg_cron, pg_documentdb'
 ```
 
 
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION documentdb CASCADE; -- requires documentdb_core, pg_cron, postgis, tsm_system_rows, vector
+CREATE EXTENSION "documentdb" CASCADE; -- requires documentdb_core, pg_cron, postgis, tsm_system_rows, vector
 ```
 
 ## Usage

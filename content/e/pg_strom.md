@@ -47,12 +47,12 @@ page_width: full
 
 | **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_strom_19 : N/A 0" "gray" >}} | {{< bg "PGDG 6.1" "pg_strom_18 : AVAIL 1" "blue" >}} | {{< bg "PGDG 6.1" "pg_strom_17 : AVAIL 3" "blue" >}} | {{< bg "PGDG 6.1" "pg_strom_16 : AVAIL 9" "blue" >}} | {{< bg "PGDG 6.1" "pg_strom_15 : AVAIL 11" "blue" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_strom_19 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_15 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "N/A" "pg_strom_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 6.1" "pg_strom_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_15 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "N/A" "pg_strom_19 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_15 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "N/A" "pg_strom_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 6.1" "pg_strom_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_15 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "N/A" "pg_strom_19 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_15 : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "PGDG 6.1" "pg_strom_18 : AVAIL 1" "blue" >}} | {{< bg "PGDG 6.1" "pg_strom_17 : AVAIL 3" "blue" >}} | {{< bg "PGDG 6.1" "pg_strom_16 : AVAIL 9" "blue" >}} | {{< bg "PGDG 6.1" "pg_strom_15 : AVAIL 11" "blue" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "PIGSTY 6.1" "pg_strom_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_15 : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "PIGSTY 6.1" "pg_strom_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_15 : N/A 0" "gray" >}} |
 | {{< os "d12.x86_64" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} |
 | {{< os "d12.aarch64" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} |
 | {{< os "d13.x86_64" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} |
@@ -165,14 +165,14 @@ pig install pg_strom -v 15;   # install for PG 15
 [**Config**](https://pigsty.io/docs/pgsql/ext/config/) this extension to [**`shared_preload_libraries`**](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES):
 
 ```ini
-shared_preload_libraries = 'pg_strom';
+shared_preload_libraries = 'pg_strom'
 ```
 
 
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pg_strom;
+CREATE EXTENSION "pg_strom";
 ```
 
 

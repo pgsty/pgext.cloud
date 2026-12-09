@@ -220,14 +220,14 @@ pig install block_copy_command -v 15;   # install for PG 15
 [**Config**](https://pigsty.io/docs/pgsql/ext/config/) this extension to [**`shared_preload_libraries`**](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES):
 
 ```ini
-shared_preload_libraries = 'block_copy_command';
+shared_preload_libraries = 'block_copy_command'
 ```
 
 
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION block_copy_command;
+CREATE EXTENSION "block_copy_command";
 ```
 
 

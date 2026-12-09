@@ -47,12 +47,12 @@ page_width: full
 
 | **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "N/A" "db2_fdw_19 : N/A 0" "gray" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_18 : AVAIL 5" "blue" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_17 : AVAIL 6" "blue" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_16 : AVAIL 7" "blue" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_15 : AVAIL 7" "blue" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "N/A" "db2_fdw_19 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_18 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_17 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_16 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_15 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "N/A" "db2_fdw_19 : N/A 0" "gray" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_18 : AVAIL 1" "blue" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_17 : AVAIL 1" "blue" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_16 : AVAIL 1" "blue" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_15 : AVAIL 1" "blue" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "N/A" "db2_fdw_19 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_18 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_17 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_16 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_15 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "N/A" "db2_fdw_19 : N/A 0" "gray" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_18 : AVAIL 1" "blue" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_17 : AVAIL 1" "blue" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_16 : AVAIL 1" "blue" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_15 : AVAIL 1" "blue" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "N/A" "db2_fdw_19 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_18 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_17 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_16 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_15 : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_18 : AVAIL 5" "blue" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_17 : AVAIL 6" "blue" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_16 : AVAIL 7" "blue" >}} | {{< bg "PGDG 18.2.0" "db2_fdw_15 : AVAIL 7" "blue" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_18 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_17 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_16 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_18 : AVAIL 2" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_17 : AVAIL 2" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_16 : AVAIL 2" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_15 : AVAIL 2" "blue" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_18 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_17 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_16 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_15 : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_18 : AVAIL 2" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_17 : AVAIL 2" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_16 : AVAIL 2" "blue" >}} | {{< bg "PGDG 19.0.0" "db2_fdw_15 : AVAIL 2" "blue" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_18 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_17 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_16 : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw_15 : N/A 0" "gray" >}} |
 | {{< os "d12.x86_64" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} |
 | {{< os "d12.aarch64" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} |
 | {{< os "d13.x86_64" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "db2_fdw : N/A 0" "gray" >}} |
@@ -76,7 +76,9 @@ page_width: full
 | `db2_fdw_18` | `18.1.1` | [el8.x86_64](/os/el8.x86_64) | pgdg | 79.1 KiB | [db2_fdw_18-18.1.1-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/18/redhat/rhel-8-x86_64/db2_fdw_18-18.1.1-1PGDG.rhel8.10.x86_64.rpm) |
 | `db2_fdw_18` | `18.0.1` | [el8.x86_64](/os/el8.x86_64) | pgdg | 70.6 KiB | [db2_fdw_18-18.0.1-2PGDG.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/18/redhat/rhel-8-x86_64/db2_fdw_18-18.0.1-2PGDG.rhel8.x86_64.rpm) |
 | `db2_fdw_18` | `18.0.1` | [el8.x86_64](/os/el8.x86_64) | pgdg | 70.6 KiB | [db2_fdw_18-18.0.1-1PGDG.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/18/redhat/rhel-8-x86_64/db2_fdw_18-18.0.1-1PGDG.rhel8.x86_64.rpm) |
+| `db2_fdw_18` | `19.0.0` | [el9.x86_64](/os/el9.x86_64) | pgdg | 120.4 KiB | [db2_fdw_18-19.0.0-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/18/redhat/rhel-9-x86_64/db2_fdw_18-19.0.0-1PGDG.rhel9.9.x86_64.rpm) |
 | `db2_fdw_18` | `18.2.0` | [el9.x86_64](/os/el9.x86_64) | pgdg | 115.6 KiB | [db2_fdw_18-18.2.0-3PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/18/redhat/rhel-9-x86_64/db2_fdw_18-18.2.0-3PGDG.rhel9.x86_64.rpm) |
+| `db2_fdw_18` | `19.0.0` | [el10.x86_64](/os/el10.x86_64) | pgdg | 123.7 KiB | [db2_fdw_18-19.0.0-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/18/redhat/rhel-10-x86_64/db2_fdw_18-19.0.0-1PGDG.rhel10.3.x86_64.rpm) |
 | `db2_fdw_18` | `18.2.0` | [el10.x86_64](/os/el10.x86_64) | pgdg | 117.7 KiB | [db2_fdw_18-18.2.0-3PGDG.rhel10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/18/redhat/rhel-10-x86_64/db2_fdw_18-18.2.0-3PGDG.rhel10.x86_64.rpm) |
 {.downloads .wide .expand}
 
@@ -91,7 +93,9 @@ page_width: full
 | `db2_fdw_17` | `18.0.1` | [el8.x86_64](/os/el8.x86_64) | pgdg | 70.6 KiB | [db2_fdw_17-18.0.1-2PGDG.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/17/redhat/rhel-8-x86_64/db2_fdw_17-18.0.1-2PGDG.rhel8.x86_64.rpm) |
 | `db2_fdw_17` | `18.0.1` | [el8.x86_64](/os/el8.x86_64) | pgdg | 70.5 KiB | [db2_fdw_17-18.0.1-1PGDG.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/17/redhat/rhel-8-x86_64/db2_fdw_17-18.0.1-1PGDG.rhel8.x86_64.rpm) |
 | `db2_fdw_17` | `7.0.0` | [el8.x86_64](/os/el8.x86_64) | pgdg | 59.6 KiB | [db2_fdw_17-7.0.0-1PGDG.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/17/redhat/rhel-8-x86_64/db2_fdw_17-7.0.0-1PGDG.rhel8.x86_64.rpm) |
+| `db2_fdw_17` | `19.0.0` | [el9.x86_64](/os/el9.x86_64) | pgdg | 120.1 KiB | [db2_fdw_17-19.0.0-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/17/redhat/rhel-9-x86_64/db2_fdw_17-19.0.0-1PGDG.rhel9.9.x86_64.rpm) |
 | `db2_fdw_17` | `18.2.0` | [el9.x86_64](/os/el9.x86_64) | pgdg | 115.4 KiB | [db2_fdw_17-18.2.0-3PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/17/redhat/rhel-9-x86_64/db2_fdw_17-18.2.0-3PGDG.rhel9.x86_64.rpm) |
+| `db2_fdw_17` | `19.0.0` | [el10.x86_64](/os/el10.x86_64) | pgdg | 123.1 KiB | [db2_fdw_17-19.0.0-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/17/redhat/rhel-10-x86_64/db2_fdw_17-19.0.0-1PGDG.rhel10.3.x86_64.rpm) |
 | `db2_fdw_17` | `18.2.0` | [el10.x86_64](/os/el10.x86_64) | pgdg | 117.7 KiB | [db2_fdw_17-18.2.0-3PGDG.rhel10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/17/redhat/rhel-10-x86_64/db2_fdw_17-18.2.0-3PGDG.rhel10.x86_64.rpm) |
 {.downloads .wide .expand}
 
@@ -107,7 +111,9 @@ page_width: full
 | `db2_fdw_16` | `18.0.1` | [el8.x86_64](/os/el8.x86_64) | pgdg | 70.5 KiB | [db2_fdw_16-18.0.1-1PGDG.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/16/redhat/rhel-8-x86_64/db2_fdw_16-18.0.1-1PGDG.rhel8.x86_64.rpm) |
 | `db2_fdw_16` | `7.0.0` | [el8.x86_64](/os/el8.x86_64) | pgdg | 59.6 KiB | [db2_fdw_16-7.0.0-1PGDG.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/16/redhat/rhel-8-x86_64/db2_fdw_16-7.0.0-1PGDG.rhel8.x86_64.rpm) |
 | `db2_fdw_16` | `6.0.1` | [el8.x86_64](/os/el8.x86_64) | pgdg | 59.4 KiB | [db2_fdw_16-6.0.1-1PGDG.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/16/redhat/rhel-8-x86_64/db2_fdw_16-6.0.1-1PGDG.rhel8.x86_64.rpm) |
+| `db2_fdw_16` | `19.0.0` | [el9.x86_64](/os/el9.x86_64) | pgdg | 120.2 KiB | [db2_fdw_16-19.0.0-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/16/redhat/rhel-9-x86_64/db2_fdw_16-19.0.0-1PGDG.rhel9.9.x86_64.rpm) |
 | `db2_fdw_16` | `18.2.0` | [el9.x86_64](/os/el9.x86_64) | pgdg | 115.3 KiB | [db2_fdw_16-18.2.0-3PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/16/redhat/rhel-9-x86_64/db2_fdw_16-18.2.0-3PGDG.rhel9.x86_64.rpm) |
+| `db2_fdw_16` | `19.0.0` | [el10.x86_64](/os/el10.x86_64) | pgdg | 123.1 KiB | [db2_fdw_16-19.0.0-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/16/redhat/rhel-10-x86_64/db2_fdw_16-19.0.0-1PGDG.rhel10.3.x86_64.rpm) |
 | `db2_fdw_16` | `18.2.0` | [el10.x86_64](/os/el10.x86_64) | pgdg | 117.8 KiB | [db2_fdw_16-18.2.0-3PGDG.rhel10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/16/redhat/rhel-10-x86_64/db2_fdw_16-18.2.0-3PGDG.rhel10.x86_64.rpm) |
 {.downloads .wide .expand}
 
@@ -123,7 +129,9 @@ page_width: full
 | `db2_fdw_15` | `18.0.1` | [el8.x86_64](/os/el8.x86_64) | pgdg | 73.0 KiB | [db2_fdw_15-18.0.1-1PGDG.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/15/redhat/rhel-8-x86_64/db2_fdw_15-18.0.1-1PGDG.rhel8.x86_64.rpm) |
 | `db2_fdw_15` | `7.0.0` | [el8.x86_64](/os/el8.x86_64) | pgdg | 60.7 KiB | [db2_fdw_15-7.0.0-1PGDG.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/15/redhat/rhel-8-x86_64/db2_fdw_15-7.0.0-1PGDG.rhel8.x86_64.rpm) |
 | `db2_fdw_15` | `6.0.1` | [el8.x86_64](/os/el8.x86_64) | pgdg | 60.4 KiB | [db2_fdw_15-6.0.1-1PGDG.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/15/redhat/rhel-8-x86_64/db2_fdw_15-6.0.1-1PGDG.rhel8.x86_64.rpm) |
+| `db2_fdw_15` | `19.0.0` | [el9.x86_64](/os/el9.x86_64) | pgdg | 125.8 KiB | [db2_fdw_15-19.0.0-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/15/redhat/rhel-9-x86_64/db2_fdw_15-19.0.0-1PGDG.rhel9.9.x86_64.rpm) |
 | `db2_fdw_15` | `18.2.0` | [el9.x86_64](/os/el9.x86_64) | pgdg | 120.1 KiB | [db2_fdw_15-18.2.0-3PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/15/redhat/rhel-9-x86_64/db2_fdw_15-18.2.0-3PGDG.rhel9.x86_64.rpm) |
+| `db2_fdw_15` | `19.0.0` | [el10.x86_64](/os/el10.x86_64) | pgdg | 127.5 KiB | [db2_fdw_15-19.0.0-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/15/redhat/rhel-10-x86_64/db2_fdw_15-19.0.0-1PGDG.rhel10.3.x86_64.rpm) |
 | `db2_fdw_15` | `18.2.0` | [el10.x86_64](/os/el10.x86_64) | pgdg | 122.2 KiB | [db2_fdw_15-18.2.0-3PGDG.rhel10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/non-free/15/redhat/rhel-10-x86_64/db2_fdw_15-18.2.0-3PGDG.rhel10.x86_64.rpm) |
 {.downloads .wide .expand}
 
@@ -160,18 +168,22 @@ pig install db2_fdw -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION db2_fdw;
+CREATE EXTENSION "db2_fdw";
 ```
 
 ## Usage
 
 Sources:
 
+- [README.md](https://api.pgxn.org/src/db2_fdw/db2_fdw-19.0.0/README.md)
+- [db2_fdw.control](https://api.pgxn.org/src/db2_fdw/db2_fdw-19.0.0/db2_fdw.control)
+- [db2_fdw.md](https://api.pgxn.org/src/db2_fdw/db2_fdw-19.0.0/doc/db2_fdw.md)
+- [19.0.0 release](https://github.com/pg-fdw/db2_fdw/releases/tag/19.0.0)
 - [18.2.0 README](https://github.com/pg-fdw/db2_fdw/blob/18.2.0/README.md)
 - [18.2.0 control file](https://github.com/pg-fdw/db2_fdw/blob/18.2.0/db2_fdw.control)
 - [18.2.0 SQL API](https://github.com/pg-fdw/db2_fdw/blob/18.2.0/sql/db2_fdw--18.2.0.sql)
 
-`db2_fdw` 18.2.0 queries and modifies IBM Db2 tables through PostgreSQL foreign tables. It pushes down supported filters and only the required columns. Upstream requires PostgreSQL 10.1 or later and an IBM Db2 client 11.1 or later with the same architecture as PostgreSQL. The server process must be able to load that client and access the configured database; installing this extension does not supply the external client or a Db2 server.
+`db2_fdw` 19.0.0 queries and modifies IBM Db2 tables through PostgreSQL foreign tables. It pushes down supported filters and only the required columns. The current source supports PostgreSQL 14–19 and an IBM Db2 client 11.1 or later with the same architecture as PostgreSQL. The server process must be able to load that client and access the configured database; installing this extension does not supply the external client or a Db2 server.
 
 ### Connect and Import Tables
 
@@ -215,3 +227,7 @@ SELECT db2_close_connections();
 ### Types and Maintenance
 
 Common mappings include character types to text/character, BLOB to bytea, integer types to PostgreSQL integer types, and DATE/TIMESTAMP/TIME to their corresponding types. The declared PostgreSQL type and width must accommodate the remote values; failed conversions surface at query time. The control version is 18.2.0 and is relocatable. Normal use requires no shared preload. Follow the versioned README for IBM client environment and connectivity requirements, and distinguish a package upgrade from validation against the actual external database.
+
+### Upgrade to 19.0.0
+
+The release adds PostgreSQL 19 support. The upstream line removed PostgreSQL 13 support in 18.3.0. Test imports with Db2 names that differ only in case and queries that relied on lossy floating-point conversions. The release includes fixes for large objects and cached connections.

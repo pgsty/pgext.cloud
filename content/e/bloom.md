@@ -50,7 +50,7 @@ page_width: full
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION bloom;
+CREATE EXTENSION "bloom";
 ```
 
 

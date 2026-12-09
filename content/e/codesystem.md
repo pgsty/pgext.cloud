@@ -164,7 +164,7 @@ pig install codesystem -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION codesystem;
+CREATE EXTENSION "codesystem";
 ```
 
 ## Usage

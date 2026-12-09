@@ -51,7 +51,7 @@ page_width: full
 将扩展加入 [`shared_preload_libraries`](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES)，详见[配置说明](https://pigsty.cc/docs/pgsql/ext/config/)。
 
 ```ini
-shared_preload_libraries = 'pg_plan_advice';
+shared_preload_libraries = 'pg_plan_advice'
 ```
 
 

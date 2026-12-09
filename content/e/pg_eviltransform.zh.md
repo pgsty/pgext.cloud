@@ -222,7 +222,7 @@ pig install pg_eviltransform -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION pg_eviltransform CASCADE; -- requires postgis
+CREATE EXTENSION "pg_eviltransform" CASCADE; -- requires postgis
 ```
 
 ## 用法

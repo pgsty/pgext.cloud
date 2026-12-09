@@ -52,7 +52,7 @@ page_width: full
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION hstore_plpython3u CASCADE; -- requires hstore, plpython3u
+CREATE EXTENSION "hstore_plpython3u" CASCADE; -- requires hstore, plpython3u
 ```
 
 

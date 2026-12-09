@@ -288,7 +288,7 @@ page_width: full
 
 
 ```bash
-pig build pkg plpgsql_wrap;		# build rpm/deb
+pig build pkg plpgsql_wrap;		# build deb
 ```
 
 
@@ -317,7 +317,7 @@ pig install plpgsql_wrap -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION plpgsql_wrap CASCADE; -- requires plpgsql
+CREATE EXTENSION "plpgsql_wrap" CASCADE; -- requires plpgsql
 ```
 
 

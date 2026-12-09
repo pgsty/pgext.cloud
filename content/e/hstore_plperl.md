@@ -52,7 +52,7 @@ page_width: full
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION hstore_plperl CASCADE; -- requires hstore, plperl
+CREATE EXTENSION "hstore_plperl" CASCADE; -- requires hstore, plperl
 ```
 
 

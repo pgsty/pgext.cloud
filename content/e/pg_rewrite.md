@@ -556,14 +556,14 @@ pig install pg_rewrite -v 15;   # install for PG 15
 [**Config**](https://pigsty.io/docs/pgsql/ext/config/) this extension to [**`shared_preload_libraries`**](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES):
 
 ```ini
-shared_preload_libraries = 'pg_rewrite';
+shared_preload_libraries = 'pg_rewrite'
 ```
 
 
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pg_rewrite;
+CREATE EXTENSION "pg_rewrite";
 ```
 
 ## Usage

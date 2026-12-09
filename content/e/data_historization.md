@@ -219,7 +219,7 @@ pig install data_historization -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION data_historization CASCADE; -- requires plpgsql
+CREATE EXTENSION "data_historization" CASCADE; -- requires plpgsql
 ```
 
 

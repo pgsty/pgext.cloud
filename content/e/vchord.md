@@ -221,14 +221,14 @@ pig install vchord -v 15;   # install for PG 15
 [**Config**](https://pigsty.io/docs/pgsql/ext/config/) this extension to [**`shared_preload_libraries`**](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES):
 
 ```ini
-shared_preload_libraries = 'vchord';
+shared_preload_libraries = 'vchord'
 ```
 
 
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION vchord CASCADE; -- requires vector
+CREATE EXTENSION "vchord" CASCADE; -- requires vector
 ```
 
 ## Usage

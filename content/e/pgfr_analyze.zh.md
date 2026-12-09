@@ -70,6 +70,121 @@ page_width: full
 {.matrix .wide .expand}
 
 
+{{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_flight_recorder_19` | `2.32.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 98.4 KiB | [pg_flight_recorder_19-2.32.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_flight_recorder_19-2.32.1-1PGSTY.el9.noarch.rpm) |
+| `pg_flight_recorder_19` | `2.32.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 98.4 KiB | [pg_flight_recorder_19-2.32.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_flight_recorder_19-2.32.1-1PGSTY.el9.noarch.rpm) |
+| `pg_flight_recorder_19` | `2.32.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 98.6 KiB | [pg_flight_recorder_19-2.32.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_flight_recorder_19-2.32.1-1PGSTY.el10.noarch.rpm) |
+| `pg_flight_recorder_19` | `2.32.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 98.6 KiB | [pg_flight_recorder_19-2.32.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_flight_recorder_19-2.32.1-1PGSTY.el10.noarch.rpm) |
+| `postgresql-19-pg-flight-recorder` | `2.32.1` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 92.2 KiB | [postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-flight-recorder/postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-pg-flight-recorder` | `2.32.1` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 92.2 KiB | [postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-flight-recorder/postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-pg-flight-recorder` | `2.32.1` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 92.1 KiB | [postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-flight-recorder/postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb) |
+| `postgresql-19-pg-flight-recorder` | `2.32.1` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 92.1 KiB | [postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-flight-recorder/postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb) |
+| `postgresql-19-pg-flight-recorder` | `2.32.1` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 94.1 KiB | [postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-flight-recorder/postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb) |
+| `postgresql-19-pg-flight-recorder` | `2.32.1` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 94.1 KiB | [postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-flight-recorder/postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb) |
+| `postgresql-19-pg-flight-recorder` | `2.32.1` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 93.8 KiB | [postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-flight-recorder/postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb) |
+| `postgresql-19-pg-flight-recorder` | `2.32.1` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 93.8 KiB | [postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-flight-recorder/postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb) |
+| `postgresql-19-pg-flight-recorder` | `2.32.1` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 93.8 KiB | [postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-flight-recorder/postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb) |
+| `postgresql-19-pg-flight-recorder` | `2.32.1` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 93.8 KiB | [postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-flight-recorder/postgresql-19-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG18" value="pg18" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_flight_recorder_18` | `2.32.1` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 104.5 KiB | [pg_flight_recorder_18-2.32.1-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_flight_recorder_18-2.32.1-1PGSTY.el8.noarch.rpm) |
+| `pg_flight_recorder_18` | `2.32.1` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 104.5 KiB | [pg_flight_recorder_18-2.32.1-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_flight_recorder_18-2.32.1-1PGSTY.el8.noarch.rpm) |
+| `pg_flight_recorder_18` | `2.32.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 98.4 KiB | [pg_flight_recorder_18-2.32.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_flight_recorder_18-2.32.1-1PGSTY.el9.noarch.rpm) |
+| `pg_flight_recorder_18` | `2.32.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 98.4 KiB | [pg_flight_recorder_18-2.32.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_flight_recorder_18-2.32.1-1PGSTY.el9.noarch.rpm) |
+| `pg_flight_recorder_18` | `2.32.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 98.6 KiB | [pg_flight_recorder_18-2.32.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_flight_recorder_18-2.32.1-1PGSTY.el10.noarch.rpm) |
+| `pg_flight_recorder_18` | `2.32.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 98.6 KiB | [pg_flight_recorder_18-2.32.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_flight_recorder_18-2.32.1-1PGSTY.el10.noarch.rpm) |
+| `postgresql-18-pg-flight-recorder` | `2.32.1` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 92.2 KiB | [postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-flight-recorder/postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-pg-flight-recorder` | `2.32.1` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 92.2 KiB | [postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-flight-recorder/postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-pg-flight-recorder` | `2.32.1` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 92.2 KiB | [postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-flight-recorder/postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb) |
+| `postgresql-18-pg-flight-recorder` | `2.32.1` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 92.2 KiB | [postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-flight-recorder/postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb) |
+| `postgresql-18-pg-flight-recorder` | `2.32.1` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 94.1 KiB | [postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-flight-recorder/postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb) |
+| `postgresql-18-pg-flight-recorder` | `2.32.1` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 94.1 KiB | [postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-flight-recorder/postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb) |
+| `postgresql-18-pg-flight-recorder` | `2.32.1` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 93.7 KiB | [postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-flight-recorder/postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb) |
+| `postgresql-18-pg-flight-recorder` | `2.32.1` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 93.7 KiB | [postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-flight-recorder/postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb) |
+| `postgresql-18-pg-flight-recorder` | `2.32.1` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 93.8 KiB | [postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-flight-recorder/postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb) |
+| `postgresql-18-pg-flight-recorder` | `2.32.1` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 93.8 KiB | [postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-flight-recorder/postgresql-18-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG17" value="pg17" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_flight_recorder_17` | `2.32.1` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 104.5 KiB | [pg_flight_recorder_17-2.32.1-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_flight_recorder_17-2.32.1-1PGSTY.el8.noarch.rpm) |
+| `pg_flight_recorder_17` | `2.32.1` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 104.5 KiB | [pg_flight_recorder_17-2.32.1-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_flight_recorder_17-2.32.1-1PGSTY.el8.noarch.rpm) |
+| `pg_flight_recorder_17` | `2.32.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 98.4 KiB | [pg_flight_recorder_17-2.32.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_flight_recorder_17-2.32.1-1PGSTY.el9.noarch.rpm) |
+| `pg_flight_recorder_17` | `2.32.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 98.4 KiB | [pg_flight_recorder_17-2.32.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_flight_recorder_17-2.32.1-1PGSTY.el9.noarch.rpm) |
+| `pg_flight_recorder_17` | `2.32.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 98.6 KiB | [pg_flight_recorder_17-2.32.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_flight_recorder_17-2.32.1-1PGSTY.el10.noarch.rpm) |
+| `pg_flight_recorder_17` | `2.32.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 98.6 KiB | [pg_flight_recorder_17-2.32.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_flight_recorder_17-2.32.1-1PGSTY.el10.noarch.rpm) |
+| `postgresql-17-pg-flight-recorder` | `2.32.1` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 92.2 KiB | [postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-flight-recorder/postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-pg-flight-recorder` | `2.32.1` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 92.2 KiB | [postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-flight-recorder/postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-pg-flight-recorder` | `2.32.1` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 92.1 KiB | [postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-flight-recorder/postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb) |
+| `postgresql-17-pg-flight-recorder` | `2.32.1` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 92.1 KiB | [postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-flight-recorder/postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb) |
+| `postgresql-17-pg-flight-recorder` | `2.32.1` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 94.1 KiB | [postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-flight-recorder/postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb) |
+| `postgresql-17-pg-flight-recorder` | `2.32.1` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 94.1 KiB | [postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-flight-recorder/postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb) |
+| `postgresql-17-pg-flight-recorder` | `2.32.1` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 93.7 KiB | [postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-flight-recorder/postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb) |
+| `postgresql-17-pg-flight-recorder` | `2.32.1` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 93.7 KiB | [postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-flight-recorder/postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb) |
+| `postgresql-17-pg-flight-recorder` | `2.32.1` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 93.8 KiB | [postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-flight-recorder/postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb) |
+| `postgresql-17-pg-flight-recorder` | `2.32.1` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 93.8 KiB | [postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-flight-recorder/postgresql-17-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG16" value="pg16" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_flight_recorder_16` | `2.32.1` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 104.5 KiB | [pg_flight_recorder_16-2.32.1-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_flight_recorder_16-2.32.1-1PGSTY.el8.noarch.rpm) |
+| `pg_flight_recorder_16` | `2.32.1` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 104.5 KiB | [pg_flight_recorder_16-2.32.1-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_flight_recorder_16-2.32.1-1PGSTY.el8.noarch.rpm) |
+| `pg_flight_recorder_16` | `2.32.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 98.4 KiB | [pg_flight_recorder_16-2.32.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_flight_recorder_16-2.32.1-1PGSTY.el9.noarch.rpm) |
+| `pg_flight_recorder_16` | `2.32.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 98.4 KiB | [pg_flight_recorder_16-2.32.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_flight_recorder_16-2.32.1-1PGSTY.el9.noarch.rpm) |
+| `pg_flight_recorder_16` | `2.32.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 98.6 KiB | [pg_flight_recorder_16-2.32.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_flight_recorder_16-2.32.1-1PGSTY.el10.noarch.rpm) |
+| `pg_flight_recorder_16` | `2.32.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 98.6 KiB | [pg_flight_recorder_16-2.32.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_flight_recorder_16-2.32.1-1PGSTY.el10.noarch.rpm) |
+| `postgresql-16-pg-flight-recorder` | `2.32.1` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 92.2 KiB | [postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-flight-recorder/postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-pg-flight-recorder` | `2.32.1` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 92.2 KiB | [postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-flight-recorder/postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-pg-flight-recorder` | `2.32.1` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 92.1 KiB | [postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-flight-recorder/postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb) |
+| `postgresql-16-pg-flight-recorder` | `2.32.1` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 92.1 KiB | [postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-flight-recorder/postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb) |
+| `postgresql-16-pg-flight-recorder` | `2.32.1` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 94.1 KiB | [postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-flight-recorder/postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb) |
+| `postgresql-16-pg-flight-recorder` | `2.32.1` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 94.1 KiB | [postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-flight-recorder/postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb) |
+| `postgresql-16-pg-flight-recorder` | `2.32.1` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 93.7 KiB | [postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-flight-recorder/postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb) |
+| `postgresql-16-pg-flight-recorder` | `2.32.1` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 93.7 KiB | [postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-flight-recorder/postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb) |
+| `postgresql-16-pg-flight-recorder` | `2.32.1` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 93.8 KiB | [postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-flight-recorder/postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb) |
+| `postgresql-16-pg-flight-recorder` | `2.32.1` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 93.8 KiB | [postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-flight-recorder/postgresql-16-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG15" value="pg15" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_flight_recorder_15` | `2.32.1` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 104.5 KiB | [pg_flight_recorder_15-2.32.1-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_flight_recorder_15-2.32.1-1PGSTY.el8.noarch.rpm) |
+| `pg_flight_recorder_15` | `2.32.1` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 104.5 KiB | [pg_flight_recorder_15-2.32.1-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_flight_recorder_15-2.32.1-1PGSTY.el8.noarch.rpm) |
+| `pg_flight_recorder_15` | `2.32.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 98.4 KiB | [pg_flight_recorder_15-2.32.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_flight_recorder_15-2.32.1-1PGSTY.el9.noarch.rpm) |
+| `pg_flight_recorder_15` | `2.32.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 98.4 KiB | [pg_flight_recorder_15-2.32.1-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_flight_recorder_15-2.32.1-1PGSTY.el9.noarch.rpm) |
+| `pg_flight_recorder_15` | `2.32.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 98.6 KiB | [pg_flight_recorder_15-2.32.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_flight_recorder_15-2.32.1-1PGSTY.el10.noarch.rpm) |
+| `pg_flight_recorder_15` | `2.32.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 98.6 KiB | [pg_flight_recorder_15-2.32.1-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_flight_recorder_15-2.32.1-1PGSTY.el10.noarch.rpm) |
+| `postgresql-15-pg-flight-recorder` | `2.32.1` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 92.2 KiB | [postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-flight-recorder/postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-15-pg-flight-recorder` | `2.32.1` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 92.2 KiB | [postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-flight-recorder/postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~bookworm_all.deb) |
+| `postgresql-15-pg-flight-recorder` | `2.32.1` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 92.1 KiB | [postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-flight-recorder/postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb) |
+| `postgresql-15-pg-flight-recorder` | `2.32.1` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 92.1 KiB | [postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-flight-recorder/postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~trixie_all.deb) |
+| `postgresql-15-pg-flight-recorder` | `2.32.1` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 94.1 KiB | [postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-flight-recorder/postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb) |
+| `postgresql-15-pg-flight-recorder` | `2.32.1` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 94.1 KiB | [postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-flight-recorder/postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~jammy_all.deb) |
+| `postgresql-15-pg-flight-recorder` | `2.32.1` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 93.7 KiB | [postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-flight-recorder/postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb) |
+| `postgresql-15-pg-flight-recorder` | `2.32.1` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 93.7 KiB | [postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-flight-recorder/postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~noble_all.deb) |
+| `postgresql-15-pg-flight-recorder` | `2.32.1` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 93.8 KiB | [postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-flight-recorder/postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb) |
+| `postgresql-15-pg-flight-recorder` | `2.32.1` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 93.8 KiB | [postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-flight-recorder/postgresql-15-pg-flight-recorder_2.32.1-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}{{< /tabs >}}
+
 ## 源码
 
 {{< cards cols=3 >}}
@@ -109,7 +224,7 @@ pig install pgfr_analyze -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION pgfr_analyze CASCADE; -- requires pgfr_record
+CREATE EXTENSION "pgfr_analyze" CASCADE; -- requires pgfr_record
 ```
 
 ## 用法

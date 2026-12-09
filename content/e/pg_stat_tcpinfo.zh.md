@@ -452,7 +452,7 @@ pig install pg_stat_tcpinfo -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION pg_stat_tcpinfo;
+CREATE EXTENSION "pg_stat_tcpinfo";
 ```
 
 ## 用法

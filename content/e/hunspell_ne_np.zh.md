@@ -66,6 +66,121 @@ page_width: full
 {.matrix .wide .expand}
 
 
+{{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `hunspell_19` | `1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 5.2 MiB | [hunspell_19-1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/hunspell_19-1.0-1PGSTY.el9.noarch.rpm) |
+| `hunspell_19` | `1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 5.2 MiB | [hunspell_19-1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/hunspell_19-1.0-1PGSTY.el9.noarch.rpm) |
+| `hunspell_19` | `1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 5.2 MiB | [hunspell_19-1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/hunspell_19-1.0-1PGSTY.el10.noarch.rpm) |
+| `hunspell_19` | `1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 5.2 MiB | [hunspell_19-1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/hunspell_19-1.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-19-hunspell` | `1.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 4.9 MiB | [postgresql-19-hunspell_1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-hunspell` | `1.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 4.9 MiB | [postgresql-19-hunspell_1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-hunspell` | `1.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 4.9 MiB | [postgresql-19-hunspell_1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-19-hunspell` | `1.0` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 4.9 MiB | [postgresql-19-hunspell_1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-19-hunspell` | `1.0` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 5.1 MiB | [postgresql-19-hunspell_1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-19-hunspell` | `1.0` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 5.1 MiB | [postgresql-19-hunspell_1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-19-hunspell` | `1.0` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 5.1 MiB | [postgresql-19-hunspell_1.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~noble_all.deb) |
+| `postgresql-19-hunspell` | `1.0` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 5.1 MiB | [postgresql-19-hunspell_1.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~noble_all.deb) |
+| `postgresql-19-hunspell` | `1.0` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 5.1 MiB | [postgresql-19-hunspell_1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~resolute_all.deb) |
+| `postgresql-19-hunspell` | `1.0` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 5.1 MiB | [postgresql-19-hunspell_1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-19-hunspell_1.0-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG18" value="pg18" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `hunspell_18` | `1.0` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 5.9 MiB | [hunspell_18-1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/hunspell_18-1.0-1PGSTY.el8.noarch.rpm) |
+| `hunspell_18` | `1.0` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 5.9 MiB | [hunspell_18-1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/hunspell_18-1.0-1PGSTY.el8.noarch.rpm) |
+| `hunspell_18` | `1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 5.2 MiB | [hunspell_18-1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/hunspell_18-1.0-1PGSTY.el9.noarch.rpm) |
+| `hunspell_18` | `1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 5.2 MiB | [hunspell_18-1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/hunspell_18-1.0-1PGSTY.el9.noarch.rpm) |
+| `hunspell_18` | `1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 5.2 MiB | [hunspell_18-1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/hunspell_18-1.0-1PGSTY.el10.noarch.rpm) |
+| `hunspell_18` | `1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 5.2 MiB | [hunspell_18-1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/hunspell_18-1.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-18-hunspell` | `1.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 4.9 MiB | [postgresql-18-hunspell_1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-hunspell` | `1.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 4.9 MiB | [postgresql-18-hunspell_1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-hunspell` | `1.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 4.9 MiB | [postgresql-18-hunspell_1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-18-hunspell` | `1.0` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 4.9 MiB | [postgresql-18-hunspell_1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-18-hunspell` | `1.0` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 5.1 MiB | [postgresql-18-hunspell_1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-18-hunspell` | `1.0` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 5.1 MiB | [postgresql-18-hunspell_1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-18-hunspell` | `1.0` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 5.1 MiB | [postgresql-18-hunspell_1.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~noble_all.deb) |
+| `postgresql-18-hunspell` | `1.0` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 5.1 MiB | [postgresql-18-hunspell_1.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~noble_all.deb) |
+| `postgresql-18-hunspell` | `1.0` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 5.1 MiB | [postgresql-18-hunspell_1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~resolute_all.deb) |
+| `postgresql-18-hunspell` | `1.0` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 5.1 MiB | [postgresql-18-hunspell_1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-18-hunspell_1.0-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG17" value="pg17" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `hunspell_17` | `1.0` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 5.9 MiB | [hunspell_17-1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/hunspell_17-1.0-1PGSTY.el8.noarch.rpm) |
+| `hunspell_17` | `1.0` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 5.9 MiB | [hunspell_17-1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/hunspell_17-1.0-1PGSTY.el8.noarch.rpm) |
+| `hunspell_17` | `1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 5.2 MiB | [hunspell_17-1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/hunspell_17-1.0-1PGSTY.el9.noarch.rpm) |
+| `hunspell_17` | `1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 5.2 MiB | [hunspell_17-1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/hunspell_17-1.0-1PGSTY.el9.noarch.rpm) |
+| `hunspell_17` | `1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 5.2 MiB | [hunspell_17-1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/hunspell_17-1.0-1PGSTY.el10.noarch.rpm) |
+| `hunspell_17` | `1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 5.2 MiB | [hunspell_17-1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/hunspell_17-1.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-17-hunspell` | `1.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 4.9 MiB | [postgresql-17-hunspell_1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-hunspell` | `1.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 4.9 MiB | [postgresql-17-hunspell_1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-hunspell` | `1.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 4.9 MiB | [postgresql-17-hunspell_1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-17-hunspell` | `1.0` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 4.9 MiB | [postgresql-17-hunspell_1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-17-hunspell` | `1.0` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 5.1 MiB | [postgresql-17-hunspell_1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-17-hunspell` | `1.0` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 5.1 MiB | [postgresql-17-hunspell_1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-17-hunspell` | `1.0` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 5.1 MiB | [postgresql-17-hunspell_1.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~noble_all.deb) |
+| `postgresql-17-hunspell` | `1.0` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 5.1 MiB | [postgresql-17-hunspell_1.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~noble_all.deb) |
+| `postgresql-17-hunspell` | `1.0` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 5.1 MiB | [postgresql-17-hunspell_1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~resolute_all.deb) |
+| `postgresql-17-hunspell` | `1.0` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 5.1 MiB | [postgresql-17-hunspell_1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-17-hunspell_1.0-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG16" value="pg16" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `hunspell_16` | `1.0` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 5.9 MiB | [hunspell_16-1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/hunspell_16-1.0-1PGSTY.el8.noarch.rpm) |
+| `hunspell_16` | `1.0` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 5.9 MiB | [hunspell_16-1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/hunspell_16-1.0-1PGSTY.el8.noarch.rpm) |
+| `hunspell_16` | `1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 5.2 MiB | [hunspell_16-1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/hunspell_16-1.0-1PGSTY.el9.noarch.rpm) |
+| `hunspell_16` | `1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 5.2 MiB | [hunspell_16-1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/hunspell_16-1.0-1PGSTY.el9.noarch.rpm) |
+| `hunspell_16` | `1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 5.2 MiB | [hunspell_16-1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/hunspell_16-1.0-1PGSTY.el10.noarch.rpm) |
+| `hunspell_16` | `1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 5.2 MiB | [hunspell_16-1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/hunspell_16-1.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-16-hunspell` | `1.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 4.9 MiB | [postgresql-16-hunspell_1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-hunspell` | `1.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 4.9 MiB | [postgresql-16-hunspell_1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-hunspell` | `1.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 4.9 MiB | [postgresql-16-hunspell_1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-16-hunspell` | `1.0` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 4.9 MiB | [postgresql-16-hunspell_1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-16-hunspell` | `1.0` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 5.1 MiB | [postgresql-16-hunspell_1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-16-hunspell` | `1.0` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 5.1 MiB | [postgresql-16-hunspell_1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-16-hunspell` | `1.0` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 5.1 MiB | [postgresql-16-hunspell_1.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~noble_all.deb) |
+| `postgresql-16-hunspell` | `1.0` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 5.1 MiB | [postgresql-16-hunspell_1.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~noble_all.deb) |
+| `postgresql-16-hunspell` | `1.0` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 5.1 MiB | [postgresql-16-hunspell_1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~resolute_all.deb) |
+| `postgresql-16-hunspell` | `1.0` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 5.1 MiB | [postgresql-16-hunspell_1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-16-hunspell_1.0-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG15" value="pg15" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `hunspell_15` | `1.0` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 5.9 MiB | [hunspell_15-1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/hunspell_15-1.0-1PGSTY.el8.noarch.rpm) |
+| `hunspell_15` | `1.0` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 5.9 MiB | [hunspell_15-1.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/hunspell_15-1.0-1PGSTY.el8.noarch.rpm) |
+| `hunspell_15` | `1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 5.2 MiB | [hunspell_15-1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/hunspell_15-1.0-1PGSTY.el9.noarch.rpm) |
+| `hunspell_15` | `1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 5.2 MiB | [hunspell_15-1.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/hunspell_15-1.0-1PGSTY.el9.noarch.rpm) |
+| `hunspell_15` | `1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 5.2 MiB | [hunspell_15-1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/hunspell_15-1.0-1PGSTY.el10.noarch.rpm) |
+| `hunspell_15` | `1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 5.2 MiB | [hunspell_15-1.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/hunspell_15-1.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-15-hunspell` | `1.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 4.9 MiB | [postgresql-15-hunspell_1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-15-hunspell` | `1.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 4.9 MiB | [postgresql-15-hunspell_1.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-15-hunspell` | `1.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 4.9 MiB | [postgresql-15-hunspell_1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-15-hunspell` | `1.0` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 4.9 MiB | [postgresql-15-hunspell_1.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~trixie_all.deb) |
+| `postgresql-15-hunspell` | `1.0` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 5.1 MiB | [postgresql-15-hunspell_1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-15-hunspell` | `1.0` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 5.1 MiB | [postgresql-15-hunspell_1.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~jammy_all.deb) |
+| `postgresql-15-hunspell` | `1.0` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 5.1 MiB | [postgresql-15-hunspell_1.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~noble_all.deb) |
+| `postgresql-15-hunspell` | `1.0` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 5.1 MiB | [postgresql-15-hunspell_1.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~noble_all.deb) |
+| `postgresql-15-hunspell` | `1.0` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 5.1 MiB | [postgresql-15-hunspell_1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~resolute_all.deb) |
+| `postgresql-15-hunspell` | `1.0` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 5.1 MiB | [postgresql-15-hunspell_1.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/h/hunspell/postgresql-15-hunspell_1.0-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}{{< /tabs >}}
+
 ## 源码
 
 {{< cards cols=3 >}}
@@ -105,7 +220,7 @@ pig install hunspell_ne_np -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION hunspell_ne_np;
+CREATE EXTENSION "hunspell_ne_np";
 ```
 
 

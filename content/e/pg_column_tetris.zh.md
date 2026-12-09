@@ -222,7 +222,7 @@ pig install pg_column_tetris -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION pg_column_tetris CASCADE; -- requires plpgsql
+CREATE EXTENSION "pg_column_tetris" CASCADE; -- requires plpgsql
 ```
 
 ## 用法

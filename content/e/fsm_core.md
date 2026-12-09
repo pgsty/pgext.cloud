@@ -220,7 +220,7 @@ pig install fsm_core -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION fsm_core CASCADE; -- requires ltree, pgmq, pg_cron
+CREATE EXTENSION "fsm_core" CASCADE; -- requires ltree, pgmq, pg_cron
 ```
 
 ## Usage

@@ -320,7 +320,7 @@ pig install sequential_uuids -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION sequential_uuids;
+CREATE EXTENSION "sequential_uuids";
 ```
 
 

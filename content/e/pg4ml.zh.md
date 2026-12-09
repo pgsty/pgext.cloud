@@ -221,7 +221,7 @@ pig install pg4ml -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION pg4ml CASCADE; -- requires plpgsql, tablefunc, cube, plpython3u
+CREATE EXTENSION "pg4ml" CASCADE; -- requires plpgsql, tablefunc, cube, plpython3u
 ```
 
 

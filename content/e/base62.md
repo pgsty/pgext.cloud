@@ -219,7 +219,7 @@ pig install base62 -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION base62;
+CREATE EXTENSION "base62";
 ```
 
 

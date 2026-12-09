@@ -164,7 +164,7 @@ pig install codesystem -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION codesystem;
+CREATE EXTENSION "codesystem";
 ```
 
 ## 用法

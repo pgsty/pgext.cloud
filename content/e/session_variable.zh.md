@@ -219,7 +219,7 @@ pig install session_variable -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION session_variable;
+CREATE EXTENSION "session_variable";
 ```
 
 ## 用法

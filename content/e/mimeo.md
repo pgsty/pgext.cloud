@@ -321,7 +321,7 @@ pig install mimeo -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION mimeo CASCADE; -- requires dblink
+CREATE EXTENSION "mimeo" CASCADE; -- requires dblink
 ```
 
 

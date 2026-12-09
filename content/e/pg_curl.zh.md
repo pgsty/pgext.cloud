@@ -386,7 +386,7 @@ pig install pg_curl -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION pg_curl;
+CREATE EXTENSION "pg_curl";
 ```
 
 ## 用法

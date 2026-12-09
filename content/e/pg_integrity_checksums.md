@@ -220,7 +220,7 @@ pig install pg_integrity_checksums -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pg_integrity_checksums;
+CREATE EXTENSION "pg_integrity_checksums";
 ```
 
 ## Usage

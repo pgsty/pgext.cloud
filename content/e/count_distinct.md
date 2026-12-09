@@ -362,7 +362,7 @@ pig install count_distinct -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION count_distinct;
+CREATE EXTENSION "count_distinct";
 ```
 
 ## Usage

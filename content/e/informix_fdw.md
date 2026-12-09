@@ -47,12 +47,12 @@ page_width: full
 
 | **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "N/A" "informix_fdw_19 : N/A 0" "gray" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_18 : AVAIL 1" "blue" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_17 : AVAIL 1" "blue" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_16 : AVAIL 1" "blue" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_15 : AVAIL 1" "blue" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "N/A" "informix_fdw_19 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_18 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_17 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_16 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_15 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "N/A" "informix_fdw_19 : N/A 0" "gray" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_18 : AVAIL 1" "blue" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_17 : AVAIL 1" "blue" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_16 : AVAIL 1" "blue" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_15 : AVAIL 1" "blue" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "N/A" "informix_fdw_19 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_18 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_17 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_16 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_15 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "N/A" "informix_fdw_19 : N/A 0" "gray" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_18 : AVAIL 1" "blue" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_17 : AVAIL 1" "blue" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_16 : AVAIL 1" "blue" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_15 : AVAIL 1" "blue" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "N/A" "informix_fdw_19 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_18 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_17 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_16 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_15 : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_18 : AVAIL 1" "blue" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_17 : AVAIL 1" "blue" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_16 : AVAIL 1" "blue" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_15 : AVAIL 1" "blue" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_18 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_17 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_16 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_18 : AVAIL 1" "blue" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_17 : AVAIL 1" "blue" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_16 : AVAIL 1" "blue" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_15 : AVAIL 1" "blue" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_18 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_17 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_16 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_15 : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_18 : AVAIL 1" "blue" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_17 : AVAIL 1" "blue" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_16 : AVAIL 1" "blue" >}} | {{< bg "PGDG 0.6.3" "informix_fdw_15 : AVAIL 1" "blue" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_18 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_17 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_16 : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw_15 : N/A 0" "gray" >}} |
 | {{< os "d12.x86_64" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} |
 | {{< os "d12.aarch64" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} |
 | {{< os "d13.x86_64" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} | {{< bg "N/A" "informix_fdw : N/A 0" "gray" >}} |
@@ -139,7 +139,7 @@ pig install informix_fdw -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION informix_fdw;
+CREATE EXTENSION "informix_fdw";
 ```
 
 

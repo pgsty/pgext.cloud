@@ -302,7 +302,7 @@ pig install pgexporter_ext -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pgexporter_ext;
+CREATE EXTENSION "pgexporter_ext";
 ```
 
 ## Usage

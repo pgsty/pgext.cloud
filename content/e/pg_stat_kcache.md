@@ -473,14 +473,14 @@ pig install pg_stat_kcache -v 15;   # install for PG 15
 [**Config**](https://pigsty.io/docs/pgsql/ext/config/) this extension to [**`shared_preload_libraries`**](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES):
 
 ```ini
-shared_preload_libraries = 'pg_stat_statements, pg_stat_kcache';
+shared_preload_libraries = 'pg_stat_statements, pg_stat_kcache'
 ```
 
 
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pg_stat_kcache CASCADE; -- requires pg_stat_statements
+CREATE EXTENSION "pg_stat_kcache" CASCADE; -- requires pg_stat_statements
 ```
 
 ## Usage

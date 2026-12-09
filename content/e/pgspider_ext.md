@@ -272,7 +272,7 @@ pig install pgspider_ext -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pgspider_ext;
+CREATE EXTENSION "pgspider_ext";
 ```
 
 

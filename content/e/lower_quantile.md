@@ -218,7 +218,7 @@ pig install lower_quantile -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION lower_quantile;
+CREATE EXTENSION "lower_quantile";
 ```
 
 

@@ -52,7 +52,7 @@ page_width: full
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION bool_plperl CASCADE; -- requires plperl
+CREATE EXTENSION "bool_plperl" CASCADE; -- requires plperl
 ```
 
 

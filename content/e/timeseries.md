@@ -220,7 +220,7 @@ pig install timeseries -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION timeseries CASCADE; -- requires pg_cron, pg_partman
+CREATE EXTENSION "timeseries" CASCADE; -- requires pg_cron, pg_partman
 ```
 
 

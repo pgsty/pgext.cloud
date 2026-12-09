@@ -50,7 +50,7 @@ page_width: full
 [**Config**](https://pigsty.io/docs/pgsql/ext/config/) this extension to [**`shared_preload_libraries`**](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES):
 
 ```ini
-shared_preload_libraries = 'auto_explain';
+shared_preload_libraries = 'auto_explain'
 ```
 
 

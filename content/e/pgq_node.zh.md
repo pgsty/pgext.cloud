@@ -302,7 +302,7 @@ pig install pgq_node -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION pgq_node CASCADE; -- requires pgq
+CREATE EXTENSION "pgq_node" CASCADE; -- requires pgq
 ```
 
 ## 用法

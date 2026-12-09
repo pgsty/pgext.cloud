@@ -313,7 +313,7 @@ pig install plan_filter -v 15;   # install for PG 15
 将扩展加入 [`shared_preload_libraries`](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES)，详见[配置说明](https://pigsty.cc/docs/pgsql/ext/config/)。
 
 ```ini
-shared_preload_libraries = 'plan_filter';
+shared_preload_libraries = 'plan_filter'
 ```
 
 

@@ -432,7 +432,7 @@ pig install extra_window_functions -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION extra_window_functions;
+CREATE EXTENSION "extra_window_functions";
 ```
 
 ## 用法

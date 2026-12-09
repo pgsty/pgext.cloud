@@ -484,7 +484,7 @@ pig install unit -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION unit CASCADE; -- requires plpgsql
+CREATE EXTENSION "unit" CASCADE; -- requires plpgsql
 ```
 
 ## 用法

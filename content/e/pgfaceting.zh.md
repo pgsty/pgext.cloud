@@ -400,7 +400,7 @@ pig install pgfaceting -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION pgfaceting CASCADE; -- requires roaringbitmap
+CREATE EXTENSION "pgfaceting" CASCADE; -- requires roaringbitmap
 ```
 
 

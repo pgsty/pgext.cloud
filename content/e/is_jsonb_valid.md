@@ -220,7 +220,7 @@ pig install is_jsonb_valid -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION is_jsonb_valid;
+CREATE EXTENSION "is_jsonb_valid";
 ```
 
 ## Usage

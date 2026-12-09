@@ -358,7 +358,7 @@ pig install pg_utl_smtp -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pg_utl_smtp CASCADE; -- requires plperlu
+CREATE EXTENSION "pg_utl_smtp" CASCADE; -- requires plperlu
 ```
 
 ## Usage

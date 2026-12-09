@@ -222,7 +222,7 @@ pig install pgtelemetry -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION pgtelemetry CASCADE; -- requires pg_stat_statements, plpgsql
+CREATE EXTENSION "pgtelemetry" CASCADE; -- requires pg_stat_statements, plpgsql
 ```
 
 ## 用法

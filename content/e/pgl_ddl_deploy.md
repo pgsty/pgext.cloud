@@ -275,7 +275,7 @@ pig install pgl_ddl_deploy -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pgl_ddl_deploy CASCADE; -- requires pglogical
+CREATE EXTENSION "pgl_ddl_deploy" CASCADE; -- requires pglogical
 ```
 
 

@@ -218,7 +218,7 @@ pig install aggs_for_arrays -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION aggs_for_arrays;
+CREATE EXTENSION "aggs_for_arrays";
 ```
 
 

@@ -566,7 +566,7 @@ pig install pg_permissions -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION pg_permissions;
+CREATE EXTENSION "pg_permissions";
 ```
 
 ## 用法

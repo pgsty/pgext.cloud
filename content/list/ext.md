@@ -10,9 +10,9 @@ comments: false
 
 | **Category** | **All** | **PGDG** | **PIGSTY** | **CONTRIB** | **MISS** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:---------|--------:|--------:|----------:|-----------:|--------:|--------:|--------:|--------:|--------:|--------:|
-| **ALL** | 632 | 170 | 467 | 73 | 0 | 555 | 624 | 613 | 593 | 559 |
-| **EL** | 631 | 169 | 467 | 73 | 1 | 554 | 623 | 612 | 595 | 563 |
-| **Debian** | 625 | 114 | 438 | 73 | 7 | 551 | 617 | 606 | 589 | 558 |
+| **ALL** | 632 | 170 | 467 | 73 | 0 | 556 | 624 | 613 | 593 | 559 |
+| **EL** | 631 | 169 | 467 | 73 | 1 | 555 | 623 | 612 | 595 | 563 |
+| **Debian** | 625 | 114 | 438 | 73 | 7 | 552 | 617 | 606 | 589 | 558 |
 {.wide .expand}
 
 ## Categories
@@ -108,7 +108,7 @@ There are 632 packaged PostgreSQL extensions:
 | {{< ext "pgcontext" >}} | {{< pgver "19,18,17,16,15" "r,g,g,r,r" >}} | {{< badge content="--s-d--" color="blue" >}} | Vector, filter-aware HNSW, and hybrid retrieval over authoritative PostgreSQL tables. |
 | {{< ext "pg_turbovec" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-d--" color="blue" >}} | TurboQuant-compressed vector type and ANN index access method for PostgreSQL. |
 | {{< ext "pg_vectorsearch" >}} | {{< pgver "19,18,17,16,15" "g,g,r,r,r" >}} | {{< badge content="--s-d--" color="blue" >}} | Approximate vector search with PRISM indexes and RaBitQ quantization |
-| {{< ext "pg_search" >}} | {{< pgver "19,18,17,16,15" "r,g,g,g,g" >}} | {{< badge content="--sLd--" color="blue" >}} | Full text search for PostgreSQL using BM25 |
+| {{< ext "pg_search" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--sLd--" color="blue" >}} | Full text search for PostgreSQL using BM25 |
 | {{< ext "pgroonga" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="-bs-d--" color="blue" >}} | Use Groonga as index, fast full text search platform for all languages! |
 | {{< ext "pgroonga_database" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--s-d--" color="blue" >}} | Recovery helper for removing a damaged PGroonga internal database |
 | {{< ext "pg_bigm" >}} | {{< pgver "19,18,17,16,15" "g,g,g,g,g" >}} | {{< badge content="--sLd-r" color="blue" >}} | create 2-gram (bigram) index for faster full text search. |

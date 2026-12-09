@@ -221,7 +221,7 @@ pig install uint128 -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION uint128;
+CREATE EXTENSION "uint128";
 ```
 
 ## Usage

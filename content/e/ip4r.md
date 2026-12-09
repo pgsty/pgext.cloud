@@ -505,7 +505,7 @@ pig install ip4r -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION ip4r;
+CREATE EXTENSION "ip4r";
 ```
 
 

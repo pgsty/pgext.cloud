@@ -6,131 +6,110 @@ weight: 300
 
 Check [PGSQL Repo](/repo/pgsql) to learn how to use the PGSQL APT repo.
 
-## 2026-12-08 {.update date="2026-12-08"}
+## 2026-12-09
 
-Pigsty supplies PostgreSQL 19 on Debian 12 and 13 and Ubuntu 22.04, 24.04 and 26.04 for amd64 and arm64.
-
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| pg_variables | - | 1.2.5-3 | First PG19 DEB. Uses the record conversion patch from the PG19 RPM. |
-
-## 2026-12-07 {.update date="2026-12-07"}
-
-For amd64 and arm64 on Debian 12 and 13 and Ubuntu 22.04, 24.04 and 26.04.
-
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| pg_agent_gate | 0.4.4 | 0.4.5 | PG18–19. |
-| pg_cardano | 1.2.1 | 1.2.3 | PG15–19. |
-| pg_local_cache | 3.1.0 | 3.1.1 | PG15–19. |
-| mobilitydb | 1.3.2 | 1.3.3 | PG15–19. Includes mobilitydb_datagen. Upstream provides no datagen SQL upgrade script from 1.3.2 to 1.3.3. |
-| pg_textsearch | 1.6.0 | 1.6.1 | PG17–19. PGDG supplies RPM 1.6.0. |
-| pg_fts | 1.18.5 | 1.18.6 | PG17–19. |
-| pg_tre | 4.6.6 | 4.6.7 | PG17–19. |
-| pg_living_assertions | 0.5.11 | 0.5.12 | PG15–19. |
-| pg_grammar_guard | 0.4.10 | 0.5.0 | PG15–19. |
-| pg_promise_guard | 0.2.11 | 0.2.12 | PG15–19. |
-| pg_plan_guard | 1.1.12 | 1.2.0 | PG19. |
-| ivorysql-15 | - | 2.3-1 | PostgreSQL 15.3 (IvorySQL 2.3) — includes PL/iSQL and orafce 3.18. |
-| ivorysql-16 | - | 3.4-1 | PostgreSQL 16.4 (IvorySQL 3.4) |
-| ivorysql-17 | - | 4.6-1 | PostgreSQL 17.6 (IvorySQL 4.6) |
-| ivorysql-18 | 5.6-1 | 5.6-2 | PostgreSQL 18.6 (IvorySQL 5.6) |
-| ivorysql-19 | 6.0-1 | 6.0-2 | PostgreSQL 19.0 (IvorySQL 6.0) |
-| babelfish-17 | 5.7.0-1 | 5.7.0-2 | PostgreSQL 17.11 (Babelfish 5.7.0) |
-| babelfish-18 | 6.2.0-2 | 6.2.0-3 | PostgreSQL 18.6 (Babelfish 6.2.0) |
-| babelfish-19 | - | 7.0.0~alpha1-1 | PostgreSQL 19.0 (Babelfish 7.0.0-alpha1) — PGSTY development port. |
-| pgedge-19 | - | 19.0-1 | PostgreSQL 19.0 (pgEdge 5.0.15) |
-| orioledb-16 | 1.10.3-1 | 1.10.3-2 | PostgreSQL 16.15 (OrioleDB 1.10.3) |
-| orioledb-17 | 1.10.3-1 | 1.10.3-2 | PostgreSQL 17.11 (OrioleDB 1.10.3) |
-| orioledb-18 | 1.10.3-1 | 1.10.3-2 | PostgreSQL 18.6 (OrioleDB 1.10.3) |
-| pgtde-18 | 18.7-1 | 18.7-2 | PostgreSQL 18.7 (Percona Server for PostgreSQL 18.7.1) |
-| pgtde-18-contrib | 18.7-1 | 18.7-2 | Companion modules for PostgreSQL 18.7 (Percona Server for PostgreSQL 18.7.1). |
-| pgtde-19 | 19.0-1 | 19.0-2 | PostgreSQL 19.0 (Percona Server for PostgreSQL 19.0.1) |
-| pgtde-19-contrib | 19.0-1 | 19.0-2 | Companion modules for PostgreSQL 19.0 (Percona Server for PostgreSQL 19.0.1). |
-| openhalodb-19 | 19.0.0-1 | 19.0.0-2 | PostgreSQL 19.0 (openHalo 19.0.0) |
-| mimus-19 | - | 19.0.1-1 | PostgreSQL 19.0 (Mimus 19.0.1) |
-| mimus-19-contrib | - | 19.0.1-1 | Companion modules for PostgreSQL 19.0 (Mimus 19.0.1). |
-| mimus-19-dev | - | 19.0.1-1 | Development headers and SDK for PostgreSQL 19.0 (Mimus 19.0.1). |
-| polardb-17 | 17.12.1.0-1 | 17.12.1.0-2 | PostgreSQL 17.12 (PolarDB 17.12.1.0) |
+| Name                 |     Old     |      New       | Comment                                                      |
+| :------------------- | :---------: | :------------: | :----------------------------------------------------------- |
+| babelfish-17         |   5.7.0-1   |    5.7.0-2     | PG17.11                                                      |
+| babelfish-18         |   6.2.0-2   |    6.2.0-3     | PG18.6                                                       |
+| babelfish-19         |      -      | 7.0.0~alpha1-1 | PG19.0, PGSTY alpha port                                     |
+| edtf_postgres        |    2.0.0    |     2.0.1      | PG15–19                                                      |
+| ivorysql-15          |      -      |     2.3-1      | PG15.3 with PL/iSQL and orafce 3.18                          |
+| ivorysql-16          |      -      |     3.4-1      | PG16.4                                                       |
+| ivorysql-17          |      -      |     4.6-1      | PG17.6                                                       |
+| ivorysql-18          |    5.6-1    |     5.6-2      | PG18.6                                                       |
+| ivorysql-18-contrib  |    5.6-2    |     5.6-3      | pgvector 1.0.0. Bookworm revision 1 → 3                      |
+| ivorysql-19          |    6.0-1    |     6.0-2      | PG19.0                                                       |
+| mimus-19             |      -      |    19.0.1-1    | PG19.0                                                       |
+| mimus-19-contrib     |      -      |    19.0.1-1    | PG19.0 companion modules                                     |
+| mimus-19-dev         |      -      |    19.0.1-1    | PG19.0 headers and SDK                                       |
+| mimus-19-vector      |      -      |    1.0.0-1     | First standalone pgvector for Mimus 19                       |
+| mobilitydb           |    1.3.2    |     1.3.3      | PG15–19. No 1.3.2 → 1.3.3 SQL upgrade for mobilitydb_datagen |
+| openhalodb-19        |  19.0.0-1   |    19.0.0-2    | PG19.0                                                       |
+| orioledb-16          |  1.10.3-1   |    1.10.3-2    | PG16.15                                                      |
+| orioledb-17          |  1.10.3-1   |    1.10.3-2    | PG17.11                                                      |
+| orioledb-18          |  1.10.3-1   |    1.10.3-2    | PG18.6                                                       |
+| pg_agent_gate        |    0.4.4    |     0.4.5      | PG18–19                                                      |
+| pg_ash               |     1.2     |      2.0       | SQL extension `ash`. New outside Resolute and on PG19        |
+| pg_cardano           |    1.2.1    |     1.2.3      | PG15–19                                                      |
+| pg_fts               |   1.18.5    |     1.18.6     | PG17–19                                                      |
+| pg_grammar_guard     |   0.4.10    |     0.5.0      | PG15–19                                                      |
+| pg_living_assertions |   0.5.11    |     0.5.12     | PG15–19                                                      |
+| pg_local_cache       |    3.1.0    |     3.1.1      | PG15–19                                                      |
+| pg_plan_guard        |   1.1.12    |     1.2.0      | PG19                                                         |
+| pg_promise_guard     |   0.2.11    |     0.2.12     | PG15–19                                                      |
+| pg_search            |   0.27.1    |     0.28.0     | Adds PG19                                                    |
+| pg_textsearch        |    1.6.0    |     1.6.1      | PG17–19. PGDG RPM stays at 1.6.0                             |
+| pg_tre               |    4.6.6    |     4.6.7      | PG17–19                                                      |
+| pg_turbovec          |   2.17.0    |     2.17.1     | PG15–19                                                      |
+| pg_variables         |      -      |    1.2.5-3     | First PG19 DEB, record conversion fix from the RPM           |
+| pgedge-19            |      -      |     19.0-1     | PG19.0, pgEdge 5.0.15                                        |
+| pgtde-18             |   18.7-1    |     18.7-3     | PG18.7, Percona 18.7.1                                       |
+| pgtde-18-contrib     |   18.7-1    |     18.7-3     | Percona 18.7.1, pgvector 1.0.0                               |
+| pgtde-19             |   19.0-1    |     19.0-3     | PG19.0, Percona 19.0.1                                       |
+| pgtde-19-contrib     |   19.0-1    |     19.0-3     | Percona 19.0.1, pgvector 1.0.0                               |
+| polardb-17           | 17.12.1.0-1 |  17.12.1.0-2   | PG17.12                                                      |
+| redis_fdw            |    2.0.0    |     3.0.0      | SQL 2.1                                                      |
+| valkey               |    9.2.1    |     9.2.2      | Ubuntu 24.04 arm64 server, valkey-dev for both architectures |
 {.wide .expand}
 
-## 2026-12-05 {.update date="2026-12-05"}
+## 2026-12-05
 
-Debian 12/13 and Ubuntu 22.04/24.04/26.04 on amd64 and arm64.
-
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| pg_fts | 1.18.1 | 1.18.5 | PG17–19. Includes the four SQL updates from 1.18.1 and preserves existing indexes. |
-| pg_kpart | 1.0 | 2.0 | PG15–19. Uses the upstream PG19 planner hook. |
-| pg_dbms_job | 2.0 | 2.1 | PG15–19. Includes upstream worker accounting and scheduler recovery fixes. |
-| pljs | 1.0.5 | 1.0.6 | QuickJS Unicode normalization fixed. RPM covers PG15–19. On DEB, Pigsty supplies PG19 and PGDG supplies PG15–18. |
-| fsm_core | 1.2.0 | 1.4.0 | PG15–19. The SQL package now uses AGPL-3.0-only. Existing 1.2.0 databases can follow the upstream SQL update chain. |
-| provsql | 1.14.0 | 1.14.1 | PG15–19. Includes the upstream 1.14.1 fixes and requires uuid-ossp. |
-| timescaledb | 2.32.1 | 2.32.2 | TSL edition for PG16–18. Minimum server versions are 16.16, 17.12 and 18.7. PG15 retains 2.28.3. |
-| ivorysql-19 | - | 6.0 | IvorySQL 6.0 bundles the PG19.0 kernel and a private libpq under /usr/ivory-19. The PG18 kernel stays at 5.6. |
-| pg_anon | 3.3.2 | 3.4.0 | PG15–19. Existing databases must recreate anon as described in the upstream 3.4 upgrade guide. |
-| pgx_ulid | 0.3.0 | 0.3.1 | PG15–19. Installs upstream update scripts for 0.2.3 and 0.3.0 databases. |
-| pg_pinyin | 0.0.9 | 0.0.10 | PG15–19. Builds with upstream pgrx 0.20.1. The minimum versions are 15.20, 16.16, 17.12, 18.7 and 19.0. |
-| timescaledb_toolkit | 1.29.0 | 1.30.0 | PG16–19. Includes the upstream SQL update from 1.29.0. |
-| pg_turbovec | 2.16.4 | 2.17.0 | PG15–19. Adds indexed filter columns and preserves indexes when upgrading from 2.16.4. |
-| citus | 14.3.0 | 15.0.0 | PG15 moves from 13.5.0 to 13.6.0, PG16 from 14.3.0 to 14.4.1, and PG17–19 use 15.0.0. Upstream provides no in-place SQL update from 14.3-1 to 15.0-1 for citus or citus_columnar. |
-| pg_stat_ch | 0.4.2 | 0.4.3 | PG16–19. Restores error-event collection and fixes a queue lock crash. The SQL version remains 0.4. |
-| pg_lake | 3.7.3 | 3.7.4 | PG16–19. Installs eight SQL extensions and pgduck_server. Existing 3.7.3 Parquet files remain readable. |
+| Name                |  Old   |  New   | Comment                                                                                                        |
+| :------------------ | :----: | :----: | :------------------------------------------------------------------------------------------------------------- |
+| apache-arrow        | 25.0.1 | 26.0.1 | Runtime and dev packages. ABI 25 runtime retained, Debian 12 stays on Arrow 24                                 |
+| citus               | 14.3.0 | 15.0.0 | PG15 13.5.0 → 13.6.0, PG16 14.3.0 → 14.4.1, PG17–19 15.0.0. No 14.3-1 → 15.0-1 SQL for citus or citus_columnar |
+| fsm_core            | 1.2.0  | 1.4.0  | PG15–19, AGPL-3.0-only. SQL upgrade from 1.2.0                                                                 |
+| groonga             | 16.1.3 | 16.1.8 | Upstream packages with Arrow 26.0.1 and MeCab. Debian 12 stays on 16.0.5                                       |
+| haproxy             | 3.4.8  | 3.4.9  | Fixes HTTP/3 crashes and HTTP/2 leaks. OpenSSL compatibility builds need `limited-quic` in `global` for QUIC   |
+| ivorysql-18-contrib |  5.6   |  5.6   | PGroonga 4.0.9 rebuilt with Groonga 16.1.8, revision 2. Debian 12 keeps its prior build                        |
+| ivorysql-19         |   -    |  6.0   | PG19.0 kernel and private libpq in /usr/ivory-19. PG18 stays on 5.6                                            |
+| pg_anon             | 3.3.2  | 3.4.0  | PG15–19, recreate anon per the upstream 3.4 upgrade guide                                                      |
+| pg_cardano          | 1.2.0  | 1.2.1  | PG15–19, in-place SQL upgrade                                                                                  |
+| pg_dbms_job         |  2.0   |  2.1   | PG15–19, worker accounting and scheduler recovery fixes                                                        |
+| pg_fts              | 1.18.1 | 1.18.5 | PG17–19, four SQL upgrades from 1.18.1 preserve indexes                                                        |
+| pg_kpart            |  1.0   |  2.0   | PG15–19, upstream PG19 planner hook                                                                            |
+| pg_lake             | 3.7.3  | 3.7.4  | PG16–19, eight extensions and pgduck_server. Reads 3.7.3 Parquet files                                         |
+| pg_nanotime         | 0.3.0  | 0.4.0  | PG17–19, preserves nanosecond precision on upgrade                                                             |
+| pg_pinyin           | 0.0.9  | 0.0.10 | pgrx 0.20.1. Minimum PG 15.20, 16.16, 17.12, 18.7 and 19.0                                                     |
+| pg_stat_ch          | 0.4.2  | 0.4.3  | PG16–19, SQL 0.4. Fixes error-event capture and queue-lock crashes                                             |
+| pg_strict           | 1.0.5  | 1.1.0  | PG15–19, no SQL upgrade from 1.0.5                                                                             |
+| pg_turbovec         | 2.16.4 | 2.17.0 | PG15–19, indexed filter columns. Upgrade from 2.16.4 preserves indexes                                         |
+| pgroonga            | 4.1.0  | 4.1.0  | Groonga 16.1.8 rebuild, revision 2. Debian 12 keeps its prior build                                            |
+| pgx_ulid            | 0.2.3  | 0.3.1  | PG15–19. 0.3.1 adds upgrade SQL for 0.2.3 and 0.3.0                                                            |
+| pldebugger          |  1.10  |  1.11  | PG19 gap build. PG15–18 from PGDG                                                                              |
+| pljs                | 1.0.5  | 1.0.6  | QuickJS Unicode fix. PG19 from Pigsty, PG15–18 from PGDG                                                       |
+| provsql             | 1.14.0 | 1.14.1 | PG15–19, requires uuid-ossp                                                                                    |
+| timescaledb         | 2.32.1 | 2.32.2 | TSL requires PG16.16, 17.12 or 18.7 and later. PG15 stays on 2.28.3                                            |
+| timescaledb_toolkit | 1.29.0 | 1.30.0 | PG16–19, SQL upgrade from 1.29.0                                                                               |
 {.wide .expand}
 
-## 2026-12-02 {.update date="2026-12-02"}
+## 2026-11-28
 
-Debian 12/13 and Ubuntu 22.04/24.04/26.04 on both architectures. Debian 12 retains Groonga 16.0.5, Arrow 24 and the existing consumer builds.
-
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| pg_cardano | 1.2.0 | 1.2.1 | PG15–19. In-place SQL upgrade verified. |
-| pgx_ulid | 0.2.3 | 0.3.0 | PG15–19. Upstream provides no SQL update path from 0.2.3. |
-| pg_nanotime | 0.3.0 | 0.4.0 | PG17–19. Preserves nanoseconds across package upgrade. |
-| pldebugger | 1.10 | 1.11 | PG19 gap builds. PG15–18 continue to use PGDG. |
-| pg_strict | 1.0.5 | 1.1.0 | PG15–19. Upstream provides no SQL update path from 1.0.5. |
-| groonga | 16.1.3 | 16.1.8 | Official Groonga packages with Arrow 26.0.1 and the MeCab tokenizer. |
-| pgroonga | 4.1.0 | 4.1.0 | Rebuilt against Groonga 16.1.8. Release 2. |
-| ivorysql-18-contrib | 5.6 | 5.6 | Rebuilt embedded PGroonga 4.0.9 against Groonga 16.1.8. Release 2. |
-| apache-arrow | 25.0.1 | 26.0.1 | Both runtime libraries and their development packages. The ABI 25 runtime remains available. |
-| haproxy | 3.4.8 | 3.4.9 | Fixed an HTTP/3 worker crash and HTTP/2 backend connection leaks. QUIC listeners on OpenSSL compatibility builds require `limited-quic` in the `global` section. |
+| Name                 |     Old      |     New      | Comment                                                                       |
+| :------------------- | :----------: | :----------: | :---------------------------------------------------------------------------- |
+| babelfish-18         | 6.2.0-1PGSTY | 6.2.0-2PGSTY | TDS supports default PG18 TLS groups and separate TLS 1.2/1.3 cipher settings |
+| hdfs_fdw             |    2.3.3     |    2.4.0     | PG15–19, Debian and Ubuntu                                                    |
+| iban                 |      -       |    1.2.0     | PG15–18, IBAN type with checksum validation                                   |
+| jev                  |    0.2.1     |    0.2.1     | +PG18 packages                                                                |
+| mongo_fdw            |    5.5.3     |    5.6.0     | PG15–19, 34 gap builds                                                        |
+| pg_agent_gate        |    0.4.3     |    0.4.4     | PG18–19                                                                       |
+| pg_grammar_guard     |    0.4.9     |    0.4.10    | PG15–19                                                                       |
+| pg_lake              |    3.7.1     |    3.7.3     | PG16–19                                                                       |
+| pg_later             |    0.4.0     |    0.5.0     | PG15–19                                                                       |
+| pg_living_assertions |    0.5.10    |    0.5.11    | PG15–19                                                                       |
+| pg_parquet           |    0.6.1     |    0.6.2     | PG15–19                                                                       |
+| pg_plan_guard        |      -       |    1.1.12    | PG19, plan drift tracking with pg_plan_advice                                 |
+| pg_promise_guard     |      -       |    0.2.11    | PG15–19, checks declared database guarantees                                  |
+| pg_render            |    0.1.3     |    0.1.4     | PG15–19                                                                       |
+| pg_tzf               |    0.3.1     |    0.4.0     | PG15–19                                                                       |
+| pg_uint128           |    1.3.0     |    1.4.0     | PG15–19                                                                       |
+| pgs3                 |    0.1.1     |    0.1.2     | PG17–19                                                                       |
+| postcode             |      -       |    2.1.1     | PG15–19, indexed UK postcode type and prefix search                           |
+| rdkit                |   202609.2   |   202609.3   | PG15–18, Debian 13 and Ubuntu 24.04/26.04                                     |
+| timescaledb_toolkit  |    1.28.0    |    1.29.0    | PG16–19                                                                       |
+| valkey               |    9.2.0     |    9.2.1     | Standalone service                                                            |
 {.wide .expand}
-
-## 2026-11-28 {.update date="2026-11-28"}
-This batch covers amd64 and arm64 on Debian 12 and 13 and Ubuntu 22.04, 24.04 and 26.04.
-
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| babelfish-18 | 6.2.0-1PGSTY | 6.2.0-2PGSTY | TDS accepts the default PostgreSQL 18 TLS groups and applies separate TLS 1.2 and 1.3 cipher settings. |
-| iban | - | 1.2.0 | PG15–18. International Bank Account Number type with checksum validation. |
-| pg_plan_guard | - | 1.1.12 | PG19. Tracks query plan drift using pg_plan_advice. |
-| pg_promise_guard | - | 0.2.11 | PG15–19. Checks database constraints and other declared guarantees. |
-| postcode | - | 2.1.1 | PG15–19. UK postcode type with prefix searches and indexing. |
-{.wide .expand}
-
-## 2026-11-27 {.update date="2026-11-27"}
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| hdfs_fdw | 2.3.3 | 2.4.0 | PG15–19, Debian and Ubuntu |
-| mongo_fdw | 5.5.3 | 5.6.0 | PG15–19, 34 gap builds |
-| pg_agent_gate | 0.4.3 | 0.4.4 | PG18–19 |
-| pg_grammar_guard | 0.4.9 | 0.4.10 | PG15–19 |
-| pg_lake | 3.7.1 | 3.7.3 | PG16–19 |
-| pg_later | 0.4.0 | 0.5.0 | PG15–19 |
-| pg_living_assertions | 0.5.10 | 0.5.11 | PG15–19 |
-| pg_parquet | 0.6.1 | 0.6.2 | PG15–19 |
-| pg_render | 0.1.3 | 0.1.4 | PG15–19 |
-| pg_tzf | 0.3.1 | 0.4.0 | PG15–19 |
-| pg_uint128 | 1.3.0 | 1.4.0 | PG15–19 |
-| pgs3 | 0.1.1 | 0.1.2 | PG17–19 |
-| rdkit | 202609.2 | 202609.3 | PG15–18, Debian 13 and Ubuntu 24.04/26.04 |
-| timescaledb_toolkit | 1.28.0 | 1.29.0 | PG16–19 |
-| valkey | 9.2.0 | 9.2.1 | Standalone service |
-
-## 2026-11-26 {.update date="2026-11-26"}
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| jev | 0.2.1 | 0.2.1 | +PG18 packages |
 
 ## 2026-11-25 {.update date="2026-11-25"}
 | Name                      |         Old         |       New        | Comment                              |

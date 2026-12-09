@@ -342,7 +342,7 @@ pig install pg_dbms_lock -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION pg_dbms_lock CASCADE; -- requires pg_background
+CREATE EXTENSION "pg_dbms_lock" CASCADE; -- requires pg_background
 ```
 
 

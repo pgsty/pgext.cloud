@@ -221,7 +221,7 @@ pig install external_file -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION external_file;
+CREATE EXTENSION "external_file";
 ```
 
 

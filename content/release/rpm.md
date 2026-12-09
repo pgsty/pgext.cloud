@@ -6,144 +6,117 @@ weight: 200
 
 Check [PGSQL Repo](/repo/pgsql) to learn how to use the PGSQL YUM repo.
 
-## 2026-12-08 {.update date="2026-12-08"}
+## 2026-12-09
 
-Pigsty supplies these PostgreSQL 19 packages on EL9 and EL10 for x86_64 and aarch64. Each entry is the first build for these coordinates.
-
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| jsquery | - | 1.2-1 | PG19 gap build from upstream commit f43eabd. |
-| pllua | - | 2.0.12-1 | Adds PG19 for pllua, plluau and both hstore transforms. |
-| plprofiler | - | 4.2.5-1 | PG19 gap build with the upstream shared memory API fix. |
-| pg_failover_slots | - | 1.2.1-2 | PG19 gap build with replication slot API changes from upstream PR 68. |
-
-## 2026-12-07 {.update date="2026-12-07"}
-
-Extensions cover both architectures on EL8, EL9 and EL10, with stock PostgreSQL through PG18 on EL8. Kernels cover both architectures on EL9 and EL10.
-
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| pg_agent_gate | 0.4.4 | 0.4.5 | PG18–19. |
-| pg_cardano | 1.2.1 | 1.2.3 | PG15–19. |
-| pg_local_cache | 3.1.0 | 3.1.1 | PG15–19. |
-| mobilitydb | 1.3.2 | 1.3.3 | PG15–19. Includes mobilitydb_datagen. Upstream provides no datagen SQL upgrade script from 1.3.2 to 1.3.3. |
-| pg_fts | 1.18.5 | 1.18.6 | PG17–19. |
-| pg_tre | 4.6.6 | 4.6.7 | PG17–19. |
-| pg_living_assertions | 0.5.11 | 0.5.12 | PG15–19. |
-| pg_grammar_guard | 0.4.10 | 0.5.0 | PG15–19. |
-| pg_promise_guard | 0.2.11 | 0.2.12 | PG15–19. |
-| pg_plan_guard | 1.1.12 | 1.2.0 | PG19. |
-| ivorysql-15 | - | 2.3-1 | PostgreSQL 15.3 (IvorySQL 2.3) — includes PL/iSQL and orafce 3.18. |
-| ivorysql-16 | - | 3.4-1 | PostgreSQL 16.4 (IvorySQL 3.4) |
-| ivorysql-17 | - | 4.6-1 | PostgreSQL 17.6 (IvorySQL 4.6) |
-| ivorysql-18 | 5.6-1 | 5.6-2 | PostgreSQL 18.6 (IvorySQL 5.6) |
-| ivorysql-19 | 6.0-1 | 6.0-2 | PostgreSQL 19.0 (IvorySQL 6.0) |
-| babelfish-17 | 5.7.0-1 | 5.7.0-2 | PostgreSQL 17.11 (Babelfish 5.7.0) |
-| babelfish-18 | 6.2.0-2 | 6.2.0-3 | PostgreSQL 18.6 (Babelfish 6.2.0) |
-| babelfish-19 | - | 7.0.0~alpha1-1 | PostgreSQL 19.0 (Babelfish 7.0.0-alpha1) — PGSTY development port. |
-| pgedge-19 | - | 19.0-1 | PostgreSQL 19.0 (pgEdge 5.0.15) |
-| orioledb-16 | 1.10.3-1 | 1.10.3-2 | PostgreSQL 16.15 (OrioleDB 1.10.3) |
-| orioledb-17 | 1.10.3-1 | 1.10.3-2 | PostgreSQL 17.11 (OrioleDB 1.10.3) |
-| orioledb-18 | 1.10.3-1 | 1.10.3-2 | PostgreSQL 18.6 (OrioleDB 1.10.3) |
-| pgtde-18 | 18.7-1 | 18.7-2 | PostgreSQL 18.7 (Percona Server for PostgreSQL 18.7.1) |
-| pgtde-18-contrib | 18.7-1 | 18.7-2 | Companion modules for PostgreSQL 18.7 (Percona Server for PostgreSQL 18.7.1). |
-| pgtde-19 | 19.0-1 | 19.0-2 | PostgreSQL 19.0 (Percona Server for PostgreSQL 19.0.1) |
-| pgtde-19-contrib | 19.0-1 | 19.0-2 | Companion modules for PostgreSQL 19.0 (Percona Server for PostgreSQL 19.0.1). |
-| openhalodb-19 | 19.0.0-1 | 19.0.0-2 | PostgreSQL 19.0 (openHalo 19.0.0) |
-| mimus-19 | - | 19.0.1-1 | PostgreSQL 19.0 (Mimus 19.0.1) |
-| mimus-19-contrib | - | 19.0.1-1 | Companion modules for PostgreSQL 19.0 (Mimus 19.0.1). |
-| mimus-19-devel | - | 19.0.1-1 | Development headers and SDK for PostgreSQL 19.0 (Mimus 19.0.1). |
-| polardb-17 | 17.12.1.0-1 | 17.12.1.0-2 | PostgreSQL 17.12 (PolarDB 17.12.1.0) |
+| Name                 |     Old     |      New       | Comment                                                                         |
+| :------------------- | :---------: | :------------: | :------------------------------------------------------------------------------ |
+| babelfish-17         |   5.7.0-1   |    5.7.0-2     | PG17.11, EL9/10                                                                 |
+| babelfish-18         |   6.2.0-2   |    6.2.0-3     | PG18.6, EL9/10                                                                  |
+| babelfish-19         |      -      | 7.0.0~alpha1-1 | PG19.0, PGSTY alpha port, EL9/10                                                |
+| edtf_postgres        |    2.0.0    |     2.0.1      | PG15–19. EL8 upgrades from 1.3.2 on PG15–18                                     |
+| ivorysql-15          |      -      |     2.3-1      | PG15.3 with PL/iSQL and orafce 3.18, EL9/10                                     |
+| ivorysql-16          |      -      |     3.4-1      | PG16.4, EL9/10                                                                  |
+| ivorysql-17          |      -      |     4.6-1      | PG17.6, EL9/10                                                                  |
+| ivorysql-18          |    5.6-1    |     5.6-2      | PG18.6, EL9/10                                                                  |
+| ivorysql-18-contrib  |    5.6-3    |     5.6-4      | pgvector 1.0.0. EL8 revision 2 → 3                                              |
+| ivorysql-19          |    6.0-1    |     6.0-2      | PG19.0, EL9/10                                                                  |
+| jsquery              |      -      |     1.2-1      | PG19 on EL9/10, upstream f43eabd                                                |
+| mimus-19             |      -      |    19.0.1-1    | PG19.0, EL9/10                                                                  |
+| mimus-19-contrib     |      -      |    19.0.1-1    | PG19.0 companion modules, EL9/10                                                |
+| mimus-19-devel       |      -      |    19.0.1-1    | PG19.0 headers and SDK, EL9/10                                                  |
+| mimus-19-vector      |      -      |    1.0.0-1     | First standalone pgvector for Mimus 19, EL9/10                                  |
+| mobilitydb           |    1.3.2    |     1.3.3      | PG15–19 (EL8 through PG18). No 1.3.2 → 1.3.3 SQL upgrade for mobilitydb_datagen |
+| openhalodb-19        |  19.0.0-1   |    19.0.0-2    | PG19.0, EL9/10                                                                  |
+| orioledb-16          |  1.10.3-1   |    1.10.3-2    | PG16.15, EL9/10                                                                 |
+| orioledb-17          |  1.10.3-1   |    1.10.3-2    | PG17.11, EL9/10                                                                 |
+| orioledb-18          |  1.10.3-1   |    1.10.3-2    | PG18.6, EL9/10                                                                  |
+| pg_agent_gate        |    0.4.4    |     0.4.5      | PG18–19 (EL8 through PG18)                                                      |
+| pg_ash               |     1.2     |      2.0       | SQL extension `ash`, now noarch                                                 |
+| pg_cardano           |    1.2.1    |     1.2.3      | PG15–19 (EL8 through PG18)                                                      |
+| pg_failover_slots    |      -      |    1.2.1-2     | PG19 on EL9/10, replication-slot API fix from PR 68                             |
+| pg_fts               |   1.18.5    |     1.18.6     | PG17–19 (EL8 through PG18)                                                      |
+| pg_grammar_guard     |   0.4.10    |     0.5.0      | PG15–19 (EL8 through PG18)                                                      |
+| pg_living_assertions |   0.5.11    |     0.5.12     | PG15–19 (EL8 through PG18)                                                      |
+| pg_local_cache       |    3.1.0    |     3.1.1      | PG15–19 (EL8 through PG18)                                                      |
+| pg_plan_guard        |   1.1.12    |     1.2.0      | PG19                                                                            |
+| pg_promise_guard     |   0.2.11    |     0.2.12     | PG15–19 (EL8 through PG18)                                                      |
+| pg_search            |   0.27.1    |     0.28.0     | Adds PG19 on EL9/10. EL8 upgrades from 0.26.6                                   |
+| pg_tre               |    4.6.6    |     4.6.7      | PG17–19 (EL8 through PG18)                                                      |
+| pg_turbovec          |   2.17.0    |     2.17.1     | PG15–19 (EL8 through PG18)                                                      |
+| pgedge-19            |      -      |     19.0-1     | PG19.0, pgEdge 5.0.15, EL9/10                                                   |
+| pgtde-18             |   18.7-1    |     18.7-3     | Percona 18.7.1. EL8 stays on 18.6, revision 1 → 2                               |
+| pgtde-18-contrib     |   18.7-1    |     18.7-3     | pgvector 1.0.0. EL8 stays on 18.6, revision 1 → 2                               |
+| pgtde-19             |   19.0-1    |     19.0-3     | PG19.0, Percona 19.0.1, EL9/10                                                  |
+| pgtde-19-contrib     |   19.0-1    |     19.0-3     | Percona 19.0.1, pgvector 1.0.0, EL9/10                                          |
+| pllua                |      -      |    2.0.12-1    | PG19 on EL9/10, including plluau and both hstore transforms                     |
+| plprofiler           |      -      |    4.2.5-1     | PG19 on EL9/10, upstream shared-memory fix                                      |
+| polardb-17           | 17.12.1.0-1 |  17.12.1.0-2   | PG17.12, EL9/10                                                                 |
+| redis_fdw            |    2.0.0    |     3.0.0      | SQL 2.1. EL8 upgrades from a 2.0 snapshot                                       |
+| valkey               |    9.2.1    |     9.2.2      | EL9 aarch64 server, noarch valkey-devel on both EL9 architectures               |
 {.wide .expand}
 
-## 2026-12-05 {.update date="2026-12-05"}
+## 2026-12-05
 
-Rocky Linux 8, 9 and 10 on both architectures. EL8 provides stock PostgreSQL through PG18. The new PG19 IvorySQL kernel is independent. pg_lake and pg_stat_ch require EL9 or later.
-
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| pg_fts | 1.18.1 | 1.18.5 | PG17–19. Includes the four SQL updates from 1.18.1 and preserves existing indexes. |
-| pljs | 1.0.5 | 1.0.6 | QuickJS Unicode normalization fixed. RPM covers PG15–19. On DEB, Pigsty supplies PG19 and PGDG supplies PG15–18. |
-| fsm_core | 1.2.0 | 1.4.0 | PG15–19. The SQL package now uses AGPL-3.0-only. Existing 1.2.0 databases can follow the upstream SQL update chain. |
-| provsql | 1.14.0 | 1.14.1 | PG15–19. Includes the upstream 1.14.1 fixes and requires uuid-ossp. |
-| timescaledb | 2.32.1 | 2.32.2 | TSL edition for PG16–18. Minimum server versions are 16.16, 17.12 and 18.7. PG15 retains 2.28.3. |
-| ivorysql-19 | - | 6.0 | IvorySQL 6.0 bundles the PG19.0 kernel and a private libpq under /usr/ivory-19. The PG18 kernel stays at 5.6. |
-| pg_anon | 3.3.2 | 3.4.0 | PG15–19. Existing databases must recreate anon as described in the upstream 3.4 upgrade guide. |
-| pgx_ulid | 0.3.0 | 0.3.1 | PG15–19. Installs upstream update scripts for 0.2.3 and 0.3.0 databases. |
-| pg_pinyin | 0.0.9 | 0.0.10 | PG15–19. Builds with upstream pgrx 0.20.1. The minimum versions are 15.20, 16.16, 17.12, 18.7 and 19.0. |
-| timescaledb_toolkit | 1.29.0 | 1.30.0 | PG16–19. Includes the upstream SQL update from 1.29.0. |
-| pg_turbovec | 2.16.4 | 2.17.0 | PG15–19. Adds indexed filter columns and preserves indexes when upgrading from 2.16.4. |
-| citus | 14.3.0 | 15.0.0 | PG15 moves from 13.5.0 to 13.6.0, PG16 from 14.3.0 to 14.4.1, and PG17–19 use 15.0.0. Upstream provides no in-place SQL update from 14.3-1 to 15.0-1 for citus or citus_columnar. |
-| pg_stat_ch | 0.4.2 | 0.4.3 | PG16–19. Restores error-event collection and fixes a queue lock crash. The SQL version remains 0.4. |
-| pg_lake | 3.7.3 | 3.7.4 | PG16–19. Installs eight SQL extensions and pgduck_server. Existing 3.7.3 Parquet files remain readable. |
+| Name                |  Old   |  New   | Comment                                                                                                        |
+| :------------------ | :----: | :----: | :------------------------------------------------------------------------------------------------------------- |
+| citus               | 14.3.0 | 15.0.0 | PG15 13.5.0 → 13.6.0, PG16 14.3.0 → 14.4.1, PG17–19 15.0.0. No 14.3-1 → 15.0-1 SQL for citus or citus_columnar |
+| fsm_core            | 1.2.0  | 1.4.0  | PG15–19 (EL8 through PG18), AGPL-3.0-only. SQL upgrade from 1.2.0                                              |
+| groonga             | 16.1.5 | 16.1.8 | Arrow 25.0.1 and MeCab                                                                                         |
+| haproxy             | 3.4.8  | 3.4.9  | Fixes HTTP/3 crashes and HTTP/2 leaks. OpenSSL compatibility builds need `limited-quic` in `global` for QUIC   |
+| ivorysql-18-contrib |  5.6   |  5.6   | PGroonga 4.0.9 rebuilt with Groonga 16.1.8. Revision 2 on EL8, 3 on EL9/10                                     |
+| ivorysql-19         |   -    |  6.0   | PG19.0 kernel and private libpq in /usr/ivory-19. PG18 stays on 5.6                                            |
+| pg_anon             | 3.3.2  | 3.4.0  | PG15–19 (EL8 through PG18), recreate anon per the upstream 3.4 upgrade guide                                   |
+| pg_cardano          | 1.2.0  | 1.2.1  | PG15–19 (EL8 through PG18), in-place SQL upgrade                                                               |
+| pg_fts              | 1.18.1 | 1.18.5 | PG17–19 (EL8 through PG18), four SQL upgrades from 1.18.1 preserve indexes                                     |
+| pg_lake             | 3.7.3  | 3.7.4  | EL9/10, PG16–19, eight extensions and pgduck_server. Reads 3.7.3 Parquet files                                 |
+| pg_nanotime         | 0.3.0  | 0.4.0  | PG17–19 (EL8 through PG18), preserves nanosecond precision on upgrade                                          |
+| pg_pinyin           | 0.0.9  | 0.0.10 | pgrx 0.20.1. Minimum PG 15.20, 16.16, 17.12, 18.7 and 19.0                                                     |
+| pg_stat_ch          | 0.4.2  | 0.4.3  | EL9/10, PG16–19, SQL 0.4. Fixes error-event capture and queue-lock crashes                                     |
+| pg_strict           | 1.0.5  | 1.1.0  | PG15–19 (EL8 through PG18), no SQL upgrade from 1.0.5                                                          |
+| pg_turbovec         | 2.16.4 | 2.17.0 | PG15–19 (EL8 through PG18), indexed filter columns. Upgrade from 2.16.4 preserves indexes                      |
+| pgroonga            | 4.1.0  | 4.1.0  | Groonga 16.1.8 rebuild. Revision 5 on EL9, 3 on EL8/10                                                         |
+| pgx_ulid            | 0.2.3  | 0.3.1  | PG15–19 (EL8 through PG18). 0.3.1 adds upgrade SQL for 0.2.3 and 0.3.0                                         |
+| pldebugger          |  1.10  |  1.11  | PG19 gap build. PG15–18 from PGDG                                                                              |
+| pljs                | 1.0.5  | 1.0.6  | PG15–19 (EL8 through PG18), QuickJS Unicode normalization fix                                                  |
+| provsql             | 1.14.0 | 1.14.1 | PG15–19 (EL8 through PG18), requires uuid-ossp                                                                 |
+| timescaledb         | 2.32.1 | 2.32.2 | TSL requires PG16.16, 17.12 or 18.7 and later. PG15 stays on 2.28.3                                            |
+| timescaledb_toolkit | 1.29.0 | 1.30.0 | PG16–19 (EL8 through PG18), SQL upgrade from 1.29.0                                                            |
 {.wide .expand}
 
-## 2026-12-02 {.update date="2026-12-02"}
+## 2026-11-28
 
-Rocky Linux 8, 9 and 10 on both architectures. EL8 covers through PG18.
-
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| pg_cardano | 1.2.0 | 1.2.1 | PG15–19. In-place SQL upgrade verified. |
-| pgx_ulid | 0.2.3 | 0.3.0 | PG15–19. Upstream provides no SQL update path from 0.2.3. |
-| pg_nanotime | 0.3.0 | 0.4.0 | PG17–19. Preserves nanoseconds across package upgrade. |
-| pldebugger | 1.10 | 1.11 | PG19 gap builds. PG15–18 continue to use PGDG. |
-| pg_strict | 1.0.5 | 1.1.0 | PG15–19. Upstream provides no SQL update path from 1.0.5. |
-| groonga | 16.1.5 | 16.1.8 | Built with Arrow 25.0.1 and the MeCab tokenizer. |
-| pgroonga | 4.1.0 | 4.1.0 | Rebuilt against Groonga 16.1.8. Release 5 on EL9 and 3 on EL8/10. |
-| ivorysql-18-contrib | 5.6 | 5.6 | Rebuilt embedded PGroonga 4.0.9 against Groonga 16.1.8. Release 2 on EL8 and 3 on EL9/10. |
-| haproxy | 3.4.8 | 3.4.9 | Fixed an HTTP/3 worker crash and HTTP/2 backend connection leaks. QUIC listeners on OpenSSL compatibility builds require `limited-quic` in the `global` section. |
+| Name                 |     Old      |     New      | Comment                                                                                                |
+| :------------------- | :----------: | :----------: | :----------------------------------------------------------------------------------------------------- |
+| babelfish-18         | 6.2.0-1PGSTY | 6.2.0-2PGSTY | TDS uses PG18 TLS groups. EL8: remove TLS 1.2 suites from `ssl_tls13_ciphers` before restart           |
+| duckdb_fdw_14        |      -       |      -       | Withdrawn on EL9/10 (missing dependencies)                                                             |
+| iban                 |      -       |    1.2.0     | PG15–18, IBAN type with checksum validation                                                            |
+| ivorysql-18-contrib  |  5.6-1PGSTY  |  5.6-2PGSTY  | PostGIS raster links to GDAL 3.13                                                                      |
+| jev                  |    0.2.1     |    0.2.1     | +PG18 on EL8, EL9 and EL10 (both architectures)                                                        |
+| pg_agent_gate        |    0.4.3     |    0.4.4     | PG18–19                                                                                                |
+| pg_grammar_guard     |    0.4.9     |    0.4.10    | PG15–19                                                                                                |
+| pg_lake              |    3.7.1     |    3.7.3     | PG16–19                                                                                                |
+| pg_later             |    0.4.0     |    0.5.0     | PG15–19. PG13 withdrawn on EL9/10 (missing dependencies)                                               |
+| pg_living_assertions |    0.5.10    |    0.5.11    | PG15–19                                                                                                |
+| pg_parquet           |    0.6.1     |    0.6.2     | PG15–19                                                                                                |
+| pg_plan_guard        |      -       |    1.1.12    | PG19, plan drift tracking with pg_plan_advice                                                          |
+| pg_promise_guard     |      -       |    0.2.11    | PG15–19, checks declared database guarantees                                                           |
+| pg_render            |    0.1.3     |    0.1.4     | PG15–19                                                                                                |
+| pg_schedoc_13        |      -       |      -       | Withdrawn on EL9/10 (missing dependencies)                                                             |
+| pg_strom             |  6.1-1PGSTY  |  6.1-2PGSTY  | PG15–18, EL9/10 x86_64. Requires CUDA 13.1 and Arrow 23. PG14 withdrawn on EL10 (missing dependencies) |
+| pg_tzf               |    0.3.1     |    0.4.0     | PG15–19                                                                                                |
+| pg_uint128           |    1.3.0     |    1.4.0     | PG15–19                                                                                                |
+| pg_variables         |      -       | 1.2.5-2PGSTY | Adds PG19                                                                                              |
+| pgbson               | 2.2.0-1PGSTY | 2.2.0-2PGSTY | PG15–18. EL9 uses libbson 1, EL10 uses libbson 2. PG14 withdrawn on EL10 (missing dependencies)        |
+| pgedge-17            | 17.12-2PGSTY | 17.12-3PGSTY | Provides lolor_17, snowflake_17 and spock_17                                                           |
+| pgelog               | 1.0.2-1PGSTY | 1.0.2-2PGSTY | PG19 noarch rebuild with pg_variables_19                                                               |
+| pgq_node             |      -       |     3.5      | PG15–19, requires the matching PGDG pgq RPM                                                            |
+| pgs3                 |    0.1.1     |    0.1.2     | PG17–19                                                                                                |
+| postcode             |      -       |    2.1.1     | PG15–19, indexed UK postcode type and prefix search                                                    |
+| preprepare           |     0.9      |     0.10     | PG15–19, EL9/10                                                                                        |
+| rdkit                |   202609.2   |   202609.3   | PG15–18. PG14 withdrawn on EL9/10 (missing dependencies)                                               |
+| timescaledb_toolkit  |    1.28.0    |    1.29.0    | PG16–19                                                                                                |
+| valkey               |    9.2.0     |    9.2.1     | Standalone service                                                                                     |
 {.wide .expand}
-
-## 2026-11-28 {.update date="2026-11-28"}
-Built on Rocky Linux 9.9 and 10.3 for x86_64 and aarch64. PG-Strom supports x86_64 only. Babelfish also covers EL8 on both architectures. On EL8, remove TLS 1.2 cipher names from `ssl_tls13_ciphers` before restarting.
-
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| babelfish-18 | 6.2.0-1PGSTY | 6.2.0-2PGSTY | TDS accepts the default PostgreSQL 18 TLS groups and applies separate TLS 1.2 and 1.3 cipher settings. |
-| ivorysql-18-contrib | 5.6-1PGSTY | 5.6-2PGSTY | PostGIS raster now links to GDAL 3.13. |
-| pg_strom | 6.1-1PGSTY | 6.1-2PGSTY | PG15–18, x86_64. Installation uses the NVIDIA CUDA and Apache Arrow repositories for CUDA 13.1 and Arrow 23. |
-| pg_variables | - | 1.2.5-2PGSTY | Added PG19. All four upstream regression tests passed. |
-| pgbson | 2.2.0-1PGSTY | 2.2.0-2PGSTY | PG15–18. The postgresbson RPM links to libbson 1 on EL9 and libbson 2 on EL10. |
-| pgedge-17 | 17.12-2PGSTY | 17.12-3PGSTY | Provides the previous lolor_17, snowflake_17 and spock_17 package names. |
-| pgelog | 1.0.2-1PGSTY | 1.0.2-2PGSTY | Rebuilt the PG19 noarch package with pg_variables_19 available. |
-{.wide .expand}
-
-Both architectures of EL9 and EL10 dropped `duckdb_fdw_14`, `rdkit_14`, `pg_later_13`, and `pg_schedoc_13` because of missing dependencies. EL10 also dropped `postgresbson_14` on both architectures and `pg_strom_14` on x86_64.
-
-These five extensions cover x86_64 and aarch64 on EL8.10 (PG15–18) and EL9.9 and EL10.3 (PG15–19), subject to the ranges below.
-
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| iban | - | 1.2.0 | PG15–18. International Bank Account Number type with checksum validation. |
-| pg_plan_guard | - | 1.1.12 | PG19. Tracks query plan drift using pg_plan_advice. |
-| pg_promise_guard | - | 0.2.11 | PG15–19. Checks database constraints and other declared guarantees. |
-| pgq_node | - | 3.5 | PG15–19. The node package depends on the PGDG pgq RPM for the same PostgreSQL major. |
-| postcode | - | 2.1.1 | PG15–19. UK postcode type with prefix searches and indexing. |
-{.wide .expand}
-
-## 2026-11-27 {.update date="2026-11-27"}
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| pg_agent_gate | 0.4.3 | 0.4.4 | PG18–19 |
-| pg_grammar_guard | 0.4.9 | 0.4.10 | PG15–19 |
-| pg_lake | 3.7.1 | 3.7.3 | PG16–19 |
-| pg_later | 0.4.0 | 0.5.0 | PG15–19 |
-| pg_living_assertions | 0.5.10 | 0.5.11 | PG15–19 |
-| pg_parquet | 0.6.1 | 0.6.2 | PG15–19 |
-| pg_render | 0.1.3 | 0.1.4 | PG15–19 |
-| pg_tzf | 0.3.1 | 0.4.0 | PG15–19 |
-| pg_uint128 | 1.3.0 | 1.4.0 | PG15–19 |
-| pgs3 | 0.1.1 | 0.1.2 | PG17–19 |
-| preprepare | 0.9 | 0.10 | PG15–19, EL9/10 |
-| rdkit | 202609.2 | 202609.3 | PG15–18 |
-| timescaledb_toolkit | 1.28.0 | 1.29.0 | PG16–19 |
-| valkey | 9.2.0 | 9.2.1 | Standalone service |
-
-## 2026-11-26 {.update date="2026-11-26"}
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| jev | 0.2.1 | 0.2.1 | +PG18 on EL8, EL9 and EL10 (both architectures) |
 
 ## 2026-11-25 {.update date="2026-11-25"}
 | Name                      |              Old               |      New       | Comment                             |

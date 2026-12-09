@@ -52,7 +52,7 @@ page_width: full
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION jsonb_plperlu CASCADE; -- requires plperlu
+CREATE EXTENSION "jsonb_plperlu" CASCADE; -- requires plperlu
 ```
 
 

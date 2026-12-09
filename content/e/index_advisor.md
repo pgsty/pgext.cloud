@@ -221,7 +221,7 @@ pig install index_advisor -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION index_advisor CASCADE; -- requires hypopg
+CREATE EXTENSION "index_advisor" CASCADE; -- requires hypopg
 ```
 
 ## Usage

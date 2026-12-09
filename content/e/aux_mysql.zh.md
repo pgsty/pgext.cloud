@@ -49,22 +49,22 @@ page_width: full
 
 | **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "openhalodb-19 : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 19.0.0" "openhalodb-19 : AVAIL 1" "green" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} | {{< bg "N/A" "openhalo : N/A 0" "gray" >}} |
 {.matrix .wide .expand}
 
 
@@ -126,14 +126,14 @@ pig install aux_mysql -v 19;   # install for PG 19
 将扩展加入 [`shared_preload_libraries`](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES)，详见[配置说明](https://pigsty.cc/docs/pgsql/ext/config/)。
 
 ```ini
-shared_preload_libraries = 'aux_mysql';
+shared_preload_libraries = 'aux_mysql'
 ```
 
 
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION aux_mysql;
+CREATE EXTENSION "aux_mysql";
 ```
 
 ## 用法

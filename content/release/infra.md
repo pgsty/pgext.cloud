@@ -6,68 +6,50 @@ weight: 400
 
 See the [INFRA repository guide](/repo/infra/) for setup and usage.
 
-## 2026-12-09 {.update date="2026-12-09"}
+## 2026-12-09
 
-| Name | Old | New | Comment |
-| --- | --- | --- | --- |
-| [lego](https://github.com/go-acme/lego/releases/tag/v5.9.0) | — | 5.9.0-1PGSTY | New ACME client. Indexed in the signed local APT and YUM repositories for both architectures. CDN publication is pending. |
-
-The package uses the Debian and Ubuntu name `lego`. When upgrading from v4, run `lego migrate` before using existing data and switch renewal jobs to `lego run`. [Upstream CLI migration guide](https://go-acme.github.io/lego/migration/cli/)
-
-## 2026-12-08 {.update date="2026-12-08"}
-
-The December 8 batch updates 10 packages in the local APT and YUM repositories for amd64 and arm64. CDN publication is pending.
-
-| Name | Old | New | Comment |
-| --- | --- | --- | --- |
-| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/InRelease) | 2.1.337-1 | 2.1.339-1 | Official DEBs and RPMs for both architectures |
-| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.171.2) | 0.171.1 | 0.171.2 | Extended build. Fixes page rebuilds after a failed build |
-| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.297) | 1.4.294 | 1.4.297 | Official desktop packages with updated Linux installation scripts |
-| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.9.1) | 1.9.0 | 1.9.1 | Standalone 1.9.0 databases require a four-ID migration before loading catalog snapshots |
-| [pig](https://github.com/pgsty/pig/releases/tag/v1.12.1) | 1.12.0 | 1.12.1 | Refreshes 161 catalog records and fills 26 PostgreSQL 19 platform and architecture gaps |
-| [seaweedfs](https://github.com/seaweedfs/seaweedfs/releases/tag/4.57) | 4.56 | 4.57 | RPM and DEB package version 4.57.0-1PGSTY |
-| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15) | 0.1.14 | 0.1.15 | Ships the official DEBs. RPMs use the same payload |
-| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0) | 1.157.0 | 1.158.0 | Includes victoria-metrics-cluster and vmutils. Snapshot creation and other state changes require POST |
-
-## 2026-12-07 {.update date="2026-12-07"}
-
-The December 7 batch brings 32 package updates to the local APT and YUM repositories. Stalwart 1.2.3 remains on hold pending SELv2 redistribution authorization. CDN publication is pending.
-
-| Name | Old | New | Comment |
-| --- | --- | --- | --- |
-| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.50.0) | 0.49.1 | 0.50.0 |  |
-| [barn](https://github.com/pgsty/barn/releases/tag/v1.5.0) | 1.4.0 | 1.5.0 |  |
-| [blackbox-exporter](https://github.com/prometheus/blackbox_exporter/releases/tag/v0.30.0) | 0.29.1 | 0.30.0 | TLS key exchange metric |
-| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/main/binary-amd64/Packages.gz) | 2.1.333-1 | 2.1.337-1 |  |
-| [cloudflared](https://github.com/cloudflare/cloudflared/releases/tag/2026.12.0) | 2026.11.2 | 2026.12.0 |  |
-| [code](https://update.code.visualstudio.com/api/releases/stable) | 1.148.0 | 1.149.0 |  |
-| [code-server](https://github.com/coder/code-server/releases/tag/v4.149.0) | 4.146.0 | 4.149.0 | Code 1.149.0, configurable cookie lifetime |
-| [codex](https://github.com/openai/codex/releases/tag/rust-v0.174.0) | 0.172.0 | 0.174.0 |  |
-| [crush](https://github.com/charmbracelet/crush/releases/tag/v0.105.0) | 0.104.0 | 0.105.0 |  |
-| [dblab](https://github.com/danvergara/dblab/releases/tag/v0.55.3) | 0.55.2 | 0.55.3 |  |
-| [grafana-plugins](https://grafana.com/api/plugins/marcusolsson-json-datasource) | 13.3.1 | 13.3.2 | Noarch, JSON datasource 1.4.6 |
-| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.171.1) | 0.171.0 | 0.171.1 | Fixes shared page resource links |
-| [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_6.0) | 5.6 | 6.0 | PG 19.0. New package names ivorysql-6 (DEB) and ivorysql6 (RPM) |
-| [k3s](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1) | 1.37.2+k3s1 | 1.37.3+k3s1 |  |
-| [k3s-images](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1) | 1.37.2+k3s1 | 1.37.3+k3s1 | Requires the matching K3s build |
-| [kafka-exporter](https://github.com/danielqsj/kafka_exporter/releases/tag/v1.12.0) | 1.11.0 | 1.12.0 |  |
-| [kes](https://github.com/pgsty/kes/releases/tag/RELEASE.2026-12-07T07-00-00Z) | 20261026000000.0.0 | 20261207070000.0.0 | Updates cloud KMS SDKs |
-| [mcli](https://github.com/pgsty/mc/releases/tag/RELEASE.2026-12-07T07-00-00Z) | 20261112000000.0.0 | 20261207070000.0.0 | Client for SILO 20261207 |
-| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.19.0) | 1.18.0 | 1.19.0 | Built from source for glibc ≥ 2.28 |
-| [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.5.0) | 3.4.23 | 3.5.0 | Adds the ipmatch() function |
-| [nginx-exporter](https://github.com/nginx/nginx-prometheus-exporter/releases/tag/v1.5.4) | 1.5.3 | 1.5.4 |  |
-| [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest/releases/tag/v4.2.0) | 4.1.0 | 4.2.0 |  |
-| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.294) | 1.4.284 | 1.4.294 | Multi-repository source control and worktree fixes |
-| [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.7.0) | 1.6.1 | 1.7.0 | Optimizes statistics queries and handles two-part PgBouncer versions |
-| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.9.0) | 1.8.0 | 1.9.0 | 632 packages. Migrate existing catalog IDs before import |
-| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.8.0) | 1.7.0 | 1.8.0 |  |
-| [pig](https://github.com/pgsty/pig/releases/tag/v1.12.0) | 1.11.0 | 1.12.0 | PG 19 support, 632 extensions |
-| [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.7) | 16.6 | 16.7 |  |
-| [silo](https://github.com/pgsty/silo/releases/tag/RELEASE.2026-12-07T07-00-00Z) | 20261112000000.0.0 | 20261207070000.0.0 | Embeds Console 2.8.2 and mcli 20261207 |
-| [silo-console](https://github.com/pgsty/silo-console/releases/tag/v2.8.2) | 2.7.2 | 2.8.2 | Standalone console for SILO 20261207 |
-| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.3) | 1.2.1 | 1.2.1 | 1.2.3 held pending SELv2 redistribution authorization |
-| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14) | 0.1.13 | 0.1.14 | Official DEBs, RPMs use the same payload |
-| [uv](https://github.com/astral-sh/uv/releases/tag/0.13.13) | 0.13.10 | 0.13.13 |  |
+| Name                                                                                              |        Old         |         New         | Comment (amd64/arm64 DEB and RPM)                                                                                                                |
+| :------------------------------------------------------------------------------------------------ | :----------------: | :-----------------: | :----------------------------------------------------------------------------------------------------------------------------------------------- |
+| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.50.0)                          |       0.49.1       |       0.50.0        | Indexed locally, CDN pending                                                                                                                     |
+| [barn](https://github.com/pgsty/barn/releases/tag/v1.5.0)                                         |       1.4.0        |        1.5.0        | Indexed locally, CDN pending                                                                                                                     |
+| [blackbox-exporter](https://github.com/prometheus/blackbox_exporter/releases/tag/v0.30.0)         |       0.29.1       |       0.30.0        | TLS key exchange metric. Indexed locally, CDN pending                                                                                            |
+| [claude-code](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)                    |     2.1.333-1      |      2.1.340-1      | Official Anthropic packages. 2.1.339-1 indexed locally, 2.1.340-1 pending import                                                                 |
+| [cloudflared](https://github.com/cloudflare/cloudflared/releases/tag/2026.12.0)                   |     2026.11.2      |      2026.12.0      | Indexed locally, CDN pending                                                                                                                     |
+| [code](https://github.com/microsoft/vscode/releases/tag/1.149.1)                                  |      1.148.0       |       1.149.1       | Microsoft release numbers per architecture and format. Pending import                                                                            |
+| [code-server](https://github.com/coder/code-server/releases/tag/v4.149.1)                         |      4.146.0       |       4.149.1       | VS Code 1.149.1, configurable cookie lifetime and `--app-icon`. Pending import                                                                   |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.175.0)                               |      0.172.0       |       0.175.0       | Upstream CLI, helpers and voice runtime. Pending import                                                                                          |
+| [crush](https://github.com/charmbracelet/crush/releases/tag/v0.105.0)                             |      0.104.0       |       0.105.0       | Indexed locally, CDN pending                                                                                                                     |
+| [dblab](https://github.com/danvergara/dblab/releases/tag/v0.55.3)                                 |       0.55.2       |       0.55.3        | Indexed locally, CDN pending                                                                                                                     |
+| [golang](https://go.dev/doc/devel/release#go1.27.5)                                               |       1.27.4       |       1.27.5        | JSON, MIME and HTTP security fixes. Pending import                                                                                               |
+| [grafana](https://grafana.com/api/grafana/versions/13.4.0)                                        |       13.3.2       |       13.4.0        | OSS build `47910217634`. DEB drops systemd dependency. Pending import                                                                            |
+| [grafana-infinity-ds](https://github.com/grafana/grafana-infinity-datasource/releases/tag/v4.1.9) |       4.1.8        |        4.1.9        | Checks allowed hosts and base URL on every redirect. Pending import                                                                              |
+| [grafana-plugins](https://grafana.com/api/plugins/marcusolsson-json-datasource)                   |       13.3.1       |       13.3.2        | Noarch, JSON datasource 1.4.6. Indexed locally, CDN pending                                                                                      |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.172.0)                                    |      0.171.0       |       0.172.0       | Extended. Fixes shared resource links and rebuilds after failure. 0.171.2 indexed locally, 0.172.0 adds client-side search (pending import)      |
+| [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_6.0)                        |        5.6         |         6.0         | PG 19.0. New package names ivorysql-6 (DEB) and ivorysql6 (RPM). Indexed locally, CDN pending                                                    |
+| [k3s](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1)                                  |    1.37.2+k3s1     |     1.37.3+k3s1     | Indexed locally, CDN pending                                                                                                                     |
+| [k3s-images](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1)                           |    1.37.2+k3s1     |     1.37.3+k3s1     | Requires the matching K3s build. Indexed locally, CDN pending                                                                                    |
+| [kafka-exporter](https://github.com/danielqsj/kafka_exporter/releases/tag/v1.12.0)                |       1.11.0       |       1.12.0        | Indexed locally, CDN pending                                                                                                                     |
+| [kes](https://github.com/pgsty/kes/releases/tag/RELEASE.2026-12-07T07-00-00Z)                     | 20261026000000.0.0 | 20261207070000.0.0  | Updates cloud KMS SDKs. Indexed locally, CDN pending                                                                                             |
+| [lego](https://github.com/go-acme/lego/releases/tag/v5.9.0)                                       |         —          |    5.9.0-1PGSTY     | ACME client. For [v4](https://go-acme.github.io/lego/migration/cli/), run `lego migrate`, renew with `lego run`. Signed local repos, CDN pending |
+| [mcli](https://github.com/pgsty/mc/releases/tag/RELEASE.2026-12-07T07-00-00Z)                     | 20261112000000.0.0 | 20261207070000.0.0  | Client for SILO 20261207. Indexed locally, CDN pending                                                                                           |
+| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.19.0)                     |       1.18.0       |       1.19.0        | Built from source for glibc ≥ 2.28. Indexed locally, CDN pending                                                                                 |
+| [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.5.0)                                      |       3.4.23       |        3.5.0        | Adds the ipmatch() function. Indexed locally, CDN pending                                                                                        |
+| [nginx-exporter](https://github.com/nginx/nginx-prometheus-exporter/releases/tag/v1.5.4)          |       1.5.3        |        1.5.4        | Indexed locally, CDN pending                                                                                                                     |
+| [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest/releases/tag/v4.2.0)                        |       4.1.0        |        4.2.0        | Indexed locally, CDN pending                                                                                                                     |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.300)                                |      1.4.284       |       1.4.300       | Linux desktop. Multi-repo support, worktree fixes and updated install scripts. 1.4.297 indexed locally, 1.4.300 pending import                   |
+| [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.7.0)                           |       1.6.1        |        1.7.0        | Optimizes statistics queries and handles two-part PgBouncer versions. Indexed locally, CDN pending                                               |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.9.1)                                       |       1.8.0        |        1.9.1        | 632 packages. Migrate catalog IDs before import (four Universe IDs for standalone 1.9.0 catalogs). Indexed locally, CDN pending                  |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.8.0)                       |       1.7.0        |        1.8.0        | Indexed locally, CDN pending                                                                                                                     |
+| [pig](https://github.com/pgsty/pig/releases/tag/v1.12.1)                                          |       1.11.0       |       1.12.1        | PG19 support, 632 extensions. Refreshes 161 records and fills 26 PG19 platform/architecture gaps. Indexed locally, CDN pending                   |
+| [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.7)                            |        16.6        |        16.7         | Indexed locally, CDN pending                                                                                                                     |
+| [seaweedfs](https://github.com/seaweedfs/seaweedfs/releases/tag/4.57)                             |        4.56        |        4.57         | Package version `4.57.0-1PGSTY`. Indexed locally, CDN pending                                                                                    |
+| [silo](https://github.com/pgsty/silo/releases/tag/RELEASE.2026-12-07T07-00-00Z)                   | 20261112000000.0.0 | 20261207070000.0.0  | Embeds Console 2.8.2 and mcli 20261207. Indexed locally, CDN pending                                                                             |
+| [silo-console](https://github.com/pgsty/silo-console/releases/tag/v2.8.2)                         |       2.7.2        |        2.8.2        | Standalone console for SILO 20261207. Indexed locally, CDN pending                                                                               |
+| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.3)                          |       1.2.1        |        1.2.1        | 1.2.3 held pending SELv2 redistribution authorization                                                                                            |
+| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15)                                |       0.1.13       |       0.1.15        | Official DEBs, RPMs use the same payload. Indexed locally, CDN pending                                                                           |
+| [uv](https://github.com/astral-sh/uv/releases/tag/0.13.13)                                        |      0.13.10       |       0.13.13       | Indexed locally, CDN pending                                                                                                                     |
+| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0)      |      1.157.0       |       1.158.0       | Includes `victoria-metrics-cluster` and `vmutils`. Snapshots and other state changes require POST. Indexed locally, CDN pending                  |
+| [wg](https://git.zx2c4.com/wireguard-tools/tag/?h=v1.0.20260223)                                  |         —          | 1.0.20260223-1PGSTY | WireGuard userspace tools. Conflicts with `wireguard-tools`. Both architectures indexed locally, CDN pending                                     |
 {.wide .expand}
 
 ## 2026-12-01 {.update date="2026-12-01"}

@@ -225,7 +225,7 @@ pig install pgfr_record -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pgfr_record CASCADE; -- requires pg_cron
+CREATE EXTENSION "pgfr_record" CASCADE; -- requires pg_cron
 ```
 
 ## Usage

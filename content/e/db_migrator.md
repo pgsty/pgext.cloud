@@ -218,7 +218,7 @@ pig install db_migrator -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION db_migrator;
+CREATE EXTENSION "db_migrator";
 ```
 
 

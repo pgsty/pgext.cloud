@@ -219,7 +219,7 @@ pig install first_last_agg -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION first_last_agg;
+CREATE EXTENSION "first_last_agg";
 ```
 
 

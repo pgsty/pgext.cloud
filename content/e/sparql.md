@@ -221,7 +221,7 @@ pig install sparql -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION sparql CASCADE; -- requires plperl, plperlu
+CREATE EXTENSION "sparql" CASCADE; -- requires plperl, plperlu
 ```
 
 

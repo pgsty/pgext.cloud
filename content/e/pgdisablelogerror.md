@@ -287,7 +287,7 @@ page_width: full
 
 
 ```bash
-pig build pkg pgdisablelogerror;		# build rpm/deb
+pig build pkg pgdisablelogerror;		# build deb
 ```
 
 
@@ -316,14 +316,14 @@ pig install pgdisablelogerror -v 15;   # install for PG 15
 [**Config**](https://pigsty.io/docs/pgsql/ext/config/) this extension to [**`shared_preload_libraries`**](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES):
 
 ```ini
-shared_preload_libraries = '$libdir/pgdisablelogerror';
+shared_preload_libraries = '$libdir/pgdisablelogerror'
 ```
 
 
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pgdisablelogerror;
+CREATE EXTENSION "pgdisablelogerror";
 ```
 
 

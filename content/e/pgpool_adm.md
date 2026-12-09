@@ -817,7 +817,7 @@ pig install pgpool_adm -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pgpool_adm;
+CREATE EXTENSION "pgpool_adm";
 ```
 
 ## Usage

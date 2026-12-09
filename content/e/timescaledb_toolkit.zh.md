@@ -212,6 +212,7 @@ pig install timescaledb_toolkit -v 19;   # install for PG 19
 pig install timescaledb_toolkit -v 18;   # install for PG 18
 pig install timescaledb_toolkit -v 17;   # install for PG 17
 pig install timescaledb_toolkit -v 16;   # install for PG 16
+pig install timescaledb_toolkit -v 15;   # install for PG 15
 
 ```
 
@@ -219,7 +220,7 @@ pig install timescaledb_toolkit -v 16;   # install for PG 16
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION timescaledb_toolkit;
+CREATE EXTENSION "timescaledb_toolkit";
 ```
 
 ## 用法

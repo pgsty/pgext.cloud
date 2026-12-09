@@ -382,7 +382,7 @@ pig install pg_extra_time -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pg_extra_time;
+CREATE EXTENSION "pg_extra_time";
 ```
 
 ## Usage

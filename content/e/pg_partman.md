@@ -822,7 +822,7 @@ pig install pg_partman -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pg_partman CASCADE; -- requires plpgsql
+CREATE EXTENSION "pg_partman" CASCADE; -- requires plpgsql
 ```
 
 ## Usage

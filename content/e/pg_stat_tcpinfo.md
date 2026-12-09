@@ -452,7 +452,7 @@ pig install pg_stat_tcpinfo -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pg_stat_tcpinfo;
+CREATE EXTENSION "pg_stat_tcpinfo";
 ```
 
 ## Usage

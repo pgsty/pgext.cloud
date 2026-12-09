@@ -19,7 +19,7 @@ page_width: full
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **1800** | {{< badge content="vector" link="https://github.com/pgvector/pgvector" >}} | {{< ext "vector" "pgvector" >}} | `0.8.7` | {{< category "RAG" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
+| **1800** | {{< badge content="vector" link="https://github.com/pgvector/pgvector" >}} | {{< ext "vector" "pgvector" >}} | `1.0.0` | {{< category "RAG" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 
@@ -31,30 +31,28 @@ page_width: full
 
 | **关联** |   |
 |:-----------------:|:----|
-| **被依赖** | {{< ext "documentdb" >}} {{< ext "pg_lion_vector" >}} {{< ext "pg_search" >}} {{< ext "pgmnemo" >}} {{< ext "vchord" >}} {{< ext "vectorize" >}} {{< ext "vectorscale" >}} |
+| **被依赖** | {{< ext "documentdb" >}} {{< ext "pg_lion_vector" >}} {{< ext "pgmnemo" >}} {{< ext "vchord" >}} {{< ext "vectorize" >}} {{< ext "vectorscale" >}} |
 | **相关扩展** | {{< ext "vchord" >}} {{< ext "vectorscale" >}} {{< ext "pgcontext" >}} {{< ext "vectorize" >}} {{< ext "pg_rrf" >}} {{< ext "pg_search" >}} {{< ext "vchord_bm25" >}} {{< ext "pg_bestmatch" >}} {{< ext "pgml" >}} {{< ext "pg4ml" >}} |
-
-> [!Note] PGDG is the principal supplier by explicit catalog policy: RPM and DEB 0.8.7 cover PostgreSQL 14-18. Pigsty recipes are retained for confirmed gaps only.
 
 
 ## 软件包
 
 | 类型 | 仓库 | 版本 | 兼容的 PostgreSQL 大版本 | 包名模式 | 依赖 |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `0.8.7` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pgvector` | - |
-| **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `0.8.7` | {{< bg "19" "pgvector_19" "green" >}} {{< bg "18" "pgvector_18" "green" >}} {{< bg "17" "pgvector_17" "green" >}} {{< bg "16" "pgvector_16" "green" >}} {{< bg "15" "pgvector_15" "green" >}} | `pgvector_$v` | - |
+| **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `1.0.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pgvector` | - |
+| **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `1.0.0` | {{< bg "19" "pgvector_19" "green" >}} {{< bg "18" "pgvector_18" "green" >}} {{< bg "17" "pgvector_17" "green" >}} {{< bg "16" "pgvector_16" "green" >}} {{< bg "15" "pgvector_15" "green" >}} | `pgvector_$v` | - |
 | **DEB** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `0.8.7` | {{< bg "19" "postgresql-19-pgvector" "green" >}} {{< bg "18" "postgresql-18-pgvector" "green" >}} {{< bg "17" "postgresql-17-pgvector" "green" >}} {{< bg "16" "postgresql-16-pgvector" "green" >}} {{< bg "15" "postgresql-15-pgvector" "green" >}} | `postgresql-$v-pgvector` | - |
 {.packages .wide .expand}
 
 
 | **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pgvector_19 : N/A 0" "gray" >}} | {{< bg "PGDG 0.8.7" "pgvector_18 : AVAIL 8" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_17 : AVAIL 10" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_16 : AVAIL 20" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_15 : AVAIL 22" "blue" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pgvector_19 : N/A 0" "gray" >}} | {{< bg "PGDG 0.8.7" "pgvector_18 : AVAIL 8" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_17 : AVAIL 10" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_16 : AVAIL 20" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_15 : AVAIL 22" "blue" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PGDG 0.8.7" "pgvector_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_18 : AVAIL 17" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_17 : AVAIL 19" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_16 : AVAIL 29" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_15 : AVAIL 31" "blue" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PGDG 0.8.7" "pgvector_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_18 : AVAIL 17" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_17 : AVAIL 19" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_16 : AVAIL 29" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_15 : AVAIL 31" "blue" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PGDG 0.8.7" "pgvector_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_18 : AVAIL 17" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_17 : AVAIL 18" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_16 : AVAIL 18" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_15 : AVAIL 18" "blue" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PGDG 0.8.7" "pgvector_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_18 : AVAIL 17" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_17 : AVAIL 18" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_16 : AVAIL 18" "blue" >}} | {{< bg "PGDG 0.8.7" "pgvector_15 : AVAIL 18" "blue" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pgvector_19 : N/A 0" "gray" >}} | {{< bg "PGDG 1.0.0" "pgvector_18 : AVAIL 9" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_17 : AVAIL 11" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_16 : AVAIL 21" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_15 : AVAIL 23" "blue" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pgvector_19 : N/A 0" "gray" >}} | {{< bg "PGDG 1.0.0" "pgvector_18 : AVAIL 9" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_17 : AVAIL 11" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_16 : AVAIL 21" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_15 : AVAIL 23" "blue" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PGDG 1.0.0" "pgvector_19 : AVAIL 4" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_18 : AVAIL 18" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_17 : AVAIL 20" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_16 : AVAIL 30" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_15 : AVAIL 32" "blue" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PGDG 1.0.0" "pgvector_19 : AVAIL 4" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_18 : AVAIL 18" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_17 : AVAIL 20" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_16 : AVAIL 30" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_15 : AVAIL 32" "blue" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PGDG 1.0.0" "pgvector_19 : AVAIL 4" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_18 : AVAIL 18" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_17 : AVAIL 19" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_16 : AVAIL 19" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_15 : AVAIL 19" "blue" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PGDG 1.0.0" "pgvector_19 : AVAIL 4" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_18 : AVAIL 18" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_17 : AVAIL 19" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_16 : AVAIL 19" "blue" >}} | {{< bg "PGDG 1.0.0" "pgvector_15 : AVAIL 19" "blue" >}} |
 | {{< os "d12.x86_64" >}} | {{< bg "PGDG 0.8.7" "postgresql-19-pgvector : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.8.7" "postgresql-18-pgvector : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.8.7" "postgresql-17-pgvector : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.8.7" "postgresql-16-pgvector : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.8.7" "postgresql-15-pgvector : AVAIL 3" "blue" >}} |
 | {{< os "d12.aarch64" >}} | {{< bg "PGDG 0.8.7" "postgresql-19-pgvector : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.8.7" "postgresql-18-pgvector : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.8.7" "postgresql-17-pgvector : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.8.7" "postgresql-16-pgvector : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.8.7" "postgresql-15-pgvector : AVAIL 3" "blue" >}} |
 | {{< os "d13.x86_64" >}} | {{< bg "PGDG 0.8.7" "postgresql-19-pgvector : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.8.7" "postgresql-18-pgvector : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.8.7" "postgresql-17-pgvector : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.8.7" "postgresql-16-pgvector : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.8.7" "postgresql-15-pgvector : AVAIL 3" "blue" >}} |
@@ -73,15 +71,19 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pgvector_19` | `1.0.0` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 124.9 KiB | [pgvector_19-1.0.0-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgvector_19-1.0.0-1PGDG.rhel9.9.x86_64.rpm) |
 | `pgvector_19` | `0.8.7` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 114.8 KiB | [pgvector_19-0.8.7-2PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgvector_19-0.8.7-2PGDG.rhel9.9.x86_64.rpm) |
 | `pgvector_19` | `0.8.7` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 114.8 KiB | [pgvector_19-0.8.7-2PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgvector_19-0.8.7-2PGDG.rhel9.8.x86_64.rpm) |
 | `pgvector_19` | `0.8.7` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 114.8 KiB | [pgvector_19-0.8.7-2PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/pgvector_19-0.8.7-2PGDG.rhel9.7.x86_64.rpm) |
+| `pgvector_19` | `1.0.0` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 108.9 KiB | [pgvector_19-1.0.0-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgvector_19-1.0.0-1PGDG.rhel9.9.aarch64.rpm) |
 | `pgvector_19` | `0.8.7` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 100.4 KiB | [pgvector_19-0.8.7-2PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgvector_19-0.8.7-2PGDG.rhel9.9.aarch64.rpm) |
 | `pgvector_19` | `0.8.7` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 100.4 KiB | [pgvector_19-0.8.7-2PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgvector_19-0.8.7-2PGDG.rhel9.8.aarch64.rpm) |
 | `pgvector_19` | `0.8.7` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 100.4 KiB | [pgvector_19-0.8.7-2PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/pgvector_19-0.8.7-2PGDG.rhel9.7.aarch64.rpm) |
+| `pgvector_19` | `1.0.0` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 124.7 KiB | [pgvector_19-1.0.0-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgvector_19-1.0.0-1PGDG.rhel10.3.x86_64.rpm) |
 | `pgvector_19` | `0.8.7` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 110.9 KiB | [pgvector_19-0.8.7-2PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgvector_19-0.8.7-2PGDG.rhel10.3.x86_64.rpm) |
 | `pgvector_19` | `0.8.7` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 110.9 KiB | [pgvector_19-0.8.7-2PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgvector_19-0.8.7-2PGDG.rhel10.2.x86_64.rpm) |
 | `pgvector_19` | `0.8.7` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 110.9 KiB | [pgvector_19-0.8.7-2PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/pgvector_19-0.8.7-2PGDG.rhel10.1.x86_64.rpm) |
+| `pgvector_19` | `1.0.0` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 111.7 KiB | [pgvector_19-1.0.0-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgvector_19-1.0.0-1PGDG.rhel10.3.aarch64.rpm) |
 | `pgvector_19` | `0.8.7` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 102.8 KiB | [pgvector_19-0.8.7-2PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgvector_19-0.8.7-2PGDG.rhel10.3.aarch64.rpm) |
 | `pgvector_19` | `0.8.7` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 102.8 KiB | [pgvector_19-0.8.7-2PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgvector_19-0.8.7-2PGDG.rhel10.2.aarch64.rpm) |
 | `pgvector_19` | `0.8.7` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 102.8 KiB | [pgvector_19-0.8.7-2PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/pgvector_19-0.8.7-2PGDG.rhel10.1.aarch64.rpm) |
@@ -122,6 +124,7 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pgvector_18` | `1.0.0` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 122.2 KiB | [pgvector_18-1.0.0-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pgvector_18-1.0.0-1PGDG.rhel8.10.x86_64.rpm) |
 | `pgvector_18` | `0.8.7` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 114.2 KiB | [pgvector_18-0.8.7-2PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pgvector_18-0.8.7-2PGDG.rhel8.10.x86_64.rpm) |
 | `pgvector_18` | `0.8.7` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 114.2 KiB | [pgvector_18-0.8.7-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pgvector_18-0.8.7-1PGDG.rhel8.10.x86_64.rpm) |
 | `pgvector_18` | `0.8.6` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 110.5 KiB | [pgvector_18-0.8.6-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pgvector_18-0.8.6-1PGDG.rhel8.10.x86_64.rpm) |
@@ -130,6 +133,7 @@ page_width: full
 | `pgvector_18` | `0.8.3` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 108.2 KiB | [pgvector_18-0.8.3-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pgvector_18-0.8.3-1PGDG.rhel8.10.x86_64.rpm) |
 | `pgvector_18` | `0.8.2` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 107.3 KiB | [pgvector_18-0.8.2-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pgvector_18-0.8.2-1PGDG.rhel8.10.x86_64.rpm) |
 | `pgvector_18` | `0.8.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 106.9 KiB | [pgvector_18-0.8.1-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/pgvector_18-0.8.1-1PGDG.rhel8.x86_64.rpm) |
+| `pgvector_18` | `1.0.0` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 110.2 KiB | [pgvector_18-1.0.0-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgvector_18-1.0.0-1PGDG.rhel8.10.aarch64.rpm) |
 | `pgvector_18` | `0.8.7` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 103.7 KiB | [pgvector_18-0.8.7-2PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgvector_18-0.8.7-2PGDG.rhel8.10.aarch64.rpm) |
 | `pgvector_18` | `0.8.7` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 103.5 KiB | [pgvector_18-0.8.7-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgvector_18-0.8.7-1PGDG.rhel8.10.aarch64.rpm) |
 | `pgvector_18` | `0.8.6` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 99.7 KiB | [pgvector_18-0.8.6-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgvector_18-0.8.6-1PGDG.rhel8.10.aarch64.rpm) |
@@ -138,6 +142,7 @@ page_width: full
 | `pgvector_18` | `0.8.3` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 97.9 KiB | [pgvector_18-0.8.3-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgvector_18-0.8.3-1PGDG.rhel8.10.aarch64.rpm) |
 | `pgvector_18` | `0.8.2` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 97.4 KiB | [pgvector_18-0.8.2-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgvector_18-0.8.2-1PGDG.rhel8.10.aarch64.rpm) |
 | `pgvector_18` | `0.8.1` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 96.7 KiB | [pgvector_18-0.8.1-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/pgvector_18-0.8.1-1PGDG.rhel8.aarch64.rpm) |
+| `pgvector_18` | `1.0.0` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 124.8 KiB | [pgvector_18-1.0.0-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgvector_18-1.0.0-1PGDG.rhel9.9.x86_64.rpm) |
 | `pgvector_18` | `0.8.7` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 114.9 KiB | [pgvector_18-0.8.7-2PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgvector_18-0.8.7-2PGDG.rhel9.9.x86_64.rpm) |
 | `pgvector_18` | `0.8.7` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 114.9 KiB | [pgvector_18-0.8.7-2PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgvector_18-0.8.7-2PGDG.rhel9.8.x86_64.rpm) |
 | `pgvector_18` | `0.8.7` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 114.9 KiB | [pgvector_18-0.8.7-2PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgvector_18-0.8.7-2PGDG.rhel9.7.x86_64.rpm) |
@@ -155,6 +160,7 @@ page_width: full
 | `pgvector_18` | `0.8.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 108.7 KiB | [pgvector_18-0.8.2-1PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgvector_18-0.8.2-1PGDG.rhel9.7.x86_64.rpm) |
 | `pgvector_18` | `0.8.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 108.8 KiB | [pgvector_18-0.8.2-1PGDG.rhel9.6.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgvector_18-0.8.2-1PGDG.rhel9.6.x86_64.rpm) |
 | `pgvector_18` | `0.8.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 108.5 KiB | [pgvector_18-0.8.1-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/pgvector_18-0.8.1-1PGDG.rhel9.x86_64.rpm) |
+| `pgvector_18` | `1.0.0` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 109.0 KiB | [pgvector_18-1.0.0-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgvector_18-1.0.0-1PGDG.rhel9.9.aarch64.rpm) |
 | `pgvector_18` | `0.8.7` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 100.5 KiB | [pgvector_18-0.8.7-2PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgvector_18-0.8.7-2PGDG.rhel9.9.aarch64.rpm) |
 | `pgvector_18` | `0.8.7` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 100.5 KiB | [pgvector_18-0.8.7-2PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgvector_18-0.8.7-2PGDG.rhel9.8.aarch64.rpm) |
 | `pgvector_18` | `0.8.7` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 100.5 KiB | [pgvector_18-0.8.7-2PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgvector_18-0.8.7-2PGDG.rhel9.7.aarch64.rpm) |
@@ -172,6 +178,7 @@ page_width: full
 | `pgvector_18` | `0.8.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 94.8 KiB | [pgvector_18-0.8.2-1PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgvector_18-0.8.2-1PGDG.rhel9.7.aarch64.rpm) |
 | `pgvector_18` | `0.8.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 94.9 KiB | [pgvector_18-0.8.2-1PGDG.rhel9.6.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgvector_18-0.8.2-1PGDG.rhel9.6.aarch64.rpm) |
 | `pgvector_18` | `0.8.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 94.2 KiB | [pgvector_18-0.8.1-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/pgvector_18-0.8.1-1PGDG.rhel9.aarch64.rpm) |
+| `pgvector_18` | `1.0.0` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 125.2 KiB | [pgvector_18-1.0.0-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgvector_18-1.0.0-1PGDG.rhel10.3.x86_64.rpm) |
 | `pgvector_18` | `0.8.7` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 111.1 KiB | [pgvector_18-0.8.7-2PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgvector_18-0.8.7-2PGDG.rhel10.3.x86_64.rpm) |
 | `pgvector_18` | `0.8.7` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 111.1 KiB | [pgvector_18-0.8.7-2PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgvector_18-0.8.7-2PGDG.rhel10.2.x86_64.rpm) |
 | `pgvector_18` | `0.8.7` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 111.1 KiB | [pgvector_18-0.8.7-2PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgvector_18-0.8.7-2PGDG.rhel10.1.x86_64.rpm) |
@@ -189,6 +196,7 @@ page_width: full
 | `pgvector_18` | `0.8.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 105.1 KiB | [pgvector_18-0.8.2-1PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgvector_18-0.8.2-1PGDG.rhel10.1.x86_64.rpm) |
 | `pgvector_18` | `0.8.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 105.7 KiB | [pgvector_18-0.8.2-1PGDG.rhel10.0.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgvector_18-0.8.2-1PGDG.rhel10.0.x86_64.rpm) |
 | `pgvector_18` | `0.8.1` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 104.9 KiB | [pgvector_18-0.8.1-1PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/pgvector_18-0.8.1-1PGDG.rhel10.x86_64.rpm) |
+| `pgvector_18` | `1.0.0` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 112.1 KiB | [pgvector_18-1.0.0-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgvector_18-1.0.0-1PGDG.rhel10.3.aarch64.rpm) |
 | `pgvector_18` | `0.8.7` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 102.9 KiB | [pgvector_18-0.8.7-2PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgvector_18-0.8.7-2PGDG.rhel10.3.aarch64.rpm) |
 | `pgvector_18` | `0.8.7` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 102.9 KiB | [pgvector_18-0.8.7-2PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgvector_18-0.8.7-2PGDG.rhel10.2.aarch64.rpm) |
 | `pgvector_18` | `0.8.7` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 102.9 KiB | [pgvector_18-0.8.7-2PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/pgvector_18-0.8.7-2PGDG.rhel10.1.aarch64.rpm) |
@@ -243,6 +251,7 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pgvector_17` | `1.0.0` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 121.9 KiB | [pgvector_17-1.0.0-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pgvector_17-1.0.0-1PGDG.rhel8.10.x86_64.rpm) |
 | `pgvector_17` | `0.8.7` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 114.2 KiB | [pgvector_17-0.8.7-2PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pgvector_17-0.8.7-2PGDG.rhel8.10.x86_64.rpm) |
 | `pgvector_17` | `0.8.7` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 114.2 KiB | [pgvector_17-0.8.7-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pgvector_17-0.8.7-1PGDG.rhel8.10.x86_64.rpm) |
 | `pgvector_17` | `0.8.6` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 110.4 KiB | [pgvector_17-0.8.6-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pgvector_17-0.8.6-1PGDG.rhel8.10.x86_64.rpm) |
@@ -253,6 +262,7 @@ page_width: full
 | `pgvector_17` | `0.8.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 106.8 KiB | [pgvector_17-0.8.1-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pgvector_17-0.8.1-1PGDG.rhel8.x86_64.rpm) |
 | `pgvector_17` | `0.8.0` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 105.9 KiB | [pgvector_17-0.8.0-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pgvector_17-0.8.0-1PGDG.rhel8.x86_64.rpm) |
 | `pgvector_17` | `0.7.4` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 101.6 KiB | [pgvector_17-0.7.4-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/pgvector_17-0.7.4-1PGDG.rhel8.x86_64.rpm) |
+| `pgvector_17` | `1.0.0` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 110.2 KiB | [pgvector_17-1.0.0-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgvector_17-1.0.0-1PGDG.rhel8.10.aarch64.rpm) |
 | `pgvector_17` | `0.8.7` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 103.6 KiB | [pgvector_17-0.8.7-2PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgvector_17-0.8.7-2PGDG.rhel8.10.aarch64.rpm) |
 | `pgvector_17` | `0.8.7` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 103.3 KiB | [pgvector_17-0.8.7-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgvector_17-0.8.7-1PGDG.rhel8.10.aarch64.rpm) |
 | `pgvector_17` | `0.8.6` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 99.7 KiB | [pgvector_17-0.8.6-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgvector_17-0.8.6-1PGDG.rhel8.10.aarch64.rpm) |
@@ -263,6 +273,7 @@ page_width: full
 | `pgvector_17` | `0.8.1` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 96.5 KiB | [pgvector_17-0.8.1-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgvector_17-0.8.1-1PGDG.rhel8.aarch64.rpm) |
 | `pgvector_17` | `0.8.0` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 95.6 KiB | [pgvector_17-0.8.0-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgvector_17-0.8.0-1PGDG.rhel8.aarch64.rpm) |
 | `pgvector_17` | `0.7.4` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 91.5 KiB | [pgvector_17-0.7.4-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/pgvector_17-0.7.4-1PGDG.rhel8.aarch64.rpm) |
+| `pgvector_17` | `1.0.0` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 125.0 KiB | [pgvector_17-1.0.0-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgvector_17-1.0.0-1PGDG.rhel9.9.x86_64.rpm) |
 | `pgvector_17` | `0.8.7` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 114.8 KiB | [pgvector_17-0.8.7-2PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgvector_17-0.8.7-2PGDG.rhel9.9.x86_64.rpm) |
 | `pgvector_17` | `0.8.7` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 114.7 KiB | [pgvector_17-0.8.7-2PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgvector_17-0.8.7-2PGDG.rhel9.8.x86_64.rpm) |
 | `pgvector_17` | `0.8.7` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 114.8 KiB | [pgvector_17-0.8.7-2PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgvector_17-0.8.7-2PGDG.rhel9.7.x86_64.rpm) |
@@ -282,6 +293,7 @@ page_width: full
 | `pgvector_17` | `0.8.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 108.4 KiB | [pgvector_17-0.8.1-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgvector_17-0.8.1-1PGDG.rhel9.x86_64.rpm) |
 | `pgvector_17` | `0.8.0` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 107.6 KiB | [pgvector_17-0.8.0-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgvector_17-0.8.0-1PGDG.rhel9.x86_64.rpm) |
 | `pgvector_17` | `0.7.4` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 103.7 KiB | [pgvector_17-0.7.4-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/pgvector_17-0.7.4-1PGDG.rhel9.x86_64.rpm) |
+| `pgvector_17` | `1.0.0` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 109.0 KiB | [pgvector_17-1.0.0-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgvector_17-1.0.0-1PGDG.rhel9.9.aarch64.rpm) |
 | `pgvector_17` | `0.8.7` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 100.4 KiB | [pgvector_17-0.8.7-2PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgvector_17-0.8.7-2PGDG.rhel9.9.aarch64.rpm) |
 | `pgvector_17` | `0.8.7` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 100.4 KiB | [pgvector_17-0.8.7-2PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgvector_17-0.8.7-2PGDG.rhel9.8.aarch64.rpm) |
 | `pgvector_17` | `0.8.7` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 100.4 KiB | [pgvector_17-0.8.7-2PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgvector_17-0.8.7-2PGDG.rhel9.7.aarch64.rpm) |
@@ -301,6 +313,7 @@ page_width: full
 | `pgvector_17` | `0.8.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 94.1 KiB | [pgvector_17-0.8.1-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgvector_17-0.8.1-1PGDG.rhel9.aarch64.rpm) |
 | `pgvector_17` | `0.8.0` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 93.8 KiB | [pgvector_17-0.8.0-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgvector_17-0.8.0-1PGDG.rhel9.aarch64.rpm) |
 | `pgvector_17` | `0.7.4` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 89.6 KiB | [pgvector_17-0.7.4-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/pgvector_17-0.7.4-1PGDG.rhel9.aarch64.rpm) |
+| `pgvector_17` | `1.0.0` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 125.1 KiB | [pgvector_17-1.0.0-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgvector_17-1.0.0-1PGDG.rhel10.3.x86_64.rpm) |
 | `pgvector_17` | `0.8.7` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 111.0 KiB | [pgvector_17-0.8.7-2PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgvector_17-0.8.7-2PGDG.rhel10.3.x86_64.rpm) |
 | `pgvector_17` | `0.8.7` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 111.1 KiB | [pgvector_17-0.8.7-2PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgvector_17-0.8.7-2PGDG.rhel10.2.x86_64.rpm) |
 | `pgvector_17` | `0.8.7` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 111.0 KiB | [pgvector_17-0.8.7-2PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgvector_17-0.8.7-2PGDG.rhel10.1.x86_64.rpm) |
@@ -319,6 +332,7 @@ page_width: full
 | `pgvector_17` | `0.8.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 105.4 KiB | [pgvector_17-0.8.2-1PGDG.rhel10.0.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgvector_17-0.8.2-1PGDG.rhel10.0.x86_64.rpm) |
 | `pgvector_17` | `0.8.1` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 105.1 KiB | [pgvector_17-0.8.1-1PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgvector_17-0.8.1-1PGDG.rhel10.x86_64.rpm) |
 | `pgvector_17` | `0.8.0` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 104.7 KiB | [pgvector_17-0.8.0-2PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/pgvector_17-0.8.0-2PGDG.rhel10.x86_64.rpm) |
+| `pgvector_17` | `1.0.0` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 112.3 KiB | [pgvector_17-1.0.0-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgvector_17-1.0.0-1PGDG.rhel10.3.aarch64.rpm) |
 | `pgvector_17` | `0.8.7` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 102.7 KiB | [pgvector_17-0.8.7-2PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgvector_17-0.8.7-2PGDG.rhel10.3.aarch64.rpm) |
 | `pgvector_17` | `0.8.7` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 102.7 KiB | [pgvector_17-0.8.7-2PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgvector_17-0.8.7-2PGDG.rhel10.2.aarch64.rpm) |
 | `pgvector_17` | `0.8.7` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 102.7 KiB | [pgvector_17-0.8.7-2PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/pgvector_17-0.8.7-2PGDG.rhel10.1.aarch64.rpm) |
@@ -374,6 +388,7 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pgvector_16` | `1.0.0` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 121.9 KiB | [pgvector_16-1.0.0-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pgvector_16-1.0.0-1PGDG.rhel8.10.x86_64.rpm) |
 | `pgvector_16` | `0.8.7` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 114.3 KiB | [pgvector_16-0.8.7-2PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pgvector_16-0.8.7-2PGDG.rhel8.10.x86_64.rpm) |
 | `pgvector_16` | `0.8.7` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 114.3 KiB | [pgvector_16-0.8.7-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pgvector_16-0.8.7-1PGDG.rhel8.10.x86_64.rpm) |
 | `pgvector_16` | `0.8.6` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 110.5 KiB | [pgvector_16-0.8.6-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pgvector_16-0.8.6-1PGDG.rhel8.10.x86_64.rpm) |
@@ -394,6 +409,7 @@ page_width: full
 | `pgvector_16` | `0.6.0` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 74.0 KiB | [pgvector_16-0.6.0-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pgvector_16-0.6.0-1PGDG.rhel8.x86_64.rpm) |
 | `pgvector_16` | `0.5.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 62.9 KiB | [pgvector_16-0.5.1-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pgvector_16-0.5.1-1PGDG.rhel8.x86_64.rpm) |
 | `pgvector_16` | `0.5.0` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 62.4 KiB | [pgvector_16-0.5.0-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/pgvector_16-0.5.0-1PGDG.rhel8.x86_64.rpm) |
+| `pgvector_16` | `1.0.0` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 110.0 KiB | [pgvector_16-1.0.0-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgvector_16-1.0.0-1PGDG.rhel8.10.aarch64.rpm) |
 | `pgvector_16` | `0.8.7` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 103.6 KiB | [pgvector_16-0.8.7-2PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgvector_16-0.8.7-2PGDG.rhel8.10.aarch64.rpm) |
 | `pgvector_16` | `0.8.7` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 103.3 KiB | [pgvector_16-0.8.7-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgvector_16-0.8.7-1PGDG.rhel8.10.aarch64.rpm) |
 | `pgvector_16` | `0.8.6` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 99.6 KiB | [pgvector_16-0.8.6-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgvector_16-0.8.6-1PGDG.rhel8.10.aarch64.rpm) |
@@ -414,6 +430,7 @@ page_width: full
 | `pgvector_16` | `0.6.0` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 68.3 KiB | [pgvector_16-0.6.0-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgvector_16-0.6.0-1PGDG.rhel8.aarch64.rpm) |
 | `pgvector_16` | `0.5.1` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 58.6 KiB | [pgvector_16-0.5.1-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgvector_16-0.5.1-1PGDG.rhel8.aarch64.rpm) |
 | `pgvector_16` | `0.5.0` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 58.0 KiB | [pgvector_16-0.5.0-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/pgvector_16-0.5.0-1PGDG.rhel8.aarch64.rpm) |
+| `pgvector_16` | `1.0.0` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 124.6 KiB | [pgvector_16-1.0.0-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgvector_16-1.0.0-1PGDG.rhel9.9.x86_64.rpm) |
 | `pgvector_16` | `0.8.7` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 114.6 KiB | [pgvector_16-0.8.7-2PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgvector_16-0.8.7-2PGDG.rhel9.9.x86_64.rpm) |
 | `pgvector_16` | `0.8.7` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 114.6 KiB | [pgvector_16-0.8.7-2PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgvector_16-0.8.7-2PGDG.rhel9.8.x86_64.rpm) |
 | `pgvector_16` | `0.8.7` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 114.6 KiB | [pgvector_16-0.8.7-2PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgvector_16-0.8.7-2PGDG.rhel9.7.x86_64.rpm) |
@@ -443,6 +460,7 @@ page_width: full
 | `pgvector_16` | `0.6.0` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 72.1 KiB | [pgvector_16-0.6.0-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgvector_16-0.6.0-1PGDG.rhel9.x86_64.rpm) |
 | `pgvector_16` | `0.5.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 64.4 KiB | [pgvector_16-0.5.1-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgvector_16-0.5.1-1PGDG.rhel9.x86_64.rpm) |
 | `pgvector_16` | `0.5.0` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 64.1 KiB | [pgvector_16-0.5.0-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/pgvector_16-0.5.0-1PGDG.rhel9.x86_64.rpm) |
+| `pgvector_16` | `1.0.0` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 108.5 KiB | [pgvector_16-1.0.0-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgvector_16-1.0.0-1PGDG.rhel9.9.aarch64.rpm) |
 | `pgvector_16` | `0.8.7` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 100.2 KiB | [pgvector_16-0.8.7-2PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgvector_16-0.8.7-2PGDG.rhel9.9.aarch64.rpm) |
 | `pgvector_16` | `0.8.7` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 100.2 KiB | [pgvector_16-0.8.7-2PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgvector_16-0.8.7-2PGDG.rhel9.8.aarch64.rpm) |
 | `pgvector_16` | `0.8.7` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 100.2 KiB | [pgvector_16-0.8.7-2PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgvector_16-0.8.7-2PGDG.rhel9.7.aarch64.rpm) |
@@ -472,6 +490,7 @@ page_width: full
 | `pgvector_16` | `0.6.0` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 67.0 KiB | [pgvector_16-0.6.0-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgvector_16-0.6.0-1PGDG.rhel9.aarch64.rpm) |
 | `pgvector_16` | `0.5.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 59.8 KiB | [pgvector_16-0.5.1-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgvector_16-0.5.1-1PGDG.rhel9.aarch64.rpm) |
 | `pgvector_16` | `0.5.0` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 59.6 KiB | [pgvector_16-0.5.0-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/pgvector_16-0.5.0-1PGDG.rhel9.aarch64.rpm) |
+| `pgvector_16` | `1.0.0` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 124.9 KiB | [pgvector_16-1.0.0-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgvector_16-1.0.0-1PGDG.rhel10.3.x86_64.rpm) |
 | `pgvector_16` | `0.8.7` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 110.8 KiB | [pgvector_16-0.8.7-2PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgvector_16-0.8.7-2PGDG.rhel10.3.x86_64.rpm) |
 | `pgvector_16` | `0.8.7` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 110.8 KiB | [pgvector_16-0.8.7-2PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgvector_16-0.8.7-2PGDG.rhel10.2.x86_64.rpm) |
 | `pgvector_16` | `0.8.7` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 110.8 KiB | [pgvector_16-0.8.7-2PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgvector_16-0.8.7-2PGDG.rhel10.1.x86_64.rpm) |
@@ -490,6 +509,7 @@ page_width: full
 | `pgvector_16` | `0.8.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 105.3 KiB | [pgvector_16-0.8.2-1PGDG.rhel10.0.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgvector_16-0.8.2-1PGDG.rhel10.0.x86_64.rpm) |
 | `pgvector_16` | `0.8.1` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 104.7 KiB | [pgvector_16-0.8.1-1PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgvector_16-0.8.1-1PGDG.rhel10.x86_64.rpm) |
 | `pgvector_16` | `0.8.0` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 104.2 KiB | [pgvector_16-0.8.0-2PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/pgvector_16-0.8.0-2PGDG.rhel10.x86_64.rpm) |
+| `pgvector_16` | `1.0.0` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 111.5 KiB | [pgvector_16-1.0.0-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgvector_16-1.0.0-1PGDG.rhel10.3.aarch64.rpm) |
 | `pgvector_16` | `0.8.7` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 102.4 KiB | [pgvector_16-0.8.7-2PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgvector_16-0.8.7-2PGDG.rhel10.3.aarch64.rpm) |
 | `pgvector_16` | `0.8.7` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 102.4 KiB | [pgvector_16-0.8.7-2PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgvector_16-0.8.7-2PGDG.rhel10.2.aarch64.rpm) |
 | `pgvector_16` | `0.8.7` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 102.4 KiB | [pgvector_16-0.8.7-2PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/pgvector_16-0.8.7-2PGDG.rhel10.1.aarch64.rpm) |
@@ -545,6 +565,7 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pgvector_15` | `1.0.0` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 123.6 KiB | [pgvector_15-1.0.0-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pgvector_15-1.0.0-1PGDG.rhel8.10.x86_64.rpm) |
 | `pgvector_15` | `0.8.7` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 115.8 KiB | [pgvector_15-0.8.7-2PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pgvector_15-0.8.7-2PGDG.rhel8.10.x86_64.rpm) |
 | `pgvector_15` | `0.8.7` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 115.8 KiB | [pgvector_15-0.8.7-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pgvector_15-0.8.7-1PGDG.rhel8.10.x86_64.rpm) |
 | `pgvector_15` | `0.8.6` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 111.9 KiB | [pgvector_15-0.8.6-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pgvector_15-0.8.6-1PGDG.rhel8.10.x86_64.rpm) |
@@ -567,6 +588,7 @@ page_width: full
 | `pgvector_15` | `0.5.0` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 63.5 KiB | [pgvector_15-0.5.0-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pgvector_15-0.5.0-1PGDG.rhel8.x86_64.rpm) |
 | `pgvector_15` | `0.4.4` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 44.9 KiB | [pgvector_15-0.4.4-1.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pgvector_15-0.4.4-1.rhel8.x86_64.rpm) |
 | `pgvector_15` | `0.4.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 41.8 KiB | [pgvector_15-0.4.1-1.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/pgvector_15-0.4.1-1.rhel8.x86_64.rpm) |
+| `pgvector_15` | `1.0.0` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 111.4 KiB | [pgvector_15-1.0.0-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgvector_15-1.0.0-1PGDG.rhel8.10.aarch64.rpm) |
 | `pgvector_15` | `0.8.7` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 104.8 KiB | [pgvector_15-0.8.7-2PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgvector_15-0.8.7-2PGDG.rhel8.10.aarch64.rpm) |
 | `pgvector_15` | `0.8.7` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 104.5 KiB | [pgvector_15-0.8.7-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgvector_15-0.8.7-1PGDG.rhel8.10.aarch64.rpm) |
 | `pgvector_15` | `0.8.6` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 100.7 KiB | [pgvector_15-0.8.6-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgvector_15-0.8.6-1PGDG.rhel8.10.aarch64.rpm) |
@@ -589,6 +611,7 @@ page_width: full
 | `pgvector_15` | `0.5.0` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 59.0 KiB | [pgvector_15-0.5.0-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgvector_15-0.5.0-1PGDG.rhel8.aarch64.rpm) |
 | `pgvector_15` | `0.4.4` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 42.5 KiB | [pgvector_15-0.4.4-1.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgvector_15-0.4.4-1.rhel8.aarch64.rpm) |
 | `pgvector_15` | `0.4.1` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 39.6 KiB | [pgvector_15-0.4.1-1.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/pgvector_15-0.4.1-1.rhel8.aarch64.rpm) |
+| `pgvector_15` | `1.0.0` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 128.5 KiB | [pgvector_15-1.0.0-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgvector_15-1.0.0-1PGDG.rhel9.9.x86_64.rpm) |
 | `pgvector_15` | `0.8.7` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 119.2 KiB | [pgvector_15-0.8.7-2PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgvector_15-0.8.7-2PGDG.rhel9.9.x86_64.rpm) |
 | `pgvector_15` | `0.8.7` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 119.2 KiB | [pgvector_15-0.8.7-2PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgvector_15-0.8.7-2PGDG.rhel9.8.x86_64.rpm) |
 | `pgvector_15` | `0.8.7` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 119.3 KiB | [pgvector_15-0.8.7-2PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgvector_15-0.8.7-2PGDG.rhel9.7.x86_64.rpm) |
@@ -620,6 +643,7 @@ page_width: full
 | `pgvector_15` | `0.5.0` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 65.4 KiB | [pgvector_15-0.5.0-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgvector_15-0.5.0-1PGDG.rhel9.x86_64.rpm) |
 | `pgvector_15` | `0.4.4` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 45.8 KiB | [pgvector_15-0.4.4-1.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgvector_15-0.4.4-1.rhel9.x86_64.rpm) |
 | `pgvector_15` | `0.4.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 43.0 KiB | [pgvector_15-0.4.1-1.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/pgvector_15-0.4.1-1.rhel9.x86_64.rpm) |
+| `pgvector_15` | `1.0.0` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 113.0 KiB | [pgvector_15-1.0.0-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgvector_15-1.0.0-1PGDG.rhel9.9.aarch64.rpm) |
 | `pgvector_15` | `0.8.7` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 105.0 KiB | [pgvector_15-0.8.7-2PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgvector_15-0.8.7-2PGDG.rhel9.9.aarch64.rpm) |
 | `pgvector_15` | `0.8.7` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 105.0 KiB | [pgvector_15-0.8.7-2PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgvector_15-0.8.7-2PGDG.rhel9.8.aarch64.rpm) |
 | `pgvector_15` | `0.8.7` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 105.0 KiB | [pgvector_15-0.8.7-2PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgvector_15-0.8.7-2PGDG.rhel9.7.aarch64.rpm) |
@@ -651,6 +675,7 @@ page_width: full
 | `pgvector_15` | `0.5.0` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 60.9 KiB | [pgvector_15-0.5.0-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgvector_15-0.5.0-1PGDG.rhel9.aarch64.rpm) |
 | `pgvector_15` | `0.4.4` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 43.4 KiB | [pgvector_15-0.4.4-1.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgvector_15-0.4.4-1.rhel9.aarch64.rpm) |
 | `pgvector_15` | `0.4.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 40.6 KiB | [pgvector_15-0.4.1-1.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/pgvector_15-0.4.1-1.rhel9.aarch64.rpm) |
+| `pgvector_15` | `1.0.0` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 128.0 KiB | [pgvector_15-1.0.0-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgvector_15-1.0.0-1PGDG.rhel10.3.x86_64.rpm) |
 | `pgvector_15` | `0.8.7` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 115.4 KiB | [pgvector_15-0.8.7-2PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgvector_15-0.8.7-2PGDG.rhel10.3.x86_64.rpm) |
 | `pgvector_15` | `0.8.7` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 115.4 KiB | [pgvector_15-0.8.7-2PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgvector_15-0.8.7-2PGDG.rhel10.2.x86_64.rpm) |
 | `pgvector_15` | `0.8.7` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 115.2 KiB | [pgvector_15-0.8.7-2PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgvector_15-0.8.7-2PGDG.rhel10.1.x86_64.rpm) |
@@ -669,6 +694,7 @@ page_width: full
 | `pgvector_15` | `0.8.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 109.3 KiB | [pgvector_15-0.8.2-1PGDG.rhel10.0.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgvector_15-0.8.2-1PGDG.rhel10.0.x86_64.rpm) |
 | `pgvector_15` | `0.8.1` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 108.7 KiB | [pgvector_15-0.8.1-1PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgvector_15-0.8.1-1PGDG.rhel10.x86_64.rpm) |
 | `pgvector_15` | `0.8.0` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 108.5 KiB | [pgvector_15-0.8.0-2PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/pgvector_15-0.8.0-2PGDG.rhel10.x86_64.rpm) |
+| `pgvector_15` | `1.0.0` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 115.5 KiB | [pgvector_15-1.0.0-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgvector_15-1.0.0-1PGDG.rhel10.3.aarch64.rpm) |
 | `pgvector_15` | `0.8.7` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 107.0 KiB | [pgvector_15-0.8.7-2PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgvector_15-0.8.7-2PGDG.rhel10.3.aarch64.rpm) |
 | `pgvector_15` | `0.8.7` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 107.0 KiB | [pgvector_15-0.8.7-2PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgvector_15-0.8.7-2PGDG.rhel10.2.aarch64.rpm) |
 | `pgvector_15` | `0.8.7` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 107.0 KiB | [pgvector_15-0.8.7-2PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/pgvector_15-0.8.7-2PGDG.rhel10.1.aarch64.rpm) |
@@ -725,7 +751,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/pgvector/pgvector" title="上游仓库" icon="github" subtitle="github.com/pgvector/pgvector" />}}
-{{< card link="https://repo.pigsty.cc/ext/src/pgvector-0.8.7.tar.gz" title="源文件" icon="clipboard-list" subtitle="pgvector-0.8.7.tar.gz" />}}
+{{< card link="https://repo.pigsty.cc/ext/src/pgvector-1.0.0.tar.gz" title="源文件" icon="clipboard-list" subtitle="pgvector-1.0.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -760,13 +786,17 @@ pig install vector -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION vector;
+CREATE EXTENSION "vector";
 ```
 
 ## 用法
 
 来源：
 
+- [README.md](https://api.pgxn.org/src/vector/vector-1.0.0/README.md)
+- [CHANGELOG.md](https://api.pgxn.org/src/vector/vector-1.0.0/CHANGELOG.md)
+- [vector.control](https://api.pgxn.org/src/vector/vector-1.0.0/vector.control)
+- [vector--0.8.7--1.0.0.sql](https://api.pgxn.org/src/vector/vector-1.0.0/sql/vector--0.8.7--1.0.0.sql)
 - [vector.control](https://github.com/pgvector/pgvector/blob/f37c13f68b57d2c3472b2214fbcff699d6d34876/vector.control)
 - [pgvector v0.8.7 README](https://github.com/pgvector/pgvector/blob/f37c13f68b57d2c3472b2214fbcff699d6d34876/README.md)
 - [pgvector v0.8.7 CHANGELOG](https://github.com/pgvector/pgvector/blob/f37c13f68b57d2c3472b2214fbcff699d6d34876/CHANGELOG.md)
@@ -774,7 +804,7 @@ CREATE EXTENSION vector;
 
 `pgvector` 在 PostgreSQL 内提供向量相似性搜索。扩展名为 `vector`，Pigsty 将其打包为 `pgvector`。它支持精确搜索、使用 HNSW 与 IVFFlat 索引的近似最近邻搜索，以及用于稠密、半精度、二进制和稀疏嵌入的多种向量表示。
 
-版本 `0.8.7` 是一个专注于正确性的修复版本，同时保留了当前 README 中介绍的 0.8.x HNSW 迭代扫描与维护改进。
+版本 `1.0.0` 支持 PostgreSQL 15 及更新版本。较旧的安装仍可参考 0.8.x 兼容说明。
 
 ### 创建与查询向量
 
@@ -930,3 +960,7 @@ HNSW 索引可能很大，构建成本也可能很高。构建时使用 `mainten
 ### 0.8.7 版本变化
 
 0.8.7 进一步修复 IVFFlat 构建缓冲区溢出及空集合求平均问题。安装新的库与 SQL 文件后执行 `ALTER EXTENSION vector UPDATE`。0.8.7 未声明索引格式迁移或强制重建索引要求。
+
+### 升级至 1.0
+
+HNSW 默认启用迭代扫描。测试带距离过滤的近邻查询，尤其是同时使用距离条件和 `LIMIT` 的查询。可将距离条件放到物化 CTE 外，或按需将 `hnsw.iterative_scan` 设置为 `off`。如果未设置 `ivfflat.probes`，IVFFlat 的默认探测数改为列表数的平方根。使用异步索引 I/O 时检查 `effective_io_concurrency`。

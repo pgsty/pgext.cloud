@@ -295,7 +295,7 @@ pig install periods -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION periods CASCADE; -- requires btree_gist
+CREATE EXTENSION "periods" CASCADE; -- requires btree_gist
 ```
 
 

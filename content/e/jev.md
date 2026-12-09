@@ -221,7 +221,7 @@ pig install jev -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION jev CASCADE; -- requires plpython3u
+CREATE EXTENSION "jev" CASCADE; -- requires plpython3u
 ```
 
 ## Usage

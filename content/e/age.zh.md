@@ -49,22 +49,22 @@ page_width: full
 
 | **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "N/A" "age_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "age_18 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.7.0" "age_17 : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_16 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_15 : AVAIL 2" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "N/A" "age_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "age_18 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.7.0" "age_17 : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_16 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_15 : AVAIL 2" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "N/A" "age_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "age_18 : AVAIL 7" "green" >}} | {{< bg "PIGSTY 1.7.0" "age_17 : AVAIL 9" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_16 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_15 : AVAIL 3" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "N/A" "age_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "age_18 : AVAIL 7" "green" >}} | {{< bg "PIGSTY 1.7.0" "age_17 : AVAIL 9" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_16 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_15 : AVAIL 3" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "N/A" "age_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "age_18 : AVAIL 7" "green" >}} | {{< bg "PIGSTY 1.7.0" "age_17 : AVAIL 9" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_16 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_15 : AVAIL 3" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "N/A" "age_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "age_18 : AVAIL 7" "green" >}} | {{< bg "PIGSTY 1.7.0" "age_17 : AVAIL 9" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_16 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_15 : AVAIL 3" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "N/A" "postgresql-19-age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "N/A" "postgresql-19-age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "N/A" "postgresql-19-age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "N/A" "postgresql-19-age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "N/A" "postgresql-19-age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "N/A" "postgresql-19-age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "N/A" "postgresql-19-age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "N/A" "postgresql-19-age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "N/A" "postgresql-19-age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "N/A" "postgresql-19-age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "age_18 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.7.0" "age_17 : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_16 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_15 : AVAIL 2" "green" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "age_18 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.7.0" "age_17 : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_16 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_15 : AVAIL 2" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "N/A" "age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "age_18 : AVAIL 7" "green" >}} | {{< bg "PIGSTY 1.7.0" "age_17 : AVAIL 9" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_16 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_15 : AVAIL 3" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "N/A" "age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "age_18 : AVAIL 7" "green" >}} | {{< bg "PIGSTY 1.7.0" "age_17 : AVAIL 9" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_16 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_15 : AVAIL 3" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "N/A" "age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "age_18 : AVAIL 7" "green" >}} | {{< bg "PIGSTY 1.7.0" "age_17 : AVAIL 9" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_16 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_15 : AVAIL 3" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "N/A" "age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "age_18 : AVAIL 7" "green" >}} | {{< bg "PIGSTY 1.7.0" "age_17 : AVAIL 9" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_16 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.6.0" "age_15 : AVAIL 3" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "N/A" "age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "N/A" "age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "N/A" "age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "N/A" "age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "N/A" "age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "N/A" "age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "N/A" "age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "N/A" "age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "N/A" "age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "N/A" "age : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-age : AVAIL 4" "green" >}} | {{< bg "PIGSTY 1.7.0" "postgresql-17-age : AVAIL 3" "green" >}} | {{< bg "PGDG 1.6.0" "postgresql-16-age : AVAIL 2" "blue" >}} | {{< bg "PGDG 1.8.0" "postgresql-15-age : AVAIL 3" "blue" >}} |
 {.matrix .wide .expand}
 
 
@@ -357,6 +357,8 @@ pig install age;		# install by package name
 
 pig install age -v 18;   # install for PG 18
 pig install age -v 17;   # install for PG 17
+pig install age -v 16;   # install for PG 16
+pig install age -v 15;   # install for PG 15
 
 ```
 
@@ -364,14 +366,14 @@ pig install age -v 17;   # install for PG 17
 将扩展加入 [`shared_preload_libraries`](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES)，详见[配置说明](https://pigsty.cc/docs/pgsql/ext/config/)。
 
 ```ini
-shared_preload_libraries = 'age';
+shared_preload_libraries = 'age'
 ```
 
 
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION age;
+CREATE EXTENSION "age";
 ```
 
 

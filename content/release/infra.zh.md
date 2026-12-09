@@ -6,68 +6,50 @@ weight: 400
 
 仓库配置与使用方法见 [INFRA 仓库](/zh/repo/infra/)。
 
-## 2026-12-09 {.update date="2026-12-09"}
+## 2026-12-09
 
-| 名称 | 旧版本 | 新版本 | 备注 |
-| --- | --- | --- | --- |
-| [lego](https://github.com/go-acme/lego/releases/tag/v5.9.0) | — | 5.9.0-1PGSTY | 新增 ACME 客户端。两种架构的 APT 和 YUM 仓库均已签名并建立索引，待发布至 CDN。 |
-
-沿用 Debian 和 Ubuntu 的包名 `lego`。从 v4 升级后，须先运行 `lego migrate` 迁移现有数据，并将续期任务改为 `lego run`。详见 [上游 CLI 迁移指南](https://go-acme.github.io/lego/migration/cli/)。
-
-## 2026-12-08 {.update date="2026-12-08"}
-
-12 月 8 日批次共更新 10 个包，已进入本地双架构 APT、YUM 仓库，待发布至 CDN。
-
-| 名称 | 旧版本 | 新版本 | 备注 |
-| --- | --- | --- | --- |
-| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/InRelease) | 2.1.337-1 | 2.1.339-1 | 两架构的官方 DEB 和 RPM |
-| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.171.2) | 0.171.1 | 0.171.2 | Extended 版，修复构建失败后的页面重建 |
-| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.297) | 1.4.294 | 1.4.297 | 官方桌面包，更新 Linux 安装脚本 |
-| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.9.1) | 1.9.0 | 1.9.1 | 独立 1.9.0 目录库加载快照前须迁移 4 个 Universe ID |
-| [pig](https://github.com/pgsty/pig/releases/tag/v1.12.1) | 1.12.0 | 1.12.1 | 刷新 161 条扩展记录，补齐 26 个 PG 19 平台与架构组合 |
-| [seaweedfs](https://github.com/seaweedfs/seaweedfs/releases/tag/4.57) | 4.56 | 4.57 | RPM、DEB 包版本为 4.57.0-1PGSTY |
-| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15) | 0.1.14 | 0.1.15 | 官方 DEB，RPM 使用同一载荷 |
-| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0) | 1.157.0 | 1.158.0 | 含 victoria-metrics-cluster 和 vmutils。快照创建等写操作改用 POST |
-
-## 2026-12-07 {.update date="2026-12-07"}
-
-12 月 7 日批次共 32 个包已进入本地 APT、YUM 仓库，待发布至 CDN。Stalwart 1.2.3 继续暂缓，待确认 SELv2 分发授权。
-
-| 名称 | 旧版本 | 新版本 | 备注 |
-| --- | --- | --- | --- |
-| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.50.0) | 0.49.1 | 0.50.0 |  |
-| [barn](https://github.com/pgsty/barn/releases/tag/v1.5.0) | 1.4.0 | 1.5.0 |  |
-| [blackbox-exporter](https://github.com/prometheus/blackbox_exporter/releases/tag/v0.30.0) | 0.29.1 | 0.30.0 | 新增 TLS 密钥交换指标 |
-| [claude-code](https://downloads.claude.ai/claude-code/apt/latest/dists/latest/main/binary-amd64/Packages.gz) | 2.1.333-1 | 2.1.337-1 |  |
-| [cloudflared](https://github.com/cloudflare/cloudflared/releases/tag/2026.12.0) | 2026.11.2 | 2026.12.0 |  |
-| [code](https://update.code.visualstudio.com/api/releases/stable) | 1.148.0 | 1.149.0 |  |
-| [code-server](https://github.com/coder/code-server/releases/tag/v4.149.0) | 4.146.0 | 4.149.0 | 升级至 Code 1.149.0，支持设置 Cookie 有效期 |
-| [codex](https://github.com/openai/codex/releases/tag/rust-v0.174.0) | 0.172.0 | 0.174.0 |  |
-| [crush](https://github.com/charmbracelet/crush/releases/tag/v0.105.0) | 0.104.0 | 0.105.0 |  |
-| [dblab](https://github.com/danvergara/dblab/releases/tag/v0.55.3) | 0.55.2 | 0.55.3 |  |
-| [grafana-plugins](https://grafana.com/api/plugins/marcusolsson-json-datasource) | 13.3.1 | 13.3.2 | noarch，JSON 数据源 1.4.6 |
-| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.171.1) | 0.171.0 | 0.171.1 | 修复共享页面资源链接 |
-| [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_6.0) | 5.6 | 6.0 | PG 19.0，新包名 ivorysql-6（DEB）、ivorysql6（RPM） |
-| [k3s](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1) | 1.37.2+k3s1 | 1.37.3+k3s1 |  |
-| [k3s-images](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1) | 1.37.2+k3s1 | 1.37.3+k3s1 | 须配套本批 K3s |
-| [kafka-exporter](https://github.com/danielqsj/kafka_exporter/releases/tag/v1.12.0) | 1.11.0 | 1.12.0 |  |
-| [kes](https://github.com/pgsty/kes/releases/tag/RELEASE.2026-12-07T07-00-00Z) | 20261026000000.0.0 | 20261207070000.0.0 | 更新云 KMS SDK |
-| [mcli](https://github.com/pgsty/mc/releases/tag/RELEASE.2026-12-07T07-00-00Z) | 20261112000000.0.0 | 20261207070000.0.0 | 适配 SILO 20261207 |
-| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.19.0) | 1.18.0 | 1.19.0 | 双架构源码构建，glibc ≥ 2.28 |
-| [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.5.0) | 3.4.23 | 3.5.0 | 新增 ipmatch() 函数 |
-| [nginx-exporter](https://github.com/nginx/nginx-prometheus-exporter/releases/tag/v1.5.4) | 1.5.3 | 1.5.4 |  |
-| [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest/releases/tag/v4.2.0) | 4.1.0 | 4.2.0 |  |
-| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.294) | 1.4.284 | 1.4.294 | 多仓库源代码管理，修复工作树问题 |
-| [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.7.0) | 1.6.1 | 1.7.0 | 优化统计查询，支持两段式 PgBouncer 版本号 |
-| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.9.0) | 1.8.0 | 1.9.0 | 收录 632 个包，旧目录导入前须迁移 ID |
-| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.8.0) | 1.7.0 | 1.8.0 |  |
-| [pig](https://github.com/pgsty/pig/releases/tag/v1.12.0) | 1.11.0 | 1.12.0 | 支持 PG 19，扩展目录增至 632 项 |
-| [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.7) | 16.6 | 16.7 |  |
-| [silo](https://github.com/pgsty/silo/releases/tag/RELEASE.2026-12-07T07-00-00Z) | 20261112000000.0.0 | 20261207070000.0.0 | 内置 Console 2.8.2 和 mcli 20261207 |
-| [silo-console](https://github.com/pgsty/silo-console/releases/tag/v2.8.2) | 2.7.2 | 2.8.2 | 适配 SILO 20261207 的独立控制台 |
-| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.3) | 1.2.1 | 1.2.1 | 1.2.3 暂缓入库，待确认 SELv2 分发授权 |
-| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.14) | 0.1.13 | 0.1.14 | 官方 DEB，RPM 复用其载荷 |
-| [uv](https://github.com/astral-sh/uv/releases/tag/0.13.13) | 0.13.10 | 0.13.13 |  |
+| 名称                                                                                              |       旧版本       |       新版本        | 备注（amd64、arm64 的 DEB 和 RPM）                                                                                                           |
+| :------------------------------------------------------------------------------------------------ | :----------------: | :-----------------: | :------------------------------------------------------------------------------------------------------------------------------------------- |
+| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.50.0)                          |       0.49.1       |       0.50.0        | 已入本地库，待同步 CDN                                                                                                                       |
+| [barn](https://github.com/pgsty/barn/releases/tag/v1.5.0)                                         |       1.4.0        |        1.5.0        | 已入本地库，待同步 CDN                                                                                                                       |
+| [blackbox-exporter](https://github.com/prometheus/blackbox_exporter/releases/tag/v0.30.0)         |       0.29.1       |       0.30.0        | 新增 TLS 密钥交换指标。已入本地库，待同步 CDN                                                                                                |
+| [claude-code](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)                    |     2.1.333-1      |      2.1.340-1      | Anthropic 官方包。2.1.339-1 已入本地库，2.1.340-1 待入库                                                                                     |
+| [cloudflared](https://github.com/cloudflare/cloudflared/releases/tag/2026.12.0)                   |     2026.11.2      |      2026.12.0      | 已入本地库，待同步 CDN                                                                                                                       |
+| [code](https://github.com/microsoft/vscode/releases/tag/1.149.1)                                  |      1.148.0       |       1.149.1       | 保留微软各架构、格式的发行号。待入库                                                                                                         |
+| [code-server](https://github.com/coder/code-server/releases/tag/v4.149.1)                         |      4.146.0       |       4.149.1       | 内置 VS Code 1.149.1，支持设置 Cookie 有效期和 `--app-icon`。待入库                                                                          |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.175.0)                               |      0.172.0       |       0.175.0       | 含官方 CLI、辅助程序和语音运行时。待入库                                                                                                     |
+| [crush](https://github.com/charmbracelet/crush/releases/tag/v0.105.0)                             |      0.104.0       |       0.105.0       | 已入本地库，待同步 CDN                                                                                                                       |
+| [dblab](https://github.com/danvergara/dblab/releases/tag/v0.55.3)                                 |       0.55.2       |       0.55.3        | 已入本地库，待同步 CDN                                                                                                                       |
+| [golang](https://go.dev/doc/devel/release#go1.27.5)                                               |       1.27.4       |       1.27.5        | 修复 JSON、MIME、HTTP 标准库安全问题。待入库                                                                                                 |
+| [grafana](https://grafana.com/api/grafana/versions/13.4.0)                                        |       13.3.2       |       13.4.0        | OSS 构建 `47910217634`，DEB 移除 systemd 依赖。待入库                                                                                        |
+| [grafana-infinity-ds](https://github.com/grafana/grafana-infinity-datasource/releases/tag/v4.1.9) |       4.1.8        |        4.1.9        | 每次重定向均检查允许的主机和基础 URL。待入库                                                                                                 |
+| [grafana-plugins](https://grafana.com/api/plugins/marcusolsson-json-datasource)                   |       13.3.1       |       13.3.2        | noarch，JSON 数据源 1.4.6。已入本地库，待同步 CDN                                                                                            |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.172.0)                                    |      0.171.0       |       0.172.0       | Extended 版。修复共享资源链接及构建失败后的页面重建。0.171.2 已入本地库，0.172.0 新增客户端搜索（待入库）                                    |
+| [ivorysql](https://github.com/IvorySQL/IvorySQL/releases/tag/IvorySQL_6.0)                        |        5.6         |         6.0         | PG 19.0，新包名 ivorysql-6（DEB）、ivorysql6（RPM）。已入本地库，待同步 CDN                                                                  |
+| [k3s](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1)                                  |    1.37.2+k3s1     |     1.37.3+k3s1     | 已入本地库，待同步 CDN                                                                                                                       |
+| [k3s-images](https://github.com/k3s-io/k3s/releases/tag/v1.37.3%2Bk3s1)                           |    1.37.2+k3s1     |     1.37.3+k3s1     | 须配套本批 K3s。已入本地库，待同步 CDN                                                                                                       |
+| [kafka-exporter](https://github.com/danielqsj/kafka_exporter/releases/tag/v1.12.0)                |       1.11.0       |       1.12.0        | 已入本地库，待同步 CDN                                                                                                                       |
+| [kes](https://github.com/pgsty/kes/releases/tag/RELEASE.2026-12-07T07-00-00Z)                     | 20261026000000.0.0 | 20261207070000.0.0  | 更新云 KMS SDK。已入本地库，待同步 CDN                                                                                                       |
+| [lego](https://github.com/go-acme/lego/releases/tag/v5.9.0)                                       |         —          |    5.9.0-1PGSTY     | ACME 客户端。[从 v4 升级](https://go-acme.github.io/lego/migration/cli/)先执行 `lego migrate`，续期改用 `lego run`。本地库已签名，待同步 CDN |
+| [mcli](https://github.com/pgsty/mc/releases/tag/RELEASE.2026-12-07T07-00-00Z)                     | 20261112000000.0.0 | 20261207070000.0.0  | 适配 SILO 20261207。已入本地库，待同步 CDN                                                                                                   |
+| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.19.0)                     |       1.18.0       |       1.19.0        | 双架构源码构建，glibc ≥ 2.28。已入本地库，待同步 CDN                                                                                         |
+| [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.5.0)                                      |       3.4.23       |        3.5.0        | 新增 ipmatch() 函数。已入本地库，待同步 CDN                                                                                                  |
+| [nginx-exporter](https://github.com/nginx/nginx-prometheus-exporter/releases/tag/v1.5.4)          |       1.5.3        |        1.5.4        | 已入本地库，待同步 CDN                                                                                                                       |
+| [npgsqlrest](https://github.com/NpgsqlRest/NpgsqlRest/releases/tag/v4.2.0)                        |       4.1.0        |        4.2.0        | 已入本地库，待同步 CDN                                                                                                                       |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.300)                                |      1.4.284       |       1.4.300       | 官方 Linux 桌面包。支持多仓库，修复工作树并更新安装脚本。1.4.297 已入本地库，1.4.300 待入库                                                  |
+| [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.7.0)                           |       1.6.1        |        1.7.0        | 优化统计查询，支持两段式 PgBouncer 版本号。已入本地库，待同步 CDN                                                                            |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.9.1)                                       |       1.8.0        |        1.9.1        | 收录 632 个包。旧目录导入前须迁移 ID，独立 1.9.0 目录库须迁移 4 个 Universe ID。已入本地库，待同步 CDN                                       |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.8.0)                       |       1.7.0        |        1.8.0        | 已入本地库，待同步 CDN                                                                                                                       |
+| [pig](https://github.com/pgsty/pig/releases/tag/v1.12.1)                                          |       1.11.0       |       1.12.1        | 支持 PG19，收录 632 个扩展。刷新 161 条记录，补齐 26 个 PG19 平台与架构组合。已入本地库，待同步 CDN                                          |
+| [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.7)                            |        16.6        |        16.7         | 已入本地库，待同步 CDN                                                                                                                       |
+| [seaweedfs](https://github.com/seaweedfs/seaweedfs/releases/tag/4.57)                             |        4.56        |        4.57         | 包版本为 `4.57.0-1PGSTY`。已入本地库，待同步 CDN                                                                                             |
+| [silo](https://github.com/pgsty/silo/releases/tag/RELEASE.2026-12-07T07-00-00Z)                   | 20261112000000.0.0 | 20261207070000.0.0  | 内置 Console 2.8.2 和 mcli 20261207。已入本地库，待同步 CDN                                                                                  |
+| [silo-console](https://github.com/pgsty/silo-console/releases/tag/v2.8.2)                         |       2.7.2        |        2.8.2        | 适配 SILO 20261207 的独立控制台。已入本地库，待同步 CDN                                                                                      |
+| [stalwart](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.3)                          |       1.2.1        |        1.2.1        | 1.2.3 暂缓入库，待确认 SELv2 分发授权                                                                                                        |
+| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.15)                                |       0.1.13       |       0.1.15        | 官方 DEB，RPM 使用相同内容。已入本地库，待同步 CDN                                                                                           |
+| [uv](https://github.com/astral-sh/uv/releases/tag/0.13.13)                                        |      0.13.10       |       0.13.13       | 已入本地库，待同步 CDN                                                                                                                       |
+| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0)      |      1.157.0       |       1.158.0       | 含 `victoria-metrics-cluster` 和 `vmutils`。创建快照等写操作须用 POST。已入本地库，待同步 CDN                                                |
+| [wg](https://git.zx2c4.com/wireguard-tools/tag/?h=v1.0.20260223)                                  |         —          | 1.0.20260223-1PGSTY | WireGuard 用户态工具，与 `wireguard-tools` 冲突。两种架构已入本地库，待同步 CDN                                                              |
 {.wide .expand}
 
 ## 2026-12-01 {.update date="2026-12-01"}

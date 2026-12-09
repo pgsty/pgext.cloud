@@ -220,7 +220,7 @@ pig install pg_clickhouse -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION pg_clickhouse;
+CREATE EXTENSION "pg_clickhouse";
 ```
 
 ## 用法

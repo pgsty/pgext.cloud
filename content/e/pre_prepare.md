@@ -319,7 +319,7 @@ pig install pre_prepare -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pre_prepare;
+CREATE EXTENSION "pre_prepare";
 ```
 
 ## Usage

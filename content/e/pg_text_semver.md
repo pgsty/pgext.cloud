@@ -218,7 +218,7 @@ pig install pg_text_semver -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pg_text_semver;
+CREATE EXTENSION "pg_text_semver";
 ```
 
 

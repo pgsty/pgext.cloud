@@ -221,7 +221,7 @@ pig install byteamagic -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION byteamagic;
+CREATE EXTENSION "byteamagic";
 ```
 
 

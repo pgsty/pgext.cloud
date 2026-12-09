@@ -411,7 +411,7 @@ page_width: full
 
 
 ```bash
-pig build pkg pg_csv;		# build rpm/deb
+pig build pkg pg_csv;		# build rpm
 ```
 
 
@@ -440,7 +440,7 @@ pig install pg_csv -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pg_csv;
+CREATE EXTENSION "pg_csv";
 ```
 
 

@@ -12,9 +12,9 @@ comments: false
 
 | **分类** | **All** | **PGDG** | **PIGSTY** | **CONTRIB** | **MISS** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:---------|--------:|--------:|----------:|-----------:|--------:|--------:|--------:|--------:|--------:|--------:|
-| **ALL** | 462 | 157 | 378 | 0 | 0 | 429 | 458 | 450 | 433 | 411 |
-| **EL** | 461 | 156 | 378 | 0 | 64 | 428 | 457 | 449 | 434 | 414 |
-| **Debian** | 455 | 102 | 353 | 0 | 70 | 425 | 451 | 443 | 428 | 409 |
+| **ALL** | 462 | 157 | 378 | 0 | 0 | 430 | 458 | 450 | 433 | 411 |
+| **EL** | 461 | 156 | 378 | 0 | 64 | 429 | 457 | 449 | 434 | 414 |
+| **Debian** | 455 | 102 | 353 | 0 | 70 | 426 | 451 | 443 | 428 | 409 |
 {.wide .expand}
 
 ## 分类
@@ -58,7 +58,7 @@ comments: false
 | {{< ext "pg_dispatch" >}} | `0.1.5` | {{< badge content="Link" link="https://github.com/Snehil-Shah/pg_dispatch" >}} | {{< category "TIME" >}} | `pg_dispatch_$v` | `postgresql-$v-pg-dispatch` |
 | {{< ext "pg_background" >}} | `2.0.5` | {{< badge content="Link" link="https://github.com/vibhorkum/pg_background" >}} | {{< category "TIME" >}} | `pg_background_$v` | `postgresql-$v-pg-background` |
 | {{< ext "pg_when" >}} | `0.1.11` | {{< badge content="Link" link="https://github.com/frectonz/pg-when" >}} | {{< category "TIME" >}} | `pg_when_$v` | `postgresql-$v-pg-when` |
-| {{< ext "edtf_postgres" >}} | `2.0.0` | {{< badge content="Link" link="https://github.com/monumental-archive/edtf/tree/v2.0.0/crates/edtf-postgres" >}} | {{< category "TIME" >}} | `edtf_postgres_$v` | `postgresql-$v-edtf-postgres` |
+| {{< ext "edtf_postgres" >}} | `2.0.1` | {{< badge content="Link" link="https://github.com/monumental-archive/edtf/tree/v2.0.0/crates/edtf-postgres" >}} | {{< category "TIME" >}} | `edtf_postgres_$v` | `postgresql-$v-edtf-postgres` |
 | {{< ext "pg_stl" >}} | `1.0.0` | {{< badge content="Link" link="https://github.com/nadyaloseva/pg_ts_analysis" >}} | {{< category "TIME" >}} | `pg_stl_$v` | `postgresql-$v-pg-stl` |
 | {{< ext "cron_utils" >}} | `0.1.0` | {{< badge content="Link" link="https://github.com/Myshkouski/pg-cron-utils" >}} | {{< category "TIME" >}} | `cron_utils_$v` | `postgresql-$v-cron-utils` |
 | {{< ext "postgis" >}} | `3.7.0` | {{< badge content="Link" link="https://git.osgeo.org/gitea/postgis/postgis" >}} | {{< category "GIS" >}} | `postgis37_$v` | `postgresql-$v-postgis-3` |
@@ -78,7 +78,7 @@ comments: false
 | {{< ext "tzf" "pg_tzf" >}} | `0.4.0` | {{< badge content="Link" link="https://github.com/ringsaturn/pg-tzf" >}} | {{< category "GIS" >}} | `pg_tzf_$v` | `postgresql-$v-tzf` |
 | {{< ext "earthdistance" >}} | `1.2` | {{< badge content="Link" link="https://www.postgresql.org/docs/current/earthdistance.html" >}} | {{< category "GIS" >}} | `postgresql$v-contrib` | `postgresql-$v` |
 | {{< ext "qdgc" >}} | `0.1.0` | {{< badge content="Link" link="https://pgxn.org/dist/qdgc/0.1.0/" >}} | {{< category "GIS" >}} | `qdgc_$v` | `postgresql-$v-qdgc` |
-| {{< ext "vector" "pgvector" >}} | `0.8.7` | {{< badge content="Link" link="https://github.com/pgvector/pgvector" >}} | {{< category "RAG" >}} | `pgvector_$v` | `postgresql-$v-pgvector` |
+| {{< ext "vector" "pgvector" >}} | `1.0.0` | {{< badge content="Link" link="https://github.com/pgvector/pgvector" >}} | {{< category "RAG" >}} | `pgvector_$v` | `postgresql-$v-pgvector` |
 | {{< ext "vchord" >}} | `1.5.0` | {{< badge content="Link" link="https://vchord.pgsty.com/docs/vchord/" >}} | {{< category "RAG" >}} | `vchord_$v` | `postgresql-$v-vchord` |
 | {{< ext "vectorscale" "pgvectorscale" >}} | `0.9.1` | {{< badge content="Link" link="https://github.com/timescale/pgvectorscale" >}} | {{< category "RAG" >}} | `pgvectorscale_$v` | `postgresql-$v-pgvectorscale` |
 | {{< ext "vectorize" "pg_vectorize" >}} | `0.27.1` | {{< badge content="Link" link="https://github.com/ChuckHend/pg_vectorize" >}} | {{< category "RAG" >}} | `pg_vectorize_$v` | `postgresql-$v-pg-vectorize` |
@@ -94,9 +94,9 @@ comments: false
 | {{< ext "pgml" >}} | `2.10.0` | {{< badge content="Link" link="https://github.com/postgresml/postgresml" >}} | {{< category "RAG" >}} | `pgml_$v` | `postgresql-$v-pgml` |
 | {{< ext "pgmnemo" >}} | `0.21.0` | {{< badge content="Link" link="https://github.com/pgmnemo/pgmnemo" >}} | {{< category "RAG" >}} | `pgmnemo_$v` | `postgresql-$v-pgmnemo` |
 | {{< ext "pgcontext" >}} | `0.3.0` | {{< badge content="Link" link="https://pgxn.org/dist/pgcontext/0.3.0/" >}} | {{< category "RAG" >}} | `pgcontext_$v` | `postgresql-$v-pgcontext` |
-| {{< ext "pg_turbovec" >}} | `2.17.0` | {{< badge content="Link" link="https://codeberg.org/gregburd/pg_turbovec" >}} | {{< category "RAG" >}} | `pg_turbovec_$v` | `postgresql-$v-pg-turbovec` |
+| {{< ext "pg_turbovec" >}} | `2.17.1` | {{< badge content="Link" link="https://codeberg.org/gregburd/pg_turbovec" >}} | {{< category "RAG" >}} | `pg_turbovec_$v` | `postgresql-$v-pg-turbovec` |
 | {{< ext "pg_vectorsearch" >}} | `0.2.0` | {{< badge content="Link" link="https://github.com/timescale/pg_vectorsearch" >}} | {{< category "RAG" >}} | `pg_vectorsearch_$v` | `postgresql-$v-vectorsearch` |
-| {{< ext "pg_search" >}} | `0.27.1` | {{< badge content="Link" link="https://github.com/paradedb/paradedb/tree/main/pg_search" >}} | {{< category "FTS" >}} | `pg_search_$v` | `postgresql-$v-pg-search` |
+| {{< ext "pg_search" >}} | `0.28.0` | {{< badge content="Link" link="https://github.com/paradedb/paradedb/tree/main/pg_search" >}} | {{< category "FTS" >}} | `pg_search_$v` | `postgresql-$v-pg-search` |
 | {{< ext "pgroonga" >}} | `4.1.0` | {{< badge content="Link" link="https://github.com/pgroonga/pgroonga" >}} | {{< category "FTS" >}} | `pgroonga_$v` | `postgresql-$v-pgroonga` |
 | {{< ext "pg_bigm" >}} | `1.2` | {{< badge content="Link" link="https://github.com/pgbigm/pg_bigm" >}} | {{< category "FTS" >}} | `pg_bigm_$v` | `postgresql-$v-pg-bigm` |
 | {{< ext "vgram" >}} | `1.0` | {{< badge content="Link" link="https://github.com/akorotkov/vgram" >}} | {{< category "FTS" >}} | `vgram_$v` | `postgresql-$v-vgram` |
@@ -192,7 +192,7 @@ comments: false
 | {{< ext "pllua" >}} | `2.0` | {{< badge content="Link" link="https://github.com/pllua/pllua" >}} | {{< category "LANG" >}} | `pllua_$v` | `postgresql-$v-pllua` |
 | {{< ext "plprql" >}} | `18.0.2` | {{< badge content="Link" link="https://github.com/kaspermarstal/plprql" >}} | {{< category "LANG" >}} | `plprql_$v` | `postgresql-$v-plprql` |
 | {{< ext "pldbgapi" "pldebugger" >}} | `1.11` | {{< badge content="Link" link="https://github.com/EnterpriseDB/pldebugger" >}} | {{< category "LANG" >}} | `pldebugger_$v` | `postgresql-$v-pldebugger` |
-| {{< ext "plpgsql_check" >}} | `2.11` | {{< badge content="Link" link="https://github.com/okbob/plpgsql_check" >}} | {{< category "LANG" >}} | `plpgsql_check_$v` | `postgresql-$v-plpgsql-check` |
+| {{< ext "plpgsql_check" >}} | `2.12` | {{< badge content="Link" link="https://github.com/okbob/plpgsql_check" >}} | {{< category "LANG" >}} | `plpgsql_check_$v` | `postgresql-$v-plpgsql-check` |
 | {{< ext "plprofiler" >}} | `4.2.5` | {{< badge content="Link" link="https://github.com/bigsql/plprofiler" >}} | {{< category "LANG" >}} | `plprofiler_$v` | `postgresql-$v-plprofiler` |
 | {{< ext "plsh" >}} | `1.20220917` | {{< badge content="Link" link="https://github.com/petere/plsh" >}} | {{< category "LANG" >}} | `plsh_$v` | `postgresql-$v-plsh` |
 | {{< ext "pljava" >}} | `1.6.10` | {{< badge content="Link" link="https://github.com/tada/pljava" >}} | {{< category "LANG" >}} | `pljava_$v` | `postgresql-$v-pljava` |
@@ -517,7 +517,7 @@ comments: false
 | {{< ext "informix_fdw" >}} | `0.6.3` | {{< badge content="Link" link="https://github.com/credativ/informix_fdw" >}} | {{< category "FDW" >}} | `informix_fdw_$v` | - |
 | {{< ext "nominatim_fdw" >}} | `2.3` | {{< badge content="Link" link="https://github.com/jimjonesbr/nominatim_fdw" >}} | {{< category "FDW" >}} | `nominatim_fdw_$v` | `postgresql-$v-nominatim-fdw` |
 | {{< ext "mongo_fdw" >}} | `5.6.0` | {{< badge content="Link" link="https://github.com/EnterpriseDB/mongo_fdw" >}} | {{< category "FDW" >}} | `mongo_fdw_$v` | `postgresql-$v-mongo-fdw` |
-| {{< ext "redis_fdw" >}} | `2.0` | {{< badge content="Link" link="https://github.com/pg-redis-fdw/redis_fdw" >}} | {{< category "FDW" >}} | `redis_fdw_$v` | `postgresql-$v-redis-fdw` |
+| {{< ext "redis_fdw" >}} | `2.1` | {{< badge content="Link" link="https://github.com/pg-redis-fdw/redis_fdw" >}} | {{< category "FDW" >}} | `redis_fdw_$v` | `postgresql-$v-redis-fdw` |
 | {{< ext "redis" "pg_redis_pubsub" >}} | `0.0.1` | {{< badge content="Link" link="https://github.com/brettlaforge/pg_redis_pubsub" >}} | {{< category "FDW" >}} | `pg_redis_pubsub_$v` | `postgresql-$v-pg-redis-pubsub` |
 | {{< ext "kafka_fdw" >}} | `0.0.3` | {{< badge content="Link" link="https://github.com/adjust/kafka_fdw" >}} | {{< category "FDW" >}} | `kafka_fdw_$v` | `postgresql-$v-kafka-fdw` |
 | {{< ext "hdfs_fdw" >}} | `2.0.5` | {{< badge content="Link" link="https://github.com/EnterpriseDB/hdfs_fdw" >}} | {{< category "FDW" >}} | `hdfs_fdw_$v` | `postgresql-$v-hdfs-fdw` |

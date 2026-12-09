@@ -220,14 +220,14 @@ pig install vchord_bm25 -v 15;   # install for PG 15
 将扩展加入 [`shared_preload_libraries`](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES)，详见[配置说明](https://pigsty.cc/docs/pgsql/ext/config/)。
 
 ```ini
-shared_preload_libraries = 'vchord_bm25';
+shared_preload_libraries = 'vchord_bm25'
 ```
 
 
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION vchord_bm25;
+CREATE EXTENSION "vchord_bm25";
 ```
 
 ## 用法

@@ -218,7 +218,7 @@ pig install pg_html5_email_address -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pg_html5_email_address;
+CREATE EXTENSION "pg_html5_email_address";
 ```
 
 

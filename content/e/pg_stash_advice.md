@@ -51,14 +51,14 @@ page_width: full
 [**Config**](https://pigsty.io/docs/pgsql/ext/config/) this extension to [**`shared_preload_libraries`**](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES):
 
 ```ini
-shared_preload_libraries = 'pg_plan_advice, pg_stash_advice';
+shared_preload_libraries = 'pg_plan_advice, pg_stash_advice'
 ```
 
 
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pg_stash_advice CASCADE; -- requires pg_plan_advice
+CREATE EXTENSION "pg_stash_advice" CASCADE; -- requires pg_plan_advice
 ```
 
 ## Usage

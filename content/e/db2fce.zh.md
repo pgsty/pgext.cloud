@@ -262,7 +262,7 @@ pig install db2fce -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION db2fce CASCADE; -- requires plpgsql
+CREATE EXTENSION "db2fce" CASCADE; -- requires plpgsql
 ```
 
 

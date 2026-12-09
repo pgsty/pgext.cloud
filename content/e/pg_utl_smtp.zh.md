@@ -358,7 +358,7 @@ pig install pg_utl_smtp -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION pg_utl_smtp CASCADE; -- requires plperlu
+CREATE EXTENSION "pg_utl_smtp" CASCADE; -- requires plperlu
 ```
 
 ## 用法

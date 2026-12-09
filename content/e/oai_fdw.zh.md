@@ -220,7 +220,7 @@ pig install oai_fdw -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION oai_fdw;
+CREATE EXTENSION "oai_fdw";
 ```
 
 ## 用法

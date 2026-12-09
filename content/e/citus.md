@@ -637,6 +637,8 @@ pig install citus;		# install by package name
 pig install citus -v 19;   # install for PG 19
 pig install citus -v 18;   # install for PG 18
 pig install citus -v 17;   # install for PG 17
+pig install citus -v 16;   # install for PG 16
+pig install citus -v 15;   # install for PG 15
 
 ```
 
@@ -644,14 +646,14 @@ pig install citus -v 17;   # install for PG 17
 [**Config**](https://pigsty.io/docs/pgsql/ext/config/) this extension to [**`shared_preload_libraries`**](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES):
 
 ```ini
-shared_preload_libraries = 'citus';
+shared_preload_libraries = 'citus'
 ```
 
 
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION citus;
+CREATE EXTENSION "citus";
 ```
 
 ## Usage

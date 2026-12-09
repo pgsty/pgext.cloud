@@ -467,14 +467,14 @@ pig install powa -v 15;   # install for PG 15
 [**Config**](https://pigsty.io/docs/pgsql/ext/config/) this extension to [**`shared_preload_libraries`**](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES):
 
 ```ini
-shared_preload_libraries = 'pg_stat_statements, powa';
+shared_preload_libraries = 'pg_stat_statements, powa'
 ```
 
 
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION powa CASCADE; -- requires plpgsql, pg_stat_statements, btree_gist
+CREATE EXTENSION "powa" CASCADE; -- requires plpgsql, pg_stat_statements, btree_gist
 ```
 
 ## Usage

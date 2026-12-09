@@ -313,7 +313,7 @@ pig install rdf_fdw -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION rdf_fdw;
+CREATE EXTENSION "rdf_fdw";
 ```
 
 ## 用法

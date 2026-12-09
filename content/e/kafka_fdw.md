@@ -218,7 +218,7 @@ pig install kafka_fdw -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION kafka_fdw;
+CREATE EXTENSION "kafka_fdw";
 ```
 
 

@@ -17,7 +17,7 @@ page_width: full
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **102472** | {{< badge content="pg_someone" link="https://github.com/VictorNagibator/pg_someone" >}} | {{< ext "pg_someone" >}} | `0.1.0` | {{< category "SIM" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
+| **102472** | {{< badge content="pg_someone" link="https://github.com/VictorNagibator/pg_someone" >}} | {{< ext "pg_someone" >}} | `0.2.0` | {{< category "SIM" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 PostgreSQL · 14, 15, 16, 17, 18, 19
@@ -27,6 +27,10 @@ PostgreSQL · 14, 15, 16, 17, 18, 19
 
 来源：
 
+- [CHANGELOG.md](https://api.pgxn.org/src/pg_someone/pg_someone-0.2.0/CHANGELOG.md)
+- [README.md](https://api.pgxn.org/src/pg_someone/pg_someone-0.2.0/README.md)
+- [pg_someone.control](https://api.pgxn.org/src/pg_someone/pg_someone-0.2.0/pg_someone.control)
+- [pg_someone--0.1.0--0.2.0.sql](https://api.pgxn.org/src/pg_someone/pg_someone-0.2.0/sql/pg_someone--0.1.0--0.2.0.sql)
 - [README.md](https://github.com/VictorNagibator/pg_someone/blob/v0.1.0/README.md)
 - [pg_someone.control](https://github.com/VictorNagibator/pg_someone/blob/v0.1.0/pg_someone.control)
 - [sql/pg_someone--0.1.0.sql](https://github.com/VictorNagibator/pg_someone/blob/v0.1.0/sql/pg_someone--0.1.0.sql)
@@ -35,7 +39,7 @@ PostgreSQL · 14, 15, 16, 17, 18, 19
 - [src/phantom.c](https://github.com/VictorNagibator/pg_someone/blob/v0.1.0/src/phantom.c)
 - [LICENSE](https://github.com/VictorNagibator/pg_someone/blob/v0.1.0/LICENSE)
 
-`pg_someone` 0.1.0 是面向 PostgreSQL 14–19 的实验性娱乐扩展。它根据会话状态发出提示、记住回答和已删除的表，还能模拟另一个会话。启用可选的查询改写行为后，不适用于要求查询结果保持原样的应用。
+`pg_someone` 0.2.0 是面向 PostgreSQL 14–19 的实验性娱乐扩展。它根据会话状态发出提示、记住回答和已删除的表，还能模拟另一个会话。启用可选的查询改写行为后，不适用于要求查询结果保持原样的应用。
 
 ### 启用与交互
 
@@ -68,3 +72,7 @@ SELECT someone.offer('milk');
 ### 运行边界
 
 该进程在活动监控中的后端类型为 `someone`，被终止后会重新启动。分析监控时可过滤该后端类型。普通写操作不会被改写。内部目录操作使用子事务；只读事务只接收提示，不写入历史。仅超级用户可用的测试配置能够强制行为或模拟时钟；非专门测试场景应保持未设置。
+
+### 0.2.0 的变化
+
+`someone.you` 和 `someone.diary` 展示已记录的活动。`someone.goodbye()` 可暂停效果 24 小时。需要保持会话安静或查询行为稳定的工作负载应避开这一实验模块。替换预加载库并重启，再在每个启用扩展的数据库执行 `ALTER EXTENSION pg_someone UPDATE`。

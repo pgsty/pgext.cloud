@@ -52,7 +52,7 @@ page_width: full
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION ltree_plpython3u CASCADE; -- requires ltree, plpython3u
+CREATE EXTENSION "ltree_plpython3u" CASCADE; -- requires ltree, plpython3u
 ```
 
 

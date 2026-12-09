@@ -222,7 +222,7 @@ pig install pg_fsql -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pg_fsql CASCADE; -- requires plpgsql
+CREATE EXTENSION "pg_fsql" CASCADE; -- requires plpgsql
 ```
 
 

@@ -221,7 +221,7 @@ pig install pgelog -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pgelog CASCADE; -- requires dblink, pg_variables
+CREATE EXTENSION "pgelog" CASCADE; -- requires dblink, pg_variables
 ```
 
 

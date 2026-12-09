@@ -51,7 +51,7 @@ page_width: full
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION tsm_system_rows;
+CREATE EXTENSION "tsm_system_rows";
 ```
 
 

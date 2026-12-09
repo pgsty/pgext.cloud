@@ -220,7 +220,7 @@ pig install wrappers -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION wrappers;
+CREATE EXTENSION "wrappers";
 ```
 
 ## Usage

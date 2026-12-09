@@ -328,7 +328,7 @@ pig install table_version -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION table_version CASCADE; -- requires plpgsql
+CREATE EXTENSION "table_version" CASCADE; -- requires plpgsql
 ```
 
 

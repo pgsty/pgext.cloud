@@ -48,22 +48,22 @@ page_width: full
 
 | **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_stat_log_19 : N/A 0" "gray" >}} | {{< bg "PGDG 0.3" "pg_stat_log_18 : AVAIL 4" "blue" >}} | {{< bg "N/A" "pg_stat_log_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log_15 : N/A 0" "gray" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_stat_log_19 : N/A 0" "gray" >}} | {{< bg "PGDG 0.3" "pg_stat_log_18 : AVAIL 4" "blue" >}} | {{< bg "N/A" "pg_stat_log_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log_15 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PGDG 0.3" "pg_stat_log_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "pg_stat_log_18 : AVAIL 10" "blue" >}} | {{< bg "N/A" "pg_stat_log_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log_15 : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PGDG 0.3" "pg_stat_log_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "pg_stat_log_18 : AVAIL 10" "blue" >}} | {{< bg "N/A" "pg_stat_log_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log_15 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PGDG 0.3" "pg_stat_log_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "pg_stat_log_18 : AVAIL 10" "blue" >}} | {{< bg "N/A" "pg_stat_log_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log_15 : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PGDG 0.3" "pg_stat_log_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "pg_stat_log_18 : AVAIL 10" "blue" >}} | {{< bg "N/A" "pg_stat_log_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log_15 : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "postgresql-17-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stat-log : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "postgresql-17-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stat-log : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "postgresql-17-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stat-log : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "postgresql-17-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stat-log : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "postgresql-17-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stat-log : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "postgresql-17-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stat-log : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "postgresql-17-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stat-log : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "postgresql-17-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stat-log : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "postgresql-17-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stat-log : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "postgresql-17-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-16-stat-log : N/A 0" "gray" >}} | {{< bg "N/A" "postgresql-15-stat-log : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_stat_log_19 : N/A 0" "gray" >}} | {{< bg "PGDG 0.3" "pg_stat_log_18 : AVAIL 4" "blue" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_stat_log_19 : N/A 0" "gray" >}} | {{< bg "PGDG 0.3" "pg_stat_log_18 : AVAIL 4" "blue" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PGDG 0.3" "pg_stat_log_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "pg_stat_log_18 : AVAIL 10" "blue" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PGDG 0.3" "pg_stat_log_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "pg_stat_log_18 : AVAIL 10" "blue" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PGDG 0.3" "pg_stat_log_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "pg_stat_log_18 : AVAIL 10" "blue" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PGDG 0.3" "pg_stat_log_19 : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "pg_stat_log_18 : AVAIL 10" "blue" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PGDG 0.3" "postgresql-19-stat-log : AVAIL 3" "blue" >}} | {{< bg "PGDG 0.3" "postgresql-18-stat-log : AVAIL 3" "blue" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} | {{< bg "N/A" "pg_stat_log : N/A 0" "gray" >}} |
 {.matrix .wide .expand}
 
 
@@ -232,14 +232,14 @@ pig install pg_stat_log -v 18;   # install for PG 18
 将扩展加入 [`shared_preload_libraries`](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES)，详见[配置说明](https://pigsty.cc/docs/pgsql/ext/config/)。
 
 ```ini
-shared_preload_libraries = '$libdir/pg_stat_log';
+shared_preload_libraries = '$libdir/pg_stat_log'
 ```
 
 
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION pg_stat_log;
+CREATE EXTENSION "pg_stat_log";
 ```
 
 ## 用法

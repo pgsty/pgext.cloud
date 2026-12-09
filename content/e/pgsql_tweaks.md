@@ -527,7 +527,7 @@ pig install pgsql_tweaks -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pgsql_tweaks;
+CREATE EXTENSION "pgsql_tweaks";
 ```
 
 ## Usage

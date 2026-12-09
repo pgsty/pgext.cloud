@@ -7,143 +7,117 @@ weight: 200
 参阅 [PGSQL 仓库](/zh/repo/pgsql)，了解如何使用 PGSQL YUM/DNF 仓库。
 
 
-## 2026-12-08 {.update date="2026-12-08"}
+## 2026-12-09
 
-本批是 EL9、EL10 上 PostgreSQL 19 的首批补包，均覆盖 x86_64 和 aarch64，由 Pigsty 提供。
-
-| 名称 | 旧版本 | 新版本 | 说明 |
-| :--- | :---: | :---: | :--- |
-| jsquery | - | 1.2-1 | PG19 补包，采用上游提交 f43eabd。 |
-| pllua | - | 2.0.12-1 | 新增 PG19 支持，覆盖 pllua、plluau 及两个 hstore 转换扩展。 |
-| plprofiler | - | 4.2.5-1 | PG19 补包，回移上游共享内存接口适配。 |
-| pg_failover_slots | - | 1.2.1-2 | PG19 补包，采用上游 PR 68 的复制槽接口适配。 |
-
-## 2026-12-07 {.update date="2026-12-07"}
-
-普通扩展覆盖 EL8、EL9、EL10 双架构，EL8 最高到 PG18。内核覆盖 EL9、EL10 双架构。
-
-| 名称 | 旧版本 | 新版本 | 说明 |
-| :--- | :---: | :---: | :--- |
-| pg_agent_gate | 0.4.4 | 0.4.5 | PG18–19。 |
-| pg_cardano | 1.2.1 | 1.2.3 | PG15–19。 |
-| pg_local_cache | 3.1.0 | 3.1.1 | PG15–19。 |
-| mobilitydb | 1.3.2 | 1.3.3 | PG15–19。 包含 mobilitydb_datagen。上游未提供 datagen 从 1.3.2 到 1.3.3 的 SQL 升级脚本。 |
-| pg_fts | 1.18.5 | 1.18.6 | PG17–19。 |
-| pg_tre | 4.6.6 | 4.6.7 | PG17–19。 |
-| pg_living_assertions | 0.5.11 | 0.5.12 | PG15–19。 |
-| pg_grammar_guard | 0.4.10 | 0.5.0 | PG15–19。 |
-| pg_promise_guard | 0.2.11 | 0.2.12 | PG15–19。 |
-| pg_plan_guard | 1.1.12 | 1.2.0 | PG19。 |
-| ivorysql-15 | - | 2.3-1 | PostgreSQL 15.3 (IvorySQL 2.3)，包含 PL/iSQL 和 orafce 3.18。 |
-| ivorysql-16 | - | 3.4-1 | PostgreSQL 16.4 (IvorySQL 3.4) |
-| ivorysql-17 | - | 4.6-1 | PostgreSQL 17.6 (IvorySQL 4.6) |
-| ivorysql-18 | 5.6-1 | 5.6-2 | PostgreSQL 18.6 (IvorySQL 5.6) |
-| ivorysql-19 | 6.0-1 | 6.0-2 | PostgreSQL 19.0 (IvorySQL 6.0) |
-| babelfish-17 | 5.7.0-1 | 5.7.0-2 | PostgreSQL 17.11 (Babelfish 5.7.0) |
-| babelfish-18 | 6.2.0-2 | 6.2.0-3 | PostgreSQL 18.6 (Babelfish 6.2.0) |
-| babelfish-19 | - | 7.0.0~alpha1-1 | PostgreSQL 19.0 (Babelfish 7.0.0-alpha1)，PGSTY 开发移植版。 |
-| pgedge-19 | - | 19.0-1 | PostgreSQL 19.0 (pgEdge 5.0.15) |
-| orioledb-16 | 1.10.3-1 | 1.10.3-2 | PostgreSQL 16.15 (OrioleDB 1.10.3) |
-| orioledb-17 | 1.10.3-1 | 1.10.3-2 | PostgreSQL 17.11 (OrioleDB 1.10.3) |
-| orioledb-18 | 1.10.3-1 | 1.10.3-2 | PostgreSQL 18.6 (OrioleDB 1.10.3) |
-| pgtde-18 | 18.7-1 | 18.7-2 | PostgreSQL 18.7 (Percona Server for PostgreSQL 18.7.1) |
-| pgtde-18-contrib | 18.7-1 | 18.7-2 | PostgreSQL 18.7 (Percona Server for PostgreSQL 18.7.1) 配套模块。 |
-| pgtde-19 | 19.0-1 | 19.0-2 | PostgreSQL 19.0 (Percona Server for PostgreSQL 19.0.1) |
-| pgtde-19-contrib | 19.0-1 | 19.0-2 | PostgreSQL 19.0 (Percona Server for PostgreSQL 19.0.1) 配套模块。 |
-| openhalodb-19 | 19.0.0-1 | 19.0.0-2 | PostgreSQL 19.0 (openHalo 19.0.0) |
-| mimus-19 | - | 19.0.1-1 | PostgreSQL 19.0 (Mimus 19.0.1) |
-| mimus-19-contrib | - | 19.0.1-1 | PostgreSQL 19.0 (Mimus 19.0.1) 配套模块。 |
-| mimus-19-devel | - | 19.0.1-1 | PostgreSQL 19.0 (Mimus 19.0.1) 开发头文件与 SDK。 |
-| polardb-17 | 17.12.1.0-1 | 17.12.1.0-2 | PostgreSQL 17.12 (PolarDB 17.12.1.0) |
+| 名称                 |   旧版本    |     新版本     | 备注                                                                     |
+| :------------------- | :---------: | :------------: | :----------------------------------------------------------------------- |
+| babelfish-17         |   5.7.0-1   |    5.7.0-2     | PG17.11，EL9/10                                                          |
+| babelfish-18         |   6.2.0-2   |    6.2.0-3     | PG18.6，EL9/10                                                           |
+| babelfish-19         |      -      | 7.0.0~alpha1-1 | PG19.0，PGSTY 移植预览版，EL9/10                                         |
+| edtf_postgres        |    2.0.0    |     2.0.1      | PG15–19，EL8 的 PG15–18 从 1.3.2 升级                                    |
+| ivorysql-15          |      -      |     2.3-1      | PG15.3，含 PL/iSQL 和 orafce 3.18，EL9/10                                |
+| ivorysql-16          |      -      |     3.4-1      | PG16.4，EL9/10                                                           |
+| ivorysql-17          |      -      |     4.6-1      | PG17.6，EL9/10                                                           |
+| ivorysql-18          |    5.6-1    |     5.6-2      | PG18.6，EL9/10                                                           |
+| ivorysql-18-contrib  |    5.6-3    |     5.6-4      | 内含 pgvector 1.0.0，EL8 包修订 2 → 3                                    |
+| ivorysql-19          |    6.0-1    |     6.0-2      | PG19.0，EL9/10                                                           |
+| jsquery              |      -      |     1.2-1      | EL9/10 新增 PG19，上游提交 f43eabd                                       |
+| mimus-19             |      -      |    19.0.1-1    | PG19.0，EL9/10                                                           |
+| mimus-19-contrib     |      -      |    19.0.1-1    | PG19.0 配套模块，EL9/10                                                  |
+| mimus-19-devel       |      -      |    19.0.1-1    | PG19.0 头文件与 SDK，EL9/10                                              |
+| mimus-19-vector      |      -      |    1.0.0-1     | Mimus 19 首个独立 pgvector 包，EL9/10                                    |
+| mobilitydb           |    1.3.2    |     1.3.3      | PG15–19（EL8 最高 PG18），mobilitydb_datagen 缺少 1.3.2 → 1.3.3 升级 SQL |
+| openhalodb-19        |  19.0.0-1   |    19.0.0-2    | PG19.0，EL9/10                                                           |
+| orioledb-16          |  1.10.3-1   |    1.10.3-2    | PG16.15，EL9/10                                                          |
+| orioledb-17          |  1.10.3-1   |    1.10.3-2    | PG17.11，EL9/10                                                          |
+| orioledb-18          |  1.10.3-1   |    1.10.3-2    | PG18.6，EL9/10                                                           |
+| pg_agent_gate        |    0.4.4    |     0.4.5      | PG18–19（EL8 最高 PG18）                                                 |
+| pg_ash               |     1.2     |      2.0       | SQL 扩展名为 `ash`，改为 noarch 包                                       |
+| pg_cardano           |    1.2.1    |     1.2.3      | PG15–19（EL8 最高 PG18）                                                 |
+| pg_failover_slots    |      -      |    1.2.1-2     | EL9/10 新增 PG19，PR 68 适配复制槽 API                                   |
+| pg_fts               |   1.18.5    |     1.18.6     | PG17–19（EL8 最高 PG18）                                                 |
+| pg_grammar_guard     |   0.4.10    |     0.5.0      | PG15–19（EL8 最高 PG18）                                                 |
+| pg_living_assertions |   0.5.11    |     0.5.12     | PG15–19（EL8 最高 PG18）                                                 |
+| pg_local_cache       |    3.1.0    |     3.1.1      | PG15–19（EL8 最高 PG18）                                                 |
+| pg_plan_guard        |   1.1.12    |     1.2.0      | PG19                                                                     |
+| pg_promise_guard     |   0.2.11    |     0.2.12     | PG15–19（EL8 最高 PG18）                                                 |
+| pg_search            |   0.27.1    |     0.28.0     | EL9/10 新增 PG19，EL8 从 0.26.6 升级                                     |
+| pg_tre               |    4.6.6    |     4.6.7      | PG17–19（EL8 最高 PG18）                                                 |
+| pg_turbovec          |   2.17.0    |     2.17.1     | PG15–19（EL8 最高 PG18）                                                 |
+| pgedge-19            |      -      |     19.0-1     | PG19.0，pgEdge 5.0.15，EL9/10                                            |
+| pgtde-18             |   18.7-1    |     18.7-3     | Percona 18.7.1，EL8 仍为 18.6，包修订 1 → 2                              |
+| pgtde-18-contrib     |   18.7-1    |     18.7-3     | 内含 pgvector 1.0.0，EL8 仍为 18.6，包修订 1 → 2                         |
+| pgtde-19             |   19.0-1    |     19.0-3     | PG19.0，Percona 19.0.1，EL9/10                                           |
+| pgtde-19-contrib     |   19.0-1    |     19.0-3     | Percona 19.0.1，内含 pgvector 1.0.0，EL9/10                              |
+| pllua                |      -      |    2.0.12-1    | EL9/10 新增 PG19，含 plluau 和两项 hstore 转换                           |
+| plprofiler           |      -      |    4.2.5-1     | EL9/10 新增 PG19，含上游共享内存修复                                     |
+| polardb-17           | 17.12.1.0-1 |  17.12.1.0-2   | PG17.12，EL9/10                                                          |
+| redis_fdw            |    2.0.0    |     3.0.0      | SQL 2.1，EL8 从 2.0 快照升级                                             |
+| valkey               |    9.2.1    |     9.2.2      | EL9 aarch64 服务包，valkey-devel 覆盖 EL9 双架构                         |
 {.wide .expand}
 
-## 2026-12-05 {.update date="2026-12-05"}
+## 2026-12-05
 
-Rocky Linux 8、9、10 双架构。EL8 的标准 PostgreSQL 扩展最高到 PG18。IvorySQL 单独提供 PG19 内核。pg_lake 和 pg_stat_ch 要求 EL9 或以上。
-
-| 名称 | 旧版本 | 新版本 | 说明 |
-| :--- | :---: | :---: | :--- |
-| pg_fts | 1.18.1 | 1.18.5 | PG17–19。收录从 1.18.1 起的四段 SQL 升级脚本，保留原索引。 |
-| pljs | 1.0.5 | 1.0.6 | 修复 QuickJS 的 Unicode 正规化。RPM 覆盖 PG15–19。DEB 的 PG19 由 Pigsty 补齐，PG15–18 由 PGDG 供应。 |
-| fsm_core | 1.2.0 | 1.4.0 | PG15–19。纯 SQL 包的许可证改为 AGPL-3.0-only，1.2.0 旧库可沿上游 SQL 路径升级。 |
-| provsql | 1.14.0 | 1.14.1 | PG15–19。包含上游 1.14.1 修复，依赖 uuid-ossp。 |
-| timescaledb | 2.32.1 | 2.32.2 | TSL 版适用于 PG16–18，分别要求至少 16.16、17.12 和 18.7。PG15 继续使用 2.28.3。 |
-| ivorysql-19 | - | 6.0 | IvorySQL 6.0 基于 PG19.0，内核与私有 libpq 安装到 /usr/ivory-19。PG18 内核继续使用 5.6。 |
-| pg_anon | 3.3.2 | 3.4.0 | PG15–19。已有数据库须按上游 3.4 升级说明重建 anon。 |
-| pgx_ulid | 0.3.0 | 0.3.1 | PG15–19。收录上游 SQL，使 0.2.3 和 0.3.0 的已有数据库可升级。 |
-| pg_pinyin | 0.0.9 | 0.0.10 | PG15–19。使用上游 pgrx 0.20.1，各主版本最低要求为 15.20、16.16、17.12、18.7 和 19.0。 |
-| timescaledb_toolkit | 1.29.0 | 1.30.0 | PG16–19。收录从 1.29.0 升级的上游 SQL。 |
-| pg_turbovec | 2.16.4 | 2.17.0 | PG15–19。支持索引过滤列，从 2.16.4 升级保留原索引。 |
-| citus | 14.3.0 | 15.0.0 | PG15 从 13.5.0 升至 13.6.0，PG16 从 14.3.0 升至 14.4.1，PG17–19 使用 15.0.0。上游缺少 citus 和 citus_columnar 从 14.3-1 到 15.0-1 的原位升级 SQL。 |
-| pg_stat_ch | 0.4.2 | 0.4.3 | PG16–19。修复错误事件采集和队列锁崩溃问题，SQL 版本仍为 0.4。 |
-| pg_lake | 3.7.3 | 3.7.4 | PG16–19。包含八个 SQL 扩展和 pgduck_server，可读取 3.7.3 写入的 Parquet。 |
+| 名称                | 旧版本 | 新版本 | 备注                                                                                                              |
+| :------------------ | :----: | :----: | :---------------------------------------------------------------------------------------------------------------- |
+| citus               | 14.3.0 | 15.0.0 | PG15 13.5.0 → 13.6.0，PG16 14.3.0 → 14.4.1，PG17–19 15.0.0。citus 和 citus_columnar 缺少 14.3-1 → 15.0-1 升级 SQL |
+| fsm_core            | 1.2.0  | 1.4.0  | PG15–19（EL8 最高 PG18），改用 AGPL-3.0-only，支持从 1.2.0 原位升级                                               |
+| groonga             | 16.1.5 | 16.1.8 | 配套 Arrow 25.0.1 和 MeCab                                                                                        |
+| haproxy             | 3.4.8  | 3.4.9  | 修复 HTTP/3 崩溃和 HTTP/2 连接泄漏，OpenSSL 兼容构建须在 `global` 配置 `limited-quic` 才能开启 QUIC               |
+| ivorysql-18-contrib |  5.6   |  5.6   | 内嵌 PGroonga 4.0.9 使用 Groonga 16.1.8 重建，EL8 包修订 2，EL9/10 包修订 3                                       |
+| ivorysql-19         |   -    |  6.0   | PG19.0 内核和私有 libpq 安装至 /usr/ivory-19，PG18 保留 5.6                                                       |
+| pg_anon             | 3.3.2  | 3.4.0  | PG15–19（EL8 最高 PG18），按上游 3.4 升级指南重建 anon                                                            |
+| pg_cardano          | 1.2.0  | 1.2.1  | PG15–19（EL8 最高 PG18），支持原位 SQL 升级                                                                       |
+| pg_fts              | 1.18.1 | 1.18.5 | PG17–19（EL8 最高 PG18），从 1.18.1 起的四段 SQL 升级保留索引                                                     |
+| pg_lake             | 3.7.3  | 3.7.4  | EL9/10，PG16–19，含八个扩展和 pgduck_server，可读 3.7.3 的 Parquet 文件                                           |
+| pg_nanotime         | 0.3.0  | 0.4.0  | PG17–19（EL8 最高 PG18），升级保留纳秒精度                                                                        |
+| pg_pinyin           | 0.0.9  | 0.0.10 | pgrx 0.20.1，最低 PG 版本为 15.20、16.16、17.12、18.7、19.0                                                       |
+| pg_stat_ch          | 0.4.2  | 0.4.3  | EL9/10，PG16–19，SQL 0.4，修复错误事件采集和队列锁崩溃                                                            |
+| pg_strict           | 1.0.5  | 1.1.0  | PG15–19（EL8 最高 PG18），缺少从 1.0.5 升级的 SQL                                                                 |
+| pg_turbovec         | 2.16.4 | 2.17.0 | PG15–19（EL8 最高 PG18），支持索引过滤列，从 2.16.4 升级保留索引                                                  |
+| pgroonga            | 4.1.0  | 4.1.0  | 使用 Groonga 16.1.8 重建，EL9 包修订 5，EL8/10 包修订 3                                                           |
+| pgx_ulid            | 0.2.3  | 0.3.1  | PG15–19（EL8 最高 PG18），0.3.1 补齐从 0.2.3 和 0.3.0 升级的 SQL                                                  |
+| pldebugger          |  1.10  |  1.11  | 补齐 PG19，PG15–18 由 PGDG 提供                                                                                   |
+| pljs                | 1.0.5  | 1.0.6  | PG15–19（EL8 最高 PG18），修复 QuickJS 的 Unicode 规范化                                                          |
+| provsql             | 1.14.0 | 1.14.1 | PG15–19（EL8 最高 PG18），依赖 uuid-ossp                                                                          |
+| timescaledb         | 2.32.1 | 2.32.2 | TSL 最低要求 PG16.16、17.12 或 18.7，PG15 保留 2.28.3                                                             |
+| timescaledb_toolkit | 1.29.0 | 1.30.0 | PG16–19（EL8 最高 PG18），支持从 1.29.0 原位升级                                                                  |
 {.wide .expand}
 
-## 2026-12-02 {.update date="2026-12-02"}
+## 2026-11-28
 
-Rocky Linux 8、9、10 双架构。EL8 最高 PG18。
-
-| 名称 | 旧版本 | 新版本 | 说明 |
-| :--- | :---: | :---: | :--- |
-| pg_cardano | 1.2.0 | 1.2.1 | PG15–19，已验证原位 SQL 升级。 |
-| pgx_ulid | 0.2.3 | 0.3.0 | PG15–19。上游缺少从 0.2.3 原位升级的 SQL。 |
-| pg_nanotime | 0.3.0 | 0.4.0 | PG17–19，换包后保留纳秒精度。 |
-| pldebugger | 1.10 | 1.11 | 仅补 PG19，PG15–18 继续使用 PGDG。 |
-| pg_strict | 1.0.5 | 1.1.0 | PG15–19。上游缺少从 1.0.5 原位升级的 SQL。 |
-| groonga | 16.1.5 | 16.1.8 | 使用 Arrow 25.0.1 构建，含 MeCab 分词插件。 |
-| pgroonga | 4.1.0 | 4.1.0 | 使用 Groonga 16.1.8 重建。EL9 修订 5，EL8/10 修订 3。 |
-| ivorysql-18-contrib | 5.6 | 5.6 | 内嵌的 PGroonga 4.0.9 使用 Groonga 16.1.8 重建。EL8 修订 2，EL9/10 修订 3。 |
-| haproxy | 3.4.8 | 3.4.9 | 修复 HTTP/3 工作进程崩溃和 HTTP/2 后端连接泄漏。使用 OpenSSL 兼容层的构建开启 QUIC 监听时，须在 `global` 段配置 `limited-quic`。 |
+| 名称                 |    旧版本    |    新版本    | 备注                                                                              |
+| :------------------- | :----------: | :----------: | :-------------------------------------------------------------------------------- |
+| babelfish-18         | 6.2.0-1PGSTY | 6.2.0-2PGSTY | TDS 支持 PG18 默认 TLS 组，EL8 重启前须从 `ssl_tls13_ciphers` 移除 TLS 1.2 套件   |
+| duckdb_fdw_14        |      -       |      -       | EL9/10 因缺少依赖下架                                                             |
+| iban                 |      -       |    1.2.0     | PG15–18，支持校验和验证的 IBAN 类型                                               |
+| ivorysql-18-contrib  |  5.6-1PGSTY  |  5.6-2PGSTY  | PostGIS raster 链接 GDAL 3.13                                                     |
+| jev                  |    0.2.1     |    0.2.1     | 补齐 EL8、EL9、EL10 双架构 PG18 软件包                                            |
+| pg_agent_gate        |    0.4.3     |    0.4.4     | PG18–19                                                                           |
+| pg_grammar_guard     |    0.4.9     |    0.4.10    | PG15–19                                                                           |
+| pg_lake              |    3.7.1     |    3.7.3     | PG16–19                                                                           |
+| pg_later             |    0.4.0     |    0.5.0     | PG15–19。EL9/10 的 PG13 包因缺少依赖下架                                          |
+| pg_living_assertions |    0.5.10    |    0.5.11    | PG15–19                                                                           |
+| pg_parquet           |    0.6.1     |    0.6.2     | PG15–19                                                                           |
+| pg_plan_guard        |      -       |    1.1.12    | PG19，通过 pg_plan_advice 监测查询计划漂移                                        |
+| pg_promise_guard     |      -       |    0.2.11    | PG15–19，检查数据库约束及声明的保证                                               |
+| pg_render            |    0.1.3     |    0.1.4     | PG15–19                                                                           |
+| pg_schedoc_13        |      -       |      -       | EL9/10 因缺少依赖下架                                                             |
+| pg_strom             |  6.1-1PGSTY  |  6.1-2PGSTY  | PG15–18，EL9/10 x86_64，依赖 CUDA 13.1 和 Arrow 23。EL10 的 PG14 包因缺少依赖下架 |
+| pg_tzf               |    0.3.1     |    0.4.0     | PG15–19                                                                           |
+| pg_uint128           |    1.3.0     |    1.4.0     | PG15–19                                                                           |
+| pg_variables         |      -       | 1.2.5-2PGSTY | 新增 PG19                                                                         |
+| pgbson               | 2.2.0-1PGSTY | 2.2.0-2PGSTY | PG15–18，EL9 使用 libbson 1，EL10 使用 libbson 2。EL10 的 PG14 包因缺少依赖下架   |
+| pgedge-17            | 17.12-2PGSTY | 17.12-3PGSTY | 兼容 lolor_17、snowflake_17、spock_17 包名                                        |
+| pgelog               | 1.0.2-1PGSTY | 1.0.2-2PGSTY | 使用 pg_variables_19 重建 PG19 noarch 包                                          |
+| pgq_node             |      -       |     3.5      | PG15–19，依赖相同 PG 主版本的 PGDG pgq 包                                         |
+| pgs3                 |    0.1.1     |    0.1.2     | PG17–19                                                                           |
+| postcode             |      -       |    2.1.1     | PG15–19，英国邮编类型，支持索引和前缀查询                                         |
+| preprepare           |     0.9      |     0.10     | PG15–19，EL9/10                                                                   |
+| rdkit                |   202609.2   |   202609.3   | PG15–18。EL9/10 的 PG14 包因缺少依赖下架                                          |
+| timescaledb_toolkit  |    1.28.0    |    1.29.0    | PG16–19                                                                           |
+| valkey               |    9.2.0     |    9.2.1     | 独立服务                                                                          |
 {.wide .expand}
-
-## 2026-11-28 {.update date="2026-11-28"}
-本批 RPM 在 Rocky Linux 9.9 和 10.3 上构建，覆盖 x86_64 和 aarch64，PG-Strom 仅支持 x86_64。 Babelfish 也覆盖 EL8 的两个架构。EL8 用户升级后重启前，请从 `ssl_tls13_ciphers` 中移除旧绕行配置里的 TLS 1.2 套件名。
-
-| 名称 | 旧版本 | 新版本 | 说明 |
-| :--- | :---: | :---: | :--- |
-| babelfish-18 | 6.2.0-1PGSTY | 6.2.0-2PGSTY | TDS 支持 PostgreSQL 18 默认的 TLS 组列表，并分别应用 TLS 1.2 和 1.3 的密码套件配置。 |
-| ivorysql-18-contrib | 5.6-1PGSTY | 5.6-2PGSTY | PostGIS raster 改为链接 GDAL 3.13。 |
-| pg_strom | 6.1-1PGSTY | 6.1-2PGSTY | PG15–18，x86_64。安装时从 NVIDIA CUDA 和 Apache Arrow 仓库获取 CUDA 13.1 与 Arrow 23。 |
-| pg_variables | - | 1.2.5-2PGSTY | 新增 PG19 包，上游 4 项回归测试均通过。 |
-| pgbson | 2.2.0-1PGSTY | 2.2.0-2PGSTY | PG15–18。postgresbson 在 EL9 链接 libbson 1，在 EL10 链接 libbson 2。 |
-| pgedge-17 | 17.12-2PGSTY | 17.12-3PGSTY | 提供原有的 lolor_17、snowflake_17 和 spock_17 三个包名。 |
-| pgelog | 1.0.2-1PGSTY | 1.0.2-2PGSTY | 补齐 pg_variables_19 依赖后重建 PG19 的 noarch 包。 |
-{.wide .expand}
-
-EL9 和 EL10 的两个架构均移除了缺依赖的 `duckdb_fdw_14`、`rdkit_14`、`pg_later_13` 和 `pg_schedoc_13`。EL10 另移除了两个架构的 `postgresbson_14` 及 x86_64 的 `pg_strom_14`。
-
-以下五个扩展覆盖 EL8.10（PG15–18）和 EL9.9、EL10.3（PG15–19）的 x86_64 与 aarch64。各扩展的版本范围见表。
-
-| 名称 | 旧版本 | 新版本 | 说明 |
-| :--- | :---: | :---: | :--- |
-| iban | - | 1.2.0 | PG15–18。国际银行账户号码类型，支持校验和验证。 |
-| pg_plan_guard | - | 1.1.12 | PG19。通过 pg_plan_advice 监测查询计划漂移。 |
-| pg_promise_guard | - | 0.2.11 | PG15–19。检查数据库约束及其他声明的保证。 |
-| pgq_node | - | 3.5 | PG15–19。节点包依赖同一 PostgreSQL 主版本的 PGDG pgq RPM。 |
-| postcode | - | 2.1.1 | PG15–19。英国邮编类型，支持前缀查询和索引。 |
-
-## 2026-11-27 {.update date="2026-11-27"}
-| 名称 | 旧版本 | 新版本 | 说明 |
-| :--- | :---: | :---: | :--- |
-| pg_agent_gate | 0.4.3 | 0.4.4 | PG18–19 |
-| pg_grammar_guard | 0.4.9 | 0.4.10 | PG15–19 |
-| pg_lake | 3.7.1 | 3.7.3 | PG16–19 |
-| pg_later | 0.4.0 | 0.5.0 | PG15–19 |
-| pg_living_assertions | 0.5.10 | 0.5.11 | PG15–19 |
-| pg_parquet | 0.6.1 | 0.6.2 | PG15–19 |
-| pg_render | 0.1.3 | 0.1.4 | PG15–19 |
-| pg_tzf | 0.3.1 | 0.4.0 | PG15–19 |
-| pg_uint128 | 1.3.0 | 1.4.0 | PG15–19 |
-| pgs3 | 0.1.1 | 0.1.2 | PG17–19 |
-| preprepare | 0.9 | 0.10 | PG15–19，EL9/10 |
-| rdkit | 202609.2 | 202609.3 | PG15–18 |
-| timescaledb_toolkit | 1.28.0 | 1.29.0 | PG16–19 |
-| valkey | 9.2.0 | 9.2.1 | 独立服务 |
-
-## 2026-11-26 {.update date="2026-11-26"}
-| 名称 | 旧版本 | 新版本 | 说明 |
-| :--- | :---: | :---: | :--- |
-| jev | 0.2.1 | 0.2.1 | 补齐 EL8、EL9、EL10 双架构 PG18 软件包 |
 
 ## 2026-11-25 {.update date="2026-11-25"}
 | 名称                      |             旧版本             |     新版本     | 说明                                |

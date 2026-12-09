@@ -290,7 +290,7 @@ pig install temporal_tables -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION temporal_tables;
+CREATE EXTENSION "temporal_tables";
 ```
 
 ## Usage

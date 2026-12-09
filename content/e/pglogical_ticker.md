@@ -231,14 +231,14 @@ pig install pglogical_ticker -v 15;   # install for PG 15
 [**Config**](https://pigsty.io/docs/pgsql/ext/config/) this extension to [**`shared_preload_libraries`**](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES):
 
 ```ini
-shared_preload_libraries = 'pglogical, pglogical_ticker';
+shared_preload_libraries = 'pglogical, pglogical_ticker'
 ```
 
 
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pglogical_ticker CASCADE; -- requires pglogical
+CREATE EXTENSION "pglogical_ticker" CASCADE; -- requires pglogical
 ```
 
 

@@ -293,7 +293,7 @@ pig install pgcryptokey -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pgcryptokey CASCADE; -- requires pgcrypto
+CREATE EXTENSION "pgcryptokey" CASCADE; -- requires pgcrypto
 ```
 
 ## Usage

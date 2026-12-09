@@ -222,7 +222,7 @@ pig install pg_xenophile -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pg_xenophile CASCADE; -- requires hstore
+CREATE EXTENSION "pg_xenophile" CASCADE; -- requires hstore
 ```
 
 

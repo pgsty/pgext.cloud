@@ -19,7 +19,7 @@ page_width: full
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **3060** | {{< badge content="plpgsql_check" link="https://github.com/okbob/plpgsql_check" >}} | {{< ext "plpgsql_check" >}} | `2.11` | {{< category "LANG" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
+| **3060** | {{< badge content="plpgsql_check" link="https://github.com/okbob/plpgsql_check" >}} | {{< ext "plpgsql_check" >}} | `2.12` | {{< category "LANG" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 
@@ -34,27 +34,27 @@ page_width: full
 |   **Requires**    | {{< ext "plpgsql" >}} |
 |   **See Also**    | {{< ext "pldbgapi" >}} {{< ext "plprofiler" >}} {{< ext "pglinter" >}} {{< ext "pg_stat_plans" >}} {{< ext "auto_explain" >}} {{< ext "pg_stat_statements" >}} {{< ext "pg_show_plans" >}} {{< ext "pg_store_plans" >}} {{< ext "hypopg" >}} {{< ext "index_advisor" >}} |
 
-> [!Note] SQL 2.11 has no upgrade script.
+> [!Note] SQL 2.12 has no upgrade script.
 
 
 ## Packages
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `2.11` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `plpgsql_check` | `plpgsql` |
-| **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `2.11.3` | {{< bg "19" "plpgsql_check_19" "green" >}} {{< bg "18" "plpgsql_check_18" "green" >}} {{< bg "17" "plpgsql_check_17" "green" >}} {{< bg "16" "plpgsql_check_16" "green" >}} {{< bg "15" "plpgsql_check_15" "green" >}} | `plpgsql_check_$v` | - |
+| **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `2.12` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `plpgsql_check` | `plpgsql` |
+| **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `2.12.1` | {{< bg "19" "plpgsql_check_19" "green" >}} {{< bg "18" "plpgsql_check_18" "green" >}} {{< bg "17" "plpgsql_check_17" "green" >}} {{< bg "16" "plpgsql_check_16" "green" >}} {{< bg "15" "plpgsql_check_15" "green" >}} | `plpgsql_check_$v` | - |
 | **DEB** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `2.11.1` | {{< bg "19" "postgresql-19-plpgsql-check" "green" >}} {{< bg "18" "postgresql-18-plpgsql-check" "green" >}} {{< bg "17" "postgresql-17-plpgsql-check" "green" >}} {{< bg "16" "postgresql-16-plpgsql-check" "green" >}} {{< bg "15" "postgresql-15-plpgsql-check" "green" >}} | `postgresql-$v-plpgsql-check` | - |
 {.packages .wide .expand}
 
 
 | **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "N/A" "plpgsql_check_19 : N/A 0" "gray" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_18 : AVAIL 23" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_17 : AVAIL 28" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_16 : AVAIL 42" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_15 : AVAIL 50" "blue" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "N/A" "plpgsql_check_19 : N/A 0" "gray" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_18 : AVAIL 24" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_17 : AVAIL 29" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_16 : AVAIL 43" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_15 : AVAIL 50" "blue" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_19 : AVAIL 12" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_18 : AVAIL 51" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_17 : AVAIL 56" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_16 : AVAIL 70" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_15 : AVAIL 78" "blue" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_19 : AVAIL 12" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_18 : AVAIL 51" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_17 : AVAIL 56" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_16 : AVAIL 70" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_15 : AVAIL 77" "blue" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_19 : AVAIL 12" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_18 : AVAIL 51" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_17 : AVAIL 52" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_16 : AVAIL 52" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_15 : AVAIL 52" "blue" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_19 : AVAIL 11" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_18 : AVAIL 49" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_17 : AVAIL 50" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_16 : AVAIL 50" "blue" >}} | {{< bg "PGDG 2.11.3" "plpgsql_check_15 : AVAIL 50" "blue" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "plpgsql_check_19 : N/A 0" "gray" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_18 : AVAIL 24" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_17 : AVAIL 29" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_16 : AVAIL 43" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_15 : AVAIL 51" "blue" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "plpgsql_check_19 : N/A 0" "gray" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_18 : AVAIL 25" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_17 : AVAIL 30" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_16 : AVAIL 44" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_15 : AVAIL 51" "blue" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_19 : AVAIL 13" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_18 : AVAIL 52" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_17 : AVAIL 57" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_16 : AVAIL 71" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_15 : AVAIL 79" "blue" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_19 : AVAIL 13" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_18 : AVAIL 52" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_17 : AVAIL 57" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_16 : AVAIL 71" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_15 : AVAIL 78" "blue" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_19 : AVAIL 13" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_18 : AVAIL 52" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_17 : AVAIL 53" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_16 : AVAIL 53" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_15 : AVAIL 53" "blue" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_19 : AVAIL 12" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_18 : AVAIL 50" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_17 : AVAIL 51" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_16 : AVAIL 51" "blue" >}} | {{< bg "PGDG 2.12.1" "plpgsql_check_15 : AVAIL 51" "blue" >}} |
 | {{< os "d12.x86_64" >}} | {{< bg "PGDG 2.11.1" "postgresql-19-plpgsql-check : AVAIL 3" "blue" >}} | {{< bg "PGDG 2.11.1" "postgresql-18-plpgsql-check : AVAIL 4" "blue" >}} | {{< bg "PGDG 2.11.1" "postgresql-17-plpgsql-check : AVAIL 4" "blue" >}} | {{< bg "PGDG 2.11.1" "postgresql-16-plpgsql-check : AVAIL 4" "blue" >}} | {{< bg "PGDG 2.11.1" "postgresql-15-plpgsql-check : AVAIL 4" "blue" >}} |
 | {{< os "d12.aarch64" >}} | {{< bg "PGDG 2.11.1" "postgresql-19-plpgsql-check : AVAIL 3" "blue" >}} | {{< bg "PGDG 2.11.1" "postgresql-18-plpgsql-check : AVAIL 4" "blue" >}} | {{< bg "PGDG 2.11.1" "postgresql-17-plpgsql-check : AVAIL 4" "blue" >}} | {{< bg "PGDG 2.11.1" "postgresql-16-plpgsql-check : AVAIL 4" "blue" >}} | {{< bg "PGDG 2.11.1" "postgresql-15-plpgsql-check : AVAIL 4" "blue" >}} |
 | {{< os "d13.x86_64" >}} | {{< bg "PGDG 2.11.1" "postgresql-19-plpgsql-check : AVAIL 3" "blue" >}} | {{< bg "PGDG 2.11.1" "postgresql-18-plpgsql-check : AVAIL 4" "blue" >}} | {{< bg "PGDG 2.11.1" "postgresql-17-plpgsql-check : AVAIL 4" "blue" >}} | {{< bg "PGDG 2.11.1" "postgresql-16-plpgsql-check : AVAIL 4" "blue" >}} | {{< bg "PGDG 2.11.1" "postgresql-15-plpgsql-check : AVAIL 4" "blue" >}} |
@@ -73,6 +73,7 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `plpgsql_check_19` | `2.12.1` | [el9.x86_64](/os/el9.x86_64) | pgdg | 138.0 KiB | [plpgsql_check_19-2.12.1-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-9-x86_64/plpgsql_check_19-2.12.1-1PGDG.rhel9.9.x86_64.rpm) |
 | `plpgsql_check_19` | `2.11.3` | [el9.x86_64](/os/el9.x86_64) | pgdg | 136.1 KiB | [plpgsql_check_19-2.11.3-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-9-x86_64/plpgsql_check_19-2.11.3-1PGDG.rhel9.9.x86_64.rpm) |
 | `plpgsql_check_19` | `2.11.3` | [el9.x86_64](/os/el9.x86_64) | pgdg | 136.1 KiB | [plpgsql_check_19-2.11.3-1PGDG.rhel9.8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-9-x86_64/plpgsql_check_19-2.11.3-1PGDG.rhel9.8.x86_64.rpm) |
 | `plpgsql_check_19` | `2.11.3` | [el9.x86_64](/os/el9.x86_64) | pgdg | 136.1 KiB | [plpgsql_check_19-2.11.3-1PGDG.rhel9.7.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-9-x86_64/plpgsql_check_19-2.11.3-1PGDG.rhel9.7.x86_64.rpm) |
@@ -85,6 +86,7 @@ page_width: full
 | `plpgsql_check_19` | `2.10.16` | [el9.x86_64](/os/el9.x86_64) | pgdg | 126.6 KiB | [plpgsql_check_19-2.10.16-2PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-9-x86_64/plpgsql_check_19-2.10.16-2PGDG.rhel9.9.x86_64.rpm) |
 | `plpgsql_check_19` | `2.10.16` | [el9.x86_64](/os/el9.x86_64) | pgdg | 126.6 KiB | [plpgsql_check_19-2.10.16-2PGDG.rhel9.8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-9-x86_64/plpgsql_check_19-2.10.16-2PGDG.rhel9.8.x86_64.rpm) |
 | `plpgsql_check_19` | `2.10.16` | [el9.x86_64](/os/el9.x86_64) | pgdg | 126.8 KiB | [plpgsql_check_19-2.10.16-2PGDG.rhel9.7.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-9-x86_64/plpgsql_check_19-2.10.16-2PGDG.rhel9.7.x86_64.rpm) |
+| `plpgsql_check_19` | `2.12.1` | [el9.aarch64](/os/el9.aarch64) | pgdg | 131.6 KiB | [plpgsql_check_19-2.12.1-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-9-aarch64/plpgsql_check_19-2.12.1-1PGDG.rhel9.9.aarch64.rpm) |
 | `plpgsql_check_19` | `2.11.3` | [el9.aarch64](/os/el9.aarch64) | pgdg | 129.8 KiB | [plpgsql_check_19-2.11.3-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-9-aarch64/plpgsql_check_19-2.11.3-1PGDG.rhel9.9.aarch64.rpm) |
 | `plpgsql_check_19` | `2.11.3` | [el9.aarch64](/os/el9.aarch64) | pgdg | 129.8 KiB | [plpgsql_check_19-2.11.3-1PGDG.rhel9.8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-9-aarch64/plpgsql_check_19-2.11.3-1PGDG.rhel9.8.aarch64.rpm) |
 | `plpgsql_check_19` | `2.11.3` | [el9.aarch64](/os/el9.aarch64) | pgdg | 129.8 KiB | [plpgsql_check_19-2.11.3-1PGDG.rhel9.7.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-9-aarch64/plpgsql_check_19-2.11.3-1PGDG.rhel9.7.aarch64.rpm) |
@@ -97,6 +99,7 @@ page_width: full
 | `plpgsql_check_19` | `2.10.16` | [el9.aarch64](/os/el9.aarch64) | pgdg | 121.5 KiB | [plpgsql_check_19-2.10.16-2PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-9-aarch64/plpgsql_check_19-2.10.16-2PGDG.rhel9.9.aarch64.rpm) |
 | `plpgsql_check_19` | `2.10.16` | [el9.aarch64](/os/el9.aarch64) | pgdg | 121.5 KiB | [plpgsql_check_19-2.10.16-2PGDG.rhel9.8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-9-aarch64/plpgsql_check_19-2.10.16-2PGDG.rhel9.8.aarch64.rpm) |
 | `plpgsql_check_19` | `2.10.16` | [el9.aarch64](/os/el9.aarch64) | pgdg | 121.5 KiB | [plpgsql_check_19-2.10.16-2PGDG.rhel9.7.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-9-aarch64/plpgsql_check_19-2.10.16-2PGDG.rhel9.7.aarch64.rpm) |
+| `plpgsql_check_19` | `2.12.1` | [el10.x86_64](/os/el10.x86_64) | pgdg | 140.5 KiB | [plpgsql_check_19-2.12.1-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-10-x86_64/plpgsql_check_19-2.12.1-1PGDG.rhel10.3.x86_64.rpm) |
 | `plpgsql_check_19` | `2.11.3` | [el10.x86_64](/os/el10.x86_64) | pgdg | 138.4 KiB | [plpgsql_check_19-2.11.3-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-10-x86_64/plpgsql_check_19-2.11.3-1PGDG.rhel10.3.x86_64.rpm) |
 | `plpgsql_check_19` | `2.11.3` | [el10.x86_64](/os/el10.x86_64) | pgdg | 138.3 KiB | [plpgsql_check_19-2.11.3-1PGDG.rhel10.2.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-10-x86_64/plpgsql_check_19-2.11.3-1PGDG.rhel10.2.x86_64.rpm) |
 | `plpgsql_check_19` | `2.11.3` | [el10.x86_64](/os/el10.x86_64) | pgdg | 138.4 KiB | [plpgsql_check_19-2.11.3-1PGDG.rhel10.1.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-10-x86_64/plpgsql_check_19-2.11.3-1PGDG.rhel10.1.x86_64.rpm) |
@@ -109,6 +112,7 @@ page_width: full
 | `plpgsql_check_19` | `2.10.16` | [el10.x86_64](/os/el10.x86_64) | pgdg | 129.3 KiB | [plpgsql_check_19-2.10.16-2PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-10-x86_64/plpgsql_check_19-2.10.16-2PGDG.rhel10.3.x86_64.rpm) |
 | `plpgsql_check_19` | `2.10.16` | [el10.x86_64](/os/el10.x86_64) | pgdg | 129.3 KiB | [plpgsql_check_19-2.10.16-2PGDG.rhel10.2.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-10-x86_64/plpgsql_check_19-2.10.16-2PGDG.rhel10.2.x86_64.rpm) |
 | `plpgsql_check_19` | `2.10.16` | [el10.x86_64](/os/el10.x86_64) | pgdg | 129.3 KiB | [plpgsql_check_19-2.10.16-2PGDG.rhel10.1.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-10-x86_64/plpgsql_check_19-2.10.16-2PGDG.rhel10.1.x86_64.rpm) |
+| `plpgsql_check_19` | `2.12.1` | [el10.aarch64](/os/el10.aarch64) | pgdg | 133.7 KiB | [plpgsql_check_19-2.12.1-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-10-aarch64/plpgsql_check_19-2.12.1-1PGDG.rhel10.3.aarch64.rpm) |
 | `plpgsql_check_19` | `2.11.3` | [el10.aarch64](/os/el10.aarch64) | pgdg | 131.5 KiB | [plpgsql_check_19-2.11.3-1PGDG.rhel10.2.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-10-aarch64/plpgsql_check_19-2.11.3-1PGDG.rhel10.2.aarch64.rpm) |
 | `plpgsql_check_19` | `2.11.3` | [el10.aarch64](/os/el10.aarch64) | pgdg | 131.5 KiB | [plpgsql_check_19-2.11.3-1PGDG.rhel10.1.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-10-aarch64/plpgsql_check_19-2.11.3-1PGDG.rhel10.1.aarch64.rpm) |
 | `plpgsql_check_19` | `2.11.1` | [el10.aarch64](/os/el10.aarch64) | pgdg | 130.6 KiB | [plpgsql_check_19-2.11.1-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-10-aarch64/plpgsql_check_19-2.11.1-1PGDG.rhel10.3.aarch64.rpm) |
@@ -157,6 +161,7 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `plpgsql_check_18` | `2.12.1` | [el8.x86_64](/os/el8.x86_64) | pgdg | 142.8 KiB | [plpgsql_check_18-2.12.1-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-x86_64/plpgsql_check_18-2.12.1-1PGDG.rhel8.10.x86_64.rpm) |
 | `plpgsql_check_18` | `2.11.3` | [el8.x86_64](/os/el8.x86_64) | pgdg | 140.9 KiB | [plpgsql_check_18-2.11.3-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-x86_64/plpgsql_check_18-2.11.3-1PGDG.rhel8.10.x86_64.rpm) |
 | `plpgsql_check_18` | `2.11.1` | [el8.x86_64](/os/el8.x86_64) | pgdg | 139.9 KiB | [plpgsql_check_18-2.11.1-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-x86_64/plpgsql_check_18-2.11.1-1PGDG.rhel8.10.x86_64.rpm) |
 | `plpgsql_check_18` | `2.11.0` | [el8.x86_64](/os/el8.x86_64) | pgdg | 139.3 KiB | [plpgsql_check_18-2.11.0-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-x86_64/plpgsql_check_18-2.11.0-1PGDG.rhel8.10.x86_64.rpm) |
@@ -180,6 +185,7 @@ page_width: full
 | `plpgsql_check_18` | `2.8.4` | [el8.x86_64](/os/el8.x86_64) | pgdg | 113.9 KiB | [plpgsql_check_18-2.8.4-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-x86_64/plpgsql_check_18-2.8.4-1PGDG.rhel8.10.x86_64.rpm) |
 | `plpgsql_check_18` | `2.8.3` | [el8.x86_64](/os/el8.x86_64) | pgdg | 113.8 KiB | [plpgsql_check_18-2.8.3-1PGDG.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-x86_64/plpgsql_check_18-2.8.3-1PGDG.rhel8.x86_64.rpm) |
 | `plpgsql_check_18` | `2.8.2` | [el8.x86_64](/os/el8.x86_64) | pgdg | 113.0 KiB | [plpgsql_check_18-2.8.2-1PGDG.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-x86_64/plpgsql_check_18-2.8.2-1PGDG.rhel8.x86_64.rpm) |
+| `plpgsql_check_18` | `2.12.1` | [el8.aarch64](/os/el8.aarch64) | pgdg | 132.5 KiB | [plpgsql_check_18-2.12.1-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-aarch64/plpgsql_check_18-2.12.1-1PGDG.rhel8.10.aarch64.rpm) |
 | `plpgsql_check_18` | `2.11.3` | [el8.aarch64](/os/el8.aarch64) | pgdg | 130.9 KiB | [plpgsql_check_18-2.11.3-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-aarch64/plpgsql_check_18-2.11.3-1PGDG.rhel8.10.aarch64.rpm) |
 | `plpgsql_check_18` | `2.11.1` | [el8.aarch64](/os/el8.aarch64) | pgdg | 129.8 KiB | [plpgsql_check_18-2.11.1-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-aarch64/plpgsql_check_18-2.11.1-1PGDG.rhel8.10.aarch64.rpm) |
 | `plpgsql_check_18` | `2.11.0` | [el8.aarch64](/os/el8.aarch64) | pgdg | 129.2 KiB | [plpgsql_check_18-2.11.0-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-aarch64/plpgsql_check_18-2.11.0-1PGDG.rhel8.10.aarch64.rpm) |
@@ -204,6 +210,7 @@ page_width: full
 | `plpgsql_check_18` | `2.8.4` | [el8.aarch64](/os/el8.aarch64) | pgdg | 105.4 KiB | [plpgsql_check_18-2.8.4-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-aarch64/plpgsql_check_18-2.8.4-1PGDG.rhel8.10.aarch64.rpm) |
 | `plpgsql_check_18` | `2.8.3` | [el8.aarch64](/os/el8.aarch64) | pgdg | 105.2 KiB | [plpgsql_check_18-2.8.3-1PGDG.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-aarch64/plpgsql_check_18-2.8.3-1PGDG.rhel8.aarch64.rpm) |
 | `plpgsql_check_18` | `2.8.2` | [el8.aarch64](/os/el8.aarch64) | pgdg | 104.4 KiB | [plpgsql_check_18-2.8.2-1PGDG.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-aarch64/plpgsql_check_18-2.8.2-1PGDG.rhel8.aarch64.rpm) |
+| `plpgsql_check_18` | `2.12.1` | [el9.x86_64](/os/el9.x86_64) | pgdg | 137.3 KiB | [plpgsql_check_18-2.12.1-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-x86_64/plpgsql_check_18-2.12.1-1PGDG.rhel9.9.x86_64.rpm) |
 | `plpgsql_check_18` | `2.11.3` | [el9.x86_64](/os/el9.x86_64) | pgdg | 135.8 KiB | [plpgsql_check_18-2.11.3-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-x86_64/plpgsql_check_18-2.11.3-1PGDG.rhel9.9.x86_64.rpm) |
 | `plpgsql_check_18` | `2.11.3` | [el9.x86_64](/os/el9.x86_64) | pgdg | 135.6 KiB | [plpgsql_check_18-2.11.3-1PGDG.rhel9.8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-x86_64/plpgsql_check_18-2.11.3-1PGDG.rhel9.8.x86_64.rpm) |
 | `plpgsql_check_18` | `2.11.3` | [el9.x86_64](/os/el9.x86_64) | pgdg | 135.5 KiB | [plpgsql_check_18-2.11.3-1PGDG.rhel9.7.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-x86_64/plpgsql_check_18-2.11.3-1PGDG.rhel9.7.x86_64.rpm) |
@@ -255,6 +262,7 @@ page_width: full
 | `plpgsql_check_18` | `2.8.4` | [el9.x86_64](/os/el9.x86_64) | pgdg | 108.8 KiB | [plpgsql_check_18-2.8.4-1PGDG.rhel9.6.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-x86_64/plpgsql_check_18-2.8.4-1PGDG.rhel9.6.x86_64.rpm) |
 | `plpgsql_check_18` | `2.8.3` | [el9.x86_64](/os/el9.x86_64) | pgdg | 109.0 KiB | [plpgsql_check_18-2.8.3-1PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-x86_64/plpgsql_check_18-2.8.3-1PGDG.rhel9.x86_64.rpm) |
 | `plpgsql_check_18` | `2.8.2` | [el9.x86_64](/os/el9.x86_64) | pgdg | 108.6 KiB | [plpgsql_check_18-2.8.2-1PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-x86_64/plpgsql_check_18-2.8.2-1PGDG.rhel9.x86_64.rpm) |
+| `plpgsql_check_18` | `2.12.1` | [el9.aarch64](/os/el9.aarch64) | pgdg | 131.7 KiB | [plpgsql_check_18-2.12.1-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-aarch64/plpgsql_check_18-2.12.1-1PGDG.rhel9.9.aarch64.rpm) |
 | `plpgsql_check_18` | `2.11.3` | [el9.aarch64](/os/el9.aarch64) | pgdg | 130.0 KiB | [plpgsql_check_18-2.11.3-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-aarch64/plpgsql_check_18-2.11.3-1PGDG.rhel9.9.aarch64.rpm) |
 | `plpgsql_check_18` | `2.11.3` | [el9.aarch64](/os/el9.aarch64) | pgdg | 129.9 KiB | [plpgsql_check_18-2.11.3-1PGDG.rhel9.8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-aarch64/plpgsql_check_18-2.11.3-1PGDG.rhel9.8.aarch64.rpm) |
 | `plpgsql_check_18` | `2.11.3` | [el9.aarch64](/os/el9.aarch64) | pgdg | 129.9 KiB | [plpgsql_check_18-2.11.3-1PGDG.rhel9.7.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-aarch64/plpgsql_check_18-2.11.3-1PGDG.rhel9.7.aarch64.rpm) |
@@ -306,6 +314,7 @@ page_width: full
 | `plpgsql_check_18` | `2.8.4` | [el9.aarch64](/os/el9.aarch64) | pgdg | 103.8 KiB | [plpgsql_check_18-2.8.4-1PGDG.rhel9.6.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-aarch64/plpgsql_check_18-2.8.4-1PGDG.rhel9.6.aarch64.rpm) |
 | `plpgsql_check_18` | `2.8.3` | [el9.aarch64](/os/el9.aarch64) | pgdg | 103.7 KiB | [plpgsql_check_18-2.8.3-1PGDG.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-aarch64/plpgsql_check_18-2.8.3-1PGDG.rhel9.aarch64.rpm) |
 | `plpgsql_check_18` | `2.8.2` | [el9.aarch64](/os/el9.aarch64) | pgdg | 103.5 KiB | [plpgsql_check_18-2.8.2-1PGDG.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-aarch64/plpgsql_check_18-2.8.2-1PGDG.rhel9.aarch64.rpm) |
+| `plpgsql_check_18` | `2.12.1` | [el10.x86_64](/os/el10.x86_64) | pgdg | 139.9 KiB | [plpgsql_check_18-2.12.1-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-x86_64/plpgsql_check_18-2.12.1-1PGDG.rhel10.3.x86_64.rpm) |
 | `plpgsql_check_18` | `2.11.3` | [el10.x86_64](/os/el10.x86_64) | pgdg | 137.9 KiB | [plpgsql_check_18-2.11.3-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-x86_64/plpgsql_check_18-2.11.3-1PGDG.rhel10.3.x86_64.rpm) |
 | `plpgsql_check_18` | `2.11.3` | [el10.x86_64](/os/el10.x86_64) | pgdg | 138.0 KiB | [plpgsql_check_18-2.11.3-1PGDG.rhel10.2.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-x86_64/plpgsql_check_18-2.11.3-1PGDG.rhel10.2.x86_64.rpm) |
 | `plpgsql_check_18` | `2.11.3` | [el10.x86_64](/os/el10.x86_64) | pgdg | 137.9 KiB | [plpgsql_check_18-2.11.3-1PGDG.rhel10.1.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-x86_64/plpgsql_check_18-2.11.3-1PGDG.rhel10.1.x86_64.rpm) |
@@ -357,6 +366,7 @@ page_width: full
 | `plpgsql_check_18` | `2.8.4` | [el10.x86_64](/os/el10.x86_64) | pgdg | 111.4 KiB | [plpgsql_check_18-2.8.4-1PGDGrhel10.0.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-x86_64/plpgsql_check_18-2.8.4-1PGDGrhel10.0.x86_64.rpm) |
 | `plpgsql_check_18` | `2.8.3` | [el10.x86_64](/os/el10.x86_64) | pgdg | 111.5 KiB | [plpgsql_check_18-2.8.3-1PGDG.rhel10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-x86_64/plpgsql_check_18-2.8.3-1PGDG.rhel10.x86_64.rpm) |
 | `plpgsql_check_18` | `2.8.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 111.2 KiB | [plpgsql_check_18-2.8.2-1PGDG.rhel10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-x86_64/plpgsql_check_18-2.8.2-1PGDG.rhel10.x86_64.rpm) |
+| `plpgsql_check_18` | `2.12.1` | [el10.aarch64](/os/el10.aarch64) | pgdg | 133.7 KiB | [plpgsql_check_18-2.12.1-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-aarch64/plpgsql_check_18-2.12.1-1PGDG.rhel10.3.aarch64.rpm) |
 | `plpgsql_check_18` | `2.11.3` | [el10.aarch64](/os/el10.aarch64) | pgdg | 131.7 KiB | [plpgsql_check_18-2.11.3-1PGDG.rhel10.2.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-aarch64/plpgsql_check_18-2.11.3-1PGDG.rhel10.2.aarch64.rpm) |
 | `plpgsql_check_18` | `2.11.3` | [el10.aarch64](/os/el10.aarch64) | pgdg | 131.8 KiB | [plpgsql_check_18-2.11.3-1PGDG.rhel10.1.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-aarch64/plpgsql_check_18-2.11.3-1PGDG.rhel10.1.aarch64.rpm) |
 | `plpgsql_check_18` | `2.11.1` | [el10.aarch64](/os/el10.aarch64) | pgdg | 130.6 KiB | [plpgsql_check_18-2.11.1-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-aarch64/plpgsql_check_18-2.11.1-1PGDG.rhel10.3.aarch64.rpm) |
@@ -453,6 +463,7 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `plpgsql_check_17` | `2.12.1` | [el8.x86_64](/os/el8.x86_64) | pgdg | 142.6 KiB | [plpgsql_check_17-2.12.1-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-x86_64/plpgsql_check_17-2.12.1-1PGDG.rhel8.10.x86_64.rpm) |
 | `plpgsql_check_17` | `2.11.3` | [el8.x86_64](/os/el8.x86_64) | pgdg | 140.9 KiB | [plpgsql_check_17-2.11.3-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-x86_64/plpgsql_check_17-2.11.3-1PGDG.rhel8.10.x86_64.rpm) |
 | `plpgsql_check_17` | `2.11.1` | [el8.x86_64](/os/el8.x86_64) | pgdg | 139.9 KiB | [plpgsql_check_17-2.11.1-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-x86_64/plpgsql_check_17-2.11.1-1PGDG.rhel8.10.x86_64.rpm) |
 | `plpgsql_check_17` | `2.11.0` | [el8.x86_64](/os/el8.x86_64) | pgdg | 139.2 KiB | [plpgsql_check_17-2.11.0-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-x86_64/plpgsql_check_17-2.11.0-1PGDG.rhel8.10.x86_64.rpm) |
@@ -481,6 +492,7 @@ page_width: full
 | `plpgsql_check_17` | `2.7.14` | [el8.x86_64](/os/el8.x86_64) | pgdg | 105.4 KiB | [plpgsql_check_17-2.7.14-1PGDG.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-x86_64/plpgsql_check_17-2.7.14-1PGDG.rhel8.x86_64.rpm) |
 | `plpgsql_check_17` | `2.7.12` | [el8.x86_64](/os/el8.x86_64) | pgdg | 105.1 KiB | [plpgsql_check_17-2.7.12-1PGDG.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-x86_64/plpgsql_check_17-2.7.12-1PGDG.rhel8.x86_64.rpm) |
 | `plpgsql_check_17` | `2.7.11` | [el8.x86_64](/os/el8.x86_64) | pgdg | 105.0 KiB | [plpgsql_check_17-2.7.11-1PGDG.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-x86_64/plpgsql_check_17-2.7.11-1PGDG.rhel8.x86_64.rpm) |
+| `plpgsql_check_17` | `2.12.1` | [el8.aarch64](/os/el8.aarch64) | pgdg | 132.3 KiB | [plpgsql_check_17-2.12.1-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-aarch64/plpgsql_check_17-2.12.1-1PGDG.rhel8.10.aarch64.rpm) |
 | `plpgsql_check_17` | `2.11.3` | [el8.aarch64](/os/el8.aarch64) | pgdg | 130.8 KiB | [plpgsql_check_17-2.11.3-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-aarch64/plpgsql_check_17-2.11.3-1PGDG.rhel8.10.aarch64.rpm) |
 | `plpgsql_check_17` | `2.11.1` | [el8.aarch64](/os/el8.aarch64) | pgdg | 129.7 KiB | [plpgsql_check_17-2.11.1-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-aarch64/plpgsql_check_17-2.11.1-1PGDG.rhel8.10.aarch64.rpm) |
 | `plpgsql_check_17` | `2.11.0` | [el8.aarch64](/os/el8.aarch64) | pgdg | 129.0 KiB | [plpgsql_check_17-2.11.0-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-aarch64/plpgsql_check_17-2.11.0-1PGDG.rhel8.10.aarch64.rpm) |
@@ -510,6 +522,7 @@ page_width: full
 | `plpgsql_check_17` | `2.7.14` | [el8.aarch64](/os/el8.aarch64) | pgdg | 97.7 KiB | [plpgsql_check_17-2.7.14-1PGDG.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-aarch64/plpgsql_check_17-2.7.14-1PGDG.rhel8.aarch64.rpm) |
 | `plpgsql_check_17` | `2.7.12` | [el8.aarch64](/os/el8.aarch64) | pgdg | 97.4 KiB | [plpgsql_check_17-2.7.12-1PGDG.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-aarch64/plpgsql_check_17-2.7.12-1PGDG.rhel8.aarch64.rpm) |
 | `plpgsql_check_17` | `2.7.11` | [el8.aarch64](/os/el8.aarch64) | pgdg | 97.2 KiB | [plpgsql_check_17-2.7.11-1PGDG.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-aarch64/plpgsql_check_17-2.7.11-1PGDG.rhel8.aarch64.rpm) |
+| `plpgsql_check_17` | `2.12.1` | [el9.x86_64](/os/el9.x86_64) | pgdg | 137.4 KiB | [plpgsql_check_17-2.12.1-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-x86_64/plpgsql_check_17-2.12.1-1PGDG.rhel9.9.x86_64.rpm) |
 | `plpgsql_check_17` | `2.11.3` | [el9.x86_64](/os/el9.x86_64) | pgdg | 135.8 KiB | [plpgsql_check_17-2.11.3-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-x86_64/plpgsql_check_17-2.11.3-1PGDG.rhel9.9.x86_64.rpm) |
 | `plpgsql_check_17` | `2.11.3` | [el9.x86_64](/os/el9.x86_64) | pgdg | 135.7 KiB | [plpgsql_check_17-2.11.3-1PGDG.rhel9.8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-x86_64/plpgsql_check_17-2.11.3-1PGDG.rhel9.8.x86_64.rpm) |
 | `plpgsql_check_17` | `2.11.3` | [el9.x86_64](/os/el9.x86_64) | pgdg | 135.8 KiB | [plpgsql_check_17-2.11.3-1PGDG.rhel9.7.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-x86_64/plpgsql_check_17-2.11.3-1PGDG.rhel9.7.x86_64.rpm) |
@@ -566,6 +579,7 @@ page_width: full
 | `plpgsql_check_17` | `2.7.14` | [el9.x86_64](/os/el9.x86_64) | pgdg | 102.9 KiB | [plpgsql_check_17-2.7.14-1PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-x86_64/plpgsql_check_17-2.7.14-1PGDG.rhel9.x86_64.rpm) |
 | `plpgsql_check_17` | `2.7.12` | [el9.x86_64](/os/el9.x86_64) | pgdg | 103.1 KiB | [plpgsql_check_17-2.7.12-1PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-x86_64/plpgsql_check_17-2.7.12-1PGDG.rhel9.x86_64.rpm) |
 | `plpgsql_check_17` | `2.7.11` | [el9.x86_64](/os/el9.x86_64) | pgdg | 103.0 KiB | [plpgsql_check_17-2.7.11-1PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-x86_64/plpgsql_check_17-2.7.11-1PGDG.rhel9.x86_64.rpm) |
+| `plpgsql_check_17` | `2.12.1` | [el9.aarch64](/os/el9.aarch64) | pgdg | 131.6 KiB | [plpgsql_check_17-2.12.1-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-aarch64/plpgsql_check_17-2.12.1-1PGDG.rhel9.9.aarch64.rpm) |
 | `plpgsql_check_17` | `2.11.3` | [el9.aarch64](/os/el9.aarch64) | pgdg | 129.7 KiB | [plpgsql_check_17-2.11.3-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-aarch64/plpgsql_check_17-2.11.3-1PGDG.rhel9.9.aarch64.rpm) |
 | `plpgsql_check_17` | `2.11.3` | [el9.aarch64](/os/el9.aarch64) | pgdg | 129.8 KiB | [plpgsql_check_17-2.11.3-1PGDG.rhel9.8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-aarch64/plpgsql_check_17-2.11.3-1PGDG.rhel9.8.aarch64.rpm) |
 | `plpgsql_check_17` | `2.11.3` | [el9.aarch64](/os/el9.aarch64) | pgdg | 129.9 KiB | [plpgsql_check_17-2.11.3-1PGDG.rhel9.7.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-aarch64/plpgsql_check_17-2.11.3-1PGDG.rhel9.7.aarch64.rpm) |
@@ -622,6 +636,7 @@ page_width: full
 | `plpgsql_check_17` | `2.7.14` | [el9.aarch64](/os/el9.aarch64) | pgdg | 98.2 KiB | [plpgsql_check_17-2.7.14-1PGDG.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-aarch64/plpgsql_check_17-2.7.14-1PGDG.rhel9.aarch64.rpm) |
 | `plpgsql_check_17` | `2.7.12` | [el9.aarch64](/os/el9.aarch64) | pgdg | 98.3 KiB | [plpgsql_check_17-2.7.12-1PGDG.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-aarch64/plpgsql_check_17-2.7.12-1PGDG.rhel9.aarch64.rpm) |
 | `plpgsql_check_17` | `2.7.11` | [el9.aarch64](/os/el9.aarch64) | pgdg | 98.3 KiB | [plpgsql_check_17-2.7.11-1PGDG.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-aarch64/plpgsql_check_17-2.7.11-1PGDG.rhel9.aarch64.rpm) |
+| `plpgsql_check_17` | `2.12.1` | [el10.x86_64](/os/el10.x86_64) | pgdg | 140.5 KiB | [plpgsql_check_17-2.12.1-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-x86_64/plpgsql_check_17-2.12.1-1PGDG.rhel10.3.x86_64.rpm) |
 | `plpgsql_check_17` | `2.11.3` | [el10.x86_64](/os/el10.x86_64) | pgdg | 138.0 KiB | [plpgsql_check_17-2.11.3-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-x86_64/plpgsql_check_17-2.11.3-1PGDG.rhel10.3.x86_64.rpm) |
 | `plpgsql_check_17` | `2.11.3` | [el10.x86_64](/os/el10.x86_64) | pgdg | 138.6 KiB | [plpgsql_check_17-2.11.3-1PGDG.rhel10.2.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-x86_64/plpgsql_check_17-2.11.3-1PGDG.rhel10.2.x86_64.rpm) |
 | `plpgsql_check_17` | `2.11.3` | [el10.x86_64](/os/el10.x86_64) | pgdg | 138.0 KiB | [plpgsql_check_17-2.11.3-1PGDG.rhel10.1.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-x86_64/plpgsql_check_17-2.11.3-1PGDG.rhel10.1.x86_64.rpm) |
@@ -674,6 +689,7 @@ page_width: full
 | `plpgsql_check_17` | `2.8.3` | [el10.x86_64](/os/el10.x86_64) | pgdg | 111.6 KiB | [plpgsql_check_17-2.8.3-1PGDG.rhel10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-x86_64/plpgsql_check_17-2.8.3-1PGDG.rhel10.x86_64.rpm) |
 | `plpgsql_check_17` | `2.8.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 111.5 KiB | [plpgsql_check_17-2.8.2-1PGDG.rhel10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-x86_64/plpgsql_check_17-2.8.2-1PGDG.rhel10.x86_64.rpm) |
 | `plpgsql_check_17` | `2.8.1` | [el10.x86_64](/os/el10.x86_64) | pgdg | 110.4 KiB | [plpgsql_check_17-2.8.1-1PGDG.rhel10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-x86_64/plpgsql_check_17-2.8.1-1PGDG.rhel10.x86_64.rpm) |
+| `plpgsql_check_17` | `2.12.1` | [el10.aarch64](/os/el10.aarch64) | pgdg | 133.6 KiB | [plpgsql_check_17-2.12.1-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-aarch64/plpgsql_check_17-2.12.1-1PGDG.rhel10.3.aarch64.rpm) |
 | `plpgsql_check_17` | `2.11.3` | [el10.aarch64](/os/el10.aarch64) | pgdg | 131.4 KiB | [plpgsql_check_17-2.11.3-1PGDG.rhel10.2.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-aarch64/plpgsql_check_17-2.11.3-1PGDG.rhel10.2.aarch64.rpm) |
 | `plpgsql_check_17` | `2.11.3` | [el10.aarch64](/os/el10.aarch64) | pgdg | 131.4 KiB | [plpgsql_check_17-2.11.3-1PGDG.rhel10.1.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-aarch64/plpgsql_check_17-2.11.3-1PGDG.rhel10.1.aarch64.rpm) |
 | `plpgsql_check_17` | `2.11.1` | [el10.aarch64](/os/el10.aarch64) | pgdg | 130.4 KiB | [plpgsql_check_17-2.11.1-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-aarch64/plpgsql_check_17-2.11.1-1PGDG.rhel10.3.aarch64.rpm) |
@@ -771,6 +787,7 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `plpgsql_check_16` | `2.12.1` | [el8.x86_64](/os/el8.x86_64) | pgdg | 142.6 KiB | [plpgsql_check_16-2.12.1-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-x86_64/plpgsql_check_16-2.12.1-1PGDG.rhel8.10.x86_64.rpm) |
 | `plpgsql_check_16` | `2.11.3` | [el8.x86_64](/os/el8.x86_64) | pgdg | 140.9 KiB | [plpgsql_check_16-2.11.3-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-x86_64/plpgsql_check_16-2.11.3-1PGDG.rhel8.10.x86_64.rpm) |
 | `plpgsql_check_16` | `2.11.1` | [el8.x86_64](/os/el8.x86_64) | pgdg | 139.7 KiB | [plpgsql_check_16-2.11.1-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-x86_64/plpgsql_check_16-2.11.1-1PGDG.rhel8.10.x86_64.rpm) |
 | `plpgsql_check_16` | `2.11.0` | [el8.x86_64](/os/el8.x86_64) | pgdg | 139.1 KiB | [plpgsql_check_16-2.11.0-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-x86_64/plpgsql_check_16-2.11.0-1PGDG.rhel8.10.x86_64.rpm) |
@@ -813,6 +830,7 @@ page_width: full
 | `plpgsql_check_16` | `2.5.4` | [el8.x86_64](/os/el8.x86_64) | pgdg | 100.6 KiB | [plpgsql_check_16-2.5.4-1PGDG.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-x86_64/plpgsql_check_16-2.5.4-1PGDG.rhel8.x86_64.rpm) |
 | `plpgsql_check_16` | `2.5.1` | [el8.x86_64](/os/el8.x86_64) | pgdg | 100.3 KiB | [plpgsql_check_16-2.5.1-1PGDG.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-x86_64/plpgsql_check_16-2.5.1-1PGDG.rhel8.x86_64.rpm) |
 | `plpgsql_check_16` | `2.5.0` | [el8.x86_64](/os/el8.x86_64) | pgdg | 100.2 KiB | [plpgsql_check_16-2.5.0-1PGDG.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-x86_64/plpgsql_check_16-2.5.0-1PGDG.rhel8.x86_64.rpm) |
+| `plpgsql_check_16` | `2.12.1` | [el8.aarch64](/os/el8.aarch64) | pgdg | 132.2 KiB | [plpgsql_check_16-2.12.1-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-aarch64/plpgsql_check_16-2.12.1-1PGDG.rhel8.10.aarch64.rpm) |
 | `plpgsql_check_16` | `2.11.3` | [el8.aarch64](/os/el8.aarch64) | pgdg | 130.7 KiB | [plpgsql_check_16-2.11.3-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-aarch64/plpgsql_check_16-2.11.3-1PGDG.rhel8.10.aarch64.rpm) |
 | `plpgsql_check_16` | `2.11.1` | [el8.aarch64](/os/el8.aarch64) | pgdg | 129.7 KiB | [plpgsql_check_16-2.11.1-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-aarch64/plpgsql_check_16-2.11.1-1PGDG.rhel8.10.aarch64.rpm) |
 | `plpgsql_check_16` | `2.11.0` | [el8.aarch64](/os/el8.aarch64) | pgdg | 129.0 KiB | [plpgsql_check_16-2.11.0-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-aarch64/plpgsql_check_16-2.11.0-1PGDG.rhel8.10.aarch64.rpm) |
@@ -856,6 +874,7 @@ page_width: full
 | `plpgsql_check_16` | `2.5.4` | [el8.aarch64](/os/el8.aarch64) | pgdg | 93.4 KiB | [plpgsql_check_16-2.5.4-1PGDG.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-aarch64/plpgsql_check_16-2.5.4-1PGDG.rhel8.aarch64.rpm) |
 | `plpgsql_check_16` | `2.5.1` | [el8.aarch64](/os/el8.aarch64) | pgdg | 93.1 KiB | [plpgsql_check_16-2.5.1-1PGDG.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-aarch64/plpgsql_check_16-2.5.1-1PGDG.rhel8.aarch64.rpm) |
 | `plpgsql_check_16` | `2.5.0` | [el8.aarch64](/os/el8.aarch64) | pgdg | 93.0 KiB | [plpgsql_check_16-2.5.0-1PGDG.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-aarch64/plpgsql_check_16-2.5.0-1PGDG.rhel8.aarch64.rpm) |
+| `plpgsql_check_16` | `2.12.1` | [el9.x86_64](/os/el9.x86_64) | pgdg | 137.9 KiB | [plpgsql_check_16-2.12.1-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-x86_64/plpgsql_check_16-2.12.1-1PGDG.rhel9.9.x86_64.rpm) |
 | `plpgsql_check_16` | `2.11.3` | [el9.x86_64](/os/el9.x86_64) | pgdg | 135.6 KiB | [plpgsql_check_16-2.11.3-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-x86_64/plpgsql_check_16-2.11.3-1PGDG.rhel9.9.x86_64.rpm) |
 | `plpgsql_check_16` | `2.11.3` | [el9.x86_64](/os/el9.x86_64) | pgdg | 135.2 KiB | [plpgsql_check_16-2.11.3-1PGDG.rhel9.8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-x86_64/plpgsql_check_16-2.11.3-1PGDG.rhel9.8.x86_64.rpm) |
 | `plpgsql_check_16` | `2.11.3` | [el9.x86_64](/os/el9.x86_64) | pgdg | 135.6 KiB | [plpgsql_check_16-2.11.3-1PGDG.rhel9.7.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-x86_64/plpgsql_check_16-2.11.3-1PGDG.rhel9.7.x86_64.rpm) |
@@ -926,6 +945,7 @@ page_width: full
 | `plpgsql_check_16` | `2.5.4` | [el9.x86_64](/os/el9.x86_64) | pgdg | 99.8 KiB | [plpgsql_check_16-2.5.4-1PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-x86_64/plpgsql_check_16-2.5.4-1PGDG.rhel9.x86_64.rpm) |
 | `plpgsql_check_16` | `2.5.1` | [el9.x86_64](/os/el9.x86_64) | pgdg | 99.5 KiB | [plpgsql_check_16-2.5.1-1PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-x86_64/plpgsql_check_16-2.5.1-1PGDG.rhel9.x86_64.rpm) |
 | `plpgsql_check_16` | `2.5.0` | [el9.x86_64](/os/el9.x86_64) | pgdg | 99.4 KiB | [plpgsql_check_16-2.5.0-1PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-x86_64/plpgsql_check_16-2.5.0-1PGDG.rhel9.x86_64.rpm) |
+| `plpgsql_check_16` | `2.12.1` | [el9.aarch64](/os/el9.aarch64) | pgdg | 131.6 KiB | [plpgsql_check_16-2.12.1-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-aarch64/plpgsql_check_16-2.12.1-1PGDG.rhel9.9.aarch64.rpm) |
 | `plpgsql_check_16` | `2.11.3` | [el9.aarch64](/os/el9.aarch64) | pgdg | 129.8 KiB | [plpgsql_check_16-2.11.3-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-aarch64/plpgsql_check_16-2.11.3-1PGDG.rhel9.9.aarch64.rpm) |
 | `plpgsql_check_16` | `2.11.3` | [el9.aarch64](/os/el9.aarch64) | pgdg | 129.8 KiB | [plpgsql_check_16-2.11.3-1PGDG.rhel9.8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-aarch64/plpgsql_check_16-2.11.3-1PGDG.rhel9.8.aarch64.rpm) |
 | `plpgsql_check_16` | `2.11.3` | [el9.aarch64](/os/el9.aarch64) | pgdg | 129.7 KiB | [plpgsql_check_16-2.11.3-1PGDG.rhel9.7.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-aarch64/plpgsql_check_16-2.11.3-1PGDG.rhel9.7.aarch64.rpm) |
@@ -996,6 +1016,7 @@ page_width: full
 | `plpgsql_check_16` | `2.5.4` | [el9.aarch64](/os/el9.aarch64) | pgdg | 95.1 KiB | [plpgsql_check_16-2.5.4-1PGDG.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-aarch64/plpgsql_check_16-2.5.4-1PGDG.rhel9.aarch64.rpm) |
 | `plpgsql_check_16` | `2.5.1` | [el9.aarch64](/os/el9.aarch64) | pgdg | 94.8 KiB | [plpgsql_check_16-2.5.1-1PGDG.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-aarch64/plpgsql_check_16-2.5.1-1PGDG.rhel9.aarch64.rpm) |
 | `plpgsql_check_16` | `2.5.0` | [el9.aarch64](/os/el9.aarch64) | pgdg | 94.7 KiB | [plpgsql_check_16-2.5.0-1PGDG.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-aarch64/plpgsql_check_16-2.5.0-1PGDG.rhel9.aarch64.rpm) |
+| `plpgsql_check_16` | `2.12.1` | [el10.x86_64](/os/el10.x86_64) | pgdg | 140.5 KiB | [plpgsql_check_16-2.12.1-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-x86_64/plpgsql_check_16-2.12.1-1PGDG.rhel10.3.x86_64.rpm) |
 | `plpgsql_check_16` | `2.11.3` | [el10.x86_64](/os/el10.x86_64) | pgdg | 138.8 KiB | [plpgsql_check_16-2.11.3-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-x86_64/plpgsql_check_16-2.11.3-1PGDG.rhel10.3.x86_64.rpm) |
 | `plpgsql_check_16` | `2.11.3` | [el10.x86_64](/os/el10.x86_64) | pgdg | 138.8 KiB | [plpgsql_check_16-2.11.3-1PGDG.rhel10.2.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-x86_64/plpgsql_check_16-2.11.3-1PGDG.rhel10.2.x86_64.rpm) |
 | `plpgsql_check_16` | `2.11.3` | [el10.x86_64](/os/el10.x86_64) | pgdg | 138.5 KiB | [plpgsql_check_16-2.11.3-1PGDG.rhel10.1.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-x86_64/plpgsql_check_16-2.11.3-1PGDG.rhel10.1.x86_64.rpm) |
@@ -1048,6 +1069,7 @@ page_width: full
 | `plpgsql_check_16` | `2.8.3` | [el10.x86_64](/os/el10.x86_64) | pgdg | 111.6 KiB | [plpgsql_check_16-2.8.3-1PGDG.rhel10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-x86_64/plpgsql_check_16-2.8.3-1PGDG.rhel10.x86_64.rpm) |
 | `plpgsql_check_16` | `2.8.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 111.6 KiB | [plpgsql_check_16-2.8.2-1PGDG.rhel10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-x86_64/plpgsql_check_16-2.8.2-1PGDG.rhel10.x86_64.rpm) |
 | `plpgsql_check_16` | `2.8.1` | [el10.x86_64](/os/el10.x86_64) | pgdg | 110.4 KiB | [plpgsql_check_16-2.8.1-1PGDG.rhel10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-x86_64/plpgsql_check_16-2.8.1-1PGDG.rhel10.x86_64.rpm) |
+| `plpgsql_check_16` | `2.12.1` | [el10.aarch64](/os/el10.aarch64) | pgdg | 133.7 KiB | [plpgsql_check_16-2.12.1-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-aarch64/plpgsql_check_16-2.12.1-1PGDG.rhel10.3.aarch64.rpm) |
 | `plpgsql_check_16` | `2.11.3` | [el10.aarch64](/os/el10.aarch64) | pgdg | 131.5 KiB | [plpgsql_check_16-2.11.3-1PGDG.rhel10.2.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-aarch64/plpgsql_check_16-2.11.3-1PGDG.rhel10.2.aarch64.rpm) |
 | `plpgsql_check_16` | `2.11.3` | [el10.aarch64](/os/el10.aarch64) | pgdg | 131.5 KiB | [plpgsql_check_16-2.11.3-1PGDG.rhel10.1.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-aarch64/plpgsql_check_16-2.11.3-1PGDG.rhel10.1.aarch64.rpm) |
 | `plpgsql_check_16` | `2.11.1` | [el10.aarch64](/os/el10.aarch64) | pgdg | 130.4 KiB | [plpgsql_check_16-2.11.1-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-aarch64/plpgsql_check_16-2.11.1-1PGDG.rhel10.3.aarch64.rpm) |
@@ -1145,6 +1167,7 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `plpgsql_check_15` | `2.12.1` | [el8.x86_64](/os/el8.x86_64) | pgdg | 142.4 KiB | [plpgsql_check_15-2.12.1-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-x86_64/plpgsql_check_15-2.12.1-1PGDG.rhel8.10.x86_64.rpm) |
 | `plpgsql_check_15` | `2.11.3` | [el8.x86_64](/os/el8.x86_64) | pgdg | 140.6 KiB | [plpgsql_check_15-2.11.3-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-x86_64/plpgsql_check_15-2.11.3-1PGDG.rhel8.10.x86_64.rpm) |
 | `plpgsql_check_15` | `2.11.1` | [el8.x86_64](/os/el8.x86_64) | pgdg | 139.4 KiB | [plpgsql_check_15-2.11.1-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-x86_64/plpgsql_check_15-2.11.1-1PGDG.rhel8.10.x86_64.rpm) |
 | `plpgsql_check_15` | `2.11.0` | [el8.x86_64](/os/el8.x86_64) | pgdg | 139.0 KiB | [plpgsql_check_15-2.11.0-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-x86_64/plpgsql_check_15-2.11.0-1PGDG.rhel8.10.x86_64.rpm) |
@@ -1195,6 +1218,7 @@ page_width: full
 | `plpgsql_check_15` | `2.2.4` | [el8.x86_64](/os/el8.x86_64) | pgdg | 95.3 KiB | [plpgsql_check_15-2.2.4-1.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-x86_64/plpgsql_check_15-2.2.4-1.rhel8.x86_64.rpm) |
 | `plpgsql_check_15` | `2.2.3` | [el8.x86_64](/os/el8.x86_64) | pgdg | 95.3 KiB | [plpgsql_check_15-2.2.3-1.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-x86_64/plpgsql_check_15-2.2.3-1.rhel8.x86_64.rpm) |
 | `plpgsql_check_15` | `2.2.2` | [el8.x86_64](/os/el8.x86_64) | pgdg | 94.8 KiB | [plpgsql_check_15-2.2.2-1.rhel8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-x86_64/plpgsql_check_15-2.2.2-1.rhel8.x86_64.rpm) |
+| `plpgsql_check_15` | `2.12.1` | [el8.aarch64](/os/el8.aarch64) | pgdg | 132.1 KiB | [plpgsql_check_15-2.12.1-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-aarch64/plpgsql_check_15-2.12.1-1PGDG.rhel8.10.aarch64.rpm) |
 | `plpgsql_check_15` | `2.11.3` | [el8.aarch64](/os/el8.aarch64) | pgdg | 130.4 KiB | [plpgsql_check_15-2.11.3-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-aarch64/plpgsql_check_15-2.11.3-1PGDG.rhel8.10.aarch64.rpm) |
 | `plpgsql_check_15` | `2.11.1` | [el8.aarch64](/os/el8.aarch64) | pgdg | 129.3 KiB | [plpgsql_check_15-2.11.1-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-aarch64/plpgsql_check_15-2.11.1-1PGDG.rhel8.10.aarch64.rpm) |
 | `plpgsql_check_15` | `2.11.0` | [el8.aarch64](/os/el8.aarch64) | pgdg | 128.8 KiB | [plpgsql_check_15-2.11.0-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-aarch64/plpgsql_check_15-2.11.0-1PGDG.rhel8.10.aarch64.rpm) |
@@ -1245,6 +1269,7 @@ page_width: full
 | `plpgsql_check_15` | `2.2.5` | [el8.aarch64](/os/el8.aarch64) | pgdg | 88.8 KiB | [plpgsql_check_15-2.2.5-1.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-aarch64/plpgsql_check_15-2.2.5-1.rhel8.aarch64.rpm) |
 | `plpgsql_check_15` | `2.2.4` | [el8.aarch64](/os/el8.aarch64) | pgdg | 88.8 KiB | [plpgsql_check_15-2.2.4-1.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-aarch64/plpgsql_check_15-2.2.4-1.rhel8.aarch64.rpm) |
 | `plpgsql_check_15` | `2.2.3` | [el8.aarch64](/os/el8.aarch64) | pgdg | 88.7 KiB | [plpgsql_check_15-2.2.3-1.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-aarch64/plpgsql_check_15-2.2.3-1.rhel8.aarch64.rpm) |
+| `plpgsql_check_15` | `2.12.1` | [el9.x86_64](/os/el9.x86_64) | pgdg | 136.7 KiB | [plpgsql_check_15-2.12.1-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-x86_64/plpgsql_check_15-2.12.1-1PGDG.rhel9.9.x86_64.rpm) |
 | `plpgsql_check_15` | `2.11.3` | [el9.x86_64](/os/el9.x86_64) | pgdg | 135.3 KiB | [plpgsql_check_15-2.11.3-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-x86_64/plpgsql_check_15-2.11.3-1PGDG.rhel9.9.x86_64.rpm) |
 | `plpgsql_check_15` | `2.11.3` | [el9.x86_64](/os/el9.x86_64) | pgdg | 135.3 KiB | [plpgsql_check_15-2.11.3-1PGDG.rhel9.8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-x86_64/plpgsql_check_15-2.11.3-1PGDG.rhel9.8.x86_64.rpm) |
 | `plpgsql_check_15` | `2.11.3` | [el9.x86_64](/os/el9.x86_64) | pgdg | 135.3 KiB | [plpgsql_check_15-2.11.3-1PGDG.rhel9.7.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-x86_64/plpgsql_check_15-2.11.3-1PGDG.rhel9.7.x86_64.rpm) |
@@ -1323,6 +1348,7 @@ page_width: full
 | `plpgsql_check_15` | `2.2.4` | [el9.x86_64](/os/el9.x86_64) | pgdg | 95.4 KiB | [plpgsql_check_15-2.2.4-1.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-x86_64/plpgsql_check_15-2.2.4-1.rhel9.x86_64.rpm) |
 | `plpgsql_check_15` | `2.2.3` | [el9.x86_64](/os/el9.x86_64) | pgdg | 95.5 KiB | [plpgsql_check_15-2.2.3-1.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-x86_64/plpgsql_check_15-2.2.3-1.rhel9.x86_64.rpm) |
 | `plpgsql_check_15` | `2.2.2` | [el9.x86_64](/os/el9.x86_64) | pgdg | 94.9 KiB | [plpgsql_check_15-2.2.2-1.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-x86_64/plpgsql_check_15-2.2.2-1.rhel9.x86_64.rpm) |
+| `plpgsql_check_15` | `2.12.1` | [el9.aarch64](/os/el9.aarch64) | pgdg | 131.4 KiB | [plpgsql_check_15-2.12.1-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-aarch64/plpgsql_check_15-2.12.1-1PGDG.rhel9.9.aarch64.rpm) |
 | `plpgsql_check_15` | `2.11.3` | [el9.aarch64](/os/el9.aarch64) | pgdg | 129.6 KiB | [plpgsql_check_15-2.11.3-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-aarch64/plpgsql_check_15-2.11.3-1PGDG.rhel9.9.aarch64.rpm) |
 | `plpgsql_check_15` | `2.11.3` | [el9.aarch64](/os/el9.aarch64) | pgdg | 129.6 KiB | [plpgsql_check_15-2.11.3-1PGDG.rhel9.8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-aarch64/plpgsql_check_15-2.11.3-1PGDG.rhel9.8.aarch64.rpm) |
 | `plpgsql_check_15` | `2.11.3` | [el9.aarch64](/os/el9.aarch64) | pgdg | 129.7 KiB | [plpgsql_check_15-2.11.3-1PGDG.rhel9.7.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-aarch64/plpgsql_check_15-2.11.3-1PGDG.rhel9.7.aarch64.rpm) |
@@ -1400,6 +1426,7 @@ page_width: full
 | `plpgsql_check_15` | `2.2.5` | [el9.aarch64](/os/el9.aarch64) | pgdg | 91.2 KiB | [plpgsql_check_15-2.2.5-1.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-aarch64/plpgsql_check_15-2.2.5-1.rhel9.aarch64.rpm) |
 | `plpgsql_check_15` | `2.2.4` | [el9.aarch64](/os/el9.aarch64) | pgdg | 91.1 KiB | [plpgsql_check_15-2.2.4-1.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-aarch64/plpgsql_check_15-2.2.4-1.rhel9.aarch64.rpm) |
 | `plpgsql_check_15` | `2.2.3` | [el9.aarch64](/os/el9.aarch64) | pgdg | 91.0 KiB | [plpgsql_check_15-2.2.3-1.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-aarch64/plpgsql_check_15-2.2.3-1.rhel9.aarch64.rpm) |
+| `plpgsql_check_15` | `2.12.1` | [el10.x86_64](/os/el10.x86_64) | pgdg | 140.4 KiB | [plpgsql_check_15-2.12.1-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-x86_64/plpgsql_check_15-2.12.1-1PGDG.rhel10.3.x86_64.rpm) |
 | `plpgsql_check_15` | `2.11.3` | [el10.x86_64](/os/el10.x86_64) | pgdg | 138.0 KiB | [plpgsql_check_15-2.11.3-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-x86_64/plpgsql_check_15-2.11.3-1PGDG.rhel10.3.x86_64.rpm) |
 | `plpgsql_check_15` | `2.11.3` | [el10.x86_64](/os/el10.x86_64) | pgdg | 137.6 KiB | [plpgsql_check_15-2.11.3-1PGDG.rhel10.2.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-x86_64/plpgsql_check_15-2.11.3-1PGDG.rhel10.2.x86_64.rpm) |
 | `plpgsql_check_15` | `2.11.3` | [el10.x86_64](/os/el10.x86_64) | pgdg | 138.0 KiB | [plpgsql_check_15-2.11.3-1PGDG.rhel10.1.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-x86_64/plpgsql_check_15-2.11.3-1PGDG.rhel10.1.x86_64.rpm) |
@@ -1452,6 +1479,7 @@ page_width: full
 | `plpgsql_check_15` | `2.8.3` | [el10.x86_64](/os/el10.x86_64) | pgdg | 115.3 KiB | [plpgsql_check_15-2.8.3-1PGDG.rhel10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-x86_64/plpgsql_check_15-2.8.3-1PGDG.rhel10.x86_64.rpm) |
 | `plpgsql_check_15` | `2.8.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 114.8 KiB | [plpgsql_check_15-2.8.2-1PGDG.rhel10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-x86_64/plpgsql_check_15-2.8.2-1PGDG.rhel10.x86_64.rpm) |
 | `plpgsql_check_15` | `2.8.1` | [el10.x86_64](/os/el10.x86_64) | pgdg | 113.9 KiB | [plpgsql_check_15-2.8.1-1PGDG.rhel10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-x86_64/plpgsql_check_15-2.8.1-1PGDG.rhel10.x86_64.rpm) |
+| `plpgsql_check_15` | `2.12.1` | [el10.aarch64](/os/el10.aarch64) | pgdg | 133.3 KiB | [plpgsql_check_15-2.12.1-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-aarch64/plpgsql_check_15-2.12.1-1PGDG.rhel10.3.aarch64.rpm) |
 | `plpgsql_check_15` | `2.11.3` | [el10.aarch64](/os/el10.aarch64) | pgdg | 131.3 KiB | [plpgsql_check_15-2.11.3-1PGDG.rhel10.2.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-aarch64/plpgsql_check_15-2.11.3-1PGDG.rhel10.2.aarch64.rpm) |
 | `plpgsql_check_15` | `2.11.3` | [el10.aarch64](/os/el10.aarch64) | pgdg | 131.2 KiB | [plpgsql_check_15-2.11.3-1PGDG.rhel10.1.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-aarch64/plpgsql_check_15-2.11.3-1PGDG.rhel10.1.aarch64.rpm) |
 | `plpgsql_check_15` | `2.11.1` | [el10.aarch64](/os/el10.aarch64) | pgdg | 130.2 KiB | [plpgsql_check_15-2.11.1-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-aarch64/plpgsql_check_15-2.11.1-1PGDG.rhel10.3.aarch64.rpm) |
@@ -1550,7 +1578,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/okbob/plpgsql_check" title="Repository" icon="github" subtitle="github.com/okbob/plpgsql_check" />}}
-{{< card link="https://repo.pigsty.io/ext/src/plpgsql_check-2.11.3.tar.gz" title="Source file" icon="clipboard-list" subtitle="plpgsql_check-2.11.3.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/plpgsql_check-2.12.1.tar.gz" title="Source file" icon="clipboard-list" subtitle="plpgsql_check-2.12.1.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -1584,13 +1612,17 @@ pig install plpgsql_check -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION plpgsql_check CASCADE; -- requires plpgsql
+CREATE EXTENSION "plpgsql_check" CASCADE; -- requires plpgsql
 ```
 
 ## Usage
 
 Sources:
 
+- [README.md](https://api.pgxn.org/src/plpgsql_check/plpgsql_check-2.12.1/README.md)
+- [plpgsql_check.control](https://api.pgxn.org/src/plpgsql_check/plpgsql_check-2.12.1/plpgsql_check.control)
+- [plpgsql_check--2.12.sql](https://api.pgxn.org/src/plpgsql_check/plpgsql_check-2.12.1/plpgsql_check--2.12.sql)
+- [v2.12.1 release](https://github.com/okbob/plpgsql_check/releases/tag/v2.12.1)
 - [2.11.3 distribution](https://pgxn.org/dist/plpgsql_check/2.11.3/)
 
 - [Current version source](https://api.pgxn.org/src/plpgsql_check/plpgsql_check-2.11.3/README.md)
@@ -1798,3 +1830,7 @@ Current distribution 2.11.3 uses SQL extension version `2.11`. It adds warnings 
 ### Distribution 2.11.3
 
 Distribution2.11.3 fixes a possible crash while checking functions. The SQL extension remains `2.11`; install the matching library and reconnect affected sessions, restarting when it is shared-preloaded. There is no SQL upgrade to2.11.3 and no package-version change implied here.
+
+### Distribution 2.12.1
+
+This release installs SQL version `2.12`, supports PostgreSQL 14–20 per upstream, and adds the tabular branch profiler `plpgsql_profiler_function_branches_tb`. Install the matching library before updating SQL objects in each database.

@@ -220,7 +220,7 @@ pig install ddl_historization -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION ddl_historization CASCADE; -- requires plpgsql
+CREATE EXTENSION "ddl_historization" CASCADE; -- requires plpgsql
 ```
 
 

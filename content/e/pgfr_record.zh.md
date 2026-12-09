@@ -225,7 +225,7 @@ pig install pgfr_record -v 15;   # install for PG 15
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION pgfr_record CASCADE; -- requires pg_cron
+CREATE EXTENSION "pgfr_record" CASCADE; -- requires pg_cron
 ```
 
 ## 用法

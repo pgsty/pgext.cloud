@@ -919,7 +919,7 @@ pig install pg_background -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION pg_background;
+CREATE EXTENSION "pg_background";
 ```
 
 ## Usage

@@ -218,7 +218,7 @@ pig install aws_s3 -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION aws_s3;
+CREATE EXTENSION "aws_s3";
 ```
 
 

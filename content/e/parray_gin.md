@@ -220,7 +220,7 @@ pig install parray_gin -v 15;   # install for PG 15
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
 
 ```sql
-CREATE EXTENSION parray_gin;
+CREATE EXTENSION "parray_gin";
 ```
 
 

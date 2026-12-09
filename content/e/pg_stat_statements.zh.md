@@ -53,14 +53,14 @@ page_width: full
 将扩展加入 [`shared_preload_libraries`](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES)，详见[配置说明](https://pigsty.cc/docs/pgsql/ext/config/)。
 
 ```ini
-shared_preload_libraries = 'pg_stat_statements';
+shared_preload_libraries = 'pg_stat_statements'
 ```
 
 
 在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
 
 ```sql
-CREATE EXTENSION pg_stat_statements;
+CREATE EXTENSION "pg_stat_statements";
 ```
 
 
