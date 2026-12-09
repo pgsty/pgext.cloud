@@ -97,11 +97,11 @@ pig ext ls rag                   # 列出 RAG 类别扩展
 
 ### 目录计数 {#catalog-count}
 
-官网与 CLI 按全部目录记录统计，包括 `pg_relation_sql` 这类已打包的 SQL 工具，以及已移除扩展的保留记录。当前内嵌目录共 {{< param pig_catalog_count >}} 个条目。这个总数不表示每个条目都支持 `CREATE EXTENSION`，也不表示它们在所有平台上都可安装。
+官网与 CLI 按全部目录记录统计，包括 `pg_relation_sql` 这类已打包的 SQL 工具，以及已移除扩展的保留记录。PIG v{{< param pig_version >}} 的内嵌目录共 {{< param pig_catalog_count >}} 个条目。这个总数不表示每个条目都支持 `CREATE EXTENSION`，也不表示它们在所有平台上都可安装。
 
 无筛选列表包含全部记录。文本行数与 JSON/YAML 的 `data.count` 都表示实际返回的条目数；搜索统计匹配条目，`--pkg` 统计主导包记录。`ext avail` 的全局文本摘要使用完整目录总数。`ext reload` 的 `data.extension_count` 表示实际下载目录的记录数。
 
-[计数决策](https://pig.pgsty.com/zh/design/catalog-entry-count/)说明了统一口径的原因。默认扩展目录定义在 [**`cli/ext/assets/extension.csv`**](https://github.com/pgsty/pig/blob/main/cli/ext/assets/extension.csv)。
+[计数决策](https://pig.pgsty.com/zh/design/catalog-entry-count/)说明了统一口径的原因。默认扩展目录定义在 [**`cli/ext/assets/extension.csv`**](https://github.com/pgsty/pig/blob/v1.11.0/cli/ext/assets/extension.csv)。
 
 可用 `pig ext reload` 命令更新到最新扩展目录，数据将下载到 `~/.pig/extension.csv`；在线最新版目录同步发布于 [**repo.pigsty.cc/ext/data/extension.csv**](https://repo.pigsty.cc/ext/data/extension.csv)。
 

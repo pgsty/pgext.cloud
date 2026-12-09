@@ -19,10 +19,10 @@
     {{- range slice
       (slice $s.all (cond $zh "收录在册扩展" "extensions catalogued") "/e/")
       (slice $s.packaged (cond $zh "已打包扩展" "packaged extensions") "/list/ext/")
-      (slice $s.packages (cond $zh "扩展软件包" "extension packages") "/list/pkg/")
+      (slice $s.packages (cond $zh "独立扩展包族" "package families") "/list/pkg/")
       (slice $s.targets (cond $zh "Linux 平台" "Linux platforms") "/os/")
       (slice $s.pgs (cond $zh "PG 大版本" "PG majors") "/os/matrix/")
-      (slice $s.slots (cond $zh "构建槽位" "build slots") "/os/matrix/") }}
+      (slice $s.slots (cond $zh "矩阵槽位" "matrix slots") "/os/matrix/") }}
     <li><a href="{{ index . 2 | relLangURL }}"><span class="num">{{ lang.FormatNumberCustom 0 (index . 0) }}</span><span class="lbl">{{ index . 1 }}</span></a></li>
     {{- end }}
   </ul>

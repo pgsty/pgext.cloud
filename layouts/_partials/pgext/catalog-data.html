@@ -67,7 +67,7 @@ Row layout — assets/js/pgext-catalog.js must agree with it:
 {{- $repos := slice -}}{{- $repoIdx := dict -}}
 {{- $out := slice -}}
 {{- $packagedN := 0 -}}
-{{- $pkgNames := slice -}}
+{{- $packageFamilies := 0 -}}
 
 {{- range $n, $r := $rows -}}
 {{- if gt $n 0 -}}
@@ -150,8 +150,7 @@ Row layout — assets/js/pgext-catalog.js must agree with it:
   )) -}}
   {{- if eq (mod $flags 2) 1 -}}
     {{- $packagedN = add $packagedN 1 -}}
-    {{- $p := cond (eq $pkg "") $name $pkg -}}
-    {{- if not (in $pkgNames $p) }}{{ $pkgNames = $pkgNames | append $p }}{{ end -}}
+    {{- if eq $flags 1 }}{{ $packageFamilies = add $packageFamilies 1 }}{{ end -}}
   {{- end -}}
 {{- end -}}
 {{- end -}}
@@ -181,7 +180,7 @@ Row layout — assets/js/pgext-catalog.js must agree with it:
 {{- $stats := dict
   "all" (len $out)
   "packaged" $packagedN
-  "packages" (len $pkgNames)
+  "packages" $packageFamilies
   "targets" (len $targets)
   "pgs" (len $pgs)
   "slots" $matrix.stats.Cells

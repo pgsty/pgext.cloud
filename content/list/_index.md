@@ -14,19 +14,19 @@ The full PGEXT.CLOUD directory contains **2930** extensions.
 | **Category** | **All** | **PGDG** | **PIGSTY** | **CONTRIB** | **MISS** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:---------|--------:|--------:|----------:|-----------:|--------:|--------:|--------:|--------:|--------:|--------:|
 | **ALL** | 632 | 170 | 467 | 73 | 0 | 557 | 624 | 613 | 593 | 559 |
-| **EL** | 631 | 169 | 467 | 73 | 1 | 556 | 623 | 612 | 595 | 563 |
+| **EL** | 631 | 144 | 414 | 73 | 1 | 556 | 623 | 612 | 595 | 563 |
 | **Debian** | 625 | 114 | 438 | 73 | 7 | 552 | 617 | 606 | 589 | 558 |
 {.wide .expand}
 
 ## Package Stat
 
-※ One extension package may consist of multiple extension
+Independent package families are counted by lead extension and exclude contrib. A family can contain several extensions.
 
 | **Category** | **All** | **PGDG** | **PIGSTY** | **CONTRIB** | **MISS** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:---------|--------:|--------:|----------:|-----------:|--------:|--------:|--------:|--------:|--------:|--------:|
 | **ALL** | 462 | 157 | 378 | 0 | 0 | 431 | 458 | 450 | 433 | 411 |
-| **EL** | 461 | 156 | 378 | 0 | 64 | 430 | 457 | 449 | 434 | 414 |
-| **Debian** | 455 | 102 | 353 | 0 | 70 | 426 | 451 | 443 | 428 | 409 |
+| **EL** | 461 | 135 | 326 | 0 | 1 | 430 | 457 | 449 | 434 | 414 |
+| **Debian** | 455 | 102 | 353 | 0 | 7 | 426 | 451 | 443 | 428 | 409 |
 {.wide .expand}
 
 ## Categories

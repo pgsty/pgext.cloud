@@ -99,11 +99,11 @@ declared PostgreSQL version support, not the availability of an RPM/DEB package.
 
 ### Catalog count {#catalog-count}
 
-The website and CLI count every catalog record, including packaged SQL utilities such as `pg_relation_sql` and retained records for removed extensions. The bundled catalog currently contains {{< param pig_catalog_count >}} entries. This total does not mean that every entry supports `CREATE EXTENSION` or is available on every platform.
+The website and CLI count every catalog record, including packaged SQL utilities such as `pg_relation_sql` and retained records for removed extensions. The PIG v{{< param pig_version >}} catalog contains {{< param pig_catalog_count >}} entries. This total does not mean that every entry supports `CREATE EXTENSION` or is available on every platform.
 
 The unfiltered list includes every record. Its text row count and JSON/YAML `data.count` describe the rows returned; a search counts its matches, and `--pkg` counts leading package records. The global `ext avail` text summary uses the full catalog total. `ext reload` reports the number of records in the downloaded catalog through `data.extension_count`.
 
-The [counting decision](https://pig.pgsty.com/design/catalog-entry-count/) explains this shared definition. The default extension catalog is defined in [**`cli/ext/assets/extension.csv`**](https://github.com/pgsty/pig/blob/main/cli/ext/assets/extension.csv).
+The [counting decision](https://pig.pgsty.com/design/catalog-entry-count/) explains this shared definition. The default extension catalog is defined in [**`cli/ext/assets/extension.csv`**](https://github.com/pgsty/pig/blob/v1.11.0/cli/ext/assets/extension.csv).
 
 Use `pig ext reload` to refresh to the latest catalog. The downloaded catalog is stored at `~/.pig/extension.csv`; the latest online catalog is also published at [**repo.pigsty.io/ext/data/extension.csv**](https://repo.pigsty.io/ext/data/extension.csv).
 

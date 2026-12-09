@@ -21,7 +21,7 @@ sections:
   - cta
 
 hero:
-  eyebrow: 2,818 catalogued · 627 packaged · 16 platforms · PG 15 – 19
+  eyebrow: 2,930 catalogued · 632 packaged · 16 platforms · PG 15 – 19
   title_lines:
     - words:
         - { text: The PostgreSQL }
@@ -66,14 +66,14 @@ metrics:
   animate: true
   columns: 4
   items:
-    - value: 2818
+    - value: 2930
       label: Catalogued extensions
       desc: Every PostgreSQL extension we can find and verify
       url: list/
       link_label: Open the catalog
-    - value: 627
+    - value: 632
       label: Packaged
-      desc: Built and published as RPM and DEB
+      desc: Includes independent packages and PostgreSQL contrib modules
       url: e/
       link_label: See the list
     - value: 16
@@ -94,7 +94,7 @@ install:
     curl -fsSL https://repo.pigsty.io/pig | bash   # install the pig CLI
     pig repo set                                   # add pgdg + pigsty repos
     pig install pg18                               # PostgreSQL 18 from PGDG
-    pig install pg_duckdb -v 18                    # any of 627 extensions
+    pig install pg_duckdb -v 18                    # install pg_duckdb for PostgreSQL 18
   lang: bash
   note: >-
     `pig` speaks `apt` and `dnf` underneath, so nothing here is a private
@@ -112,12 +112,11 @@ capabilities:
       url: list/
       motto: Sixteen categories, one page each
       bullets:
-        - '**2,818 extensions** indexed by [category](list/cate/),
-          [language](list/lang/) and [licence](list/license/)'
+        - '**2,930 extensions** indexed by [category](categories/),
+          [language](languages/) and [licence](licenses/)'
         - 'Every entry carries its version, dependencies, `shared_preload_libraries`
           needs, trust and relocatability flags'
-        - 'Cross-links between families — `postgis` and its four siblings read
-          as one project, not five rows'
+        - 'Follow links between members of a package family such as `postgis` and `postgis_topology`'
       value: The search that used to take an afternoon takes a minute.
       visual:
         type: components
@@ -146,7 +145,7 @@ capabilities:
       url: repo/
       motto: Native RPM and DEB, built the boring way
       bullets:
-        - '627 extensions across **16 Linux targets** and
+        - '632 extensions across **16 Linux targets** and
           [five PostgreSQL majors](os/matrix/)'
         - 'Designed to sit beside [PGDG](repo/pgdg/), not replace it: same
           naming, same paths, same `postgresql-$v-*` conventions'
@@ -159,7 +158,7 @@ capabilities:
         lines:
           - '**EL 8 / 9 / 10** · RockyLinux, RHEL and compatibles'
           - '**Debian 12 / 13** · Ubuntu 22.04 / 24.04 / 26.04'
-          - 'Both `x86_64` and `aarch64`, at parity'
+          - 'Check availability for both `x86_64` and `aarch64`'
           - 'GPG-signed, [verifiable keys](repo/gpg/)'
           - 'Mirrored in mainland China at `repo.pigsty.cc`'
     - ref: 03 / PIG
@@ -181,7 +180,7 @@ capabilities:
         lines:
           - { class: c, prefix: '# ', text: 'one name, every distribution' }
           - { class: p, prefix: '$ ', text: 'pig ext install pgvector' }
-          - { class: ok, prefix: '✓ ', text: 'resolved  vector 0.8.1' }
+          - { class: ok, prefix: '✓ ', text: 'resolved  vector' }
           - { class: ok, prefix: '✓ ', text: 'installed pgvector_18 (el9.x86_64)' }
           - { class: c, prefix: '# ', text: 'now enable it in the database' }
           - { class: p, prefix: '$ ', text: 'psql -c ''CREATE EXTENSION vector''' }
@@ -190,13 +189,13 @@ explore:
   eyebrow: Every way in
   title: Slice the catalog however you think about it
   text: >-
-    The same 2,818 rows, indexed along the axes that actually come up when you
+    The same 2,930 rows, indexed along the axes that actually come up when you
     are choosing an extension.
   columns: 4
   link_label: Open
   items:
     - title: Extension list
-      meta: 627 packaged
+      meta: 632 packaged
       icon: fa-solid fa-puzzle-piece
       desc: Every packaged extension with its version, attributes and PostgreSQL support.
       url: list/ext/
@@ -238,31 +237,27 @@ explore:
 
 languages:
   eyebrow: What the ecosystem is written in
-  title: C still holds the ground. Rust took the frontier.
-  text: >-
-    Implementation language across all 2,818 catalogued extensions. Rust
-    arrived a decade after the others and is already the third-largest body of
-    code in the ecosystem — and most of the newest vector, search and
-    analytics work.
+  title: Extension implementation languages
+  text: Each entry is counted by its primary implementation language. SQL and PL/pgSQL are grouped together.
   unit: extensions
   items:
     - label: C
-      value: 1627
+      value: 1687
       group: c
       note: The classic path — `PGXS`, a `.control` file, and a shared library.
-    - label: SQL
-      value: 527
+    - label: SQL / PLpgSQL
+      value: 548
       group: sql
       note: Pure-SQL and PL/pgSQL extensions that need no compiler at all.
     - label: Rust
-      value: 457
+      value: 484
       group: rust
       note: Almost all of it written against `pgrx`, and almost all of it recent.
     - label: C++
-      value: 112
+      value: 115
       group: cpp
     - label: Python
-      value: 32
+      value: 33
       group: other
     - label: Everything else
       value: 63
@@ -339,13 +334,8 @@ faq:
       open: true
     - question: What does "packaged" actually guarantee?
       answer: >-
-        That the extension builds reproducibly from source against each
-        supported PostgreSQL major on each supported platform, that the result
-        is a signed RPM or DEB with correct dependencies, and that the
-        [availability matrix](os/matrix/) says so cell by cell. It does not
-        mean the extension is production-ready — that judgement is still
-        yours, and the catalog gives you the licence, activity and maintenance
-        signals to make it.
+        The extension is in the packaged catalog. Check the [availability matrix](os/matrix/)
+        for your distribution, architecture and PostgreSQL major. Contrib modules ship with PostgreSQL.
     - question: Which platforms and PostgreSQL versions are covered?
       answer: >-
         Eight distribution releases — RockyLinux 8, 9 and 10, Debian 12 and
@@ -356,7 +346,7 @@ faq:
         [the matrix](os/matrix/) shows where the two architectures differ.
     - question: What is in the catalog that is not packaged?
       answer: >-
-        Most of it. Of 2,818 catalogued extensions, 627 are packaged here; the
+        Most of it. Of 2,930 catalogued extensions, 632 are in the packaged catalog; the
         rest are indexed because knowing an extension exists — with its
         repository, licence, language and last commit — is useful even when
         nobody has packaged it. Provider-only extensions from managed clouds
@@ -374,13 +364,12 @@ faq:
       answer: >-
         Open an issue on [pgsty/pgext](https://github.com/pgsty/pgext/issues).
         New extensions get catalogued on request, and packaging requests are
-        taken seriously — a large part of the 627 arrived that way.
+        taken seriously — a large part of the 632 arrived that way.
 
 cta:
   title: Start where the ecosystem is indexed.
   desc: >-
-    Browse 2,818 extensions, or install one of the 627 packaged ones in the
-    time it takes to read this sentence.
+    Browse 2,930 extensions and check platform availability for the 632 packaged entries.
   actions:
     - label: Browse the catalog
       url: list/

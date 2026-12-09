@@ -1,5 +1,5 @@
 ---
-title: "PIG 1.10.4 Documentation"
+title: "PIG 1.11.0 Documentation"
 description: The Missing Package Manager for PostgreSQL Extensions
 icon: fa-solid fa-piggy-bank
 page_width: full
@@ -10,9 +10,7 @@ comments: false
 weight: 100
 ---
 
-Documentation version: **v{{< param pig_version >}}**. Read the [release notes](/release/pig/#v1104).
-
-This release adds seven catalog entries, removes one retired record, and fixes target-version category aliases, bringing the embedded catalog to **{{< param pig_catalog_count >}} entries**.
+This guide covers PIG v{{< param pig_version >}}, which bundles **{{< param pig_catalog_count >}} catalog entries**. See the [release notes](https://pig.pgsty.com/release/pig-1.11.0/) and the [current PIG manual](https://pig.pgsty.com/docs/).
 
 PIG provides commands to find, install, and build PostgreSQL extension packages. It also manages PostgreSQL, Patroni, pgBackRest, and Pigsty workflows. Package installation uses the system's `apt`, `dnf`, or `yum`.
 

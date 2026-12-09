@@ -8,7 +8,7 @@ breadcrumb: false
 
 PIG 是 PostgreSQL 与扩展的命令行管理工具。它将扩展名转换为 RPM 或 DEB 软件包名，再调用 `apt`、`dnf` 或 `yum` 完成安装。
 
-扩展目录收录了 [{{< param pig_catalog_count >}} 个条目](https://pigsty.cc/ext/list/)。PIG 根据 PostgreSQL 大版本、操作系统和 CPU 架构选择对应包名，也提供源码构建、本地 PostgreSQL 管理、备份恢复和 Pigsty 管理命令。
+PIG v{{< param pig_version >}} 内嵌目录收录了 [{{< param pig_catalog_count >}} 个条目](https://github.com/pgsty/pig/blob/v1.11.0/cli/ext/assets/extension.csv)。PIG 根据 PostgreSQL 大版本、操作系统和 CPU 架构选择对应包名，也提供源码构建、本地 PostgreSQL 管理、备份恢复和 Pigsty 管理命令。
 
 ## 可以做什么
 

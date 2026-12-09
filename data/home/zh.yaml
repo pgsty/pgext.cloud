@@ -23,7 +23,7 @@ sections:
   - cta
 
 hero:
-  eyebrow: 收录 2818 个 · 打包 627 个 · 16 个平台 · PG 15 – 19
+  eyebrow: 收录 2930 个 · 打包 632 个 · 16 个平台 · PG 15 – 19
   title_lines:
     - words:
         - { text: PostgreSQL }
@@ -62,14 +62,14 @@ metrics:
   animate: true
   columns: 4
   items:
-    - value: 2818
+    - value: 2930
       label: 收录扩展
       desc: 能找到、能核实的 PostgreSQL 扩展
       url: list/
       link_label: 打开目录
-    - value: 627
+    - value: 632
       label: 已打包
-      desc: 已构建并发布为 RPM / DEB
+      desc: 包括独立包族及随 PostgreSQL 交付的 contrib
       url: e/
       link_label: 查看清单
     - value: 16
@@ -90,7 +90,7 @@ install:
     curl -fsSL https://repo.pigsty.io/pig | bash   # 安装 pig 命令行工具
     pig repo set                                   # 添加 PGDG 与 Pigsty 仓库
     pig install pg18                               # 从 PGDG 安装 PostgreSQL 18
-    pig install pg_duckdb -v 18                    # 627 个扩展，任选
+    pig install pg_duckdb -v 18                    # 为 PostgreSQL 18 安装 pg_duckdb
   lang: bash
   note: '`pig` 底层说的就是 `apt` 和 `dnf`，这里没有任何私有包格式 —— 同样的软件包，手工安装一样可以。'
 
@@ -104,9 +104,9 @@ capabilities:
       url: list/
       motto: 十六个分类，一类一页
       bullets:
-        - '**2818 个扩展**，按 [分类](list/cate/)、[语言](list/lang/) 与 [许可证](list/license/) 建立索引'
+        - '**2930 个扩展**，按 [分类](categories/)、[语言](languages/) 与 [许可证](licenses/) 建立索引'
         - '每一条都带着版本、依赖、是否需要 `shared_preload_libraries`、是否可信、能否重定位'
-        - '同族扩展互相关联 —— `postgis` 和它的四个兄弟读起来是一个项目，而不是五行互不相干的记录'
+        - '同一包族的成员可以互查，例如 `postgis` 与 `postgis_topology`'
       value: 以前要花一下午的调研，现在一分钟。
       visual:
         type: components
@@ -135,7 +135,7 @@ capabilities:
       url: repo/
       motto: 原生 RPM 与 DEB，用最无聊的方式构建
       bullets:
-        - '627 个扩展 × **16 个 Linux 目标** × [五个 PostgreSQL 大版本](os/matrix/)'
+        - '632 个已打包扩展，覆盖 **16 个 Linux 平台**，可按 [PG 大版本查可用性](os/matrix/)'
         - '设计目标是与 [PGDG](repo/pgdg/) 并存而非取代：相同的命名、相同的路径、相同的 `postgresql-$v-*` 约定'
         - '所有软件包均已签名，整个仓库通过全球 CDN 分发'
       value: 你原来的 apt / dnf 工作流，一点都不用改。
@@ -146,7 +146,7 @@ capabilities:
         lines:
           - '**EL 8 / 9 / 10** · RockyLinux、RHEL 及兼容发行版'
           - '**Debian 12 / 13** · Ubuntu 22.04 / 24.04 / 26.04'
-          - '`x86_64` 与 `aarch64` 完全对等'
+          - '支持 `x86_64` 与 `aarch64`，可用版本按架构查询'
           - 'GPG 签名，[公钥可校验](repo/gpg/)'
           - '中国大陆镜像：`repo.pigsty.cc`'
     - ref: 03 / PIG
@@ -165,7 +165,7 @@ capabilities:
         lines:
           - { class: c, prefix: '# ', text: '一个名字，走遍所有发行版' }
           - { class: p, prefix: '$ ', text: 'pig ext install pgvector' }
-          - { class: ok, prefix: '✓ ', text: '已解析  vector 0.8.1' }
+          - { class: ok, prefix: '✓ ', text: '已解析  vector' }
           - { class: ok, prefix: '✓ ', text: '已安装 pgvector_18 (el9.x86_64)' }
           - { class: c, prefix: '# ', text: '然后在数据库里启用它' }
           - { class: p, prefix: '$ ', text: 'psql -c ''CREATE EXTENSION vector''' }
@@ -173,12 +173,12 @@ capabilities:
 explore:
   eyebrow: 各种入口
   title: 按你思考问题的方式来切这份目录
-  text: 同样的 2818 条记录，沿着你挑选扩展时真正会用到的几条轴线重新组织。
+  text: 同样的 2930 条记录，沿着你挑选扩展时真正会用到的几条轴线重新组织。
   columns: 4
   link_label: 打开
   items:
     - title: 扩展清单
-      meta: 627 个已打包
+      meta: 632 个已打包
       icon: fa-solid fa-puzzle-piece
       desc: 每一个已打包扩展的版本、属性与 PostgreSQL 大版本支持情况。
       url: list/ext/
@@ -220,27 +220,27 @@ explore:
 
 languages:
   eyebrow: 这个生态是用什么写的
-  title: C 守住了腹地，Rust 拿下了边疆。
-  text: 全部 2818 个收录扩展的实现语言分布。Rust 比其它语言晚来了十年，如今已是生态中第三大的代码体量 —— 而且几乎垄断了最新的向量、检索与分析类扩展。
+  title: 扩展的实现语言
+  text: 按目录标注的主要实现语言统计扩展个数，SQL 和 PL/pgSQL 合并统计。
   unit: 个
   items:
     - label: C
-      value: 1627
+      value: 1687
       group: c
       note: 最经典的路子 —— `PGXS`、一个 `.control` 文件，加一个动态库。
-    - label: SQL
-      value: 527
+    - label: SQL / PLpgSQL
+      value: 548
       group: sql
       note: 纯 SQL 与 PL/pgSQL 扩展，连编译器都不需要。
     - label: Rust
-      value: 457
+      value: 484
       group: rust
       note: 几乎全部基于 `pgrx`，也几乎全部是近几年的作品。
     - label: C++
-      value: 112
+      value: 115
       group: cpp
     - label: Python
-      value: 32
+      value: 33
       group: other
     - label: 其它
       value: 63
@@ -303,19 +303,19 @@ faq:
       answer: '不会。内核直接来自 [PGDG](https://www.postgresql.org/download/linux/)，未经改动；这些软件包的设计目标就是与之并存：相同的包命名、相同的 `$libdir` 与扩展目录、相同的 `postgresql-$v-*` 与 `*_$v` 约定。从这里装的扩展能配 PGDG 装的内核使用，把这个仓库移除之后，留下的仍然是一个能正常工作的数据库。'
       open: true
     - question: 「已打包」到底保证了什么？
-      answer: '保证这个扩展能在每个受支持的平台上、针对每个受支持的 PostgreSQL 大版本，从源码可复现地构建出来；保证产物是依赖正确、带签名的 RPM 或 DEB；并且 [可用性矩阵](os/matrix/) 会逐格告诉你结果。它并不保证这个扩展「适合上生产」—— 那个判断仍然是你的，目录会把许可证、活跃度与维护状况这些信号摆给你。'
+      answer: '已纳入打包目录。请按扩展、Linux 发行版、架构和 PostgreSQL 大版本查阅[可用性矩阵](os/matrix/)。contrib 模块随 PostgreSQL 交付。'
     - question: 覆盖哪些平台和 PostgreSQL 版本？
       answer: '八个发行版大版本 —— RockyLinux 8 / 9 / 10，Debian 12 / 13，Ubuntu 22.04 / 24.04 / 26.04 —— 每个都提供 `x86_64` 与 `aarch64` 两种架构，合起来就是上面那 16 个目标；EL 9 / 10、Debian 与 Ubuntu 覆盖 PostgreSQL 15 到 19，EL 8 覆盖 PostgreSQL 15 到 18。ARM 是一等公民而非附带品：[矩阵页](os/matrix/) 会明确标出两种架构的差异之处。'
     - question: 目录里那些没打包的是什么？
-      answer: 大多数都没打包。2818 个收录扩展中有 627 个在这里构建，其余之所以收录，是因为「知道它存在」本身就有价值 —— 仓库地址、许可证、实现语言、最后一次提交，即便没人打包也值得记录。托管云厂商专有的扩展同样收录，并明确标注。
+      answer: 大多数都没打包。2930 个收录扩展中有 632 个已纳入打包目录，其余之所以收录，是因为「知道它存在」本身就有价值 —— 仓库地址、许可证、实现语言、最后一次提交，即便没人打包也值得记录。托管云厂商专有的扩展同样收录，并明确标注。
     - question: 有没有闭源或收费的部分？
       answer: '没有。构建规范（[RPM](https://github.com/pgsty/rpm)、[DEB](https://github.com/pgsty/deb)）、这份目录、`pig` 命令行工具全部开源，仓库本身免费使用。少数**被收录的**扩展自身采用源码可见或传染性许可证 —— [许可证索引](list/license/) 按约束强度排序，装之前就能看清楚。'
     - question: 发现缺了或者错了，怎么办？
-      answer: '去 [pgsty/pgext](https://github.com/pgsty/pgext/issues) 提 issue。新扩展可以按需收录，打包请求也会被认真对待 —— 那 627 个里有相当一部分正是这么来的。'
+      answer: '去 [pgsty/pgext](https://github.com/pgsty/pgext/issues) 提 issue。新扩展可以按需收录，打包请求也会被认真对待 —— 那 632 个里有相当一部分正是这么来的。'
 
 cta:
   title: 从一份被索引过的生态开始。
-  desc: 浏览 2818 个扩展，或者在读完这句话的时间里，装上 627 个已打包扩展中的任意一个。
+  desc: 浏览 2930 个扩展，查询 632 个已打包扩展的平台和版本。
   actions:
     - label: 浏览扩展目录
       url: list/

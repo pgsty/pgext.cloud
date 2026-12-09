@@ -8,7 +8,7 @@ breadcrumb: false
 
 PIG is a command-line tool for installing and managing PostgreSQL and its extensions. It maps extension names to RPM or DEB packages and uses `apt`, `dnf`, or `yum` to install them.
 
-The catalog contains [{{< param pig_catalog_count >}} extension entries](https://pigsty.io/ext/list/). PIG selects package names for your PostgreSQL major version, operating system, and CPU architecture. It also provides commands for source builds, local PostgreSQL operations, backups, and Pigsty administration.
+PIG v{{< param pig_version >}} bundles a catalog of [{{< param pig_catalog_count >}} extension entries](https://github.com/pgsty/pig/blob/v1.11.0/cli/ext/assets/extension.csv). PIG selects package names for your PostgreSQL major version, operating system, and CPU architecture. It also provides commands for source builds, local PostgreSQL operations, backups, and Pigsty administration.
 
 ## What you can do
 

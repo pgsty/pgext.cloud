@@ -4,7 +4,7 @@ weight: 100
 page_width: full
 ---
 
-632 个已打包 PostgreSQL 扩展（归属 525 个包族）划分为 16 个分类。
+632 个已打包 PostgreSQL 扩展分为 16 个分类，独立扩展包族共 462 个（不含 contrib）。
 
 
 

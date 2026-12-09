@@ -4,7 +4,7 @@ weight: 100
 page_width: full
 ---
 
-The 632 packaged PostgreSQL extensions (in 525 package families) are organized into 16 categories.
+The 632 packaged PostgreSQL extensions span 16 categories. There are 462 independent package families, excluding contrib.
 
 
 
