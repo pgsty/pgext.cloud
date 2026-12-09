@@ -6,6 +6,14 @@ weight: 400
 
 See the [INFRA repository guide](/repo/infra/) for setup and usage.
 
+## 2026-12-09 {.update date="2026-12-09"}
+
+| Name | Old | New | Comment |
+| --- | --- | --- | --- |
+| [lego](https://github.com/go-acme/lego/releases/tag/v5.9.0) | — | 5.9.0-1PGSTY | New ACME client. Indexed in the signed local APT and YUM repositories for both architectures. CDN publication is pending. |
+
+The package uses the Debian and Ubuntu name `lego`. When upgrading from v4, run `lego migrate` before using existing data and switch renewal jobs to `lego run`. [Upstream CLI migration guide](https://go-acme.github.io/lego/migration/cli/)
+
 ## 2026-12-08 {.update date="2026-12-08"}
 
 The December 8 batch updates 10 packages in the local APT and YUM repositories for amd64 and arm64. CDN publication is pending.

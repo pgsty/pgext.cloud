@@ -6,6 +6,14 @@ weight: 400
 
 仓库配置与使用方法见 [INFRA 仓库](/zh/repo/infra/)。
 
+## 2026-12-09 {.update date="2026-12-09"}
+
+| 名称 | 旧版本 | 新版本 | 备注 |
+| --- | --- | --- | --- |
+| [lego](https://github.com/go-acme/lego/releases/tag/v5.9.0) | — | 5.9.0-1PGSTY | 新增 ACME 客户端。两种架构的 APT 和 YUM 仓库均已签名并建立索引，待发布至 CDN。 |
+
+沿用 Debian 和 Ubuntu 的包名 `lego`。从 v4 升级后，须先运行 `lego migrate` 迁移现有数据，并将续期任务改为 `lego run`。详见 [上游 CLI 迁移指南](https://go-acme.github.io/lego/migration/cli/)。
+
 ## 2026-12-08 {.update date="2026-12-08"}
 
 12 月 8 日批次共更新 10 个包，已进入本地双架构 APT、YUM 仓库，待发布至 CDN。
