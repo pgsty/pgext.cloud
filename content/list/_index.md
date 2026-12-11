@@ -7,7 +7,7 @@ comments: false
 ---
 
 The packaged PostgreSQL extension catalog contains **632** extensions and **462** packages.
-The full PGEXT.CLOUD directory contains **2930** extensions.
+The full PGEXT.CLOUD directory contains **2938** extensions.
 
 ## Extension Stat
 

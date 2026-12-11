@@ -58,7 +58,7 @@ There are 462 available PostgreSQL packages:
 | {{< ext "pg_dispatch" >}} | `0.1.5` | {{< badge content="Link" link="https://github.com/Snehil-Shah/pg_dispatch" >}} | {{< category "TIME" >}} | `pg_dispatch_$v` | `postgresql-$v-pg-dispatch` |
 | {{< ext "pg_background" >}} | `2.0.5` | {{< badge content="Link" link="https://github.com/vibhorkum/pg_background" >}} | {{< category "TIME" >}} | `pg_background_$v` | `postgresql-$v-pg-background` |
 | {{< ext "pg_when" >}} | `0.1.11` | {{< badge content="Link" link="https://github.com/frectonz/pg-when" >}} | {{< category "TIME" >}} | `pg_when_$v` | `postgresql-$v-pg-when` |
-| {{< ext "edtf_postgres" >}} | `2.0.1` | {{< badge content="Link" link="https://github.com/monumental-archive/edtf/tree/v2.0.1/crates/edtf-postgres" >}} | {{< category "TIME" >}} | `edtf_postgres_$v` | `postgresql-$v-edtf-postgres` |
+| {{< ext "edtf_postgres" >}} | `2.0.4` | {{< badge content="Link" link="https://github.com/monumental-archive/edtf/tree/v2.0.4/crates/edtf-postgres" >}} | {{< category "TIME" >}} | `edtf_postgres_$v` | `postgresql-$v-edtf-postgres` |
 | {{< ext "pg_stl" >}} | `1.0.0` | {{< badge content="Link" link="https://github.com/nadyaloseva/pg_ts_analysis" >}} | {{< category "TIME" >}} | `pg_stl_$v` | `postgresql-$v-pg-stl` |
 | {{< ext "cron_utils" >}} | `0.1.0` | {{< badge content="Link" link="https://github.com/Myshkouski/pg-cron-utils" >}} | {{< category "TIME" >}} | `cron_utils_$v` | `postgresql-$v-cron-utils` |
 | {{< ext "postgis" >}} | `3.7.0` | {{< badge content="Link" link="https://git.osgeo.org/gitea/postgis/postgis" >}} | {{< category "GIS" >}} | `postgis37_$v` | `postgresql-$v-postgis-3` |
@@ -96,7 +96,7 @@ There are 462 available PostgreSQL packages:
 | {{< ext "pg_turbovec" >}} | `2.17.1` | {{< badge content="Link" link="https://codeberg.org/gregburd/pg_turbovec" >}} | {{< category "RAG" >}} | `pg_turbovec_$v` | `postgresql-$v-pg-turbovec` |
 | {{< ext "pg_vectorsearch" >}} | `0.2.0` | {{< badge content="Link" link="https://github.com/timescale/pg_vectorsearch" >}} | {{< category "RAG" >}} | `pg_vectorsearch_$v` | `postgresql-$v-vectorsearch` |
 | {{< ext "pg_search" >}} | `0.28.0` | {{< badge content="Link" link="https://github.com/paradedb/paradedb/tree/main/pg_search" >}} | {{< category "FTS" >}} | `pg_search_$v` | `postgresql-$v-pg-search` |
-| {{< ext "pgroonga" >}} | `4.1.0` | {{< badge content="Link" link="https://github.com/pgroonga/pgroonga" >}} | {{< category "FTS" >}} | `pgroonga_$v` | `postgresql-$v-pgroonga` |
+| {{< ext "pgroonga" >}} | `4.1.1` | {{< badge content="Link" link="https://github.com/pgroonga/pgroonga" >}} | {{< category "FTS" >}} | `pgroonga_$v` | `postgresql-$v-pgroonga` |
 | {{< ext "pg_bigm" >}} | `1.2` | {{< badge content="Link" link="https://github.com/pgbigm/pg_bigm" >}} | {{< category "FTS" >}} | `pg_bigm_$v` | `postgresql-$v-pg-bigm` |
 | {{< ext "vgram" >}} | `1.0` | {{< badge content="Link" link="https://github.com/akorotkov/vgram" >}} | {{< category "FTS" >}} | `vgram_$v` | `postgresql-$v-vgram` |
 | {{< ext "zhparser" >}} | `2.3` | {{< badge content="Link" link="https://github.com/amutu/zhparser" >}} | {{< category "FTS" >}} | `zhparser_$v` | `postgresql-$v-zhparser` |
@@ -175,7 +175,7 @@ There are 462 available PostgreSQL packages:
 | {{< ext "pg_kv" >}} | `0.1.0` | {{< badge content="Link" link="https://github.com/Murat7Ay/pg_kv" >}} | {{< category "FEAT" >}} | `pg_kv_$v` | `postgresql-$v-pg-kv` |
 | {{< ext "provsql" >}} | `1.14.1` | {{< badge content="Link" link="https://github.com/PierreSenellart/provsql" >}} | {{< category "FEAT" >}} | `provsql_$v` | `postgresql-$v-provsql` |
 | {{< ext "orioledb" >}} | `1.10` | {{< badge content="Link" link="https://github.com/orioledb/orioledb" >}} | {{< category "FEAT" >}} | `orioledb-$v` | `orioledb-$v` |
-| {{< ext "pg_cardano" >}} | `1.2.3` | {{< badge content="Link" link="https://github.com/cardano-community/pg_cardano" >}} | {{< category "FEAT" >}} | `pg_cardano_$v` | `postgresql-$v-pg-cardano` |
+| {{< ext "pg_cardano" >}} | `1.3.0` | {{< badge content="Link" link="https://github.com/cardano-community/pg_cardano" >}} | {{< category "FEAT" >}} | `pg_cardano_$v` | `postgresql-$v-pg-cardano` |
 | {{< ext "rdkit" >}} | `202609.3` | {{< badge content="Link" link="https://github.com/rdkit/rdkit" >}} | {{< category "FEAT" >}} | `rdkit_$v` | `postgresql-$v-rdkit` |
 | {{< ext "omni" "omnigres" >}} | `0.2.14` | {{< badge content="Link" link="https://github.com/omnigres/omnigres" >}} | {{< category "FEAT" >}} | `omnigres_$v` | `postgresql-$v-omnigres` |
 | {{< ext "pg_mentat" >}} | `1.22.0` | {{< badge content="Link" link="https://codeberg.org/gregburd/mentat" >}} | {{< category "FEAT" >}} | `pg_mentat_$v` | `postgresql-$v-pg-mentat` |
@@ -369,7 +369,7 @@ There are 462 available PostgreSQL packages:
 | {{< ext "table_log" >}} | `0.6.4` | {{< badge content="Link" link="https://github.com/df7cb/table_log" >}} | {{< category "ADMIN" >}} | `table_log_$v` | `postgresql-$v-tablelog` |
 | {{< ext "pgelog" >}} | `1.0.2` | {{< badge content="Link" link="https://github.com/anfiau/pgelog" >}} | {{< category "ADMIN" >}} | `pgelog_$v` | `postgresql-$v-pgelog` |
 | {{< ext "pgagent" >}} | `4.2.3` | {{< badge content="Link" link="https://www.pgadmin.org/docs/pgadmin4/development/pgagent.html" >}} | {{< category "ADMIN" >}} | `pgagent_$v` | `pgagent` |
-| {{< ext "pgpool_adm" "pgpool" >}} | `4.7.3` | {{< badge content="Link" link="https://pgpool.net/" >}} | {{< category "ADMIN" >}} | `pgpool-II-pg$v-extensions` | `postgresql-$v-pgpool2` |
+| {{< ext "pgpool_adm" "pgpool" >}} | `4.7.4` | {{< badge content="Link" link="https://pgpool.net/" >}} | {{< category "ADMIN" >}} | `pgpool-II-pg$v-extensions` | `postgresql-$v-pgpool2` |
 | {{< ext "pg_profile" >}} | `4.16` | {{< badge content="Link" link="https://github.com/zubkov-andrei/pg_profile" >}} | {{< category "STAT" >}} | `pg_profile_$v` | `postgresql-$v-pg-profile` |
 | {{< ext "pg_tracing" >}} | `0.1.3` | {{< badge content="Link" link="https://github.com/DataDog/pg_tracing" >}} | {{< category "STAT" >}} | `pg_tracing_$v` | `postgresql-$v-pg-tracing` |
 | {{< ext "pg_stat_ch" >}} | `0.4.3` | {{< badge content="Link" link="https://github.com/ClickHouse/pg_stat_ch" >}} | {{< category "STAT" >}} | `pg_stat_ch_$v` | `postgresql-$v-pg-stat-ch` |
@@ -395,7 +395,7 @@ There are 462 available PostgreSQL packages:
 | {{< ext "system_stats" >}} | `4.1` | {{< badge content="Link" link="https://github.com/EnterpriseDB/system_stats" >}} | {{< category "STAT" >}} | `system_stats_$v` | `postgresql-$v-system-stats` |
 | {{< ext "pgexporter_ext" >}} | `0.2.5` | {{< badge content="Link" link="https://github.com/pgexporter/pgexporter_ext" >}} | {{< category "STAT" >}} | `pgexporter_ext_$v` | `postgresql-$v-pgexporter-ext` |
 | {{< ext "meta" "pg_meta" >}} | `0.4.0` | {{< badge content="Link" link="https://github.com/aquameta/meta" >}} | {{< category "STAT" >}} | `pg_meta_$v` | `postgresql-$v-pg-meta` |
-| {{< ext "pgnodemx" >}} | `2.0.1` | {{< badge content="Link" link="https://github.com/CrunchyData/pgnodemx" >}} | {{< category "STAT" >}} | `pgnodemx_$v` | `postgresql-$v-pgnodemx` |
+| {{< ext "pgnodemx" >}} | `2.0.1` | {{< badge content="Link" link="https://github.com/pgnodemx/pgnodemx" >}} | {{< category "STAT" >}} | `pgnodemx_$v` | `postgresql-$v-pgnodemx` |
 | {{< ext "pg_statvfs" >}} | `1.0` | {{< badge content="Link" link="https://github.com/michaelpq/pg_plugins/tree/ae57c1f3df697fb942f4576f873a655187193ace/pg_statvfs" >}} | {{< category "STAT" >}} | `pg_statvfs_$v` | `postgresql-$v-pg-statvfs` |
 | {{< ext "pg_stat_tcpinfo" >}} | `1.1` | {{< badge content="Link" link="https://github.com/jakubwartakEDB/pg_stat_tcpinfo" >}} | {{< category "STAT" >}} | `pg_stat_tcpinfo_$v` | `postgresql-$v-pg-stat-tcpinfo` |
 | {{< ext "pg_sqlog" >}} | `1.7` | {{< badge content="Link" link="https://github.com/kouber/pg_sqlog" >}} | {{< category "STAT" >}} | `pg_sqlog_$v` | `postgresql-$v-pg-sqlog` |

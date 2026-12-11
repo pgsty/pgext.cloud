@@ -7,7 +7,7 @@ pgext_generated: true
 categories: ["ADMIN"]
 packaged: true
 languages: ["C"]
-licenses: ["PostgreSQL"]
+licenses: ["HPND"]
 repos: ["PGDG"]
 page_width: full
 ---
@@ -19,7 +19,7 @@ page_width: full
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **5910** | {{< badge content="pgpool_recovery" link="https://pgpool.net/" >}} | {{< ext "pgpool_recovery" "pgpool" >}} | `4.7.3` | {{< category "ADMIN" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
+| **5910** | {{< badge content="pgpool_recovery" link="https://pgpool.net/" >}} | {{< ext "pgpool_recovery" "pgpool" >}} | `4.7.4` | {{< category "ADMIN" >}} | {{< license "HPND" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 
@@ -34,14 +34,14 @@ page_width: full
 |   **See Also**    | {{< ext "pgautofailover" >}} {{< ext "repmgr" >}} {{< ext "pg_failover_slots" >}} {{< ext "bgw_replstatus" >}} {{< ext "pglogical" >}} {{< ext "pgactive" >}} {{< ext "pglogical_ticker" >}} |
 |    **Siblings**   | {{< ext "pgpool_adm" >}} {{< ext "pgpool_regclass" >}} |
 
-> [!Note] Pgpool-II/PGDG package 4.7.3; pgpool_recovery SQL/control version 1.4. Verified RPM/DEB payload includes pgpool-recovery.so; standard native extension, no preload required.
+> [!Note] SQL/control version 1.4.
 
 
 ## Packages
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `4.7.3` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pgpool` | - |
+| **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `4.7.4` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pgpool` | - |
 | **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `4.7.3` | {{< bg "19" "pgpool-II-pg19-extensions" "green" >}} {{< bg "18" "pgpool-II-pg18-extensions" "green" >}} {{< bg "17" "pgpool-II-pg17-extensions" "green" >}} {{< bg "16" "pgpool-II-pg16-extensions" "green" >}} {{< bg "15" "pgpool-II-pg15-extensions" "green" >}} | `pgpool-II-pg$v-extensions` | - |
 | **DEB** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `4.7.3` | {{< bg "19" "postgresql-19-pgpool2" "green" >}} {{< bg "18" "postgresql-18-pgpool2" "green" >}} {{< bg "17" "postgresql-17-pgpool2" "green" >}} {{< bg "16" "postgresql-16-pgpool2" "green" >}} {{< bg "15" "postgresql-15-pgpool2" "green" >}} | `postgresql-$v-pgpool2` | - |
 {.packages .wide .expand}
@@ -820,50 +820,31 @@ pig install pgpool_recovery -v 15;   # install for PG 15
 CREATE EXTENSION "pgpool_recovery";
 ```
 
-
-
-
 ## Usage
 
-> [pgpool_recovery: recovery functions for pgpool-II](https://pgpool.net/)
+Sources:
 
-The `pgpool_recovery` extension provides recovery-related functions used by Pgpool-II for online recovery of backend PostgreSQL nodes.
+- [SQL control file](https://github.com/pgpool/pgpool2/blob/V4_7_4/src/sql/pgpool-recovery/pgpool_recovery.control)
+- [SQL functions in 1.4](https://github.com/pgpool/pgpool2/blob/V4_7_4/src/sql/pgpool-recovery/pgpool_recovery--1.4.sql)
+- [Installation and recovery database](https://github.com/pgpool/pgpool2/blob/V4_7_4/doc/src/sgml/installation.sgml)
+- [Online recovery in Pgpool-II 4.7.4](https://github.com/pgpool/pgpool2/blob/V4_7_4/doc/src/sgml/online-recovery.sgml)
+- [Recovery helper implementation](https://github.com/pgpool/pgpool2/blob/V4_7_4/src/sql/pgpool-recovery/pgpool-recovery.c)
 
-### Functions
+`pgpool_recovery` supplies the backend functions Pgpool-II calls during online recovery. Pgpool-II 4.7.4 ships SQL extension version 1.4.
+
+### Install in the recovery database
+
+Install the extension files on the backend hosts. As a superuser, connect to Pgpool-II's `recovery_database` (default `postgres`) on the primary and run the following. Make the functions available on each backend that can become primary.
 
 ```sql
--- Trigger online recovery of a backend node
--- Executes the recovery script on the primary node
-SELECT pgpool_recovery(
-    'recovery_1st_stage_script',   -- script name in $PGDATA
-    'target_hostname',             -- hostname of node to recover
-    'target_pgdata',               -- data directory on target
-    'target_port'                  -- port number on target
-);
-
--- Second stage recovery (optional, for streaming replication)
-SELECT pgpool_remote_start(
-    'target_hostname',             -- hostname of recovered node
-    'target_pgdata'                -- data directory on target
-);
-
--- Check if the target node is ready
-SELECT pgpool_pgctl('status', 'target_pgdata');
+CREATE EXTENSION pgpool_recovery;
+SELECT extversion FROM pg_extension WHERE extname = 'pgpool_recovery';
 ```
 
-### How It Works
+### Recover a backend
 
-1. Pgpool-II calls `pgpool_recovery()` on the primary node, which executes a user-defined shell script to perform base backup and setup
-2. The recovery script copies data to the target node and configures replication
-3. `pgpool_remote_start()` starts the recovered PostgreSQL instance
-4. Pgpool-II attaches the recovered node back into the pool
+With the target node detached and its PostgreSQL server stopped, an administrator starts recovery through `pcp_recovery_node`. Pgpool-II connects as `recovery_user`, a PostgreSQL superuser, and invokes `pgpool_recovery` to run the configured first-stage script from the primary's data directory. Its arguments include the target host and data directory. In the four-argument SQL overload, the fourth argument is the **primary** port.
 
-### Recovery Scripts
+Streaming replication skips `recovery_2nd_stage_command`. Native replication and snapshot isolation use that second stage. Pgpool-II subsequently calls `pgpool_remote_start` to start the recovered server, checks the connection, and attaches the node. Restrict write access to the scripts, which run as the PostgreSQL operating-system user.
 
-The recovery script (e.g., `recovery_1st_stage`) must be placed in the primary node's `$PGDATA` directory. It typically performs:
-
-- `pg_basebackup` to copy data to the target
-- Configuration of `primary_conninfo` for streaming replication
-- Creation of `standby.signal` on the target
-
-The extension must be installed on all PostgreSQL backend nodes managed by Pgpool-II.
+`pgpool_pgctl` controls the local server through `pgpool.pg_ctl`. Its second argument is a stop mode. Use Pgpool-II node status or a connection check to verify availability.

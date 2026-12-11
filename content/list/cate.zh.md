@@ -33,7 +33,7 @@ page_width: full
 | 1100 | {{< alias "pg_dispatch" >}} | 0.1.5 | 基于 pg_cron 的异步 SQL 分发器 |
 | 1110 | {{< alias "pg_background" >}} | 2.0.5 | 在后台运行 SQL 查询 |
 | 1120 | {{< alias "pg_when" >}} | 0.1.11 | PostgreSQL 自然语言时间解析扩展 |
-| 1130 | {{< alias "edtf_postgres" >}} | 2.0.1 | EDTF 日期校验、规范化、边界计算与时态关系 |
+| 1130 | {{< alias "edtf_postgres" >}} | 2.0.4 | EDTF 日期校验、规范化、边界计算与时态关系 |
 | 1140 | {{< alias "pg_stl" >}} | 1.0.0 | PostgreSQL 时间序列分析函数 |
 | 1150 | {{< alias "cron_utils" >}} | 0.1.0 | 解析 Cron 表达式并计算上一次或下一次触发时间 |
 {.wide .expand}
@@ -110,8 +110,8 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | ID | 扩展/包 | 版本 | 描述 |
 |:---:|:---|:---|:---|
 | 2100 | {{< alias "pg_search" >}} | 0.28.0 | 使用 BM25 的 PostgreSQL 全文、分面与混合检索扩展 |
-| 2110 | {{< alias "pgroonga" >}} | 4.1.0 | 使用Groonga，面向所有语言的高速全文检索平台 |
-| 2111 | {{< alias "pgroonga_database" "pgroonga" >}} | 4.1.0 | 清理损坏的 PGroonga 内部数据库文件的恢复辅助扩展 |
+| 2110 | {{< alias "pgroonga" >}} | 4.1.1 | 使用Groonga，面向所有语言的高速全文检索平台 |
+| 2111 | {{< alias "pgroonga_database" "pgroonga" >}} | 4.1.1 | 清理损坏的 PGroonga 内部数据库文件的恢复辅助扩展 |
 | 2120 | {{< alias "pg_bigm" >}} | 1.2 | 基于二字组的多语言全文检索扩展 |
 | 2130 | {{< alias "vgram" >}} | 1.0 | 用于 LIKE/ILIKE 检索的可变长度字组 GIN 索引与统计信息 |
 | 2140 | {{< alias "zhparser" >}} | 2.3 | 中文分词，全文搜索解析器 |
@@ -229,7 +229,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 2895 | {{< alias "pg_kv" >}} | 0.1.0 | 共享内存键值缓存、令牌桶限流与有序集合。 |
 | 2900 | {{< alias "provsql" >}} | 1.14.1 | PostgreSQL 半环溯源、概率与不确定性管理扩展 |
 | 2910 | {{< alias "orioledb" >}} | 1.10 | OrioleDB，下一代事务处理引擎 |
-| 2920 | {{< alias "pg_cardano" >}} | 1.2.3 | Cardano相关工具包：加密函数，地址编解码，区块链处理 |
+| 2920 | {{< alias "pg_cardano" >}} | 1.3.0 | Cardano相关工具包：加密函数，地址编解码，区块链处理 |
 | 2930 | {{< alias "rdkit" >}} | 202609.3 | 在PostgreSQL化学领域数据管理功能 |
 | 2940 | {{< alias "omni" "omnigres" >}} | 0.2.14 | PostgreSQL即平台，Omnigres主扩展与加载器 |
 | 2941 | {{< alias "omni_auth" "omnigres" >}} | 0.1.3 | Omnigres 基础会话认证管理模块 |
@@ -551,9 +551,9 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 5870 | {{< alias "pgelog" >}} | 1.0.2 | 通过伪自治事务实现扩展日志记录 |
 | 5880 | {{< alias "pgagent" >}} | 4.2.3 | PostgreSQL任务调度工具，与PGADMIN配合使用 |
 | 5890 | {{< alias "pg_prewarm" >}} | 1.2 | 预热关系数据 |
-| 5900 | {{< alias "pgpool_adm" "pgpool" >}} | 4.7.3 | PGPool 管理函数 |
-| 5910 | {{< alias "pgpool_recovery" "pgpool" >}} | 4.7.3 | PGPool辅助扩展，从v4.3提供的恢复函数 |
-| 5920 | {{< alias "pgpool_regclass" "pgpool" >}} | 4.7.3 | PGPool辅助扩展，RegClass替代 |
+| 5900 | {{< alias "pgpool_adm" "pgpool" >}} | 4.7.4 | PGPool 管理函数 |
+| 5910 | {{< alias "pgpool_recovery" "pgpool" >}} | 4.7.4 | PGPool辅助扩展，从v4.3提供的恢复函数 |
+| 5920 | {{< alias "pgpool_regclass" "pgpool" >}} | 4.7.4 | PGPool辅助扩展，RegClass替代 |
 | 5930 | {{< alias "lo" >}} | 1.2 | 大对象维护 |
 | 5940 | {{< alias "basic_archive" >}} | - | 归档模块样例 |
 | 5950 | {{< alias "basebackup_to_shell" >}} | - | 添加一种备份到Shell终端到基础备份方式 |

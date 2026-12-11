@@ -6,9 +6,51 @@ weight: 400
 
 See the [INFRA repository guide](/repo/infra/) for setup and usage.
 
+## 2026-12-11 {.update date="2026-12-11"}
+
+The local APT and YUM repositories now include all 18 additions and 16 upgrades for amd64 and arm64. CDN publication is pending.
+
+| Name                                                                                                       |   Old   |   New    | Comment                                        |
+| :--------------------------------------------------------------------------------------------------------- | :-----: | :------: | :--------------------------------------------- |
+| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.51.0)                                   | 0.50.0  |  0.51.0  |                                                |
+| [claude-code](https://github.com/anthropics/claude-code/releases/tag/v2.1.345)                             | 2.1.340 | 2.1.345  |                                                |
+| [code-server](https://github.com/coder/code-server/releases/tag/v4.150.0)                                  | 4.149.1 | 4.150.0  |                                                |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.177.0)                                        | 0.175.0 | 0.177.0  |                                                |
+| [crush](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)                                        | 0.105.0 |  1.0.0   |                                                |
+| [grafana-victorialogs-ds](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/tag/v0.36.0) | 0.35.0  |  0.36.0  |                                                |
+| [lego](https://github.com/go-acme/lego/releases/tag/v5.10.0)                                               |  5.9.0  |  5.10.0  |                                                |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.304)                                         | 1.4.301 | 1.4.304  |                                                |
+| [pg-hardstorage](https://github.com/cybertec-postgresql/pg_hardstorage/releases/tag/v1.7.2)                |  1.7.1  |  1.7.2   |                                                |
+| [pgschema](https://github.com/pgplex/pgschema/releases/tag/v2.0.1)                                         |  2.0.0  |  2.0.1   |                                                |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.9.1)                                |  1.8.0  |  1.9.1   |                                                |
+| [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v16.8)                                     |  16.7   |   16.8   |                                                |
+| [rclone](https://github.com/rclone/rclone/releases/tag/v1.76.1)                                            | 1.76.0  |  1.76.1  |                                                |
+| [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle/releases/tag/0.18.1)                              | 0.18.0  |  0.18.1  | Upgrade from replica 0.17.7+ (clients 0.16.4+) |
+| [uv](https://github.com/astral-sh/uv/releases/tag/0.13.14)                                                 | 0.13.13 | 0.13.14  |                                                |
+| [vip-manager](https://github.com/cybertec-postgresql/vip-manager/releases/tag/v5.1.0)                      |  5.0.0  |  5.1.0   | Releases the VIP on etcd failure               |
+| [bifrost-http](https://github.com/maximhq/bifrost/releases/tag/transports/v2.9.0)                          |    —    |  2.9.0   | LLM API gateway                                |
+| [cli-proxy-api](https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.20)                         |    —    |  8.1.20  | API proxy for AI coding tools                  |
+| [doggo](https://github.com/mr-karan/doggo/releases/tag/v1.4.2)                                             |    —    |  1.4.2   | DNS client                                     |
+| [gh](https://github.com/cli/cli/releases/tag/v2.107.0)                                                     |    —    | 2.107.0  | GitHub CLI                                     |
+| [grafana-gcx](https://github.com/grafana/gcx/releases/tag/v1.10.0)                                         |    —    |  1.10.0  | Grafana CLI (conflicts with `gcx` on Debian)   |
+| [herdr](https://github.com/herdrdev/herdr/releases/tag/v0.9.5)                                             |    —    |  0.9.5   | Terminal multiplexer                           |
+| [magpie-cli](https://github.com/yetone/magpie-releases/releases/tag/v0.1.5560)                             |    —    | 0.1.5560 | CLI for managing model providers               |
+| [mcp-grafana](https://github.com/grafana/mcp-grafana/releases/tag/v2.7.0)                                  |    —    |  2.7.0   | MCP server for Grafana                         |
+| [nexttrace](https://github.com/nxtrace/nexttrace-debs/releases/tag/v1.7.7)                                 |    —    |  1.7.7   | Traceroute tool                                |
+| [obi](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/releases/tag/v1.0.1)            |    —    |  1.0.1   | OpenTelemetry eBPF instrumentation             |
+| [packslip](https://github.com/jdx/packslip/releases/tag/v1.12.0)                                           |    —    |  1.12.0  | Package verification and installation          |
+| [pgfathom](https://github.com/lvcas-dotcom/pgfathom/releases/tag/v0.2.0)                                   |    —    |  0.2.0   | Finds undeclared PostgreSQL foreign keys       |
+| [pgvector-filterbench](https://github.com/lame13/pgvector-filterbench/releases/tag/v0.1.2)                 |    —    |  0.1.2   | Benchmark for filtered pgvector queries        |
+| [sccache](https://github.com/mozilla/sccache/releases/tag/v0.21.0)                                         |    —    |  0.21.0  | Compiler cache                                 |
+| [squawk](https://github.com/sbdchd/squawk/releases/tag/v2.75.0)                                            |    —    |  2.75.0  | SQL linter for PostgreSQL migrations           |
+| [sub2api](https://github.com/Wei-Shaw/sub2api/releases/tag/v0.2.28)                                        |    —    |  0.2.28  | Multi-user LLM gateway                         |
+| [syft](https://github.com/anchore/syft/releases/tag/v1.57.2)                                               |    —    |  1.57.2  | SBOM generator                                 |
+| [waggle](https://github.com/danielloader/waggle/releases/tag/v0.22.1)                                      |    —    |  0.22.1  | Local OTLP viewer                              |
+{.wide .expand}
+
 ## 2026-12-09
 
-| Name                                                                                              |        Old         |         New         | Comment (amd64/arm64 DEB and RPM)                                                                                                                |
+| Name                                                                                              |        Old         |         New         | Comment                                                                                                                                          |
 | :------------------------------------------------------------------------------------------------ | :----------------: | :-----------------: | :----------------------------------------------------------------------------------------------------------------------------------------------- |
 | [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.50.0)                          |       0.49.1       |       0.50.0        | Indexed locally, CDN pending                                                                                                                     |
 | [barn](https://github.com/pgsty/barn/releases/tag/v1.6.0) | 1.4.0 | 1.6.0 | barn ps lists guests across homes. By default barn nuke removes the discovered Linux VMs and their disks. Published |

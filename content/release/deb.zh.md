@@ -6,6 +6,40 @@ weight: 300
 
 参阅 [PGSQL 仓库](/zh/repo/pgsql)，了解如何使用 PGSQL APT 仓库。
 
+## 2026-12-11
+
+| 名称 | 旧版本 | 新版本 | 备注 |
+| :--- | :---: | :---: | :--- |
+| edtf_postgres | 2.0.1 | 2.0.4 | 上游缺少 2.0.1 → 2.0.4 的 SQL 升级脚本 |
+| groonga-bin | - | 16.0.5-1 | Debian 12 的 Groonga 官方命令行工具 |
+| groonga-token-filter-stem | - | 16.0.5-1 | Debian 12 的 Groonga 官方词干过滤器 |
+| ivorysql-18-contrib | 5.6-3 | 5.6-4 | 内置 PGroonga 升至 4.1.1，修复 PostGIS 栅格安全问题 |
+| mimus-19-anon | - | 3.4.0-1 | PostgreSQL 数据脱敏 |
+| mimus-19-babelfish | - | 7.0.0-1 | T-SQL 与 TDS 协议 |
+| mimus-19-credcheck | - | 6.0-1 | 凭据策略检查 |
+| mimus-19-cron | - | 1.6.8-1 | 数据库内作业调度 |
+| mimus-19-documentdb | - | 1.2-1 | DocumentDB 文档引擎 |
+| mimus-19-lolor | - | 1.2.3-1 | 大对象逻辑复制 |
+| mimus-19-mysql | - | 1.0-1 | MySQL 协议 |
+| mimus-19-pg-stat-monitor | - | 2.4.1-1 | SQL 语句统计 |
+| mimus-19-pgaudit | - | 19.0-1 | 审计日志 |
+| mimus-19-pgtde | - | 2.3.0-1 | 透明数据加密 |
+| mimus-19-postgis | - | 3.7.0-1 | PostGIS 几何与拓扑 |
+| mimus-19-set-user | - | 4.3.0-1 | 带审计的角色切换 |
+| mimus-19-snowflake | - | 2.6.1-1 | Snowflake ID 生成 |
+| mimus-19-spock | - | 5.0.15-1 | Spock 逻辑复制 |
+| mimus-19-vchord | - | 1.5.0-1 | VectorChord 向量索引 |
+| mimus-19-wal2json | - | 2.7-1 | 逻辑解码 JSON 输出 |
+| mobilitydb | 1.3.3-1 | 1.3.3-2 | 补记手册的 CC BY-SA 3.0 许可，更新内置代码的许可声明 |
+| pg_cardano | 1.2.3 | 1.3.0 | 新增 Cardano 交易解码器 |
+| pgclone | 4.10.0-1 | 4.10.0-2 | 补入 PostgreSQL JIT 包的版本约束 |
+| pgroonga | 4.1.0 | 4.1.1 | Groonga 16.1.8 / Arrow 26，Debian 12 使用 Groonga 16.0.5 / Arrow 24 |
+| pgtde-18 | 18.7-3 | 18.7-4 | Percona 内核随 contrib 重建 |
+| pgtde-18-contrib | 18.7-3 | 18.7-4 | 修复内置 PostGIS 栅格漏洞 CVE-2026-144604 和 CVE-2026-144605 |
+| pgtde-19 | 19.0-3 | 19.0-4 | Percona 内核随 contrib 重建 |
+| pgtde-19-contrib | 19.0-3 | 19.0-4 | 修复内置 PostGIS 栅格漏洞 CVE-2026-144604 和 CVE-2026-144605 |
+{.wide .expand}
+
 ## 2026-12-09
 
 | 名称                 |   旧版本    |     新版本     | 备注                                                      |

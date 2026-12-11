@@ -6,6 +6,40 @@ weight: 300
 
 Check [PGSQL Repo](/repo/pgsql) to learn how to use the PGSQL APT repo.
 
+## 2026-12-11
+
+| Name | Old | New | Comment |
+| :--- | :---: | :---: | :--- |
+| edtf_postgres | 2.0.1 | 2.0.4 | Upstream omits the 2.0.1 → 2.0.4 SQL upgrade script |
+| groonga-bin | - | 16.0.5-1 | Upstream Groonga CLI for Debian 12 |
+| groonga-token-filter-stem | - | 16.0.5-1 | Upstream Groonga stemming filter for Debian 12 |
+| ivorysql-18-contrib | 5.6-3 | 5.6-4 | Bundled PGroonga 4.1.1 and PostGIS raster security fixes |
+| mimus-19-anon | - | 3.4.0-1 | PostgreSQL Anonymizer |
+| mimus-19-babelfish | - | 7.0.0-1 | T-SQL and the TDS protocol |
+| mimus-19-credcheck | - | 6.0-1 | Credential policy checks |
+| mimus-19-cron | - | 1.6.8-1 | In-database job scheduling |
+| mimus-19-documentdb | - | 1.2-1 | DocumentDB document engine |
+| mimus-19-lolor | - | 1.2.3-1 | Logical replication of large objects |
+| mimus-19-mysql | - | 1.0-1 | MySQL wire protocol |
+| mimus-19-pg-stat-monitor | - | 2.4.1-1 | Statement statistics |
+| mimus-19-pgaudit | - | 19.0-1 | Audit logging |
+| mimus-19-pgtde | - | 2.3.0-1 | Transparent data encryption |
+| mimus-19-postgis | - | 3.7.0-1 | PostGIS geometry and topology |
+| mimus-19-set-user | - | 4.3.0-1 | Audited role switching |
+| mimus-19-snowflake | - | 2.6.1-1 | Snowflake ID generation |
+| mimus-19-spock | - | 5.0.15-1 | Spock logical replication |
+| mimus-19-vchord | - | 1.5.0-1 | VectorChord vector indexes |
+| mimus-19-wal2json | - | 2.7-1 | JSON output for logical decoding |
+| mobilitydb | 1.3.3-1 | 1.3.3-2 | Documented the CC BY-SA 3.0 manual license and updated bundled code notices |
+| pg_cardano | 1.2.3 | 1.3.0 | Added a Cardano transaction decoder |
+| pgclone | 4.10.0-1 | 4.10.0-2 | Added the PostgreSQL JIT package version constraint |
+| pgroonga | 4.1.0 | 4.1.1 | Groonga 16.1.8 / Arrow 26 (Groonga 16.0.5 / Arrow 24 on Debian 12) |
+| pgtde-18 | 18.7-3 | 18.7-4 | Rebuilt the Percona server with contrib |
+| pgtde-18-contrib | 18.7-3 | 18.7-4 | Bundled PostGIS raster fixes for CVE-2026-144604 and CVE-2026-144605 |
+| pgtde-19 | 19.0-3 | 19.0-4 | Rebuilt the Percona server with contrib |
+| pgtde-19-contrib | 19.0-3 | 19.0-4 | Bundled PostGIS raster fixes for CVE-2026-144604 and CVE-2026-144605 |
+{.wide .expand}
+
 ## 2026-12-09
 
 | Name                 |     Old     |      New       | Comment                                                      |

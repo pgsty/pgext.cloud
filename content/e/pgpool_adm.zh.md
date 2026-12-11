@@ -19,7 +19,7 @@ page_width: full
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **5900** | {{< badge content="pgpool_adm" link="https://pgpool.net/" >}} | {{< ext "pgpool_adm" "pgpool" >}} | `4.7.3` | {{< category "ADMIN" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
+| **5900** | {{< badge content="pgpool_adm" link="https://pgpool.net/" >}} | {{< ext "pgpool_adm" "pgpool" >}} | `4.7.4` | {{< category "ADMIN" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 
@@ -34,14 +34,14 @@ page_width: full
 | **相关扩展** | {{< ext "pgautofailover" >}} {{< ext "pgbouncer_fdw" >}} {{< ext "repmgr" >}} {{< ext "pg_failover_slots" >}} {{< ext "bgw_replstatus" >}} {{< ext "pgnodemx" >}} {{< ext "pgmonitor" >}} {{< ext "pglogical" >}} {{< ext "pgactive" >}} |
 | **同包扩展** | {{< ext "pgpool_recovery" >}} {{< ext "pgpool_regclass" >}} |
 
-> [!Note] Pgpool-II/PGDG package 4.7.3; pgpool_adm SQL/control version 1.6. Verified RPM/DEB payload includes pgpool_adm.so; standard native extension, no preload required.
+> [!Note] SQL/control version 1.6.
 
 
 ## 软件包
 
 | 类型 | 仓库 | 版本 | 兼容的 PostgreSQL 大版本 | 包名模式 | 依赖 |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `4.7.3` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pgpool` | - |
+| **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `4.7.4` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pgpool` | - |
 | **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `4.7.3` | {{< bg "19" "pgpool-II-pg19-extensions" "green" >}} {{< bg "18" "pgpool-II-pg18-extensions" "green" >}} {{< bg "17" "pgpool-II-pg17-extensions" "green" >}} {{< bg "16" "pgpool-II-pg16-extensions" "green" >}} {{< bg "15" "pgpool-II-pg15-extensions" "green" >}} | `pgpool-II-pg$v-extensions` | - |
 | **DEB** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `4.7.3` | {{< bg "19" "postgresql-19-pgpool2" "green" >}} {{< bg "18" "postgresql-18-pgpool2" "green" >}} {{< bg "17" "postgresql-17-pgpool2" "green" >}} {{< bg "16" "postgresql-16-pgpool2" "green" >}} {{< bg "15" "postgresql-15-pgpool2" "green" >}} | `postgresql-$v-pgpool2` | - |
 {.packages .wide .expand}
@@ -824,10 +824,10 @@ CREATE EXTENSION "pgpool_adm";
 
 来源：
 
-- [Pgpool-II 4.7.3 control](https://github.com/pgpool/pgpool2/blob/V4_7_3/src/sql/pgpool_adm/pgpool_adm.control)
-- [SQL API 1.6](https://github.com/pgpool/pgpool2/blob/V4_7_3/src/sql/pgpool_adm/pgpool_adm--1.6.sql)
-- [PCP node reference](https://github.com/pgpool/pgpool2/blob/V4_7_3/doc/src/sgml/ref/pgpool_adm_pcp_node_info.sgml)
-- [Foreign-server setup](https://github.com/pgpool/pgpool2/blob/V4_7_3/src/sql/pgpool_adm/pgpool_adm.c)
+- [Pgpool-II 4.7.4 控制文件](https://github.com/pgpool/pgpool2/blob/V4_7_4/src/sql/pgpool_adm/pgpool_adm.control)
+- [SQL API 1.6](https://github.com/pgpool/pgpool2/blob/V4_7_4/src/sql/pgpool_adm/pgpool_adm--1.6.sql)
+- [PCP 节点查询](https://github.com/pgpool/pgpool2/blob/V4_7_4/doc/src/sgml/ref/pgpool_adm_pcp_node_info.sgml)
+- [外部服务器实现](https://github.com/pgpool/pgpool2/blob/V4_7_4/src/sql/pgpool_adm/pgpool_adm.c)
 
 `pgpool_adm` 提供 Pgpool-II PCP 管理命令的 SQL 包装函数。它需要可访问的 Pgpool-II PCP 服务和适当凭证；安装扩展不会部署 Pgpool-II。
 
@@ -873,4 +873,4 @@ SELECT pcp_attach_node(
 
 ### 版本和加载
 
-由超级用户安装扩展，无需预加载或重启 PostgreSQL。Pgpool-II 安装包版本 4.7.3 携带 SQL 扩展版本 1.6；安装对应文件后，在已有数据库中执行 `ALTER EXTENSION pgpool_adm UPDATE`，不要把 4.7.3 当作 SQL 版本。
+由超级用户安装，无需预加载或重启 PostgreSQL。Pgpool-II 4.7.4 随附的 SQL 扩展版本为 1.6。数据库中已安装 1.6 时，将 Pgpool-II 从 4.7.3 升至 4.7.4 无需执行 SQL 更新。若 SQL 版本更早，安装匹配的文件后执行 `ALTER EXTENSION pgpool_adm UPDATE`。

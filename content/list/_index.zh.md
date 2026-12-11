@@ -7,7 +7,7 @@ comments: false
 ---
 
 PostgreSQL 已打包扩展目录包含 **632** 个扩展和 **462** 个软件包。
-PGEXT.CLOUD 总目录收录 **2930** 个扩展。
+PGEXT.CLOUD 总目录收录 **2938** 个扩展。
 
 ## 扩展统计
 

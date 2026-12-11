@@ -20,10 +20,10 @@ page_width: full
 | 许可证 | 数量 | 参考 | 描述 |
 |:--------|:-----:|:-------:|:-----------|
 | {{< license "PostgreSQL" >}} | 283 | [许可证文本](https://opensource.org/licenses/postgresql) | Very liberal license based on the BSD license, allowing almost unlimited freedom. |
-| {{< license "Apache-2.0" >}} | 116 | [许可证文本](https://opensource.org/licenses/Apache-2.0) | Permissive license with patent protection and attribution requirements. |
 | {{< license "MIT" >}} | 115 | [许可证文本](https://opensource.org/licenses/MIT) | A permissive license that allows commercial use, modification, and private use. |
+| {{< license "Apache-2.0" >}} | 114 | [许可证文本](https://opensource.org/licenses/Apache-2.0) | Permissive license with patent protection and attribution requirements. |
 | {{< license "BSD-3-Clause" >}} | 28 | [许可证文本](https://opensource.org/license/bsd-3-clause) | Permissive license with attribution and endorsement restriction clauses. |
-| {{< license "GPL-2.0" >}} | 19 | [许可证文本](https://opensource.org/licenses/GPL-2.0) | Strong copyleft license requiring derivative works to be open source. |
+| {{< license "GPL-2.0" >}} | 15 | [许可证文本](https://opensource.org/licenses/GPL-2.0) | Strong copyleft license requiring derivative works to be open source. |
 | {{< license "BSD-2-Clause" >}} | 13 | [许可证文本](https://opensource.org/license/bsd-2-clause) | Permissive license requiring attribution but allowing commercial use. |
 | {{< license "ISC" >}} | 10 | [许可证文本](https://opensource.org/licenses/ISC) | A permissive license similar to MIT, allowing commercial use and modification. |
 | {{< license "GPL-3.0" >}} | 8 | [许可证文本](https://opensource.org/licenses/GPL-3.0) | Strong copyleft license with additional patent and hardware restrictions. |
@@ -31,12 +31,14 @@ page_width: full
 | {{< license "GPL-3.0-or-later" >}} | 6 | [许可证文本](https://spdx.org/licenses/GPL-3.0-or-later.html) | Strong copyleft license with additional patent and hardware restrictions. |
 | {{< license "AGPL-3.0-only" >}} | 5 | [许可证文本](https://spdx.org/licenses/AGPL-3.0-only.html) | Network copyleft license extending GPL to cover network-distributed software. |
 | {{< license "Unknown" >}} | 5 | [许可证文本](#) | Unknown license |
+| {{< license "GPL-2.0-or-later" >}} | 4 | [许可证文本](https://spdx.org/licenses/GPL-2.0-or-later.html) | Strong copyleft license requiring derivative works to be open source. |
 | {{< license "LGPL-3.0" >}} | 4 | [许可证文本](https://opensource.org/licenses/LGPL-3.0) | Weak copyleft license with additional patent and hardware provisions. |
 | {{< license "AGPL-3.0-or-later" >}} | 2 | [许可证文本](https://spdx.org/licenses/AGPL-3.0-or-later.html) | Network copyleft license extending GPL to cover network-distributed software. |
 | {{< license "Artistic-2.0" >}} | 2 | [许可证文本](https://opensource.org/license/artistic-2-0) | Artistic License 2.0 for distributing original or modified packages. |
 | {{< license "Timescale" >}} | 2 | [许可证文本](https://www.timescale.com/legal/licenses) | Proprietary license with restrictions on commercial use and distribution. |
 | {{< license "MPL-2.0" >}} | 2 | [许可证文本](https://opensource.org/licenses/MPL-2.0) | Weak copyleft license allowing proprietary combinations with file-level copyleft. |
 | {{< license "Elastic-2.0" >}} | 2 | [许可证文本](https://www.elastic.co/licensing/elastic-license) | Elastic License 2.0 restricts provision of a managed service. |
+| {{< license "HPND" >}} | 2 | [许可证文本](#) | Unknown license |
 | {{< license "Artistic-1.0" >}} | 1 | [许可证文本](https://spdx.org/licenses/Artistic-1.0.html) | Artistic License 1.0 for distributing original or modified packages. |
 | {{< license "0BSD" >}} | 1 | [许可证文本](https://opensource.org/license/0bsd) | Public domain equivalent license with no restrictions on use. |
 | {{< license "LGPL-2.1" >}} | 1 | [许可证文本](https://opensource.org/licenses/LGPL-2.1) | Weak copyleft license allowing proprietary applications to link dynamically. |
@@ -239,8 +241,6 @@ page_width: full
 | 5880 | {{< alias "pgagent" >}} | PostgreSQL任务调度工具，与PGADMIN配合使用 |
 | 5890 | {{< alias "pg_prewarm" >}} | 预热关系数据 |
 | 5900 | {{< alias "pgpool_adm" "pgpool" >}} | PGPool 管理函数 |
-| 5910 | {{< alias "pgpool_recovery" "pgpool" >}} | PGPool辅助扩展，从v4.3提供的恢复函数 |
-| 5920 | {{< alias "pgpool_regclass" "pgpool" >}} | PGPool辅助扩展，RegClass替代 |
 | 5930 | {{< alias "lo" >}} | 大对象维护 |
 | 5940 | {{< alias "basic_archive" >}} | 归档模块样例 |
 | 5950 | {{< alias "basebackup_to_shell" >}} | 添加一种备份到Shell终端到基础备份方式 |
@@ -262,6 +262,8 @@ page_width: full
 | 6290 | {{< alias "pg_wait_sampling" >}} | 基于采样的等待事件统计 |
 | 6410 | {{< alias "pgsentinel" >}} | 活跃会话历史 |
 | 6420 | {{< alias "system_stats" >}} | PostgreSQL 的系统统计函数 |
+| 6450 | {{< alias "pgnodemx" >}} | 使用SQL查询获取操作系统指标 |
+| 6460 | {{< alias "pg_proctab" "pgnodemx" >}} | 通过SQL接口访问操作系统进程表 |
 | 6470 | {{< alias "pg_statvfs" >}} | 通过 statvfs 查询服务器文件系统容量与 inode 统计 |
 | 6480 | {{< alias "pg_stat_tcpinfo" >}} | Linux TCP 连接统计、延迟与重传观测 |
 | 6510 | {{< alias "bgw_replstatus" >}} | 用于汇报本机主从状态的后台工作进程 |
@@ -337,134 +339,6 @@ page_width: full
 | 9700 | {{< alias "mimeo" >}} | 在PostgreSQL实例间进行表级复制 |
 | 9970 | {{< alias "test_decoding" >}} | 基于SQL的WAL逻辑解码样例 |
 | 9980 | {{< alias "pgoutput" >}} | PG内置的逻辑解码输出插件 |
-{.wide .expand}
-
-## Apache-2.0
-
-
-
-| {{< license "Apache-2.0" >}} | {{< badge content="116 个扩展" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="许可证文本" color="gray" link="https://opensource.org/licenses/Apache-2.0" icon="scale" >}} | Permissive license with patent protection and attribution requirements. |
-
-| ID | 扩展 | 描述 |
-|:---:|:---|:---|
-| 1530 | {{< alias "h3" "pg_h3" >}} | H3六边形层级索引支持 |
-| 1531 | {{< alias "h3_postgis" "pg_h3" >}} | H3与PostGIS集成的扩展插件 |
-| 1700 | {{< alias "qdgc" >}} | 用纯 SQL 编码、解码、遍历和填充扩展四分之一度网格单元（QDGC）编码。 |
-| 1710 | {{< alias "qdgc_postgis" "qdgc" >}} | 为 QDGC 增加 PostGIS geometry/geography 绑定与区域到网格单元的填充能力。 |
-| 1870 | {{< alias "pg_tiktoken" >}} | 在PostgreSQL中计算OpenAI使用的Token数 |
-| 1880 | {{< alias "pg_tiktoken_c" >}} | 使用 C 实现的 PostgreSQL 高性能 tiktoken BPE 分词扩展 |
-| 1890 | {{< alias "pg_grammar_guard" >}} | 根据实时目录生成语法并检测已批准语法的漂移 |
-| 1950 | {{< alias "pgmnemo" >}} | PostgreSQL 单计划多模态智能体记忆扩展 |
-| 1960 | {{< alias "pgcontext" >}} | 在 PostgreSQL 权威数据表上提供向量检索、过滤感知 HNSW 与混合检索。 |
-| 1980 | {{< alias "pg_turbovec" >}} | 基于 TurboQuant 压缩量化的 PostgreSQL 向量类型与 ANN 索引访问方法。 |
-| 2150 | {{< alias "pg_bestmatch" >}} | 在数据库内生成BM25稀疏向量 |
-| 2170 | {{< alias "pg_tokenizer" >}} | 用于全文检索的分词器 |
-| 2220 | {{< alias "psql_bm25s" >}} | PostgreSQL BM25 系列全文检索扩展，提供原生索引访问方法和 BM25 排序 |
-| 2260 | {{< alias "acdat" >}} | 在 PostgreSQL 中编译 Aho-Corasick 双数组机，实现精确多模式匹配与替换 |
-| 2460 | {{< alias "pg_clickhouse" >}} | 从PostgreSQL中查询ClickHouse的接口 |
-| 2540 | {{< alias "pg_orca" >}} | PostgreSQL ORCA 查询优化器扩展 |
-| 2560 | {{< alias "pg_lake" >}} | Snowflake 开源的 PostgreSQL 数据湖与 Iceberg 集成扩展 |
-| 2561 | {{< alias "pg_extension_base" "pg_lake" >}} | Snowflake 提供的 PostgreSQL 扩展开发基础设施，支持库预加载、扩展生命周期后台工作进程和依赖管理 |
-| 2562 | {{< alias "pg_extension_updater" "pg_lake" >}} | 在数据库启动时自动执行 ALTER EXTENSION UPDATE 的扩展更新器 |
-| 2563 | {{< alias "pg_map" "pg_lake" >}} | pg_lake 内置并依赖的 PostgreSQL Map 数据类型。 |
-| 2564 | {{< alias "pg_lake_engine" "pg_lake" >}} | 用于数据湖查询的查询引擎 |
-| 2565 | {{< alias "pg_lake_iceberg" "pg_lake" >}} | PostgreSQL 中的 Iceberg 实现 |
-| 2566 | {{< alias "pg_lake_table" "pg_lake" >}} | 数据湖表和 Iceberg 表 |
-| 2567 | {{< alias "pg_lake_copy" "pg_lake" >}} | 在 PostgreSQL 与对象存储数据湖文件之间执行 COPY 的扩展 |
-| 2600 | {{< alias "age" >}} | Apache AGE，图数据库扩展 （Deb可用） |
-| 2620 | {{< alias "onesparse" "one_sparse" >}} | PostgreSQL 18 的稀疏线性代数与图算法扩展 |
-| 2630 | {{< alias "graph" "pggraph" >}} | PostgreSQL 图查询与遍历扩展 |
-| 2645 | {{< alias "pg_warren" >}} | 基于 PostgreSQL 表的版本化图遍历与图计算 |
-| 2680 | {{< alias "ulak" >}} | 支持可靠异步投递的 PostgreSQL 事务型 Outbox 扩展 |
-| 2700 | {{< alias "hll" >}} | hyperloglog 数据类型 |
-| 2720 | {{< alias "pg_ai_query" >}} | AI驱动的 Postgres SQL 查询生成 |
-| 2740 | {{< alias "pg_graphql" >}} | PG内的GraphQL支持 |
-| 2750 | {{< alias "pg_jsonschema" >}} | 提供JSON Schema校验能力 |
-| 2860 | {{< alias "pg_trickle" >}} | 为 PostgreSQL 提供流式表与差分视图维护 |
-| 2940 | {{< alias "omni" "omnigres" >}} | PostgreSQL即平台，Omnigres主扩展与加载器 |
-| 2941 | {{< alias "omni_auth" "omnigres" >}} | Omnigres 基础会话认证管理模块 |
-| 2942 | {{< alias "omni_aws" "omnigres" >}} | Omnigres AWS S3 API封装 |
-| 2943 | {{< alias "omni_cloudevents" "omnigres" >}} | Omnigres CloudEvents 支持 |
-| 2944 | {{< alias "omni_containers" "omnigres" >}} | Omnigres Docker容器管理模块 |
-| 2945 | {{< alias "omni_credentials" "omnigres" >}} | Omnigres 应用密钥管理模块 |
-| 2946 | {{< alias "omni_csv" "omnigres" >}} | Omnigres CSV 工具箱 |
-| 2947 | {{< alias "omni_datasets" "omnigres" >}} | Omnigres 数据库置备工具 |
-| 2948 | {{< alias "omni_email" "omnigres" >}} | Omnigres Email 框架 |
-| 2949 | {{< alias "omni_http" "omnigres" >}} | Omnigres 基本HTTP类型 |
-| 2950 | {{< alias "omni_httpc" "omnigres" >}} | Omnigres HTTP客户端 |
-| 2951 | {{< alias "omni_httpd" "omnigres" >}} | Omnigres HTTP服务器 |
-| 2952 | {{< alias "omni_id" "omnigres" >}} | Omnigres ID身份数据类型 |
-| 2953 | {{< alias "omni_json" "omnigres" >}} | Omnigres JSON工具箱 |
-| 2954 | {{< alias "omni_kube" "omnigres" >}} | Omnigres Kubernetes集成模块 |
-| 2955 | {{< alias "omni_ledger" "omnigres" >}} | Omnigres 金融账本模块 |
-| 2956 | {{< alias "omni_manifest" "omnigres" >}} | Omnigres 包管理清单模块 |
-| 2957 | {{< alias "omni_mimetypes" "omnigres" >}} | Omnigres MIME数据类型 |
-| 2958 | {{< alias "omni_os" "omnigres" >}} | Omnigres 操作系统集成模块 |
-| 2959 | {{< alias "omni_polyfill" "omnigres" >}} | Omnigres Postgres多态API |
-| 2960 | {{< alias "omni_python" "omnigres" >}} | Omnigres 第一类Python支持模块 |
-| 2961 | {{< alias "omni_regex" "omnigres" >}} | Omnigres PCRE兼容正则表达式模块 |
-| 2962 | {{< alias "omni_rest" "omnigres" >}} | Omnigres REST API 工具包 |
-| 2963 | {{< alias "omni_schema" "omnigres" >}} | Omnigres 高级模式管理组件 |
-| 2964 | {{< alias "omni_seq" "omnigres" >}} | Omnigres 分布式整型序列号 |
-| 2965 | {{< alias "omni_service" "omnigres" >}} | Omnigres 服务管理器 |
-| 2966 | {{< alias "omni_session" "omnigres" >}} | Omnigres 会话管理器 |
-| 2967 | {{< alias "omni_shmem" "omnigres" >}} | Omnigres 共享内存管理 |
-| 2968 | {{< alias "omni_sql" "omnigres" >}} | Omnigres SQL编程组件 |
-| 2969 | {{< alias "omni_sqlite" "omnigres" >}} | Omnigres 嵌入的SQLite支持 |
-| 2970 | {{< alias "omni_test" "omnigres" >}} | Omnigres 测试框架 |
-| 2971 | {{< alias "omni_txn" "omnigres" >}} | Omnigres 事务管理器模块 |
-| 2972 | {{< alias "omni_types" "omnigres" >}} | Omnigres 高级数据类型模块 |
-| 2973 | {{< alias "omni_var" "omnigres" >}} | Omnigres 局部变量模块 |
-| 2974 | {{< alias "omni_vfs" "omnigres" >}} | Omnigres 虚拟文件系统 |
-| 2975 | {{< alias "omni_vfs_types_v1" "omnigres" >}} | Omnigres 虚拟文件系统（v1） |
-| 2976 | {{< alias "omni_web" "omnigres" >}} | Omnigres Web工具箱 |
-| 2977 | {{< alias "omni_worker" "omnigres" >}} | Omnigres 通用Worker池 |
-| 2978 | {{< alias "omni_xml" "omnigres" >}} | Omnigres XML工具包 |
-| 2979 | {{< alias "omni_yaml" "omnigres" >}} | Omnigres YAML工具包 |
-| 2980 | {{< alias "pg_mentat" >}} | 在 PostgreSQL 内提供兼容 Datomic 的数据模型与 Datalog 查询引擎 |
-| 3000 | {{< alias "pg_tle" >}} | AWS 可信语言扩展 |
-| 3040 | {{< alias "plprql" >}} | 在PostgreSQL使用PRQL——管线式关系查询语言 |
-| 3630 | {{< alias "roaringbitmap" "pg_roaringbitmap" >}} | 支持RoaringBitmap数据类型 |
-| 3700 | {{< alias "collection" "pgcollection" >}} | 面向高性能 PL/pgSQL 工作流的关联数组数据类型 |
-| 4080 | {{< alias "pg_net" >}} | 用 SQL 进行异步非阻塞HTTP/HTTPS 请求的扩展 (supabase) |
-| 4480 | {{< alias "opencc" "pg_opencc" >}} | 基于 OpenCC 的简繁中文、地区用语与日文新字体转换 |
-| 4500 | {{< alias "pg_idkit" >}} | 生成各式各样的唯一标识符：UUIDv6, ULID, KSUID |
-| 4700 | {{< alias "datasketches" >}} | PostgreSQL 近似分析摘要数据结构与聚合函数 |
-| 5070 | {{< alias "pg_cooldown" >}} | 从缓冲区中移除特定关系的页面 |
-| 5090 | {{< alias "pglinter" >}} | PG数据库规则检查插件 |
-| 5300 | {{< alias "pg_living_assertions" >}} | 保存可执行 SQL 检查、核验日期和断言变更历史 |
-| 5310 | {{< alias "pg_promise_guard" >}} | 从系统目录检查未生效的约束、无效索引和已禁用的触发器 |
-| 5815 | {{< alias "pg_circuit" >}} | 针对危险 SQL 语句提供运行时观察、告警和拦截 |
-| 6020 | {{< alias "pg_stat_ch" >}} | 将 PostgreSQL 查询遥测实时导出到 ClickHouse |
-| 6060 | {{< alias "pgfr_record" "pg_flight_recorder" >}} | 基于 pg_cron 的服务端 PostgreSQL 性能飞行记录器 |
-| 6061 | {{< alias "pgfr_analyze" "pg_flight_recorder" >}} | pgfr_record 采集数据的报告与性能分析函数 |
-| 6070 | {{< alias "pgmonitor" >}} | 面向外部采集器的指标视图与后台刷新工作进程 |
-| 6100 | {{< alias "pg_plan_guard" >}} | 捕获 PostgreSQL 查询计划基线并检测计划变化 |
-| 6450 | {{< alias "pgnodemx" >}} | 使用SQL查询获取操作系统指标 |
-| 6460 | {{< alias "pg_proctab" "pgnodemx" >}} | 通过SQL接口访问操作系统进程表 |
-| 7010 | {{< alias "supautils" >}} | 用于在云环境中确保数据库集群的安全 |
-| 7050 | {{< alias "supabase_vault" "pg_vault" >}} | 在 Vault 中存储加密凭证的扩展 (supabase) |
-| 7060 | {{< alias "pg_session_jwt" >}} | 使用JWT进行会话认证 |
-| 7170 | {{< alias "pg_oidc_validator" >}} | PostgreSQL 18 OAuth 与 OIDC 令牌验证模块 |
-| 7470 | {{< alias "pg_agent_gate" >}} | 为 Agent 数据库角色提供 SQL 提议、校验、受控执行与人工审批。 |
-| 8500 | {{< alias "wrappers" >}} | Supabase提供的外部数据源包装器捆绑包 |
-| 8800 | {{< alias "aws_s3" >}} | 从 S3 导入导出数据（兼容 RDS aws_s3 扩展） |
-| 8810 | {{< alias "log_fdw" >}} | 访问PostgreSQL日志文件的FDW |
-| 9140 | {{< alias "ivorysql_ora" "ivorysql" >}} | Oracle 兼容扩展 |
-| 9150 | {{< alias "ora_btree_gin" "ivorysql" >}} | Oracle 数据类型 GIN 索引支持 |
-| 9160 | {{< alias "ora_btree_gist" "ivorysql" >}} | Oracle 数据类型 GiST 索引支持 |
-| 9170 | {{< alias "pg_get_functiondef" "ivorysql" >}} | 获取函数定义 |
-| 9180 | {{< alias "plisql" "ivorysql" >}} | PL/iSQL 过程语言 |
-| 9190 | {{< alias "gb18030_2022" "ivorysql" >}} | 支持 GB18030-2022 与 UTF-8 编码转换 |
-| 9300 | {{< alias "babelfishpg_common" "babelfish" >}} | SQL Server 数据类型兼容扩展 |
-| 9310 | {{< alias "babelfishpg_tsql" "babelfish" >}} | SQL Server SQL语法兼容性扩展 |
-| 9320 | {{< alias "babelfishpg_tds" "babelfish" >}} | SQL Server TDS线缆协议兼容扩展 |
-| 9330 | {{< alias "babelfishpg_money" "babelfish" >}} | SQL Server 货币数据类型兼容扩展 |
-| 9430 | {{< alias "pgs3" >}} | 在 PostgreSQL 内实现的 S3 兼容对象存储端点 |
-| 9560 | {{< alias "pgactive" >}} | PostgreSQL多主逻辑复制 |
-| 9640 | {{< alias "wal2mongo" >}} | 使用逻辑解码捕获MongoDB JSON格式的CDC变更 |
 {.wide .expand}
 
 ## MIT
@@ -594,6 +468,132 @@ page_width: full
 | 9820 | {{< alias "pg_fact_loader" >}} | 在 Postgres 中构建事实表 |
 {.wide .expand}
 
+## Apache-2.0
+
+
+
+| {{< license "Apache-2.0" >}} | {{< badge content="114 个扩展" color="gray" icon="cube" >}}  |
+|:----|:---|
+| {{< badge content="许可证文本" color="gray" link="https://opensource.org/licenses/Apache-2.0" icon="scale" >}} | Permissive license with patent protection and attribution requirements. |
+
+| ID | 扩展 | 描述 |
+|:---:|:---|:---|
+| 1530 | {{< alias "h3" "pg_h3" >}} | H3六边形层级索引支持 |
+| 1531 | {{< alias "h3_postgis" "pg_h3" >}} | H3与PostGIS集成的扩展插件 |
+| 1700 | {{< alias "qdgc" >}} | 用纯 SQL 编码、解码、遍历和填充扩展四分之一度网格单元（QDGC）编码。 |
+| 1710 | {{< alias "qdgc_postgis" "qdgc" >}} | 为 QDGC 增加 PostGIS geometry/geography 绑定与区域到网格单元的填充能力。 |
+| 1870 | {{< alias "pg_tiktoken" >}} | 在PostgreSQL中计算OpenAI使用的Token数 |
+| 1880 | {{< alias "pg_tiktoken_c" >}} | 使用 C 实现的 PostgreSQL 高性能 tiktoken BPE 分词扩展 |
+| 1890 | {{< alias "pg_grammar_guard" >}} | 根据实时目录生成语法并检测已批准语法的漂移 |
+| 1950 | {{< alias "pgmnemo" >}} | PostgreSQL 单计划多模态智能体记忆扩展 |
+| 1960 | {{< alias "pgcontext" >}} | 在 PostgreSQL 权威数据表上提供向量检索、过滤感知 HNSW 与混合检索。 |
+| 1980 | {{< alias "pg_turbovec" >}} | 基于 TurboQuant 压缩量化的 PostgreSQL 向量类型与 ANN 索引访问方法。 |
+| 2150 | {{< alias "pg_bestmatch" >}} | 在数据库内生成BM25稀疏向量 |
+| 2170 | {{< alias "pg_tokenizer" >}} | 用于全文检索的分词器 |
+| 2220 | {{< alias "psql_bm25s" >}} | PostgreSQL BM25 系列全文检索扩展，提供原生索引访问方法和 BM25 排序 |
+| 2260 | {{< alias "acdat" >}} | 在 PostgreSQL 中编译 Aho-Corasick 双数组机，实现精确多模式匹配与替换 |
+| 2460 | {{< alias "pg_clickhouse" >}} | 从PostgreSQL中查询ClickHouse的接口 |
+| 2540 | {{< alias "pg_orca" >}} | PostgreSQL ORCA 查询优化器扩展 |
+| 2560 | {{< alias "pg_lake" >}} | Snowflake 开源的 PostgreSQL 数据湖与 Iceberg 集成扩展 |
+| 2561 | {{< alias "pg_extension_base" "pg_lake" >}} | Snowflake 提供的 PostgreSQL 扩展开发基础设施，支持库预加载、扩展生命周期后台工作进程和依赖管理 |
+| 2562 | {{< alias "pg_extension_updater" "pg_lake" >}} | 在数据库启动时自动执行 ALTER EXTENSION UPDATE 的扩展更新器 |
+| 2563 | {{< alias "pg_map" "pg_lake" >}} | pg_lake 内置并依赖的 PostgreSQL Map 数据类型。 |
+| 2564 | {{< alias "pg_lake_engine" "pg_lake" >}} | 用于数据湖查询的查询引擎 |
+| 2565 | {{< alias "pg_lake_iceberg" "pg_lake" >}} | PostgreSQL 中的 Iceberg 实现 |
+| 2566 | {{< alias "pg_lake_table" "pg_lake" >}} | 数据湖表和 Iceberg 表 |
+| 2567 | {{< alias "pg_lake_copy" "pg_lake" >}} | 在 PostgreSQL 与对象存储数据湖文件之间执行 COPY 的扩展 |
+| 2600 | {{< alias "age" >}} | Apache AGE，图数据库扩展 （Deb可用） |
+| 2620 | {{< alias "onesparse" "one_sparse" >}} | PostgreSQL 18 的稀疏线性代数与图算法扩展 |
+| 2630 | {{< alias "graph" "pggraph" >}} | PostgreSQL 图查询与遍历扩展 |
+| 2645 | {{< alias "pg_warren" >}} | 基于 PostgreSQL 表的版本化图遍历与图计算 |
+| 2680 | {{< alias "ulak" >}} | 支持可靠异步投递的 PostgreSQL 事务型 Outbox 扩展 |
+| 2700 | {{< alias "hll" >}} | hyperloglog 数据类型 |
+| 2720 | {{< alias "pg_ai_query" >}} | AI驱动的 Postgres SQL 查询生成 |
+| 2740 | {{< alias "pg_graphql" >}} | PG内的GraphQL支持 |
+| 2750 | {{< alias "pg_jsonschema" >}} | 提供JSON Schema校验能力 |
+| 2860 | {{< alias "pg_trickle" >}} | 为 PostgreSQL 提供流式表与差分视图维护 |
+| 2940 | {{< alias "omni" "omnigres" >}} | PostgreSQL即平台，Omnigres主扩展与加载器 |
+| 2941 | {{< alias "omni_auth" "omnigres" >}} | Omnigres 基础会话认证管理模块 |
+| 2942 | {{< alias "omni_aws" "omnigres" >}} | Omnigres AWS S3 API封装 |
+| 2943 | {{< alias "omni_cloudevents" "omnigres" >}} | Omnigres CloudEvents 支持 |
+| 2944 | {{< alias "omni_containers" "omnigres" >}} | Omnigres Docker容器管理模块 |
+| 2945 | {{< alias "omni_credentials" "omnigres" >}} | Omnigres 应用密钥管理模块 |
+| 2946 | {{< alias "omni_csv" "omnigres" >}} | Omnigres CSV 工具箱 |
+| 2947 | {{< alias "omni_datasets" "omnigres" >}} | Omnigres 数据库置备工具 |
+| 2948 | {{< alias "omni_email" "omnigres" >}} | Omnigres Email 框架 |
+| 2949 | {{< alias "omni_http" "omnigres" >}} | Omnigres 基本HTTP类型 |
+| 2950 | {{< alias "omni_httpc" "omnigres" >}} | Omnigres HTTP客户端 |
+| 2951 | {{< alias "omni_httpd" "omnigres" >}} | Omnigres HTTP服务器 |
+| 2952 | {{< alias "omni_id" "omnigres" >}} | Omnigres ID身份数据类型 |
+| 2953 | {{< alias "omni_json" "omnigres" >}} | Omnigres JSON工具箱 |
+| 2954 | {{< alias "omni_kube" "omnigres" >}} | Omnigres Kubernetes集成模块 |
+| 2955 | {{< alias "omni_ledger" "omnigres" >}} | Omnigres 金融账本模块 |
+| 2956 | {{< alias "omni_manifest" "omnigres" >}} | Omnigres 包管理清单模块 |
+| 2957 | {{< alias "omni_mimetypes" "omnigres" >}} | Omnigres MIME数据类型 |
+| 2958 | {{< alias "omni_os" "omnigres" >}} | Omnigres 操作系统集成模块 |
+| 2959 | {{< alias "omni_polyfill" "omnigres" >}} | Omnigres Postgres多态API |
+| 2960 | {{< alias "omni_python" "omnigres" >}} | Omnigres 第一类Python支持模块 |
+| 2961 | {{< alias "omni_regex" "omnigres" >}} | Omnigres PCRE兼容正则表达式模块 |
+| 2962 | {{< alias "omni_rest" "omnigres" >}} | Omnigres REST API 工具包 |
+| 2963 | {{< alias "omni_schema" "omnigres" >}} | Omnigres 高级模式管理组件 |
+| 2964 | {{< alias "omni_seq" "omnigres" >}} | Omnigres 分布式整型序列号 |
+| 2965 | {{< alias "omni_service" "omnigres" >}} | Omnigres 服务管理器 |
+| 2966 | {{< alias "omni_session" "omnigres" >}} | Omnigres 会话管理器 |
+| 2967 | {{< alias "omni_shmem" "omnigres" >}} | Omnigres 共享内存管理 |
+| 2968 | {{< alias "omni_sql" "omnigres" >}} | Omnigres SQL编程组件 |
+| 2969 | {{< alias "omni_sqlite" "omnigres" >}} | Omnigres 嵌入的SQLite支持 |
+| 2970 | {{< alias "omni_test" "omnigres" >}} | Omnigres 测试框架 |
+| 2971 | {{< alias "omni_txn" "omnigres" >}} | Omnigres 事务管理器模块 |
+| 2972 | {{< alias "omni_types" "omnigres" >}} | Omnigres 高级数据类型模块 |
+| 2973 | {{< alias "omni_var" "omnigres" >}} | Omnigres 局部变量模块 |
+| 2974 | {{< alias "omni_vfs" "omnigres" >}} | Omnigres 虚拟文件系统 |
+| 2975 | {{< alias "omni_vfs_types_v1" "omnigres" >}} | Omnigres 虚拟文件系统（v1） |
+| 2976 | {{< alias "omni_web" "omnigres" >}} | Omnigres Web工具箱 |
+| 2977 | {{< alias "omni_worker" "omnigres" >}} | Omnigres 通用Worker池 |
+| 2978 | {{< alias "omni_xml" "omnigres" >}} | Omnigres XML工具包 |
+| 2979 | {{< alias "omni_yaml" "omnigres" >}} | Omnigres YAML工具包 |
+| 2980 | {{< alias "pg_mentat" >}} | 在 PostgreSQL 内提供兼容 Datomic 的数据模型与 Datalog 查询引擎 |
+| 3000 | {{< alias "pg_tle" >}} | AWS 可信语言扩展 |
+| 3040 | {{< alias "plprql" >}} | 在PostgreSQL使用PRQL——管线式关系查询语言 |
+| 3630 | {{< alias "roaringbitmap" "pg_roaringbitmap" >}} | 支持RoaringBitmap数据类型 |
+| 3700 | {{< alias "collection" "pgcollection" >}} | 面向高性能 PL/pgSQL 工作流的关联数组数据类型 |
+| 4080 | {{< alias "pg_net" >}} | 用 SQL 进行异步非阻塞HTTP/HTTPS 请求的扩展 (supabase) |
+| 4480 | {{< alias "opencc" "pg_opencc" >}} | 基于 OpenCC 的简繁中文、地区用语与日文新字体转换 |
+| 4500 | {{< alias "pg_idkit" >}} | 生成各式各样的唯一标识符：UUIDv6, ULID, KSUID |
+| 4700 | {{< alias "datasketches" >}} | PostgreSQL 近似分析摘要数据结构与聚合函数 |
+| 5070 | {{< alias "pg_cooldown" >}} | 从缓冲区中移除特定关系的页面 |
+| 5090 | {{< alias "pglinter" >}} | PG数据库规则检查插件 |
+| 5300 | {{< alias "pg_living_assertions" >}} | 保存可执行 SQL 检查、核验日期和断言变更历史 |
+| 5310 | {{< alias "pg_promise_guard" >}} | 从系统目录检查未生效的约束、无效索引和已禁用的触发器 |
+| 5815 | {{< alias "pg_circuit" >}} | 针对危险 SQL 语句提供运行时观察、告警和拦截 |
+| 6020 | {{< alias "pg_stat_ch" >}} | 将 PostgreSQL 查询遥测实时导出到 ClickHouse |
+| 6060 | {{< alias "pgfr_record" "pg_flight_recorder" >}} | 基于 pg_cron 的服务端 PostgreSQL 性能飞行记录器 |
+| 6061 | {{< alias "pgfr_analyze" "pg_flight_recorder" >}} | pgfr_record 采集数据的报告与性能分析函数 |
+| 6070 | {{< alias "pgmonitor" >}} | 面向外部采集器的指标视图与后台刷新工作进程 |
+| 6100 | {{< alias "pg_plan_guard" >}} | 捕获 PostgreSQL 查询计划基线并检测计划变化 |
+| 7010 | {{< alias "supautils" >}} | 用于在云环境中确保数据库集群的安全 |
+| 7050 | {{< alias "supabase_vault" "pg_vault" >}} | 在 Vault 中存储加密凭证的扩展 (supabase) |
+| 7060 | {{< alias "pg_session_jwt" >}} | 使用JWT进行会话认证 |
+| 7170 | {{< alias "pg_oidc_validator" >}} | PostgreSQL 18 OAuth 与 OIDC 令牌验证模块 |
+| 7470 | {{< alias "pg_agent_gate" >}} | 为 Agent 数据库角色提供 SQL 提议、校验、受控执行与人工审批。 |
+| 8500 | {{< alias "wrappers" >}} | Supabase提供的外部数据源包装器捆绑包 |
+| 8800 | {{< alias "aws_s3" >}} | 从 S3 导入导出数据（兼容 RDS aws_s3 扩展） |
+| 8810 | {{< alias "log_fdw" >}} | 访问PostgreSQL日志文件的FDW |
+| 9140 | {{< alias "ivorysql_ora" "ivorysql" >}} | Oracle 兼容扩展 |
+| 9150 | {{< alias "ora_btree_gin" "ivorysql" >}} | Oracle 数据类型 GIN 索引支持 |
+| 9160 | {{< alias "ora_btree_gist" "ivorysql" >}} | Oracle 数据类型 GiST 索引支持 |
+| 9170 | {{< alias "pg_get_functiondef" "ivorysql" >}} | 获取函数定义 |
+| 9180 | {{< alias "plisql" "ivorysql" >}} | PL/iSQL 过程语言 |
+| 9190 | {{< alias "gb18030_2022" "ivorysql" >}} | 支持 GB18030-2022 与 UTF-8 编码转换 |
+| 9300 | {{< alias "babelfishpg_common" "babelfish" >}} | SQL Server 数据类型兼容扩展 |
+| 9310 | {{< alias "babelfishpg_tsql" "babelfish" >}} | SQL Server SQL语法兼容性扩展 |
+| 9320 | {{< alias "babelfishpg_tds" "babelfish" >}} | SQL Server TDS线缆协议兼容扩展 |
+| 9330 | {{< alias "babelfishpg_money" "babelfish" >}} | SQL Server 货币数据类型兼容扩展 |
+| 9430 | {{< alias "pgs3" >}} | 在 PostgreSQL 内实现的 S3 兼容对象存储端点 |
+| 9560 | {{< alias "pgactive" >}} | PostgreSQL多主逻辑复制 |
+| 9640 | {{< alias "wal2mongo" >}} | 使用逻辑解码捕获MongoDB JSON格式的CDC变更 |
+{.wide .expand}
+
 ## BSD-3-Clause
 
 
@@ -638,16 +638,12 @@ page_width: full
 
 
 
-| {{< license "GPL-2.0" >}} | {{< badge content="19 个扩展" color="gray" icon="cube" >}}  |
+| {{< license "GPL-2.0" >}} | {{< badge content="15 个扩展" color="gray" icon="cube" >}}  |
 |:----|:---|
 | {{< badge content="许可证文本" color="gray" link="https://opensource.org/licenses/GPL-2.0" icon="scale" >}} | Strong copyleft license requiring derivative works to be open source. |
 
 | ID | 扩展 | 描述 |
 |:---:|:---|:---|
-| 1500 | {{< alias "postgis" >}} | PostGIS 几何和地理空间扩展 |
-| 1501 | {{< alias "postgis_topology" "postgis" >}} | PostGIS 拓扑空间类型和函数 |
-| 1502 | {{< alias "postgis_raster" "postgis" >}} | PostGIS 光栅类型和函数 |
-| 1503 | {{< alias "postgis_sfcgal" "postgis" >}} | PostGIS SFCGAL 函数 |
 | 1504 | {{< alias "postgis_tiger_geocoder" >}} | PostGIS tiger 地理编码器和反向地理编码器 |
 | 1510 | {{< alias "pgrouting" >}} | 提供寻路能力 |
 | 1540 | {{< alias "q3c" >}} | Q3C天空索引插件 |
@@ -798,6 +794,21 @@ page_width: full
 | 6540 | {{< alias "explain_ui" "pg_explain_ui" >}} | 快速跳转至PEV查阅可视化执行计划 |
 | 7180 | {{< alias "oidc_validator" "pg_oidc_validator_rust" >}} | 用于 PostgreSQL OAuth 认证的 OIDC Bearer 令牌验证模块 |
 
+## GPL-2.0-or-later
+
+
+
+| {{< license "GPL-2.0-or-later" >}} | {{< badge content="4 个扩展" color="gray" icon="cube" >}}  |
+|:----|:---|
+| {{< badge content="许可证文本" color="gray" link="https://spdx.org/licenses/GPL-2.0-or-later.html" icon="scale" >}} | Strong copyleft license requiring derivative works to be open source. |
+
+| ID | 扩展 | 描述 |
+|:---:|:---|:---|
+| 1500 | {{< alias "postgis" >}} | PostGIS 几何和地理空间扩展 |
+| 1501 | {{< alias "postgis_topology" "postgis" >}} | PostGIS 拓扑空间类型和函数 |
+| 1502 | {{< alias "postgis_raster" "postgis" >}} | PostGIS 光栅类型和函数 |
+| 1503 | {{< alias "postgis_sfcgal" "postgis" >}} | PostGIS SFCGAL 函数 |
+
 ## LGPL-3.0
 
 
@@ -877,6 +888,19 @@ page_width: full
 |:---:|:---|:---|
 | 9440 | {{< alias "kafgres" >}} | 在 PostgreSQL 中运行 Kafka 协议消息代理 |
 | 9620 | {{< alias "pgmqtt" >}} | PostgreSQL 的 CDC 到 MQTT 代理扩展 |
+
+## HPND
+
+
+
+| {{< license "HPND" >}} | {{< badge content="2 个扩展" color="gray" icon="cube" >}}  |
+|:----|:---|
+| {{< badge content="许可证文本" color="gray" link="#" icon="scale" >}} | Unknown license |
+
+| ID | 扩展 | 描述 |
+|:---:|:---|:---|
+| 5910 | {{< alias "pgpool_recovery" "pgpool" >}} | PGPool辅助扩展，从v4.3提供的恢复函数 |
+| 5920 | {{< alias "pgpool_regclass" "pgpool" >}} | PGPool辅助扩展，RegClass替代 |
 
 ## Artistic-1.0
 
