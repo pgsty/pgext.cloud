@@ -4,7 +4,7 @@ This repository builds the bilingual static catalog with `doc.pgext.cloud` as it
 
 ## Build and preview
 
-Install Go 1.27.4 and Hugo (0.169.0 or newer, any edition). The Hugo module pins OINK v1.9.0, which ships plain CSS with no Sass compiler required. The checkout includes the generated Markdown, catalog CSVs and matrix downloads needed for a standalone build.
+Install Go 1.27.4 and Hugo (0.169.0 or newer, any edition). The Hugo module pins OINK v1.9.1, which ships plain CSS with no Sass compiler required. The checkout includes the generated Markdown, catalog CSVs and matrix downloads needed for a standalone build.
 
 ```sh
 make build

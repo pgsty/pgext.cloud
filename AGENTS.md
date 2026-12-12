@@ -4,7 +4,7 @@ This repository contains the bilingual Hugo site for doc.pgext.cloud. The pgsty/
 
 For the INFRA changelog and its Pigsty mirrors, follow the table and version conventions in section 9 of `../infra-pkg/AGENTS.md`.
 
-This site pins OINK v1.9.0 (plain CSS; no Sass compiler or Hugo Extended edition required) with Go 1.27.4 and Hugo 0.169.0 or newer. Run `make build` and review any warnings. Keep warnings visible without enabling panic-on-warning. The build consumes the checked-in site inputs.
+This site pins OINK v1.9.1 (plain CSS; no Sass compiler or Hugo Extended edition required) with Go 1.27.4 and Hugo 0.169.0 or newer. Run `make build` and review any warnings. Keep warnings visible without enabling panic-on-warning. The build consumes the checked-in site inputs.
 
 Edit the layouts, CSS (`assets/css/project.css`), Hugo configuration, and editorial pages here. From the site root, `PGEXT_SITE_DIR="$PWD" make -C ../pgext gen` uses the sibling CLI source to refresh the catalog. A CLI with the `gen site` command can also run `pgext gen site -D "$PWD"`. Fix generator or stub defects in pgsty/pgext and regenerate the affected files. Preserve the existing fork history and working changes.
 
