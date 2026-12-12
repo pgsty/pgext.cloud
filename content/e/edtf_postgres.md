@@ -41,8 +41,8 @@ page_width: full
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
 | **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.0.4` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `edtf_postgres` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.0.1` | {{< bg "19" "edtf_postgres_19" "green" >}} {{< bg "18" "edtf_postgres_18" "green" >}} {{< bg "17" "edtf_postgres_17" "green" >}} {{< bg "16" "edtf_postgres_16" "green" >}} {{< bg "15" "edtf_postgres_15" "green" >}} | `edtf_postgres_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.0.1` | {{< bg "19" "postgresql-19-edtf-postgres" "green" >}} {{< bg "18" "postgresql-18-edtf-postgres" "green" >}} {{< bg "17" "postgresql-17-edtf-postgres" "green" >}} {{< bg "16" "postgresql-16-edtf-postgres" "green" >}} {{< bg "15" "postgresql-15-edtf-postgres" "green" >}} | `postgresql-$v-edtf-postgres` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.0.4` | {{< bg "19" "edtf_postgres_19" "green" >}} {{< bg "18" "edtf_postgres_18" "green" >}} {{< bg "17" "edtf_postgres_17" "green" >}} {{< bg "16" "edtf_postgres_16" "green" >}} {{< bg "15" "edtf_postgres_15" "green" >}} | `edtf_postgres_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.0.4` | {{< bg "19" "postgresql-19-edtf-postgres" "green" >}} {{< bg "18" "postgresql-18-edtf-postgres" "green" >}} {{< bg "17" "postgresql-17-edtf-postgres" "green" >}} {{< bg "16" "postgresql-16-edtf-postgres" "green" >}} {{< bg "15" "postgresql-15-edtf-postgres" "green" >}} | `postgresql-$v-edtf-postgres` | - |
 {.packages .wide .expand}
 
 
@@ -186,7 +186,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/monumental-archive/edtf/tree/v2.0.4/crates/edtf-postgres" title="Repository" icon="github" subtitle="github.com/monumental-archive/edtf/tree/v2.0.4/crates/edtf-postgres" />}}
-{{< card link="https://repo.pigsty.io/ext/src/edtf_postgres-2.0.1.tar.gz" title="Source file" icon="clipboard-list" subtitle="edtf_postgres-2.0.1.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/edtf_postgres-2.0.4.tar.gz" title="Source file" icon="clipboard-list" subtitle="edtf_postgres-2.0.4.tar.gz" />}}
 {{< /cards >}}
 
 

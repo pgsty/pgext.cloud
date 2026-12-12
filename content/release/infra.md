@@ -6,9 +6,29 @@ weight: 400
 
 See the [INFRA repository guide](/repo/infra/) for setup and usage.
 
+## 2026-12-12 {.update date="2026-12-12"}
+
+The local APT and YUM repositories now carry all 12 upgrades for amd64 and arm64. The 24 DEBs and 24 RPMs await CDN publication.
+
+| Name | Old | New | Comment |
+| :--- | :---: | :---: | :--- |
+| [claude-code](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) | 2.1.345 | 2.1.346 |  |
+| [cli-proxy-api](https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.23) | 8.1.20 | 8.1.23 |  |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.177.3) | 0.177.1 | 0.177.3 |  |
+| [grafana-victorialogs-ds](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/tag/v0.36.1) | 0.36.0 | 0.36.1 | Connection tests and the query editor no longer expose the VictoriaLogs URL in error messages |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.172.1) | 0.172.0 | 0.172.1 |  |
+| [lego](https://github.com/go-acme/lego/releases/tag/v5.10.2) | 5.10.0 | 5.10.2 |  |
+| [opencode](https://github.com/anomalyco/opencode/releases/tag/v2.5.1) | 1.19.6 | 2.5.1 | `opencode serve` uses the v2 API. For health checks, replace `/global/health` with an authenticated `GET /api/info` request and check the `version` field |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.307) | 1.4.305 | 1.4.307 |  |
+| [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.8.0) | 1.7.2 | 1.8.0 | Merge the new collector YAML on upgrade. On standbys, `pg_lag` reports `NaN` when streaming cannot be confirmed. `pg_seq_last_value` is now a gauge |
+| [pgstream](https://github.com/xataio/pgstream/releases/tag/v1.7.0) | 1.6.0 | 1.7.0 |  |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.10.0) | 1.9.1 | 1.10.0 | `codemode.reachesTools` now returns an empty list. Use `pi.registerPendingNamespace()` for deferred tool registration |
+| [sow](https://github.com/pgsty/sow/releases/tag/v0.10.0) | 0.9.1 | 0.10.0 | Workspaces stay on schema v13. `sow create --pigsty --trim` deletes optional packages in place |
+{.wide .expand}
+
 ## 2026-12-11 {.update date="2026-12-11"}
 
-The local APT and YUM repositories now include all 18 additions and 16 upgrades for amd64 and arm64. CDN publication is pending.
+The earlier batches added 18 packages and upgraded 16 in the local amd64 and arm64 APT and YUM repositories. The evening batch upgraded 10 more packages from eight recipes in the local amd64 and arm64 repositories. CDN publication of this batch is pending.
 
 | Name                                                                                                       |   Old   |   New    | Comment                                        |
 | :--------------------------------------------------------------------------------------------------------- | :-----: | :------: | :--------------------------------------------- |
@@ -46,6 +66,16 @@ The local APT and YUM repositories now include all 18 additions and 16 upgrades 
 | [sub2api](https://github.com/Wei-Shaw/sub2api/releases/tag/v0.2.28)                                        |    —    |  0.2.28  | Multi-user LLM gateway                         |
 | [syft](https://github.com/anchore/syft/releases/tag/v1.57.2)                                               |    —    |  1.57.2  | SBOM generator                                 |
 | [waggle](https://github.com/danielloader/waggle/releases/tag/v0.22.1)                                      |    —    |  0.22.1  | Local OTLP viewer                              |
+| [pig](https://github.com/pgsty/pig/releases/tag/v1.13.0) | 1.12.2 | 1.13.0 | Adds Mimus 19 package and instance management |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.10.0) | 1.9.2 | 1.10.0 | Back up standalone catalogs before refreshing them. Migrate the four IDs first if upgrading from 1.9.0 |
+| [prometheus](https://github.com/prometheus/prometheus/releases/tag/v3.17.0) | 3.16.0 | 3.17.0 | Replace the experimental PromQL call `info(v, {})` with `info(v)` |
+| [victoria-logs](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.56.0) | 1.55.0 | 1.56.0 | Slow query logs rename `executionDuration` to `duration` and drop `waitDuration` |
+| [vlagent](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.56.0) | 1.55.0 | 1.56.0 |  |
+| [vlogscli](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.56.0) | 1.55.0 | 1.56.0 |  |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.177.1) | 0.177.0 | 0.177.1 | Restores baseline x86-64 CPU support for the Linux musl build |
+| [bifrost-http](https://github.com/maximhq/bifrost/releases/tag/transports/v2.9.1) | 2.9.0 | 2.9.1 | Relay requests now use the global header filter |
+| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.20.0) | 1.19.0 | 1.20.0 |  |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.305) | 1.4.304 | 1.4.305 |  |
 {.wide .expand}
 
 ## 2026-12-09

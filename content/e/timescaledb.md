@@ -19,7 +19,7 @@ page_width: full
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **1000** | {{< badge content="timescaledb" link="https://github.com/timescale/timescaledb" >}} | {{< ext "timescaledb" >}} | `2.32.2` | {{< category "TIME" >}} | {{< license "Timescale" >}} | {{< language "C" >}} |
+| **1000** | {{< badge content="timescaledb" link="https://github.com/timescale/timescaledb" >}} | {{< ext "timescaledb" >}} | `2.32.3` | {{< category "TIME" >}} | {{< license "Timescale" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 
@@ -41,7 +41,7 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.32.2` | {{< bg "19" "" "red" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "red" >}} | `timescaledb` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.32.3` | {{< bg "19" "" "red" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "red" >}} | `timescaledb` | - |
 | **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.32.2` | {{< bg "19" "timescaledb-tsl_19" "red" >}} {{< bg "18" "timescaledb-tsl_18" "green" >}} {{< bg "17" "timescaledb-tsl_17" "green" >}} {{< bg "16" "timescaledb-tsl_16" "green" >}} {{< bg "15" "timescaledb-tsl_15" "green" >}} | `timescaledb-tsl_$v` | - |
 | **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.32.2` | {{< bg "19" "postgresql-19-timescaledb-tsl" "red" >}} {{< bg "18" "postgresql-18-timescaledb-tsl" "green" >}} {{< bg "17" "postgresql-17-timescaledb-tsl" "green" >}} {{< bg "16" "postgresql-16-timescaledb-tsl" "green" >}} {{< bg "15" "postgresql-15-timescaledb-tsl" "green" >}} | `postgresql-$v-timescaledb-tsl` | - |
 {.packages .wide .expand}

@@ -6,9 +6,29 @@ weight: 400
 
 仓库配置与使用方法见 [INFRA 仓库](/zh/repo/infra/)。
 
+## 2026-12-12 {.update date="2026-12-12"}
+
+本地 APT 和 YUM 仓库已更新 12 个软件包，覆盖 amd64 和 arm64，共 24 个 DEB 和 24 个 RPM，待 CDN 发布。
+
+| 名称 | 旧版本 | 新版本 | 备注 |
+| :--- | :---: | :---: | :--- |
+| [claude-code](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) | 2.1.345 | 2.1.346 |  |
+| [cli-proxy-api](https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.23) | 8.1.20 | 8.1.23 |  |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.177.3) | 0.177.1 | 0.177.3 |  |
+| [grafana-victorialogs-ds](https://github.com/VictoriaMetrics/victorialogs-datasource/releases/tag/v0.36.1) | 0.36.0 | 0.36.1 | 修复连接测试和查询编辑器的错误提示泄露 VictoriaLogs 地址的问题 |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.172.1) | 0.172.0 | 0.172.1 |  |
+| [lego](https://github.com/go-acme/lego/releases/tag/v5.10.2) | 5.10.0 | 5.10.2 |  |
+| [opencode](https://github.com/anomalyco/opencode/releases/tag/v2.5.1) | 1.19.6 | 2.5.1 | `opencode serve` 改用 v2 API。健康检查请将 `/global/health` 改为带认证的 `GET /api/info`，并检查 `version` 字段 |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.307) | 1.4.305 | 1.4.307 |  |
+| [pg-exporter](https://github.com/pgsty/pg_exporter/releases/tag/v1.8.0) | 1.7.2 | 1.8.0 | 升级时请合并新版采集器 YAML。备库无法确认流复制时 `pg_lag` 返回 `NaN`，`pg_seq_last_value` 改为 Gauge |
+| [pgstream](https://github.com/xataio/pgstream/releases/tag/v1.7.0) | 1.6.0 | 1.7.0 |  |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.10.0) | 1.9.1 | 1.10.0 | `codemode.reachesTools` 现在返回空列表。扩展延迟注册工具时请使用 `pi.registerPendingNamespace()` |
+| [sow](https://github.com/pgsty/sow/releases/tag/v0.10.0) | 0.9.1 | 0.10.0 | 工作区沿用 v13。`sow create --pigsty --trim` 会原地删除可选包 |
+{.wide .expand}
+
 ## 2026-12-11 {.update date="2026-12-11"}
 
-18 个新增包和 16 个升级包均已进入本地 APT 和 YUM 仓库，覆盖 amd64 和 arm64，待 CDN 发布。
+此前已入本地库的 18 个新增包和 16 个升级包均覆盖 amd64 和 arm64。晚间又有 8 份配方、10 个软件包完成双架构入库，本批待 CDN 发布。
 
 | 名称                                                                                                       | 旧版本  |  新版本  | 备注                                   |
 | :--------------------------------------------------------------------------------------------------------- | :-----: | :------: | :------------------------------------- |
@@ -46,6 +66,16 @@ weight: 400
 | [sub2api](https://github.com/Wei-Shaw/sub2api/releases/tag/v0.2.28)                                        |    —    |  0.2.28  | 多用户模型网关                         |
 | [syft](https://github.com/anchore/syft/releases/tag/v1.57.2)                                               |    —    |  1.57.2  | 生成软件物料清单（SBOM）               |
 | [waggle](https://github.com/danielloader/waggle/releases/tag/v0.22.1)                                      |    —    |  0.22.1  | 本地 OTLP 查看器                       |
+| [pig](https://github.com/pgsty/pig/releases/tag/v1.13.0) | 1.12.2 | 1.13.0 | 支持 Mimus 19 包组和实例管理 |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.10.0) | 1.9.2 | 1.10.0 | 独立目录库刷新前先备份，1.9.0 用户须先迁移四个 ID |
+| [prometheus](https://github.com/prometheus/prometheus/releases/tag/v3.17.0) | 3.16.0 | 3.17.0 | 实验性 PromQL 调用 `info(v, {})` 改用 `info(v)` |
+| [victoria-logs](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.56.0) | 1.55.0 | 1.56.0 | 慢查询日志中 `executionDuration` 改名为 `duration`，移除 `waitDuration` |
+| [vlagent](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.56.0) | 1.55.0 | 1.56.0 |  |
+| [vlogscli](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.56.0) | 1.55.0 | 1.56.0 |  |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.177.1) | 0.177.0 | 0.177.1 | 恢复 Linux musl 版对基线 x86-64 指令集的兼容性 |
+| [bifrost-http](https://github.com/maximhq/bifrost/releases/tag/transports/v2.9.1) | 2.9.0 | 2.9.1 | Relay 请求使用全局请求头过滤规则 |
+| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.20.0) | 1.19.0 | 1.20.0 |  |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.305) | 1.4.304 | 1.4.305 |  |
 {.wide .expand}
 
 ## 2026-12-09

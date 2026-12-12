@@ -20,7 +20,7 @@ page_width: full
 
 | ID | 扩展/包 | 版本 | 描述 |
 |:---:|:---|:---|:---|
-| 1000 | {{< alias "timescaledb" >}} | 2.32.2 | 时序数据库扩展插件 |
+| 1000 | {{< alias "timescaledb" >}} | 2.32.3 | 时序数据库扩展插件 |
 | 1010 | {{< alias "timescaledb_toolkit" >}} | 1.30.0 | 分析型超函数库、时间序列管道处理及其他 SQL 工具 |
 | 1020 | {{< alias "timeseries" "pg_timeseries" >}} | 0.2.1 | 时序数据API封装 |
 | 1030 | {{< alias "periods" >}} | 1.2.3 | 为 PERIODs 和 SYSTEM VERSIONING 提供标准 SQL 功能 |
@@ -199,7 +199,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 2660 | {{< alias "pgmq" >}} | 1.13.2 | 基于Postgres实现类似AWS SQS/RSMQ的消息队列 |
 | 2670 | {{< alias "pgmb" >}} | 1.0.0 | 一个简单的PostgreSQL消息代理系统 |
 | 2680 | {{< alias "ulak" >}} | 0.3.0 | 支持可靠异步投递的 PostgreSQL 事务型 Outbox 扩展 |
-| 2690 | {{< alias "fsm_core" >}} | 1.4.0 | PostgreSQL 有限状态机工具包 |
+| 2690 | {{< alias "fsm_core" >}} | 1.4.1 | PostgreSQL 有限状态机工具包 |
 | 2695 | {{< alias "pg_statecharts" >}} | 0.2.0 | 层次状态机与事务性事件处理 |
 | 2696 | {{< alias "pg_statecharts_dev" "pg_statecharts" >}} | 0.2.0 | pg_statecharts 的 SCXML 导入与迁移开发工具 |
 | 2700 | {{< alias "hll" >}} | 2.21 | hyperloglog 数据类型 |
@@ -215,7 +215,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 2765 | {{< alias "is_jsonb_valid" >}} | 0.1.4 | 原生 JSONB 校验，支持 JSON Schema 草案 4 与 7 |
 | 2770 | {{< alias "jsquery" >}} | 1.2 | 用于内省 JSONB 数据类型的查询类型 |
 | 2780 | {{< alias "pg_hint_plan" >}} | 1.9.0 | 添加强制指定执行计划的能力 |
-| 2790 | {{< alias "hypopg" >}} | 1.4.5 | 假设索引，用于创建一个虚拟索引检验执行计划 |
+| 2790 | {{< alias "hypopg" >}} | 1.4.6 | 假设索引，用于创建一个虚拟索引检验执行计划 |
 | 2800 | {{< alias "index_advisor" >}} | 0.2.1 | 查询索引建议器 |
 | 2810 | {{< alias "plan_filter" "pg_plan_filter" >}} | 1.0.0 | 基于计划估算成本的语句与事务负载保护 |
 | 2820 | {{< alias "pg_variables" >}} | 1.2.5 | 提供标量、数组和记录类型的会话变量 |

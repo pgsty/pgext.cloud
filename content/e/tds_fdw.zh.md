@@ -40,7 +40,7 @@ page_width: full
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
 | **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `2.0.6` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `tds_fdw` | - |
 | **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `2.0.6` | {{< bg "19" "tds_fdw_19" "green" >}} {{< bg "18" "tds_fdw_18" "green" >}} {{< bg "17" "tds_fdw_17" "green" >}} {{< bg "16" "tds_fdw_16" "green" >}} {{< bg "15" "tds_fdw_15" "green" >}} | `tds_fdw_$v` | - |
-| **DEB** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `2.0.5` | {{< bg "19" "postgresql-19-tds-fdw" "green" >}} {{< bg "18" "postgresql-18-tds-fdw" "green" >}} {{< bg "17" "postgresql-17-tds-fdw" "green" >}} {{< bg "16" "postgresql-16-tds-fdw" "green" >}} {{< bg "15" "postgresql-15-tds-fdw" "green" >}} | `postgresql-$v-tds-fdw` | - |
+| **DEB** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `2.0.6` | {{< bg "19" "postgresql-19-tds-fdw" "green" >}} {{< bg "18" "postgresql-18-tds-fdw" "green" >}} {{< bg "17" "postgresql-17-tds-fdw" "green" >}} {{< bg "16" "postgresql-16-tds-fdw" "green" >}} {{< bg "15" "postgresql-15-tds-fdw" "green" >}} | `postgresql-$v-tds-fdw` | - |
 {.packages .wide .expand}
 
 

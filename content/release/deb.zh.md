@@ -6,7 +6,19 @@ weight: 300
 
 参阅 [PGSQL 仓库](/zh/repo/pgsql)，了解如何使用 PGSQL APT 仓库。
 
+## 2026-12-12
+
+本地 PGSQL APT 仓库已收录以下更新。十个 DEB 平台继续使用 PGDG 提供的 `postgresql-filedump` 19.1。
+
+| 名称 | 旧版本 | 新版本 | 备注 |
+| :--- | :---: | :---: | :--- |
+| fsm_core | 1.4.0 | 1.4.1 | 适用于 PG15–19，包含上游提供的 1.4.0 升级脚本。 |
+| pgdog | 0.1.66 | 0.1.68 | 新增 SHOW CONNECTED_CLIENTS 管理命令，修复非 ASCII 会话参数处理。 |
+| timescaledb | 2.28.3 | 2.28.5 | 仅更新 PG15 的 TSL 分支，修复 PG15.20 上的后台任务调度。PG16–19 继续使用 2.32.3。 |
+
 ## 2026-12-11
+
+Mimus 19.0.1 修订 2 已收录至本地 PGSQL 仓库。内核启用 `io_uring`，17 个扩展均使用匹配的 SDK 重建。其中 16 个扩展于当天早些时候以修订 1 首次收录。
 
 | 名称 | 旧版本 | 新版本 | 备注 |
 | :--- | :---: | :---: | :--- |
@@ -14,22 +26,26 @@ weight: 300
 | groonga-bin | - | 16.0.5-1 | Debian 12 的 Groonga 官方命令行工具 |
 | groonga-token-filter-stem | - | 16.0.5-1 | Debian 12 的 Groonga 官方词干过滤器 |
 | ivorysql-18-contrib | 5.6-3 | 5.6-4 | 内置 PGroonga 升至 4.1.1，修复 PostGIS 栅格安全问题 |
-| mimus-19-anon | - | 3.4.0-1 | PostgreSQL 数据脱敏 |
-| mimus-19-babelfish | - | 7.0.0-1 | T-SQL 与 TDS 协议 |
-| mimus-19-credcheck | - | 6.0-1 | 凭据策略检查 |
-| mimus-19-cron | - | 1.6.8-1 | 数据库内作业调度 |
-| mimus-19-documentdb | - | 1.2-1 | DocumentDB 文档引擎 |
-| mimus-19-lolor | - | 1.2.3-1 | 大对象逻辑复制 |
-| mimus-19-mysql | - | 1.0-1 | MySQL 协议 |
-| mimus-19-pg-stat-monitor | - | 2.4.1-1 | SQL 语句统计 |
-| mimus-19-pgaudit | - | 19.0-1 | 审计日志 |
-| mimus-19-pgtde | - | 2.3.0-1 | 透明数据加密 |
-| mimus-19-postgis | - | 3.7.0-1 | PostGIS 几何与拓扑 |
-| mimus-19-set-user | - | 4.3.0-1 | 带审计的角色切换 |
-| mimus-19-snowflake | - | 2.6.1-1 | Snowflake ID 生成 |
-| mimus-19-spock | - | 5.0.15-1 | Spock 逻辑复制 |
-| mimus-19-vchord | - | 1.5.0-1 | VectorChord 向量索引 |
-| mimus-19-wal2json | - | 2.7-1 | 逻辑解码 JSON 输出 |
+| mimus-19 | 19.0.1-1 | 19.0.1-2 | 启用 io_uring，内核编译特性与 PGDG PostgreSQL 19 对齐 |
+| mimus-19-anon | 3.4.0-1 | 3.4.0-2 | PostgreSQL 数据脱敏 |
+| mimus-19-babelfish | 7.0.0-1 | 7.0.0-2 | T-SQL 与 TDS 协议 |
+| mimus-19-contrib | 19.0.1-1 | 19.0.1-2 | 与本次内核修订配套的 contrib 模块 |
+| mimus-19-credcheck | 6.0-1 | 6.0-2 | 凭据策略检查 |
+| mimus-19-cron | 1.6.8-1 | 1.6.8-2 | 数据库内作业调度 |
+| mimus-19-dev | 19.0.1-1 | 19.0.1-2 | 与内核配套的开发头文件和 PGXS |
+| mimus-19-documentdb | 1.2-1 | 1.2-2 | DocumentDB 文档引擎 |
+| mimus-19-lolor | 1.2.3-1 | 1.2.3-2 | 大对象逻辑复制 |
+| mimus-19-mysql | 1.0-1 | 1.0-2 | MySQL 协议 |
+| mimus-19-pg-stat-monitor | 2.4.1-1 | 2.4.1-2 | SQL 语句统计 |
+| mimus-19-pgaudit | 19.0-1 | 19.0-2 | 审计日志 |
+| mimus-19-pgtde | 2.3.0-1 | 2.3.0-2 | 透明数据加密 |
+| mimus-19-postgis | 3.7.0-1 | 3.7.0-2 | PostGIS 几何与拓扑，GEOS 和 PROJ 与同发行版 PGDG PostGIS 对齐 |
+| mimus-19-set-user | 4.3.0-1 | 4.3.0-2 | 带审计的角色切换 |
+| mimus-19-snowflake | 2.6.1-1 | 2.6.1-2 | Snowflake ID 生成 |
+| mimus-19-spock | 5.0.15-1 | 5.0.15-2 | Spock 逻辑复制 |
+| mimus-19-vchord | 1.5.0-1 | 1.5.0-2 | VectorChord 向量索引 |
+| mimus-19-vector | 1.0.0-1 | 1.0.0-2 | 使用修订 2 的 SDK 重建 pgvector |
+| mimus-19-wal2json | 2.7-1 | 2.7-2 | 逻辑解码 JSON 输出 |
 | mobilitydb | 1.3.3-1 | 1.3.3-2 | 补记手册的 CC BY-SA 3.0 许可，更新内置代码的许可声明 |
 | pg_cardano | 1.2.3 | 1.3.0 | 新增 Cardano 交易解码器 |
 | pgclone | 4.10.0-1 | 4.10.0-2 | 补入 PostgreSQL JIT 包的版本约束 |

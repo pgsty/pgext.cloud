@@ -20,7 +20,7 @@ TimescaleDB, Versioning & Temporal Table, Crontab, Async & Background Job Schedu
 
 | ID | Extension / Package | Version | Description |
 |:---:|:---|:---|:---|
-| 1000 | {{< alias "timescaledb" >}} | 2.32.2 | Enables scalable inserts and complex queries for time-series data |
+| 1000 | {{< alias "timescaledb" >}} | 2.32.3 | Enables scalable inserts and complex queries for time-series data |
 | 1010 | {{< alias "timescaledb_toolkit" >}} | 1.30.0 | Library of analytical hyperfunctions, time-series pipelining, and other SQL utilities |
 | 1020 | {{< alias "timeseries" "pg_timeseries" >}} | 0.2.1 | Convenience API for time series stack |
 | 1030 | {{< alias "periods" >}} | 1.2.3 | Provide Standard SQL functionality for PERIODs and SYSTEM VERSIONING |
@@ -199,7 +199,7 @@ OpenCypher with AGE, GraphQL, JsonSchema, Hints & Hypo Index, HLL, Rum, IVM, Che
 | 2660 | {{< alias "pgmq" >}} | 1.13.2 | A lightweight message queue. Like AWS SQS and RSMQ but on Postgres. |
 | 2670 | {{< alias "pgmb" >}} | 1.0.0 | A simple PostgreSQL Message Broker system |
 | 2680 | {{< alias "ulak" >}} | 0.3.0 | Transactional Outbox extension for PostgreSQL with reliable asynchronous delivery |
-| 2690 | {{< alias "fsm_core" >}} | 1.4.0 | Finite state machine toolkit for PostgreSQL |
+| 2690 | {{< alias "fsm_core" >}} | 1.4.1 | Finite state machine toolkit for PostgreSQL |
 | 2695 | {{< alias "pg_statecharts" >}} | 0.2.0 | Hierarchical state machines and transactional event handling |
 | 2696 | {{< alias "pg_statecharts_dev" "pg_statecharts" >}} | 0.2.0 | SCXML import and migration tooling for pg_statecharts |
 | 2700 | {{< alias "hll" >}} | 2.21 | type for storing hyperloglog data |
@@ -215,7 +215,7 @@ OpenCypher with AGE, GraphQL, JsonSchema, Hints & Hypo Index, HLL, Rum, IVM, Che
 | 2765 | {{< alias "is_jsonb_valid" >}} | 0.1.4 | Native JSONB validation against JSON Schema drafts 4 and 7 |
 | 2770 | {{< alias "jsquery" >}} | 1.2 | data type for jsonb inspection |
 | 2780 | {{< alias "pg_hint_plan" >}} | 1.9.0 | Give PostgreSQL ability to manually force some decisions in execution plans. |
-| 2790 | {{< alias "hypopg" >}} | 1.4.5 | Hypothetical indexes for PostgreSQL |
+| 2790 | {{< alias "hypopg" >}} | 1.4.6 | Hypothetical indexes for PostgreSQL |
 | 2800 | {{< alias "index_advisor" >}} | 0.2.1 | Query index advisor |
 | 2810 | {{< alias "plan_filter" "pg_plan_filter" >}} | 1.0.0 | Cooperative statement and transaction guards based on estimated plan cost |
 | 2820 | {{< alias "pg_variables" >}} | 1.2.5 | Session-scoped variables with scalar, array, and record types |

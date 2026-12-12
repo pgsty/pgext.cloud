@@ -45,7 +45,7 @@ There are 462 available PostgreSQL packages:
 
 | Package | Version | Repo | Category | RPM | DEB |
 |:--------|:--------|:-----|:---------|:-----|:-----|
-| {{< ext "timescaledb" >}} | `2.32.2` | {{< badge content="Link" link="https://github.com/timescale/timescaledb" >}} | {{< category "TIME" >}} | `timescaledb-tsl_$v` | `postgresql-$v-timescaledb-tsl` |
+| {{< ext "timescaledb" >}} | `2.32.3` | {{< badge content="Link" link="https://github.com/timescale/timescaledb" >}} | {{< category "TIME" >}} | `timescaledb-tsl_$v` | `postgresql-$v-timescaledb-tsl` |
 | {{< ext "timescaledb_toolkit" >}} | `1.30.0` | {{< badge content="Link" link="https://github.com/timescale/timescaledb-toolkit" >}} | {{< category "TIME" >}} | `timescaledb-toolkit_$v` | `postgresql-$v-timescaledb-toolkit` |
 | {{< ext "timeseries" "pg_timeseries" >}} | `0.2.1` | {{< badge content="Link" link="https://github.com/ChuckHend/pg_timeseries" >}} | {{< category "TIME" >}} | `pg_timeseries_$v` | `postgresql-$v-pg-timeseries` |
 | {{< ext "periods" >}} | `1.2.3` | {{< badge content="Link" link="https://github.com/xocolatl/periods" >}} | {{< category "TIME" >}} | `periods_$v` | `postgresql-$v-periods` |
@@ -148,7 +148,7 @@ There are 462 available PostgreSQL packages:
 | {{< ext "pgmq" >}} | `1.13.2` | {{< badge content="Link" link="https://github.com/pgmq/pgmq" >}} | {{< category "FEAT" >}} | `pgmq_$v` | `postgresql-$v-pgmq` |
 | {{< ext "pgmb" >}} | `1.0.0` | {{< badge content="Link" link="https://github.com/fraruiz/pgmb" >}} | {{< category "FEAT" >}} | `pgmb_$v` | `postgresql-$v-pgmb` |
 | {{< ext "ulak" >}} | `0.3.0` | {{< badge content="Link" link="https://github.com/zeybek/ulak" >}} | {{< category "FEAT" >}} | `ulak_$v` | `postgresql-$v-ulak` |
-| {{< ext "fsm_core" >}} | `1.4.0` | {{< badge content="Link" link="https://github.com/pgfsm/fsm/tree/fsm_core-v1.4.0/packages/database-src" >}} | {{< category "FEAT" >}} | `fsm_core_$v` | `postgresql-$v-fsm-core` |
+| {{< ext "fsm_core" >}} | `1.4.1` | {{< badge content="Link" link="https://github.com/pgfsm/fsm/tree/fsm_core-v1.4.0/packages/database-src" >}} | {{< category "FEAT" >}} | `fsm_core_$v` | `postgresql-$v-fsm-core` |
 | {{< ext "pg_statecharts" >}} | `0.2.0` | {{< badge content="Link" link="https://github.com/kronor-io/statecharts" >}} | {{< category "FEAT" >}} | `pg_statecharts_$v` | `postgresql-$v-pg-statecharts` |
 | {{< ext "hll" >}} | `2.21` | {{< badge content="Link" link="https://github.com/citusdata/postgresql-hll" >}} | {{< category "FEAT" >}} | `hll_$v` | `postgresql-$v-hll` |
 | {{< ext "rum" >}} | `1.3.15` | {{< badge content="Link" link="https://github.com/postgrespro/rum" >}} | {{< category "FEAT" >}} | `rum_$v` | `postgresql-$v-rum` |
@@ -161,7 +161,7 @@ There are 462 available PostgreSQL packages:
 | {{< ext "is_jsonb_valid" >}} | `0.1.4` | {{< badge content="Link" link="https://github.com/furstenheim/is_jsonb_valid" >}} | {{< category "FEAT" >}} | `is_jsonb_valid_$v` | `postgresql-$v-is-jsonb-valid` |
 | {{< ext "jsquery" >}} | `1.2` | {{< badge content="Link" link="https://github.com/postgrespro/jsquery" >}} | {{< category "FEAT" >}} | `jsquery_$v` | `postgresql-$v-jsquery` |
 | {{< ext "pg_hint_plan" >}} | `1.9.0` | {{< badge content="Link" link="https://github.com/ossc-db/pg_hint_plan" >}} | {{< category "FEAT" >}} | `pg_hint_plan_$v` | `postgresql-$v-pg-hint-plan` |
-| {{< ext "hypopg" >}} | `1.4.5` | {{< badge content="Link" link="https://github.com/HypoPG/hypopg" >}} | {{< category "FEAT" >}} | `hypopg_$v` | `postgresql-$v-hypopg` |
+| {{< ext "hypopg" >}} | `1.4.6` | {{< badge content="Link" link="https://github.com/HypoPG/hypopg" >}} | {{< category "FEAT" >}} | `hypopg_$v` | `postgresql-$v-hypopg` |
 | {{< ext "index_advisor" >}} | `0.2.1` | {{< badge content="Link" link="https://github.com/supabase/index_advisor" >}} | {{< category "FEAT" >}} | `index_advisor_$v` | `postgresql-$v-index-advisor` |
 | {{< ext "plan_filter" "pg_plan_filter" >}} | `1.0.0` | {{< badge content="Link" link="https://github.com/pgexperts/pg_plan_filter" >}} | {{< category "FEAT" >}} | `pg_plan_filter_$v` | `postgresql-$v-pg-plan-filter` |
 | {{< ext "pg_variables" >}} | `1.2.5` | {{< badge content="Link" link="https://github.com/postgrespro/pg_variables" >}} | {{< category "FEAT" >}} | `pg_variables_$v` | `postgresql-$v-pg-variables` |

@@ -6,7 +6,21 @@ weight: 200
 
 Check [PGSQL Repo](/repo/pgsql) to learn how to use the PGSQL YUM repo.
 
+## 2026-12-12
+
+The local PGSQL YUM repository includes the following updates.
+
+| Name | Old | New | Comment |
+| :--- | :---: | :---: | :--- |
+| fsm_core | 1.4.0 | 1.4.1 | PG15–19. Includes the upstream SQL upgrade from 1.4.0. |
+| pg_adhoc | 19.0 | 19.1 | Requires the matching pg_filedump 19.1 package. |
+| pg_filedump | 19.0 | 19.1 | Adds free space map and visibility map inspection with -F and -V. |
+| pgdog | 0.1.66 | 0.1.68 | Adds SHOW CONNECTED_CLIENTS and fixes handling of non-ASCII session parameters. |
+| timescaledb | 2.28.3 | 2.28.5 | PG15 TSL branch only. Fixes scheduled jobs on PG15.20. PG16–19 remain on 2.32.3. |
+
 ## 2026-12-11
+
+The local PGSQL repository now includes Mimus 19.0.1 revision 2 with `io_uring` support and 17 extensions rebuilt against its SDK. Sixteen of these extensions first entered the repository at revision 1 earlier that day.
 
 | Name | Old | New | Comment |
 | :--- | :---: | :---: | :--- |
@@ -14,22 +28,26 @@ Check [PGSQL Repo](/repo/pgsql) to learn how to use the PGSQL YUM repo.
 | edtf_postgres | 2.0.1 | 2.0.4 | Upstream omits the 2.0.1 → 2.0.4 SQL upgrade script |
 | groonga | 16.1.8-1 | 16.1.8-2 | Linked `libgroonga` to Arrow and Arrow Compute 26.0.1. Rebuilt the MeCab tokenizer |
 | ivorysql-18-contrib | 5.6-4 | 5.6-5 | Bundled PGroonga 4.1.1 and PostGIS raster security fixes. EL8 5.6-3 → 5.6-4 |
-| mimus-19-anon | - | 3.4.0-1 | PostgreSQL Anonymizer |
-| mimus-19-babelfish | - | 7.0.0-1 | T-SQL and the TDS protocol |
-| mimus-19-credcheck | - | 6.0-1 | Credential policy checks |
-| mimus-19-cron | - | 1.6.8-1 | In-database job scheduling |
-| mimus-19-documentdb | - | 1.2-1 | DocumentDB document engine |
-| mimus-19-lolor | - | 1.2.3-1 | Logical replication of large objects |
-| mimus-19-mysql | - | 1.0-1 | MySQL wire protocol |
-| mimus-19-pg-stat-monitor | - | 2.4.1-1 | Statement statistics |
-| mimus-19-pgaudit | - | 19.0-1 | Audit logging |
-| mimus-19-pgtde | - | 2.3.0-1 | Transparent data encryption |
-| mimus-19-postgis | - | 3.7.0-1 | PostGIS geometry and topology |
-| mimus-19-set-user | - | 4.3.0-1 | Audited role switching |
-| mimus-19-snowflake | - | 2.6.1-1 | Snowflake ID generation |
-| mimus-19-spock | - | 5.0.15-1 | Spock logical replication |
-| mimus-19-vchord | - | 1.5.0-1 | VectorChord vector indexes |
-| mimus-19-wal2json | - | 2.7-1 | JSON output for logical decoding |
+| mimus-19 | 19.0.1-1 | 19.0.1-2 | Enable io_uring and align kernel build features with PGDG PostgreSQL 19 |
+| mimus-19-anon | 3.4.0-1 | 3.4.0-2 | PostgreSQL Anonymizer |
+| mimus-19-babelfish | 7.0.0-1 | 7.0.0-2 | T-SQL and the TDS protocol |
+| mimus-19-contrib | 19.0.1-1 | 19.0.1-2 | Companion modules for the matching kernel revision |
+| mimus-19-credcheck | 6.0-1 | 6.0-2 | Credential policy checks |
+| mimus-19-cron | 1.6.8-1 | 1.6.8-2 | In-database job scheduling |
+| mimus-19-devel | 19.0.1-1 | 19.0.1-2 | Development headers and PGXS for the matching kernel |
+| mimus-19-documentdb | 1.2-1 | 1.2-2 | DocumentDB document engine |
+| mimus-19-lolor | 1.2.3-1 | 1.2.3-2 | Logical replication of large objects |
+| mimus-19-mysql | 1.0-1 | 1.0-2 | MySQL wire protocol |
+| mimus-19-pg-stat-monitor | 2.4.1-1 | 2.4.1-2 | Statement statistics |
+| mimus-19-pgaudit | 19.0-1 | 19.0-2 | Audit logging |
+| mimus-19-pgtde | 2.3.0-1 | 2.3.0-2 | Transparent data encryption |
+| mimus-19-postgis | 3.7.0-1 | 3.7.0-2 | PostGIS geometry and topology. GEOS and PROJ match the PGDG PostGIS build for each distribution |
+| mimus-19-set-user | 4.3.0-1 | 4.3.0-2 | Audited role switching |
+| mimus-19-snowflake | 2.6.1-1 | 2.6.1-2 | Snowflake ID generation |
+| mimus-19-spock | 5.0.15-1 | 5.0.15-2 | Spock logical replication |
+| mimus-19-vchord | 1.5.0-1 | 1.5.0-2 | VectorChord vector indexes |
+| mimus-19-vector | 1.0.0-1 | 1.0.0-2 | Rebuild pgvector against the revision 2 SDK |
+| mimus-19-wal2json | 2.7-1 | 2.7-2 | JSON output for logical decoding |
 | mobilitydb | 1.3.3-1 | 1.3.3-2 | Added the MIT notice for bundled PostGIS geohash code |
 | pg_cardano | 1.2.3 | 1.3.0 | Added a Cardano transaction decoder |
 | pgclone | 4.9.0 | 4.10.0 | PG15–18 on EL8 only |
