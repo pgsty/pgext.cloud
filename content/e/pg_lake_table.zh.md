@@ -35,7 +35,7 @@ page_width: full
 | **依赖** | {{< ext "btree_gist" >}} {{< ext "pg_lake_engine" >}} {{< ext "pg_lake_iceberg" >}} |
 | **被依赖** | {{< ext "pg_lake" >}} {{< ext "pg_lake_copy" >}} |
 | **相关扩展** | {{< ext "pg_ducklake" >}} {{< ext "pg_mooncake" >}} {{< ext "columnar" >}} {{< ext "pg_parquet" >}} {{< ext "storage_engine" >}} {{< ext "orioledb" >}} {{< ext "pg_sorted_heap" >}} {{< ext "aws_s3" >}} {{< ext "pg_bulkload" >}} {{< ext "file_fdw" >}} |
-| **同包扩展** | {{< ext "pg_lake" >}} {{< ext "pg_extension_base" >}} {{< ext "pg_extension_updater" >}} {{< ext "pg_map" >}} {{< ext "pg_lake_engine" >}} {{< ext "pg_lake_iceberg" >}} {{< ext "pg_lake_copy" >}} |
+| **同包扩展** | {{< ext "pg_lake" >}} {{< ext "pg_extension_base" >}} {{< ext "pg_extension_updater" >}} {{< ext "pg_map" >}} {{< ext "pg_lake_engine" >}} {{< ext "pg_lake_iceberg" >}} {{< ext "pg_lake_copy" >}} {{< ext "pg_lake_spatial" >}} |
 
 > [!Note] Loaded via pg_extension_base.
 

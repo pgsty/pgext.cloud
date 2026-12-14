@@ -19,9 +19,9 @@ PostgreSQL extension categorized by license.
 
 | License | Count | Reference | Description |
 |:--------|:-----:|:-------:|:-----------|
-| {{< license "PostgreSQL" >}} | 283 | [License Text](https://opensource.org/licenses/postgresql) | Very liberal license based on the BSD license, allowing almost unlimited freedom. |
+| {{< license "PostgreSQL" >}} | 285 | [License Text](https://opensource.org/licenses/postgresql) | Very liberal license based on the BSD license, allowing almost unlimited freedom. |
+| {{< license "Apache-2.0" >}} | 116 | [License Text](https://opensource.org/licenses/Apache-2.0) | Permissive license with patent protection and attribution requirements. |
 | {{< license "MIT" >}} | 115 | [License Text](https://opensource.org/licenses/MIT) | A permissive license that allows commercial use, modification, and private use. |
-| {{< license "Apache-2.0" >}} | 114 | [License Text](https://opensource.org/licenses/Apache-2.0) | Permissive license with patent protection and attribution requirements. |
 | {{< license "BSD-3-Clause" >}} | 28 | [License Text](https://opensource.org/license/bsd-3-clause) | Permissive license with attribution and endorsement restriction clauses. |
 | {{< license "GPL-2.0" >}} | 15 | [License Text](https://opensource.org/licenses/GPL-2.0) | Strong copyleft license requiring derivative works to be open source. |
 | {{< license "BSD-2-Clause" >}} | 13 | [License Text](https://opensource.org/license/bsd-2-clause) | Permissive license requiring attribution but allowing commercial use. |
@@ -50,7 +50,7 @@ PostgreSQL extension categorized by license.
 
 
 
-| {{< license "PostgreSQL" >}} | {{< badge content="283 Extensions" color="gray" icon="cube" >}}  |
+| {{< license "PostgreSQL" >}} | {{< badge content="285 Extensions" color="gray" icon="cube" >}}  |
 |:----|:---|
 | {{< badge content="License Text" color="gray" link="https://opensource.org/licenses/postgresql" icon="scale" >}} | Very liberal license based on the BSD license, allowing almost unlimited freedom. |
 
@@ -77,6 +77,7 @@ PostgreSQL extension categorized by license.
 | 2130 | {{< alias "vgram" >}} | Variable-length gram GIN indexes and statistics for LIKE/ILIKE search |
 | 2140 | {{< alias "zhparser" >}} | a parser for full-text search of Chinese |
 | 2190 | {{< alias "pg_textsearch" >}} | Full-text search with BM25 ranking |
+| 2195 | {{< alias "bm25_native" "pgx-bm25" >}} | Native PostgreSQL BM25/BM25F ranked full-text index access method. |
 | 2230 | {{< alias "pg_fts" >}} | Full-text search with BM25 and BM25F ranking |
 | 2240 | {{< alias "pg_cjk_parser" >}} | CJK bigram parser derived from PostgreSQL full-text search |
 | 2280 | {{< alias "hunspell_cs_cz" "hunspell" >}} | Czech Hunspell Dictionary |
@@ -235,6 +236,7 @@ PostgreSQL extension categorized by license.
 | 5220 | {{< alias "pg_cheat_funcs" >}} | Provides cheat (but useful) functions |
 | 5260 | {{< alias "pgdisablelogerror" >}} | Disable selected SQLSTATE error codes from PostgreSQL server logging. |
 | 5270 | {{< alias "online_advisor" >}} | Suggest missing indexes and extended statistics online |
+| 5320 | {{< alias "pg_lock_tree" >}} | Readable lock-wait trees with root blockers, sampled history and alerts |
 | 5850 | {{< alias "pg_drop_events" >}} | logs transaction ids of drop table, drop column, drop materialized view statements |
 | 5860 | {{< alias "table_log" >}} | record table modification logs and PITR for table/row |
 | 5870 | {{< alias "pgelog" >}} | Extended logging via pseudo-autonomous transactions |
@@ -339,6 +341,134 @@ PostgreSQL extension categorized by license.
 | 9700 | {{< alias "mimeo" >}} | Extension for specialized, per-table replication between PostgreSQL instances |
 | 9970 | {{< alias "test_decoding" >}} | SQL-based test/example module for WAL logical decoding |
 | 9980 | {{< alias "pgoutput" >}} | Logical Replication output plugin |
+{.wide .expand}
+
+## Apache-2.0
+
+
+
+| {{< license "Apache-2.0" >}} | {{< badge content="116 Extensions" color="gray" icon="cube" >}}  |
+|:----|:---|
+| {{< badge content="License Text" color="gray" link="https://opensource.org/licenses/Apache-2.0" icon="scale" >}} | Permissive license with patent protection and attribution requirements. |
+
+| ID | Extension | Description |
+|:---:|:---|:---|
+| 1530 | {{< alias "h3" "pg_h3" >}} | H3 bindings for PostgreSQL |
+| 1531 | {{< alias "h3_postgis" "pg_h3" >}} | H3 PostGIS integration |
+| 1700 | {{< alias "qdgc" >}} | Encode, decode, navigate, and fill Extended Quarter Degree Grid Cell codes in pure SQL. |
+| 1710 | {{< alias "qdgc_postgis" "qdgc" >}} | Add PostGIS geometry and geography bindings plus area-to-cell fills for QDGC. |
+| 1870 | {{< alias "pg_tiktoken" >}} | tiktoken tokenizer for use with OpenAI models in postgres |
+| 1880 | {{< alias "pg_tiktoken_c" >}} | Fast tiktoken BPE tokenizer for PostgreSQL implemented in C |
+| 1890 | {{< alias "pg_grammar_guard" >}} | Catalog-derived grammars and approved grammar drift checks |
+| 1950 | {{< alias "pgmnemo" >}} | Single-plan multimodal agent memory for PostgreSQL |
+| 1960 | {{< alias "pgcontext" >}} | Vector, filter-aware HNSW, and hybrid retrieval over authoritative PostgreSQL tables. |
+| 1980 | {{< alias "pg_turbovec" >}} | TurboQuant-compressed vector type and ANN index access method for PostgreSQL. |
+| 2150 | {{< alias "pg_bestmatch" >}} | Generate BM25 sparse vector inside PostgreSQL |
+| 2170 | {{< alias "pg_tokenizer" >}} | Tokenizers for full-text search |
+| 2220 | {{< alias "psql_bm25s" >}} | PostgreSQL extension for BM25-family lexical retrieval |
+| 2260 | {{< alias "acdat" >}} | Compiled Aho-Corasick double-array machines for exact multi-pattern matching and replacement in PostgreSQL |
+| 2460 | {{< alias "pg_clickhouse" >}} | Interfaces to query ClickHouse databases from PostgreSQL |
+| 2540 | {{< alias "pg_orca" >}} | ORCA query optimizer as a PostgreSQL extension |
+| 2560 | {{< alias "pg_lake" >}} | Data lake extension by Snowflake |
+| 2561 | {{< alias "pg_extension_base" "pg_lake" >}} | Extension development kit by Snowflake |
+| 2562 | {{< alias "pg_extension_updater" "pg_lake" >}} | Automatic extension updater |
+| 2563 | {{< alias "pg_map" "pg_lake" >}} | Map type for PostgreSQL, bundled as a required pg_lake component. |
+| 2564 | {{< alias "pg_lake_engine" "pg_lake" >}} | Query engine for data lake queries |
+| 2565 | {{< alias "pg_lake_iceberg" "pg_lake" >}} | Iceberg implementation in Postgres |
+| 2566 | {{< alias "pg_lake_table" "pg_lake" >}} | Data lake tables and Iceberg tables |
+| 2567 | {{< alias "pg_lake_copy" "pg_lake" >}} | Copy to/from data lake files |
+| 2569 | {{< alias "pg_lake_spatial" "pg_lake" >}} | Adds geospatial file-format and spatial-function support to pg_lake through PostGIS and GDAL-backed workflows. |
+| 2600 | {{< alias "age" >}} | AGE graph database extension |
+| 2620 | {{< alias "onesparse" "one_sparse" >}} | Sparse linear algebra and graph extension for PostgreSQL 18 |
+| 2630 | {{< alias "graph" "pggraph" >}} | Graph database capabilities for PostgreSQL |
+| 2645 | {{< alias "pg_warren" >}} | Versioned graph traversal and computation over PostgreSQL tables |
+| 2680 | {{< alias "ulak" >}} | Transactional Outbox extension for PostgreSQL with reliable asynchronous delivery |
+| 2700 | {{< alias "hll" >}} | type for storing hyperloglog data |
+| 2720 | {{< alias "pg_ai_query" >}} | AI-powered SQL query generation for PostgreSQL |
+| 2740 | {{< alias "pg_graphql" >}} | Add in-database GraphQL support |
+| 2750 | {{< alias "pg_jsonschema" >}} | PostgreSQL extension providing JSON Schema validation |
+| 2860 | {{< alias "pg_trickle" >}} | Streaming tables and differential view maintenance for PostgreSQL |
+| 2940 | {{< alias "omni" "omnigres" >}} | Advanced adapter for Postgres extensions |
+| 2941 | {{< alias "omni_auth" "omnigres" >}} | Basic session management |
+| 2942 | {{< alias "omni_aws" "omnigres" >}} | Amazon Web Services APIs (S3) |
+| 2943 | {{< alias "omni_cloudevents" "omnigres" >}} | CloudEvents support |
+| 2944 | {{< alias "omni_containers" "omnigres" >}} | Docker container management |
+| 2945 | {{< alias "omni_credentials" "omnigres" >}} | Application credential management |
+| 2946 | {{< alias "omni_csv" "omnigres" >}} | CSV toolkit |
+| 2947 | {{< alias "omni_datasets" "omnigres" >}} | Dataset provisioning |
+| 2948 | {{< alias "omni_email" "omnigres" >}} | E-mail framework |
+| 2949 | {{< alias "omni_http" "omnigres" >}} | Basic HTTP types |
+| 2950 | {{< alias "omni_httpc" "omnigres" >}} | HTTP client |
+| 2951 | {{< alias "omni_httpd" "omnigres" >}} | HTTP server |
+| 2952 | {{< alias "omni_id" "omnigres" >}} | Identity types |
+| 2953 | {{< alias "omni_json" "omnigres" >}} | JSON toolkit |
+| 2954 | {{< alias "omni_kube" "omnigres" >}} | Kubernetes (k8s) integration |
+| 2955 | {{< alias "omni_ledger" "omnigres" >}} | Financial ledger |
+| 2956 | {{< alias "omni_manifest" "omnigres" >}} | Package installation manifests |
+| 2957 | {{< alias "omni_mimetypes" "omnigres" >}} | MIME types |
+| 2958 | {{< alias "omni_os" "omnigres" >}} | Operating system integration |
+| 2959 | {{< alias "omni_polyfill" "omnigres" >}} | Postgres API polyfills |
+| 2960 | {{< alias "omni_python" "omnigres" >}} | First-class Python support |
+| 2961 | {{< alias "omni_regex" "omnigres" >}} | PCRE-compatible regular expressions |
+| 2962 | {{< alias "omni_rest" "omnigres" >}} | REST API toolkit (with PostgREST support) |
+| 2963 | {{< alias "omni_schema" "omnigres" >}} | Advanced schema management tooling |
+| 2964 | {{< alias "omni_seq" "omnigres" >}} | Distributed integer sequences |
+| 2965 | {{< alias "omni_service" "omnigres" >}} | Service management |
+| 2966 | {{< alias "omni_session" "omnigres" >}} | Session management |
+| 2967 | {{< alias "omni_shmem" "omnigres" >}} | Shared Memory Management |
+| 2968 | {{< alias "omni_sql" "omnigres" >}} | Programmatic SQL manipulation |
+| 2969 | {{< alias "omni_sqlite" "omnigres" >}} | Embedded SQLite |
+| 2970 | {{< alias "omni_test" "omnigres" >}} | Testing framework |
+| 2971 | {{< alias "omni_txn" "omnigres" >}} | Transaction management |
+| 2972 | {{< alias "omni_types" "omnigres" >}} | Advanced types |
+| 2973 | {{< alias "omni_var" "omnigres" >}} | Scoped variables |
+| 2974 | {{< alias "omni_vfs" "omnigres" >}} | Virtual File System |
+| 2975 | {{< alias "omni_vfs_types_v1" "omnigres" >}} | Virtual File System types (v1) |
+| 2976 | {{< alias "omni_web" "omnigres" >}} | Common web stack primitives |
+| 2977 | {{< alias "omni_worker" "omnigres" >}} | Generalized worker pool |
+| 2978 | {{< alias "omni_xml" "omnigres" >}} | XML toolkit |
+| 2979 | {{< alias "omni_yaml" "omnigres" >}} | YAML toolkit |
+| 2980 | {{< alias "pg_mentat" >}} | Datomic-compatible data model and Datalog query engine inside PostgreSQL |
+| 3000 | {{< alias "pg_tle" >}} | Trusted Language Extensions for PostgreSQL |
+| 3040 | {{< alias "plprql" >}} | Use PRQL in PostgreSQL - Pipelined Relational Query Language |
+| 3630 | {{< alias "roaringbitmap" "pg_roaringbitmap" >}} | support for Roaring Bitmaps |
+| 3700 | {{< alias "collection" "pgcollection" >}} | Associative-array data types for high-performance PL/pgSQL workflows |
+| 4080 | {{< alias "pg_net" >}} | Async HTTP Requests |
+| 4480 | {{< alias "opencc" "pg_opencc" >}} | OpenCC conversion between Simplified Chinese, Traditional Chinese, regional variants and Japanese Shinjitai |
+| 4500 | {{< alias "pg_idkit" >}} | multi-tool for generating new/niche universally unique identifiers (ex. UUIDv6, ULID, KSUID) |
+| 4700 | {{< alias "datasketches" >}} | Approximate analytics sketches and aggregates for PostgreSQL |
+| 5070 | {{< alias "pg_cooldown" >}} | remove buffered pages for specific relations |
+| 5090 | {{< alias "pglinter" >}} | PostgreSQL Linting and Analysis Extension |
+| 5300 | {{< alias "pg_living_assertions" >}} | Executable SQL checks with verdict dates and assertion history |
+| 5310 | {{< alias "pg_promise_guard" >}} | Detect unenforced constraints, invalid indexes and disabled triggers in the PostgreSQL catalogs |
+| 5815 | {{< alias "pg_circuit" >}} | Runtime observation, warnings and blocking for dangerous SQL statements |
+| 6020 | {{< alias "pg_stat_ch" >}} | Export PostgreSQL query telemetry to ClickHouse |
+| 6060 | {{< alias "pgfr_record" "pg_flight_recorder" >}} | Server-side PostgreSQL performance flight recorder |
+| 6061 | {{< alias "pgfr_analyze" "pg_flight_recorder" >}} | Reporting and analysis functions for pgfr_record |
+| 6070 | {{< alias "pgmonitor" >}} | Collector-friendly metric views and background refresh worker |
+| 6100 | {{< alias "pg_plan_guard" >}} | Detect drift from captured PostgreSQL query plan baselines |
+| 7010 | {{< alias "supautils" >}} | Extension that secures a cluster on a cloud environment |
+| 7015 | {{< alias "aiven_extras" >}} | Aiven PostgreSQL extras for non-superuser access to selected database features. |
+| 7050 | {{< alias "supabase_vault" "pg_vault" >}} | Supabase Vault Extension |
+| 7060 | {{< alias "pg_session_jwt" >}} | Manage authentication sessions using JWTs |
+| 7170 | {{< alias "pg_oidc_validator" >}} | OAuth and OIDC token validator for PostgreSQL 18 |
+| 7470 | {{< alias "pg_agent_gate" >}} | SQL proposal, verification and execution gate with human approval for agent roles. |
+| 8500 | {{< alias "wrappers" >}} | Foreign data wrappers developed by Supabase |
+| 8800 | {{< alias "aws_s3" >}} | aws_s3 postgres extension to import/export data from/to s3 |
+| 8810 | {{< alias "log_fdw" >}} | foreign-data wrapper for Postgres log file access |
+| 9140 | {{< alias "ivorysql_ora" "ivorysql" >}} | Oracle Compatible extension on Postgres Database |
+| 9150 | {{< alias "ora_btree_gin" "ivorysql" >}} | Support for indexing oracle datatypes in GIN |
+| 9160 | {{< alias "ora_btree_gist" "ivorysql" >}} | Support for oracle indexing common datatypes in GiST |
+| 9170 | {{< alias "pg_get_functiondef" "ivorysql" >}} | Get function's definition |
+| 9180 | {{< alias "plisql" "ivorysql" >}} | PL/iSQL procedural language |
+| 9190 | {{< alias "gb18030_2022" "ivorysql" >}} | Support GB18030-2022 and UTF-8 conversion |
+| 9300 | {{< alias "babelfishpg_common" "babelfish" >}} | SQL Server Transact SQL Datatype Support |
+| 9310 | {{< alias "babelfishpg_tsql" "babelfish" >}} | SQL Server Transact SQL compatibility |
+| 9320 | {{< alias "babelfishpg_tds" "babelfish" >}} | SQL Server TDS protocol extension |
+| 9330 | {{< alias "babelfishpg_money" "babelfish" >}} | SQL Server Money Data Type |
+| 9430 | {{< alias "pgs3" >}} | S3-compatible object storage endpoint implemented inside PostgreSQL |
+| 9560 | {{< alias "pgactive" >}} | Active-Active Replication Extension for PostgreSQL |
+| 9640 | {{< alias "wal2mongo" >}} | PostgreSQL logical decoding output plugin for MongoDB |
 {.wide .expand}
 
 ## MIT
@@ -466,132 +596,6 @@ PostgreSQL extension categorized by license.
 | 9530 | {{< alias "logical_ddl" >}} | Replicate supported DDL changes over PostgreSQL logical replication |
 | 9650 | {{< alias "decoderbufs" >}} | Logical decoding plugin that delivers WAL stream changes using a Protocol Buffer format |
 | 9820 | {{< alias "pg_fact_loader" >}} | build fact tables with Postgres |
-{.wide .expand}
-
-## Apache-2.0
-
-
-
-| {{< license "Apache-2.0" >}} | {{< badge content="114 Extensions" color="gray" icon="cube" >}}  |
-|:----|:---|
-| {{< badge content="License Text" color="gray" link="https://opensource.org/licenses/Apache-2.0" icon="scale" >}} | Permissive license with patent protection and attribution requirements. |
-
-| ID | Extension | Description |
-|:---:|:---|:---|
-| 1530 | {{< alias "h3" "pg_h3" >}} | H3 bindings for PostgreSQL |
-| 1531 | {{< alias "h3_postgis" "pg_h3" >}} | H3 PostGIS integration |
-| 1700 | {{< alias "qdgc" >}} | Encode, decode, navigate, and fill Extended Quarter Degree Grid Cell codes in pure SQL. |
-| 1710 | {{< alias "qdgc_postgis" "qdgc" >}} | Add PostGIS geometry and geography bindings plus area-to-cell fills for QDGC. |
-| 1870 | {{< alias "pg_tiktoken" >}} | tiktoken tokenizer for use with OpenAI models in postgres |
-| 1880 | {{< alias "pg_tiktoken_c" >}} | Fast tiktoken BPE tokenizer for PostgreSQL implemented in C |
-| 1890 | {{< alias "pg_grammar_guard" >}} | Catalog-derived grammars and approved grammar drift checks |
-| 1950 | {{< alias "pgmnemo" >}} | Single-plan multimodal agent memory for PostgreSQL |
-| 1960 | {{< alias "pgcontext" >}} | Vector, filter-aware HNSW, and hybrid retrieval over authoritative PostgreSQL tables. |
-| 1980 | {{< alias "pg_turbovec" >}} | TurboQuant-compressed vector type and ANN index access method for PostgreSQL. |
-| 2150 | {{< alias "pg_bestmatch" >}} | Generate BM25 sparse vector inside PostgreSQL |
-| 2170 | {{< alias "pg_tokenizer" >}} | Tokenizers for full-text search |
-| 2220 | {{< alias "psql_bm25s" >}} | PostgreSQL extension for BM25-family lexical retrieval |
-| 2260 | {{< alias "acdat" >}} | Compiled Aho-Corasick double-array machines for exact multi-pattern matching and replacement in PostgreSQL |
-| 2460 | {{< alias "pg_clickhouse" >}} | Interfaces to query ClickHouse databases from PostgreSQL |
-| 2540 | {{< alias "pg_orca" >}} | ORCA query optimizer as a PostgreSQL extension |
-| 2560 | {{< alias "pg_lake" >}} | Data lake extension by Snowflake |
-| 2561 | {{< alias "pg_extension_base" "pg_lake" >}} | Extension development kit by Snowflake |
-| 2562 | {{< alias "pg_extension_updater" "pg_lake" >}} | Automatic extension updater |
-| 2563 | {{< alias "pg_map" "pg_lake" >}} | Map type for PostgreSQL, bundled as a required pg_lake component. |
-| 2564 | {{< alias "pg_lake_engine" "pg_lake" >}} | Query engine for data lake queries |
-| 2565 | {{< alias "pg_lake_iceberg" "pg_lake" >}} | Iceberg implementation in Postgres |
-| 2566 | {{< alias "pg_lake_table" "pg_lake" >}} | Data lake tables and Iceberg tables |
-| 2567 | {{< alias "pg_lake_copy" "pg_lake" >}} | Copy to/from data lake files |
-| 2600 | {{< alias "age" >}} | AGE graph database extension |
-| 2620 | {{< alias "onesparse" "one_sparse" >}} | Sparse linear algebra and graph extension for PostgreSQL 18 |
-| 2630 | {{< alias "graph" "pggraph" >}} | Graph database capabilities for PostgreSQL |
-| 2645 | {{< alias "pg_warren" >}} | Versioned graph traversal and computation over PostgreSQL tables |
-| 2680 | {{< alias "ulak" >}} | Transactional Outbox extension for PostgreSQL with reliable asynchronous delivery |
-| 2700 | {{< alias "hll" >}} | type for storing hyperloglog data |
-| 2720 | {{< alias "pg_ai_query" >}} | AI-powered SQL query generation for PostgreSQL |
-| 2740 | {{< alias "pg_graphql" >}} | Add in-database GraphQL support |
-| 2750 | {{< alias "pg_jsonschema" >}} | PostgreSQL extension providing JSON Schema validation |
-| 2860 | {{< alias "pg_trickle" >}} | Streaming tables and differential view maintenance for PostgreSQL |
-| 2940 | {{< alias "omni" "omnigres" >}} | Advanced adapter for Postgres extensions |
-| 2941 | {{< alias "omni_auth" "omnigres" >}} | Basic session management |
-| 2942 | {{< alias "omni_aws" "omnigres" >}} | Amazon Web Services APIs (S3) |
-| 2943 | {{< alias "omni_cloudevents" "omnigres" >}} | CloudEvents support |
-| 2944 | {{< alias "omni_containers" "omnigres" >}} | Docker container management |
-| 2945 | {{< alias "omni_credentials" "omnigres" >}} | Application credential management |
-| 2946 | {{< alias "omni_csv" "omnigres" >}} | CSV toolkit |
-| 2947 | {{< alias "omni_datasets" "omnigres" >}} | Dataset provisioning |
-| 2948 | {{< alias "omni_email" "omnigres" >}} | E-mail framework |
-| 2949 | {{< alias "omni_http" "omnigres" >}} | Basic HTTP types |
-| 2950 | {{< alias "omni_httpc" "omnigres" >}} | HTTP client |
-| 2951 | {{< alias "omni_httpd" "omnigres" >}} | HTTP server |
-| 2952 | {{< alias "omni_id" "omnigres" >}} | Identity types |
-| 2953 | {{< alias "omni_json" "omnigres" >}} | JSON toolkit |
-| 2954 | {{< alias "omni_kube" "omnigres" >}} | Kubernetes (k8s) integration |
-| 2955 | {{< alias "omni_ledger" "omnigres" >}} | Financial ledger |
-| 2956 | {{< alias "omni_manifest" "omnigres" >}} | Package installation manifests |
-| 2957 | {{< alias "omni_mimetypes" "omnigres" >}} | MIME types |
-| 2958 | {{< alias "omni_os" "omnigres" >}} | Operating system integration |
-| 2959 | {{< alias "omni_polyfill" "omnigres" >}} | Postgres API polyfills |
-| 2960 | {{< alias "omni_python" "omnigres" >}} | First-class Python support |
-| 2961 | {{< alias "omni_regex" "omnigres" >}} | PCRE-compatible regular expressions |
-| 2962 | {{< alias "omni_rest" "omnigres" >}} | REST API toolkit (with PostgREST support) |
-| 2963 | {{< alias "omni_schema" "omnigres" >}} | Advanced schema management tooling |
-| 2964 | {{< alias "omni_seq" "omnigres" >}} | Distributed integer sequences |
-| 2965 | {{< alias "omni_service" "omnigres" >}} | Service management |
-| 2966 | {{< alias "omni_session" "omnigres" >}} | Session management |
-| 2967 | {{< alias "omni_shmem" "omnigres" >}} | Shared Memory Management |
-| 2968 | {{< alias "omni_sql" "omnigres" >}} | Programmatic SQL manipulation |
-| 2969 | {{< alias "omni_sqlite" "omnigres" >}} | Embedded SQLite |
-| 2970 | {{< alias "omni_test" "omnigres" >}} | Testing framework |
-| 2971 | {{< alias "omni_txn" "omnigres" >}} | Transaction management |
-| 2972 | {{< alias "omni_types" "omnigres" >}} | Advanced types |
-| 2973 | {{< alias "omni_var" "omnigres" >}} | Scoped variables |
-| 2974 | {{< alias "omni_vfs" "omnigres" >}} | Virtual File System |
-| 2975 | {{< alias "omni_vfs_types_v1" "omnigres" >}} | Virtual File System types (v1) |
-| 2976 | {{< alias "omni_web" "omnigres" >}} | Common web stack primitives |
-| 2977 | {{< alias "omni_worker" "omnigres" >}} | Generalized worker pool |
-| 2978 | {{< alias "omni_xml" "omnigres" >}} | XML toolkit |
-| 2979 | {{< alias "omni_yaml" "omnigres" >}} | YAML toolkit |
-| 2980 | {{< alias "pg_mentat" >}} | Datomic-compatible data model and Datalog query engine inside PostgreSQL |
-| 3000 | {{< alias "pg_tle" >}} | Trusted Language Extensions for PostgreSQL |
-| 3040 | {{< alias "plprql" >}} | Use PRQL in PostgreSQL - Pipelined Relational Query Language |
-| 3630 | {{< alias "roaringbitmap" "pg_roaringbitmap" >}} | support for Roaring Bitmaps |
-| 3700 | {{< alias "collection" "pgcollection" >}} | Associative-array data types for high-performance PL/pgSQL workflows |
-| 4080 | {{< alias "pg_net" >}} | Async HTTP Requests |
-| 4480 | {{< alias "opencc" "pg_opencc" >}} | OpenCC conversion between Simplified Chinese, Traditional Chinese, regional variants and Japanese Shinjitai |
-| 4500 | {{< alias "pg_idkit" >}} | multi-tool for generating new/niche universally unique identifiers (ex. UUIDv6, ULID, KSUID) |
-| 4700 | {{< alias "datasketches" >}} | Approximate analytics sketches and aggregates for PostgreSQL |
-| 5070 | {{< alias "pg_cooldown" >}} | remove buffered pages for specific relations |
-| 5090 | {{< alias "pglinter" >}} | PostgreSQL Linting and Analysis Extension |
-| 5300 | {{< alias "pg_living_assertions" >}} | Executable SQL checks with verdict dates and assertion history |
-| 5310 | {{< alias "pg_promise_guard" >}} | Detect unenforced constraints, invalid indexes and disabled triggers in the PostgreSQL catalogs |
-| 5815 | {{< alias "pg_circuit" >}} | Runtime observation, warnings and blocking for dangerous SQL statements |
-| 6020 | {{< alias "pg_stat_ch" >}} | Export PostgreSQL query telemetry to ClickHouse |
-| 6060 | {{< alias "pgfr_record" "pg_flight_recorder" >}} | Server-side PostgreSQL performance flight recorder |
-| 6061 | {{< alias "pgfr_analyze" "pg_flight_recorder" >}} | Reporting and analysis functions for pgfr_record |
-| 6070 | {{< alias "pgmonitor" >}} | Collector-friendly metric views and background refresh worker |
-| 6100 | {{< alias "pg_plan_guard" >}} | Detect drift from captured PostgreSQL query plan baselines |
-| 7010 | {{< alias "supautils" >}} | Extension that secures a cluster on a cloud environment |
-| 7050 | {{< alias "supabase_vault" "pg_vault" >}} | Supabase Vault Extension |
-| 7060 | {{< alias "pg_session_jwt" >}} | Manage authentication sessions using JWTs |
-| 7170 | {{< alias "pg_oidc_validator" >}} | OAuth and OIDC token validator for PostgreSQL 18 |
-| 7470 | {{< alias "pg_agent_gate" >}} | SQL proposal, verification and execution gate with human approval for agent roles. |
-| 8500 | {{< alias "wrappers" >}} | Foreign data wrappers developed by Supabase |
-| 8800 | {{< alias "aws_s3" >}} | aws_s3 postgres extension to import/export data from/to s3 |
-| 8810 | {{< alias "log_fdw" >}} | foreign-data wrapper for Postgres log file access |
-| 9140 | {{< alias "ivorysql_ora" "ivorysql" >}} | Oracle Compatible extension on Postgres Database |
-| 9150 | {{< alias "ora_btree_gin" "ivorysql" >}} | Support for indexing oracle datatypes in GIN |
-| 9160 | {{< alias "ora_btree_gist" "ivorysql" >}} | Support for oracle indexing common datatypes in GiST |
-| 9170 | {{< alias "pg_get_functiondef" "ivorysql" >}} | Get function's definition |
-| 9180 | {{< alias "plisql" "ivorysql" >}} | PL/iSQL procedural language |
-| 9190 | {{< alias "gb18030_2022" "ivorysql" >}} | Support GB18030-2022 and UTF-8 conversion |
-| 9300 | {{< alias "babelfishpg_common" "babelfish" >}} | SQL Server Transact SQL Datatype Support |
-| 9310 | {{< alias "babelfishpg_tsql" "babelfish" >}} | SQL Server Transact SQL compatibility |
-| 9320 | {{< alias "babelfishpg_tds" "babelfish" >}} | SQL Server TDS protocol extension |
-| 9330 | {{< alias "babelfishpg_money" "babelfish" >}} | SQL Server Money Data Type |
-| 9430 | {{< alias "pgs3" >}} | S3-compatible object storage endpoint implemented inside PostgreSQL |
-| 9560 | {{< alias "pgactive" >}} | Active-Active Replication Extension for PostgreSQL |
-| 9640 | {{< alias "wal2mongo" >}} | PostgreSQL logical decoding output plugin for MongoDB |
 {.wide .expand}
 
 ## BSD-3-Clause

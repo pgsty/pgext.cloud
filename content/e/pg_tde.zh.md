@@ -72,20 +72,20 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pgtde-19` | `19.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 21.5 MiB | [pgtde-19-19.0-4PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgtde-19-19.0-4PGSTY.el9.x86_64.rpm) |
-| `pgtde-19` | `19.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 21.1 MiB | [pgtde-19-19.0-4PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgtde-19-19.0-4PGSTY.el9.aarch64.rpm) |
-| `pgtde-19` | `19.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 21.6 MiB | [pgtde-19-19.0-4PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgtde-19-19.0-4PGSTY.el10.x86_64.rpm) |
-| `pgtde-19` | `19.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 21.3 MiB | [pgtde-19-19.0-4PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgtde-19-19.0-4PGSTY.el10.aarch64.rpm) |
-| `pgtde-19` | `19.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 21.2 MiB | [pgtde-19_19.0-4PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgtde-19/pgtde-19_19.0-4PGSTY~bookworm_amd64.deb) |
-| `pgtde-19` | `19.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 20.5 MiB | [pgtde-19_19.0-4PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgtde-19/pgtde-19_19.0-4PGSTY~bookworm_arm64.deb) |
-| `pgtde-19` | `19.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 19.6 MiB | [pgtde-19_19.0-4PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgtde-19/pgtde-19_19.0-4PGSTY~trixie_amd64.deb) |
-| `pgtde-19` | `19.0` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 19.0 MiB | [pgtde-19_19.0-4PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgtde-19/pgtde-19_19.0-4PGSTY~trixie_arm64.deb) |
-| `pgtde-19` | `19.0` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 22.9 MiB | [pgtde-19_19.0-4PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgtde-19/pgtde-19_19.0-4PGSTY~jammy_amd64.deb) |
-| `pgtde-19` | `19.0` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 22.6 MiB | [pgtde-19_19.0-4PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgtde-19/pgtde-19_19.0-4PGSTY~jammy_arm64.deb) |
-| `pgtde-19` | `19.0` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 21.5 MiB | [pgtde-19_19.0-4PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgtde-19/pgtde-19_19.0-4PGSTY~noble_amd64.deb) |
-| `pgtde-19` | `19.0` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 21.2 MiB | [pgtde-19_19.0-4PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgtde-19/pgtde-19_19.0-4PGSTY~noble_arm64.deb) |
-| `pgtde-19` | `19.0` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 21.1 MiB | [pgtde-19_19.0-4PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgtde-19/pgtde-19_19.0-4PGSTY~resolute_amd64.deb) |
-| `pgtde-19` | `19.0` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 20.8 MiB | [pgtde-19_19.0-4PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgtde-19/pgtde-19_19.0-4PGSTY~resolute_arm64.deb) |
+| `pgtde-19` | `19.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 739.4 KiB | [pgtde-19-19.0-5PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgtde-19-19.0-5PGSTY.el9.x86_64.rpm) |
+| `pgtde-19` | `19.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 706.0 KiB | [pgtde-19-19.0-5PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgtde-19-19.0-5PGSTY.el9.aarch64.rpm) |
+| `pgtde-19` | `19.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 769.2 KiB | [pgtde-19-19.0-5PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgtde-19-19.0-5PGSTY.el10.x86_64.rpm) |
+| `pgtde-19` | `19.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 724.6 KiB | [pgtde-19-19.0-5PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgtde-19-19.0-5PGSTY.el10.aarch64.rpm) |
+| `pgtde-19` | `19.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 642.4 KiB | [pgtde-19_19.0-5PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgtde-19/pgtde-19_19.0-5PGSTY~bookworm_amd64.deb) |
+| `pgtde-19` | `19.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 564.2 KiB | [pgtde-19_19.0-5PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgtde-19/pgtde-19_19.0-5PGSTY~bookworm_arm64.deb) |
+| `pgtde-19` | `19.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 685.6 KiB | [pgtde-19_19.0-5PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgtde-19/pgtde-19_19.0-5PGSTY~trixie_amd64.deb) |
+| `pgtde-19` | `19.0` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 598.0 KiB | [pgtde-19_19.0-5PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgtde-19/pgtde-19_19.0-5PGSTY~trixie_arm64.deb) |
+| `pgtde-19` | `19.0` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 645.5 KiB | [pgtde-19_19.0-5PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgtde-19/pgtde-19_19.0-5PGSTY~jammy_amd64.deb) |
+| `pgtde-19` | `19.0` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 624.4 KiB | [pgtde-19_19.0-5PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgtde-19/pgtde-19_19.0-5PGSTY~jammy_arm64.deb) |
+| `pgtde-19` | `19.0` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 656.5 KiB | [pgtde-19_19.0-5PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgtde-19/pgtde-19_19.0-5PGSTY~noble_amd64.deb) |
+| `pgtde-19` | `19.0` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 641.3 KiB | [pgtde-19_19.0-5PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgtde-19/pgtde-19_19.0-5PGSTY~noble_arm64.deb) |
+| `pgtde-19` | `19.0` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 677.0 KiB | [pgtde-19_19.0-5PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgtde-19/pgtde-19_19.0-5PGSTY~resolute_amd64.deb) |
+| `pgtde-19` | `19.0` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 639.8 KiB | [pgtde-19_19.0-5PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgtde-19/pgtde-19_19.0-5PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -95,20 +95,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgtde-18` | `18.6` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 22.0 MiB | [pgtde-18-18.6-3PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgtde-18-18.6-3PGSTY.el8.x86_64.rpm) |
 | `pgtde-18` | `18.6` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 21.4 MiB | [pgtde-18-18.6-3PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgtde-18-18.6-3PGSTY.el8.aarch64.rpm) |
-| `pgtde-18` | `18.7` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 20.7 MiB | [pgtde-18-18.7-4PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgtde-18-18.7-4PGSTY.el9.x86_64.rpm) |
-| `pgtde-18` | `18.7` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 20.4 MiB | [pgtde-18-18.7-4PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgtde-18-18.7-4PGSTY.el9.aarch64.rpm) |
-| `pgtde-18` | `18.7` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 20.9 MiB | [pgtde-18-18.7-4PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgtde-18-18.7-4PGSTY.el10.x86_64.rpm) |
-| `pgtde-18` | `18.7` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 20.5 MiB | [pgtde-18-18.7-4PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgtde-18-18.7-4PGSTY.el10.aarch64.rpm) |
-| `pgtde-18` | `18.7` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 20.5 MiB | [pgtde-18_18.7-4PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgtde-18/pgtde-18_18.7-4PGSTY~bookworm_amd64.deb) |
-| `pgtde-18` | `18.7` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 19.9 MiB | [pgtde-18_18.7-4PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgtde-18/pgtde-18_18.7-4PGSTY~bookworm_arm64.deb) |
-| `pgtde-18` | `18.7` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 18.9 MiB | [pgtde-18_18.7-4PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgtde-18/pgtde-18_18.7-4PGSTY~trixie_amd64.deb) |
-| `pgtde-18` | `18.7` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 18.3 MiB | [pgtde-18_18.7-4PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgtde-18/pgtde-18_18.7-4PGSTY~trixie_arm64.deb) |
-| `pgtde-18` | `18.7` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 22.2 MiB | [pgtde-18_18.7-4PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgtde-18/pgtde-18_18.7-4PGSTY~jammy_amd64.deb) |
-| `pgtde-18` | `18.7` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 22.0 MiB | [pgtde-18_18.7-4PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgtde-18/pgtde-18_18.7-4PGSTY~jammy_arm64.deb) |
-| `pgtde-18` | `18.7` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 20.7 MiB | [pgtde-18_18.7-4PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgtde-18/pgtde-18_18.7-4PGSTY~noble_amd64.deb) |
-| `pgtde-18` | `18.7` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 20.4 MiB | [pgtde-18_18.7-4PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgtde-18/pgtde-18_18.7-4PGSTY~noble_arm64.deb) |
-| `pgtde-18` | `18.7` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 20.4 MiB | [pgtde-18_18.7-4PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgtde-18/pgtde-18_18.7-4PGSTY~resolute_amd64.deb) |
-| `pgtde-18` | `18.7` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 20.0 MiB | [pgtde-18_18.7-4PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgtde-18/pgtde-18_18.7-4PGSTY~resolute_arm64.deb) |
+| `pgtde-18` | `18.7` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 735.3 KiB | [pgtde-18-18.7-5PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgtde-18-18.7-5PGSTY.el9.x86_64.rpm) |
+| `pgtde-18` | `18.7` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 703.4 KiB | [pgtde-18-18.7-5PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgtde-18-18.7-5PGSTY.el9.aarch64.rpm) |
+| `pgtde-18` | `18.7` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 768.4 KiB | [pgtde-18-18.7-5PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgtde-18-18.7-5PGSTY.el10.x86_64.rpm) |
+| `pgtde-18` | `18.7` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 718.5 KiB | [pgtde-18-18.7-5PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgtde-18-18.7-5PGSTY.el10.aarch64.rpm) |
+| `pgtde-18` | `18.7` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 629.9 KiB | [pgtde-18_18.7-5PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgtde-18/pgtde-18_18.7-5PGSTY~bookworm_amd64.deb) |
+| `pgtde-18` | `18.7` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 556.8 KiB | [pgtde-18_18.7-5PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgtde-18/pgtde-18_18.7-5PGSTY~bookworm_arm64.deb) |
+| `pgtde-18` | `18.7` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 664.0 KiB | [pgtde-18_18.7-5PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgtde-18/pgtde-18_18.7-5PGSTY~trixie_amd64.deb) |
+| `pgtde-18` | `18.7` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 599.0 KiB | [pgtde-18_18.7-5PGSTY~trixie_arm64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgtde-18/pgtde-18_18.7-5PGSTY~trixie_arm64.deb) |
+| `pgtde-18` | `18.7` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 641.2 KiB | [pgtde-18_18.7-5PGSTY~jammy_amd64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgtde-18/pgtde-18_18.7-5PGSTY~jammy_amd64.deb) |
+| `pgtde-18` | `18.7` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 620.3 KiB | [pgtde-18_18.7-5PGSTY~jammy_arm64.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pgtde-18/pgtde-18_18.7-5PGSTY~jammy_arm64.deb) |
+| `pgtde-18` | `18.7` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 656.3 KiB | [pgtde-18_18.7-5PGSTY~noble_amd64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgtde-18/pgtde-18_18.7-5PGSTY~noble_amd64.deb) |
+| `pgtde-18` | `18.7` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 632.7 KiB | [pgtde-18_18.7-5PGSTY~noble_arm64.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pgtde-18/pgtde-18_18.7-5PGSTY~noble_arm64.deb) |
+| `pgtde-18` | `18.7` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 673.0 KiB | [pgtde-18_18.7-5PGSTY~resolute_amd64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgtde-18/pgtde-18_18.7-5PGSTY~resolute_amd64.deb) |
+| `pgtde-18` | `18.7` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 638.2 KiB | [pgtde-18_18.7-5PGSTY~resolute_arm64.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pgtde-18/pgtde-18_18.7-5PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}

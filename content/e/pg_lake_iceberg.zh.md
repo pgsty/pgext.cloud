@@ -35,7 +35,7 @@ page_width: full
 | **依赖** | {{< ext "pg_lake_engine" >}} {{< ext "plpgsql" >}} |
 | **被依赖** | {{< ext "pg_lake_copy" >}} {{< ext "pg_lake_table" >}} |
 | **相关扩展** | {{< ext "pg_ducklake" >}} {{< ext "pg_parquet" >}} {{< ext "pg_duckdb" >}} {{< ext "aws_s3" >}} {{< ext "file_fdw" >}} {{< ext "pg_bulkload" >}} {{< ext "duckdb_fdw" >}} {{< ext "pg_mooncake" >}} {{< ext "pg_fact_loader" >}} {{< ext "pg_clickhouse" >}} |
-| **同包扩展** | {{< ext "pg_lake" >}} {{< ext "pg_extension_base" >}} {{< ext "pg_extension_updater" >}} {{< ext "pg_map" >}} {{< ext "pg_lake_engine" >}} {{< ext "pg_lake_table" >}} {{< ext "pg_lake_copy" >}} |
+| **同包扩展** | {{< ext "pg_lake" >}} {{< ext "pg_extension_base" >}} {{< ext "pg_extension_updater" >}} {{< ext "pg_map" >}} {{< ext "pg_lake_engine" >}} {{< ext "pg_lake_table" >}} {{< ext "pg_lake_copy" >}} {{< ext "pg_lake_spatial" >}} |
 
 > [!Note] Install SQL uses PL/pgSQL.
 

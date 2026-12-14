@@ -42,8 +42,8 @@ page_width: full
 | 类型 | 仓库 | 版本 | 兼容的 PostgreSQL 大版本 | 包名模式 | 依赖 |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
 | **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `2.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "red" >}} {{< bg "17" "" "red" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} | `openhalo` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `19.0.0` | {{< bg "19" "openhalodb-19" "green" >}} {{< bg "18" "openhalodb-19" "red" >}} {{< bg "17" "openhalodb-19" "red" >}} {{< bg "16" "openhalodb-19" "red" >}} {{< bg "15" "openhalodb-19" "red" >}} | `openhalodb-19` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `19.0.0` | {{< bg "19" "openhalodb-19" "green" >}} {{< bg "18" "openhalodb-19" "red" >}} {{< bg "17" "openhalodb-19" "red" >}} {{< bg "16" "openhalodb-19" "red" >}} {{< bg "15" "openhalodb-19" "red" >}} | `openhalodb-19` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `19.0.0` | {{< bg "19" "openhalodb-19" "green" >}} {{< bg "18" "openhalodb-18" "red" >}} {{< bg "17" "openhalodb-17" "red" >}} {{< bg "16" "openhalodb-16" "red" >}} {{< bg "15" "openhalodb-15" "red" >}} | `openhalodb-$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `19.0.0` | {{< bg "19" "openhalodb-19" "green" >}} {{< bg "18" "openhalodb-18" "red" >}} {{< bg "17" "openhalodb-17" "red" >}} {{< bg "16" "openhalodb-16" "red" >}} {{< bg "15" "openhalodb-15" "red" >}} | `openhalodb-$v` | - |
 {.packages .wide .expand}
 
 

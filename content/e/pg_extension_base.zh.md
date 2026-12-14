@@ -34,7 +34,7 @@ page_width: full
 | **模式** | `extension_base` `pg_catalog` |
 | **被依赖** | {{< ext "pg_extension_updater" >}} {{< ext "pg_lake_engine" >}} |
 | **相关扩展** | {{< ext "pg_tle" >}} {{< ext "pg_readme" >}} {{< ext "pgextwlist" >}} {{< ext "ddlx" >}} {{< ext "pgdd" >}} {{< ext "meta" >}} {{< ext "pg_command_fw" >}} {{< ext "supautils" >}} |
-| **同包扩展** | {{< ext "pg_lake" >}} {{< ext "pg_extension_updater" >}} {{< ext "pg_map" >}} {{< ext "pg_lake_engine" >}} {{< ext "pg_lake_iceberg" >}} {{< ext "pg_lake_table" >}} {{< ext "pg_lake_copy" >}} |
+| **同包扩展** | {{< ext "pg_lake" >}} {{< ext "pg_extension_updater" >}} {{< ext "pg_map" >}} {{< ext "pg_lake_engine" >}} {{< ext "pg_lake_iceberg" >}} {{< ext "pg_lake_table" >}} {{< ext "pg_lake_copy" >}} {{< ext "pg_lake_spatial" >}} |
 
 > [!Note] Preload.
 

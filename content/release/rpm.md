@@ -6,57 +6,81 @@ weight: 200
 
 Check [PGSQL Repo](/repo/pgsql) to learn how to use the PGSQL YUM repo.
 
-## 2026-12-12
+## 2026-12-14
 
-The local PGSQL YUM repository includes the following updates.
-
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| fsm_core | 1.4.0 | 1.4.1 | PG15–19. Includes the upstream SQL upgrade from 1.4.0. |
-| pg_adhoc | 19.0 | 19.1 | Requires the matching pg_filedump 19.1 package. |
-| pg_filedump | 19.0 | 19.1 | Adds free space map and visibility map inspection with -F and -V. |
-| pgdog | 0.1.66 | 0.1.68 | Adds SHOW CONNECTED_CLIENTS and fixes handling of non-ASCII session parameters. |
-| timescaledb | 2.28.3 | 2.28.5 | PG15 TSL branch only. Fixes scheduled jobs on PG15.20. PG16–19 remain on 2.32.3. |
-
-## 2026-12-11
-
-The local PGSQL repository now includes Mimus 19.0.1 revision 2 with `io_uring` support and 17 extensions rebuilt against its SDK. Sixteen of these extensions first entered the repository at revision 1 earlier that day.
+The local repository now includes Mimus 19.0.2 for EL9 and EL10 on x86_64 and ARM64. All 17 external extensions were rebuilt with the matching SDK. Upgrade the kernel and all installed Mimus components in one transaction.
 
 | Name | Old | New | Comment |
 | :--- | :---: | :---: | :--- |
-| arrow | 25.0.1 | 26.0.1 | Apache Arrow and Arrow Compute runtime and development packages (ABI 2600) |
-| edtf_postgres | 2.0.1 | 2.0.4 | Upstream omits the 2.0.1 → 2.0.4 SQL upgrade script |
-| groonga | 16.1.8-1 | 16.1.8-2 | Linked `libgroonga` to Arrow and Arrow Compute 26.0.1. Rebuilt the MeCab tokenizer |
-| ivorysql-18-contrib | 5.6-4 | 5.6-5 | Bundled PGroonga 4.1.1 and PostGIS raster security fixes. EL8 5.6-3 → 5.6-4 |
-| mimus-19 | 19.0.1-1 | 19.0.1-2 | Enable io_uring and align kernel build features with PGDG PostgreSQL 19 |
-| mimus-19-anon | 3.4.0-1 | 3.4.0-2 | PostgreSQL Anonymizer |
-| mimus-19-babelfish | 7.0.0-1 | 7.0.0-2 | T-SQL and the TDS protocol |
-| mimus-19-contrib | 19.0.1-1 | 19.0.1-2 | Companion modules for the matching kernel revision |
-| mimus-19-credcheck | 6.0-1 | 6.0-2 | Credential policy checks |
-| mimus-19-cron | 1.6.8-1 | 1.6.8-2 | In-database job scheduling |
-| mimus-19-devel | 19.0.1-1 | 19.0.1-2 | Development headers and PGXS for the matching kernel |
-| mimus-19-documentdb | 1.2-1 | 1.2-2 | DocumentDB document engine |
-| mimus-19-lolor | 1.2.3-1 | 1.2.3-2 | Logical replication of large objects |
-| mimus-19-mysql | 1.0-1 | 1.0-2 | MySQL wire protocol |
-| mimus-19-pg-stat-monitor | 2.4.1-1 | 2.4.1-2 | Statement statistics |
-| mimus-19-pgaudit | 19.0-1 | 19.0-2 | Audit logging |
-| mimus-19-pgtde | 2.3.0-1 | 2.3.0-2 | Transparent data encryption |
-| mimus-19-postgis | 3.7.0-1 | 3.7.0-2 | PostGIS geometry and topology. GEOS and PROJ match the PGDG PostGIS build for each distribution |
-| mimus-19-set-user | 4.3.0-1 | 4.3.0-2 | Audited role switching |
-| mimus-19-snowflake | 2.6.1-1 | 2.6.1-2 | Snowflake ID generation |
-| mimus-19-spock | 5.0.15-1 | 5.0.15-2 | Spock logical replication |
-| mimus-19-vchord | 1.5.0-1 | 1.5.0-2 | VectorChord vector indexes |
-| mimus-19-vector | 1.0.0-1 | 1.0.0-2 | Rebuild pgvector against the revision 2 SDK |
-| mimus-19-wal2json | 2.7-1 | 2.7-2 | JSON output for logical decoding |
-| mobilitydb | 1.3.3-1 | 1.3.3-2 | Added the MIT notice for bundled PostGIS geohash code |
-| pg_cardano | 1.2.3 | 1.3.0 | Added a Cardano transaction decoder |
-| pgclone | 4.9.0 | 4.10.0 | PG15–18 on EL8 only |
-| pgnodemx | 2.0.1-1 | 2.0.1-2 | Added the PostgreSQL license to PG19 packages on EL9/10 |
-| pgroonga | 4.1.0 | 4.1.1 | Groonga 16.1.8 / Arrow 26 on PG15–19 (EL8 through PG18) |
-| pgtde-18 | 18.7-3 | 18.7-4 | Rebuilt the Percona server with contrib. EL8 18.6-2 → 18.6-3 |
-| pgtde-18-contrib | 18.7-3 | 18.7-4 | Bundled PostGIS raster fixes for CVE-2026-144604 and CVE-2026-144605. EL8 18.6-2 → 18.6-3 |
-| pgtde-19 | 19.0-3 | 19.0-4 | Rebuilt the Percona server with contrib (EL9/10) |
-| pgtde-19-contrib | 19.0-3 | 19.0-4 | Bundled PostGIS raster fixes for CVE-2026-144604 and CVE-2026-144605 (EL9/10) |
+| mimus-19 | 19.0.1-7 | 19.0.2-10 | Fix Babelfish index creation and selective pg_dump scope |
+| mimus-19-anon | 3.4.0-7 | 3.4.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
+| mimus-19-babelfish | 7.0.0-7 | 7.0.0-10 | Fix guest membership handling when mapping a login |
+| mimus-19-contrib | 19.0.1-7 | 19.0.2-10 | PostgreSQL contrib modules for Mimus 19.0.2 |
+| mimus-19-credcheck | 6.0-7 | 6.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
+| mimus-19-cron | 1.6.8-7 | 1.6.8-10 | Rebuilt with the Mimus 19.0.2 SDK |
+| mimus-19-devel | 19.0.1-7 | 19.0.2-10 | Headers and PGXS for the new SDK |
+| mimus-19-documentdb | 1.2-7 | 1.2-10 | Rebuilt with the Mimus 19.0.2 SDK |
+| mimus-19-lolor | 1.2.3-7 | 1.2.3-10 | Rebuilt with the Mimus 19.0.2 SDK |
+| mimus-19-mysql | 1.0-7 | 1.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
+| mimus-19-pg-stat-monitor | 2.4.1-7 | 2.4.1-10 | Rebuilt with the Mimus 19.0.2 SDK |
+| mimus-19-pgaudit | 19.0-7 | 19.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
+| mimus-19-pgtde | 2.3.0-7 | 2.3.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
+| mimus-19-postgis | 3.7.0-7 | 3.7.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
+| mimus-19-set-user | 4.3.0-7 | 4.3.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
+| mimus-19-snowflake | 2.6.1-7 | 2.6.1-10 | Rebuilt with the Mimus 19.0.2 SDK |
+| mimus-19-spock | 5.0.15-7 | 5.0.15-10 | Rebuilt with the Mimus 19.0.2 SDK |
+| mimus-19-vchord | 1.5.0-7 | 1.5.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
+| mimus-19-vector | 1.0.0-7 | 1.0.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
+| mimus-19-wal2json | 2.7-7 | 2.7-10 | Rebuilt with the Mimus 19.0.2 SDK |
+
+## 2026-12-13
+
+| Name                     |      Old       |      New       | Comment                                                                 |
+| :----------------------- | :------------: | :------------: | :---------------------------------------------------------------------- |
+| arrow                    |     25.0.1     |     26.0.1     | Arrow and Arrow Compute, ABI 2600                                       |
+| babelfish-17             |    5.7.0-2     |    5.7.0-3     | PG17.11, requires matching -core                                        |
+| babelfish-18             |    6.2.0-3     |    6.2.0-4     | PG18.6, requires matching -core                                         |
+| babelfish-19             | 7.0.0~alpha1-1 | 7.0.0~alpha1-2 | PG19.0, requires matching -core                                         |
+| edtf_postgres            |     2.0.1      |     2.0.4      | No SQL upgrade script from 2.0.1                                        |
+| fsm_core                 |     1.4.0      |     1.4.1      | PG15–19, includes upgrade SQL                                           |
+| groonga                  |    16.1.8-1    |    16.1.8-2    | Linked Arrow 26, rebuilt MeCab tokenizer                                |
+| ivorysql-18-contrib      |     5.6-4      |     5.6-5      | PGroonga 4.1.1, PostGIS raster fixes (EL8 5.6-3 → 5.6-4)                |
+| mimus-19                 |    19.0.1-1    |    19.0.1-7    | PG19.0 with the official Mimus patch and io_uring                       |
+| mimus-19-anon            |    3.4.0-1     |    3.4.0-7     | Data masking                                                            |
+| mimus-19-babelfish       |    7.0.0-1     |    7.0.0-7     | T-SQL and TDS                                                           |
+| mimus-19-contrib         |    19.0.1-1    |    19.0.1-7    | PostgreSQL contrib modules                                              |
+| mimus-19-credcheck       |     6.0-1      |     6.0-7      | Credential policies                                                     |
+| mimus-19-cron            |    1.6.8-1     |    1.6.8-7     | Job scheduling                                                          |
+| mimus-19-devel           |    19.0.1-1    |    19.0.1-7    | Headers and PGXS                                                        |
+| mimus-19-documentdb      |     1.2-1      |     1.2-7      | Fixed logical backups                                                   |
+| mimus-19-lolor           |    1.2.3-1     |    1.2.3-7     | Logical replication of large objects                                    |
+| mimus-19-mysql           |     1.0-1      |     1.0-7      | pg_mysql 1.0, fixed UPDATE order and row counts                         |
+| mimus-19-pg-stat-monitor |    2.4.1-1     |    2.4.1-7     | SQL statistics                                                          |
+| mimus-19-pgaudit         |     19.0-1     |     19.0-7     | Audit logging                                                           |
+| mimus-19-pgtde           |    2.3.0-1     |    2.3.0-7     | TDE backup, rewind and upgrade tools                                    |
+| mimus-19-postgis         |    3.7.0-1     |    3.7.0-7     | Geometry and topology                                                   |
+| mimus-19-set-user        |    4.3.0-1     |    4.3.0-7     | Audited role switching                                                  |
+| mimus-19-snowflake       |    2.6.1-1     |    2.6.1-7     | Snowflake IDs                                                           |
+| mimus-19-spock           |    5.0.15-1    |    5.0.15-7    | Stale snapshots can block node addition                                 |
+| mimus-19-vchord          |    1.5.0-1     |    1.5.0-7     | VectorChord indexes                                                     |
+| mimus-19-vector          |    1.0.0-1     |    1.0.0-7     | pgvector search                                                         |
+| mimus-19-wal2json        |     2.7-1      |     2.7-7      | Logical decoding to JSON                                                |
+| mobilitydb               |    1.3.3-1     |    1.3.3-2     | Added MIT notice for PostGIS geohash                                    |
+| orioledb-16              |    1.10.3-2    |    1.10.3-3    | PG16.15, rebuilt with matching SDK                                      |
+| orioledb-17              |    1.10.3-2    |    1.10.3-3    | PG17.11, rebuilt with matching SDK                                      |
+| orioledb-18              |    1.10.3-2    |    1.10.3-3    | PG18.6, rebuilt with matching SDK                                       |
+| pg_adhoc                 |      19.0      |      19.1      | Requires matching pg_filedump 19.1                                      |
+| pg_cardano               |     1.2.3      |     1.3.0      | Cardano transaction decoder                                             |
+| pg_filedump              |      19.0      |      19.1      | Free space and visibility maps (-F, -V)                                 |
+| pgclone                  |     4.9.0      |     4.10.0     | EL8 only, PG15–18                                                       |
+| pgdog                    |     0.1.66     |     0.1.68     | SHOW CONNECTED_CLIENTS, non-ASCII parameter fix                         |
+| pgnodemx                 |    2.0.1-1     |    2.0.1-2     | Added PostgreSQL license for PG19 on EL9/10                             |
+| pgroonga                 |     4.1.0      |     4.1.1      | Groonga 16.1.8, Arrow 26 (EL8 up to PG18)                               |
+| pgtde-18                 |     18.7-3     |     18.7-5     | pg_tde 2.2.2, separate -core and -core-contrib (EL8 18.6-2 → 18.6-3)    |
+| pgtde-18-contrib         |     18.7-3     |     18.7-5     | Fixed PostGIS CVE-2026-144604 and CVE-2026-144605 (EL8 18.6-2 → 18.6-3) |
+| pgtde-19                 |     19.0-3     |     19.0-5     | pg_tde 2.3.0, separate -core and -core-contrib                          |
+| pgtde-19-contrib         |     19.0-3     |     19.0-5     | Fixed PostGIS CVE-2026-144604 and CVE-2026-144605                       |
+| timescaledb              |     2.28.3     |     2.28.5     | PG15 TSL only, fixed job scheduling on PG15.20                          |
 {.wide .expand}
 
 ## 2026-12-09

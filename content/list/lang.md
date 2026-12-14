@@ -16,8 +16,8 @@ weight: 200
 
 | Language | Count | Description |
 |:-------:|:-----:|:--------------|
-| {{< language "C" >}} | 440 | The traditional PostgreSQL extension language |
-| {{< language "SQL" >}} | 86 | Pure SQL extensions and functions |
+| {{< language "C" >}} | 443 | The traditional PostgreSQL extension language |
+| {{< language "SQL" >}} | 87 | Pure SQL extensions and functions |
 | {{< language "Rust" >}} | 70 | Extensions written in Rust with the pgrx framework |
 | {{< language "C++" >}} | 18 | Extensions leveraging C++ features and libraries |
 | {{< language "Data" >}} | 10 | Data-only extensions |
@@ -28,7 +28,7 @@ weight: 200
 
 ## C
 
-{{< language "C" >}} {{< badge content="440 Extensions" color="gray" icon="cube" >}}
+{{< language "C" >}} {{< badge content="443 Extensions" color="gray" icon="cube" >}}
 
 The traditional PostgreSQL extension language
 
@@ -68,6 +68,7 @@ The traditional PostgreSQL extension language
 | 2140 | {{< alias "zhparser" >}} | a parser for full-text search of Chinese |
 | 2180 | {{< alias "biscuit" "pg_biscuit" >}} | IAM-LIKE pattern matching with bitmap indexing |
 | 2190 | {{< alias "pg_textsearch" >}} | Full-text search with BM25 ranking |
+| 2195 | {{< alias "bm25_native" "pgx-bm25" >}} | Native PostgreSQL BM25/BM25F ranked full-text index access method. |
 | 2220 | {{< alias "psql_bm25s" >}} | PostgreSQL extension for BM25-family lexical retrieval |
 | 2230 | {{< alias "pg_fts" >}} | Full-text search with BM25 and BM25F ranking |
 | 2240 | {{< alias "pg_cjk_parser" >}} | CJK bigram parser derived from PostgreSQL full-text search |
@@ -95,6 +96,7 @@ The traditional PostgreSQL extension language
 | 2565 | {{< alias "pg_lake_iceberg" "pg_lake" >}} | Iceberg implementation in Postgres |
 | 2566 | {{< alias "pg_lake_table" "pg_lake" >}} | Data lake tables and Iceberg tables |
 | 2567 | {{< alias "pg_lake_copy" "pg_lake" >}} | Copy to/from data lake files |
+| 2569 | {{< alias "pg_lake_spatial" "pg_lake" >}} | Adds geospatial file-format and spatial-function support to pg_lake through PostGIS and GDAL-backed workflows. |
 | 2590 | {{< alias "tablefunc" >}} | functions that manipulate whole tables, including crosstab |
 | 2600 | {{< alias "age" >}} | AGE graph database extension |
 | 2610 | {{< alias "pg_liquid" >}} | Liquid-inspired Datalog graph query extension for PostgreSQL |
@@ -385,6 +387,7 @@ The traditional PostgreSQL extension language
 | 6990 | {{< alias "pg_stat_statements" >}} | track planning and execution statistics of all SQL statements executed |
 | 7000 | {{< alias "passwordcheck_cracklib" >}} | Strengthen PostgreSQL user password checks with cracklib |
 | 7010 | {{< alias "supautils" >}} | Extension that secures a cluster on a cloud environment |
+| 7015 | {{< alias "aiven_extras" >}} | Aiven PostgreSQL extras for non-superuser access to selected database features. |
 | 7020 | {{< alias "pgsodium" >}} | Postgres extension for libsodium functions |
 | 7030 | {{< alias "column_encrypt" >}} | Transparent column-level encryption with encrypted_text and encrypted_bytea types |
 | 7040 | {{< alias "passwordpolicy" >}} | Dynamically configurable PostgreSQL password complexity checks. |
@@ -478,7 +481,7 @@ The traditional PostgreSQL extension language
 
 ## SQL
 
-{{< language "SQL" >}} {{< badge content="86 Extensions" color="gray" icon="cube" >}}
+{{< language "SQL" >}} {{< badge content="87 Extensions" color="gray" icon="cube" >}}
 
 Pure SQL extensions and functions
 
@@ -544,6 +547,7 @@ Pure SQL extensions and functions
 | 5290 | {{< alias "cat_tools" >}} | Tools for interfacing with the PostgreSQL catalog |
 | 5300 | {{< alias "pg_living_assertions" >}} | Executable SQL checks with verdict dates and assertion history |
 | 5310 | {{< alias "pg_promise_guard" >}} | Detect unenforced constraints, invalid indexes and disabled triggers in the PostgreSQL catalogs |
+| 5320 | {{< alias "pg_lock_tree" >}} | Readable lock-wait trees with root blockers, sampled history and alerts |
 | 5850 | {{< alias "pg_drop_events" >}} | logs transaction ids of drop table, drop column, drop materialized view statements |
 | 5870 | {{< alias "pgelog" >}} | Extended logging via pseudo-autonomous transactions |
 | 6000 | {{< alias "pg_profile" >}} | PostgreSQL load profile repository and report builder |

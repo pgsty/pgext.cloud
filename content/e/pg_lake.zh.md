@@ -33,8 +33,9 @@ page_width: full
 |:-----------------:|:----|
 | **模式** | `lake` `pg_catalog` |
 | **依赖** | {{< ext "pg_lake_copy" >}} {{< ext "pg_lake_table" >}} |
+| **被依赖** | {{< ext "pg_lake_spatial" >}} |
 | **相关扩展** | {{< ext "pg_ducklake" >}} {{< ext "pg_duckdb" >}} {{< ext "pg_parquet" >}} {{< ext "pg_mooncake" >}} {{< ext "duckdb_fdw" >}} {{< ext "aws_s3" >}} {{< ext "file_fdw" >}} {{< ext "pg_bulkload" >}} {{< ext "pg_clickhouse" >}} {{< ext "columnar" >}} |
-| **同包扩展** | {{< ext "pg_extension_base" >}} {{< ext "pg_extension_updater" >}} {{< ext "pg_map" >}} {{< ext "pg_lake_engine" >}} {{< ext "pg_lake_iceberg" >}} {{< ext "pg_lake_table" >}} {{< ext "pg_lake_copy" >}} |
+| **同包扩展** | {{< ext "pg_extension_base" >}} {{< ext "pg_extension_updater" >}} {{< ext "pg_map" >}} {{< ext "pg_lake_engine" >}} {{< ext "pg_lake_iceberg" >}} {{< ext "pg_lake_table" >}} {{< ext "pg_lake_copy" >}} {{< ext "pg_lake_spatial" >}} |
 
 > [!Note] No EL8; preload pg_extension_base; matching pgduck_server.
 

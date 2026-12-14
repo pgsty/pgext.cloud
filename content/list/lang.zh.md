@@ -16,8 +16,8 @@ weight: 200
 
 | 语言 | 数量 | 描述 |
 |:-------:|:-----:|:--------------|
-| {{< language "C" >}} | 440 | 传统的 PostgreSQL 扩展开发语言 |
-| {{< language "SQL" >}} | 86 | 纯 SQL 扩展和函数 |
+| {{< language "C" >}} | 443 | 传统的 PostgreSQL 扩展开发语言 |
+| {{< language "SQL" >}} | 87 | 纯 SQL 扩展和函数 |
 | {{< language "Rust" >}} | 70 | 使用 pgrx 框架用 Rust 编写的扩展 |
 | {{< language "C++" >}} | 18 | 使用 C++ 特性和库的扩展 |
 | {{< language "Data" >}} | 10 | 仅包含数据的扩展 |
@@ -28,7 +28,7 @@ weight: 200
 
 ## C
 
-{{< language "C" >}} {{< badge content="440 个扩展" color="gray" icon="cube" >}}
+{{< language "C" >}} {{< badge content="443 个扩展" color="gray" icon="cube" >}}
 
 传统的 PostgreSQL 扩展开发语言
 
@@ -68,6 +68,7 @@ weight: 200
 | 2140 | {{< alias "zhparser" >}} | 中文分词，全文搜索解析器 |
 | 2180 | {{< alias "biscuit" "pg_biscuit" >}} | 使用IAM的高性能文本模式匹配 |
 | 2190 | {{< alias "pg_textsearch" >}} | 带有BM25排序的全文搜索扩展 |
+| 2195 | {{< alias "bm25_native" "pgx-bm25" >}} | 原生 PostgreSQL BM25/BM25F 排序全文检索索引访问方法。 |
 | 2220 | {{< alias "psql_bm25s" >}} | PostgreSQL BM25 系列全文检索扩展，提供原生索引访问方法和 BM25 排序 |
 | 2230 | {{< alias "pg_fts" >}} | 提供 BM25、BM25F 排序与专用倒排索引的全文检索扩展 |
 | 2240 | {{< alias "pg_cjk_parser" >}} | 基于 PostgreSQL 默认解析器的中日韩二字组全文检索分词器 |
@@ -95,6 +96,7 @@ weight: 200
 | 2565 | {{< alias "pg_lake_iceberg" "pg_lake" >}} | PostgreSQL 中的 Iceberg 实现 |
 | 2566 | {{< alias "pg_lake_table" "pg_lake" >}} | 数据湖表和 Iceberg 表 |
 | 2567 | {{< alias "pg_lake_copy" "pg_lake" >}} | 在 PostgreSQL 与对象存储数据湖文件之间执行 COPY 的扩展 |
+| 2569 | {{< alias "pg_lake_spatial" "pg_lake" >}} | 通过 PostGIS 与基于 GDAL 的流程为 pg_lake 增加地理空间文件格式和空间函数支持。 |
 | 2590 | {{< alias "tablefunc" >}} | 交叉表函数 |
 | 2600 | {{< alias "age" >}} | Apache AGE，图数据库扩展 （Deb可用） |
 | 2610 | {{< alias "pg_liquid" >}} | 受 Liquid 启发的 Datalog 图查询扩展 |
@@ -385,6 +387,7 @@ weight: 200
 | 6990 | {{< alias "pg_stat_statements" >}} | 跟踪所有执行的 SQL 语句的计划和执行统计信息 |
 | 7000 | {{< alias "passwordcheck_cracklib" >}} | 使用cracklib加固PG用户密码 |
 | 7010 | {{< alias "supautils" >}} | 用于在云环境中确保数据库集群的安全 |
+| 7015 | {{< alias "aiven_extras" >}} | Aiven 的 PostgreSQL 附加扩展，让非超级用户使用部分受限的数据库功能。 |
 | 7020 | {{< alias "pgsodium" >}} | libsodium 加密函数、密钥管理与透明列加密 |
 | 7030 | {{< alias "column_encrypt" >}} | 透明列级加密扩展，提供 encrypted_text 与 encrypted_bytea 类型 |
 | 7040 | {{< alias "passwordpolicy" >}} | 可动态配置的 PostgreSQL 密码复杂度检查扩展。 |
@@ -478,7 +481,7 @@ weight: 200
 
 ## SQL
 
-{{< language "SQL" >}} {{< badge content="86 个扩展" color="gray" icon="cube" >}}
+{{< language "SQL" >}} {{< badge content="87 个扩展" color="gray" icon="cube" >}}
 
 纯 SQL 扩展和函数
 
@@ -544,6 +547,7 @@ weight: 200
 | 5290 | {{< alias "cat_tools" >}} | 用于操作 PostgreSQL 系统目录的工具集 |
 | 5300 | {{< alias "pg_living_assertions" >}} | 保存可执行 SQL 检查、核验日期和断言变更历史 |
 | 5310 | {{< alias "pg_promise_guard" >}} | 从系统目录检查未生效的约束、无效索引和已禁用的触发器 |
+| 5320 | {{< alias "pg_lock_tree" >}} | 展示根阻塞者、采样历史与告警的可读锁等待树 |
 | 5850 | {{< alias "pg_drop_events" >}} | 记录删表删列删视图的事务号，辅助PITR确定时间点 |
 | 5870 | {{< alias "pgelog" >}} | 通过伪自治事务实现扩展日志记录 |
 | 6000 | {{< alias "pg_profile" >}} | PostgreSQL 数据库负载记录与AWR报表工具 |

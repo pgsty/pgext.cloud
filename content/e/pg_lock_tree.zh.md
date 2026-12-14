@@ -2,11 +2,13 @@
 title: "pg_lock_tree"
 linkTitle: "pg_lock_tree"
 description: "展示根阻塞者、采样历史与告警的可读锁等待树"
-weight: 102286
+weight: 5320
 pgext_generated: true
 categories: ["ADMIN"]
+packaged: true
 languages: ["SQL"]
 licenses: ["PostgreSQL"]
+repos: ["PIGSTY"]
 page_width: full
 ---
 
@@ -17,11 +19,201 @@ page_width: full
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **102286** | {{< badge content="pg_lock_tree" link="https://github.com/apjapj/pg_lock_tree" >}} | {{< ext "pg_lock_tree" >}} | `1.5.2` | {{< category "ADMIN" >}} | {{< license "PostgreSQL" >}} | {{< language "SQL" >}} |
+| **5320** | {{< badge content="pg_lock_tree" link="https://github.com/apjapj/pg_lock_tree" >}} | {{< ext "pg_lock_tree" >}} | `1.5.2` | {{< category "ADMIN" >}} | {{< license "PostgreSQL" >}} | {{< language "SQL" >}} |
 {.wide .expand}
 
-PostgreSQL · 14, 15, 16, 17, 18, 19
 
+| 属性 | 可执行文件 | 动态库 | 需要预加载 | 需要建扩展 | 可迁移 | 可信 |
+|:----------:|:----------:|:-----------:|:---------:|:-------:|:-----------:|:-------:|
+| {{< badge content="----d--" color="blue" >}} | {{< badge content="否" color="blue" >}} | {{< badge content="否" color="blue" >}} | {{< badge content="否" color="blue" >}} | {{< badge content="是" color="green" >}} | {{< badge content="否" color="orange" >}} | {{< badge content="否" color="orange" >}} |
+{.wide .expand}
+
+
+| **关联** |   |
+|:-----------------:|:----|
+| **相关扩展** | {{< ext "pgrowlocks" >}} {{< ext "pg_savior" >}} {{< ext "pg_stat_statements" >}} |
+
+> [!Note] Schedule sampling externally.
+
+
+## 软件包
+
+| 类型 | 仓库 | 版本 | 兼容的 PostgreSQL 大版本 | 包名模式 | 依赖 |
+|:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.5.2` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_lock_tree` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.5.2` | {{< bg "19" "pg_lock_tree_19" "green" >}} {{< bg "18" "pg_lock_tree_18" "green" >}} {{< bg "17" "pg_lock_tree_17" "green" >}} {{< bg "16" "pg_lock_tree_16" "green" >}} {{< bg "15" "pg_lock_tree_15" "green" >}} | `pg_lock_tree_$v` | - |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.5.2` | {{< bg "19" "postgresql-19-pg-lock-tree" "green" >}} {{< bg "18" "postgresql-18-pg-lock-tree" "green" >}} {{< bg "17" "postgresql-17-pg-lock-tree" "green" >}} {{< bg "16" "postgresql-16-pg-lock-tree" "green" >}} {{< bg "15" "postgresql-15-pg-lock-tree" "green" >}} | `postgresql-$v-pg-lock-tree` | - |
+{.packages .wide .expand}
+
+
+| **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
+|:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_lock_tree_19 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_lock_tree_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_lock_tree_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_lock_tree_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_lock_tree_15 : N/A 0" "gray" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_lock_tree_19 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_lock_tree_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_lock_tree_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_lock_tree_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_lock_tree_15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "pg_lock_tree_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-19-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-18-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-17-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-16-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-15-pg-lock-tree : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-19-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-18-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-17-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-16-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-15-pg-lock-tree : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-19-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-18-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-17-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-16-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-15-pg-lock-tree : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-19-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-18-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-17-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-16-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-15-pg-lock-tree : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-19-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-18-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-17-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-16-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-15-pg-lock-tree : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-19-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-18-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-17-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-16-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-15-pg-lock-tree : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-19-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-18-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-17-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-16-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-15-pg-lock-tree : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-19-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-18-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-17-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-16-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-15-pg-lock-tree : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-19-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-18-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-17-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-16-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-15-pg-lock-tree : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-19-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-18-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-17-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-16-pg-lock-tree : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.5.2" "postgresql-15-pg-lock-tree : AVAIL 1" "green" >}} |
+{.matrix .wide .expand}
+
+
+{{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_lock_tree_19` | `1.5.2` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 113.2 KiB | [pg_lock_tree_19-1.5.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_lock_tree_19-1.5.2-1PGSTY.el9.noarch.rpm) |
+| `pg_lock_tree_19` | `1.5.2` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 113.2 KiB | [pg_lock_tree_19-1.5.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_lock_tree_19-1.5.2-1PGSTY.el9.noarch.rpm) |
+| `pg_lock_tree_19` | `1.5.2` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 113.4 KiB | [pg_lock_tree_19-1.5.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_lock_tree_19-1.5.2-1PGSTY.el10.noarch.rpm) |
+| `pg_lock_tree_19` | `1.5.2` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 113.4 KiB | [pg_lock_tree_19-1.5.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_lock_tree_19-1.5.2-1PGSTY.el10.noarch.rpm) |
+| `postgresql-19-pg-lock-tree` | `1.5.2` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 197.3 KiB | [postgresql-19-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lock-tree/postgresql-19-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-pg-lock-tree` | `1.5.2` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 197.3 KiB | [postgresql-19-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lock-tree/postgresql-19-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-pg-lock-tree` | `1.5.2` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 197.3 KiB | [postgresql-19-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lock-tree/postgresql-19-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb) |
+| `postgresql-19-pg-lock-tree` | `1.5.2` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 197.3 KiB | [postgresql-19-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lock-tree/postgresql-19-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb) |
+| `postgresql-19-pg-lock-tree` | `1.5.2` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 105.6 KiB | [postgresql-19-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lock-tree/postgresql-19-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb) |
+| `postgresql-19-pg-lock-tree` | `1.5.2` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 105.6 KiB | [postgresql-19-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lock-tree/postgresql-19-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb) |
+| `postgresql-19-pg-lock-tree` | `1.5.2` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 104.9 KiB | [postgresql-19-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lock-tree/postgresql-19-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb) |
+| `postgresql-19-pg-lock-tree` | `1.5.2` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 104.9 KiB | [postgresql-19-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lock-tree/postgresql-19-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb) |
+| `postgresql-19-pg-lock-tree` | `1.5.2` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 105.0 KiB | [postgresql-19-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lock-tree/postgresql-19-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb) |
+| `postgresql-19-pg-lock-tree` | `1.5.2` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 105.0 KiB | [postgresql-19-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lock-tree/postgresql-19-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG18" value="pg18" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_lock_tree_18` | `1.5.2` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 113.2 KiB | [pg_lock_tree_18-1.5.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_lock_tree_18-1.5.2-1PGSTY.el9.noarch.rpm) |
+| `pg_lock_tree_18` | `1.5.2` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 113.2 KiB | [pg_lock_tree_18-1.5.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_lock_tree_18-1.5.2-1PGSTY.el9.noarch.rpm) |
+| `pg_lock_tree_18` | `1.5.2` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 113.4 KiB | [pg_lock_tree_18-1.5.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_lock_tree_18-1.5.2-1PGSTY.el10.noarch.rpm) |
+| `pg_lock_tree_18` | `1.5.2` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 113.4 KiB | [pg_lock_tree_18-1.5.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_lock_tree_18-1.5.2-1PGSTY.el10.noarch.rpm) |
+| `postgresql-18-pg-lock-tree` | `1.5.2` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 197.3 KiB | [postgresql-18-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lock-tree/postgresql-18-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-pg-lock-tree` | `1.5.2` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 197.3 KiB | [postgresql-18-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lock-tree/postgresql-18-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-pg-lock-tree` | `1.5.2` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 197.2 KiB | [postgresql-18-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lock-tree/postgresql-18-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb) |
+| `postgresql-18-pg-lock-tree` | `1.5.2` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 197.2 KiB | [postgresql-18-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lock-tree/postgresql-18-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb) |
+| `postgresql-18-pg-lock-tree` | `1.5.2` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 105.6 KiB | [postgresql-18-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lock-tree/postgresql-18-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb) |
+| `postgresql-18-pg-lock-tree` | `1.5.2` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 105.6 KiB | [postgresql-18-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lock-tree/postgresql-18-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb) |
+| `postgresql-18-pg-lock-tree` | `1.5.2` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 104.9 KiB | [postgresql-18-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lock-tree/postgresql-18-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb) |
+| `postgresql-18-pg-lock-tree` | `1.5.2` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 104.9 KiB | [postgresql-18-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lock-tree/postgresql-18-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb) |
+| `postgresql-18-pg-lock-tree` | `1.5.2` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 105.0 KiB | [postgresql-18-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lock-tree/postgresql-18-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb) |
+| `postgresql-18-pg-lock-tree` | `1.5.2` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 105.0 KiB | [postgresql-18-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lock-tree/postgresql-18-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG17" value="pg17" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_lock_tree_17` | `1.5.2` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 113.2 KiB | [pg_lock_tree_17-1.5.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_lock_tree_17-1.5.2-1PGSTY.el9.noarch.rpm) |
+| `pg_lock_tree_17` | `1.5.2` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 113.2 KiB | [pg_lock_tree_17-1.5.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_lock_tree_17-1.5.2-1PGSTY.el9.noarch.rpm) |
+| `pg_lock_tree_17` | `1.5.2` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 113.4 KiB | [pg_lock_tree_17-1.5.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_lock_tree_17-1.5.2-1PGSTY.el10.noarch.rpm) |
+| `pg_lock_tree_17` | `1.5.2` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 113.4 KiB | [pg_lock_tree_17-1.5.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_lock_tree_17-1.5.2-1PGSTY.el10.noarch.rpm) |
+| `postgresql-17-pg-lock-tree` | `1.5.2` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 197.3 KiB | [postgresql-17-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lock-tree/postgresql-17-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-pg-lock-tree` | `1.5.2` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 197.3 KiB | [postgresql-17-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lock-tree/postgresql-17-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-pg-lock-tree` | `1.5.2` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 197.3 KiB | [postgresql-17-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lock-tree/postgresql-17-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb) |
+| `postgresql-17-pg-lock-tree` | `1.5.2` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 197.3 KiB | [postgresql-17-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lock-tree/postgresql-17-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb) |
+| `postgresql-17-pg-lock-tree` | `1.5.2` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 105.6 KiB | [postgresql-17-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lock-tree/postgresql-17-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb) |
+| `postgresql-17-pg-lock-tree` | `1.5.2` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 105.6 KiB | [postgresql-17-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lock-tree/postgresql-17-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb) |
+| `postgresql-17-pg-lock-tree` | `1.5.2` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 104.9 KiB | [postgresql-17-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lock-tree/postgresql-17-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb) |
+| `postgresql-17-pg-lock-tree` | `1.5.2` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 104.9 KiB | [postgresql-17-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lock-tree/postgresql-17-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb) |
+| `postgresql-17-pg-lock-tree` | `1.5.2` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 105.0 KiB | [postgresql-17-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lock-tree/postgresql-17-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb) |
+| `postgresql-17-pg-lock-tree` | `1.5.2` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 105.0 KiB | [postgresql-17-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lock-tree/postgresql-17-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG16" value="pg16" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_lock_tree_16` | `1.5.2` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 113.1 KiB | [pg_lock_tree_16-1.5.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_lock_tree_16-1.5.2-1PGSTY.el9.noarch.rpm) |
+| `pg_lock_tree_16` | `1.5.2` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 113.1 KiB | [pg_lock_tree_16-1.5.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_lock_tree_16-1.5.2-1PGSTY.el9.noarch.rpm) |
+| `pg_lock_tree_16` | `1.5.2` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 113.4 KiB | [pg_lock_tree_16-1.5.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_lock_tree_16-1.5.2-1PGSTY.el10.noarch.rpm) |
+| `pg_lock_tree_16` | `1.5.2` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 113.4 KiB | [pg_lock_tree_16-1.5.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_lock_tree_16-1.5.2-1PGSTY.el10.noarch.rpm) |
+| `postgresql-16-pg-lock-tree` | `1.5.2` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 197.3 KiB | [postgresql-16-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lock-tree/postgresql-16-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-pg-lock-tree` | `1.5.2` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 197.3 KiB | [postgresql-16-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lock-tree/postgresql-16-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-pg-lock-tree` | `1.5.2` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 197.3 KiB | [postgresql-16-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lock-tree/postgresql-16-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb) |
+| `postgresql-16-pg-lock-tree` | `1.5.2` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 197.3 KiB | [postgresql-16-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lock-tree/postgresql-16-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb) |
+| `postgresql-16-pg-lock-tree` | `1.5.2` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 105.6 KiB | [postgresql-16-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lock-tree/postgresql-16-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb) |
+| `postgresql-16-pg-lock-tree` | `1.5.2` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 105.6 KiB | [postgresql-16-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lock-tree/postgresql-16-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb) |
+| `postgresql-16-pg-lock-tree` | `1.5.2` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 105.0 KiB | [postgresql-16-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lock-tree/postgresql-16-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb) |
+| `postgresql-16-pg-lock-tree` | `1.5.2` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 105.0 KiB | [postgresql-16-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lock-tree/postgresql-16-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb) |
+| `postgresql-16-pg-lock-tree` | `1.5.2` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 105.0 KiB | [postgresql-16-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lock-tree/postgresql-16-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb) |
+| `postgresql-16-pg-lock-tree` | `1.5.2` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 105.0 KiB | [postgresql-16-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lock-tree/postgresql-16-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
+{{< tab label="PG15" value="pg15" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_lock_tree_15` | `1.5.2` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 113.1 KiB | [pg_lock_tree_15-1.5.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_lock_tree_15-1.5.2-1PGSTY.el9.noarch.rpm) |
+| `pg_lock_tree_15` | `1.5.2` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 113.1 KiB | [pg_lock_tree_15-1.5.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_lock_tree_15-1.5.2-1PGSTY.el9.noarch.rpm) |
+| `pg_lock_tree_15` | `1.5.2` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 113.4 KiB | [pg_lock_tree_15-1.5.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_lock_tree_15-1.5.2-1PGSTY.el10.noarch.rpm) |
+| `pg_lock_tree_15` | `1.5.2` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 113.4 KiB | [pg_lock_tree_15-1.5.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_lock_tree_15-1.5.2-1PGSTY.el10.noarch.rpm) |
+| `postgresql-15-pg-lock-tree` | `1.5.2` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 197.3 KiB | [postgresql-15-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lock-tree/postgresql-15-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb) |
+| `postgresql-15-pg-lock-tree` | `1.5.2` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 197.3 KiB | [postgresql-15-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pg-lock-tree/postgresql-15-pg-lock-tree_1.5.2-1PGSTY~bookworm_all.deb) |
+| `postgresql-15-pg-lock-tree` | `1.5.2` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 197.3 KiB | [postgresql-15-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lock-tree/postgresql-15-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb) |
+| `postgresql-15-pg-lock-tree` | `1.5.2` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 197.3 KiB | [postgresql-15-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pg-lock-tree/postgresql-15-pg-lock-tree_1.5.2-1PGSTY~trixie_all.deb) |
+| `postgresql-15-pg-lock-tree` | `1.5.2` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 105.6 KiB | [postgresql-15-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lock-tree/postgresql-15-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb) |
+| `postgresql-15-pg-lock-tree` | `1.5.2` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 105.6 KiB | [postgresql-15-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/p/pg-lock-tree/postgresql-15-pg-lock-tree_1.5.2-1PGSTY~jammy_all.deb) |
+| `postgresql-15-pg-lock-tree` | `1.5.2` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 104.9 KiB | [postgresql-15-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lock-tree/postgresql-15-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb) |
+| `postgresql-15-pg-lock-tree` | `1.5.2` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 104.9 KiB | [postgresql-15-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/p/pg-lock-tree/postgresql-15-pg-lock-tree_1.5.2-1PGSTY~noble_all.deb) |
+| `postgresql-15-pg-lock-tree` | `1.5.2` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 105.0 KiB | [postgresql-15-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lock-tree/postgresql-15-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb) |
+| `postgresql-15-pg-lock-tree` | `1.5.2` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 105.0 KiB | [postgresql-15-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/p/pg-lock-tree/postgresql-15-pg-lock-tree_1.5.2-1PGSTY~resolute_all.deb) |
+{.downloads .wide .expand}
+
+{{< /tab >}}{{< /tabs >}}
+
+## 源码
+
+{{< cards cols=3 >}}
+{{< card link="https://github.com/apjapj/pg_lock_tree" title="上游仓库" icon="github" subtitle="github.com/apjapj/pg_lock_tree" />}}
+{{< card link="https://repo.pigsty.cc/ext/src/pg_lock_tree-1.5.2.tar.gz" title="源文件" icon="clipboard-list" subtitle="pg_lock_tree-1.5.2.tar.gz" />}}
+{{< /cards >}}
+
+
+```bash
+pig build pkg pg_lock_tree;		# build rpm/deb
+```
+
+
+## 安装
+
+启用 [PGDG](/zh/repo/pgdg/) 和 [PIGSTY](/zh/repo/pgsql/) 仓库并更新缓存。
+
+```bash
+pig repo add pgsql -u   # add both repo and update cache
+```
+
+使用 [pig](https://pig.pgsty.com/zh/) [安装扩展](https://pigsty.cc/docs/pgsql/ext/install/)。
+
+```bash
+pig install pg_lock_tree;		# install by package name
+
+pig install pg_lock_tree -v 19;   # install for PG 19
+pig install pg_lock_tree -v 18;   # install for PG 18
+pig install pg_lock_tree -v 17;   # install for PG 17
+pig install pg_lock_tree -v 16;   # install for PG 16
+pig install pg_lock_tree -v 15;   # install for PG 15
+
+```
+
+
+在数据库中[创建扩展](https://pigsty.cc/docs/pgsql/ext/create/)。
+
+```sql
+CREATE EXTENSION "pg_lock_tree";
+```
 
 ## 用法
 

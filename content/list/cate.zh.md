@@ -4,7 +4,7 @@ weight: 100
 page_width: full
 ---
 
-632 个已打包 PostgreSQL 扩展分为 16 个分类，独立扩展包族共 462 个（不含 contrib）。
+636 个已打包 PostgreSQL 扩展分为 16 个分类，独立扩展包族共 465 个（不含 contrib）。
 
 
 
@@ -75,6 +75,7 @@ page_width: full
 | 1690 | {{< alias "earthdistance" >}} | 1.2 | 计算地球表面上的大圆距离 |
 | 1700 | {{< alias "qdgc" >}} | 0.1.0 | 用纯 SQL 编码、解码、遍历和填充扩展四分之一度网格单元（QDGC）编码。 |
 | 1710 | {{< alias "qdgc_postgis" "qdgc" >}} | 0.1.0 | 为 QDGC 增加 PostGIS geometry/geography 绑定与区域到网格单元的填充能力。 |
+| 2569 | {{< alias "pg_lake_spatial" "pg_lake" >}} | 3.7 | 通过 PostGIS 与基于 GDAL 的流程为 pg_lake 增加地理空间文件格式和空间函数支持。 |
 {.wide .expand}
 
 ## RAG
@@ -120,6 +121,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 2170 | {{< alias "pg_tokenizer" >}} | 1.3.0 | 用于全文检索的分词器 |
 | 2180 | {{< alias "biscuit" "pg_biscuit" >}} | 3.1.1 | 使用IAM的高性能文本模式匹配 |
 | 2190 | {{< alias "pg_textsearch" >}} | 1.6.1 | 带有BM25排序的全文搜索扩展 |
+| 2195 | {{< alias "bm25_native" "pgx-bm25" >}} | 1.0 | 原生 PostgreSQL BM25/BM25F 排序全文检索索引访问方法。 |
 | 2200 | {{< alias "pg_pinyin" >}} | 0.0.10 | PostgreSQL 拼音转写与检索辅助扩展 |
 | 2210 | {{< alias "pg_kazsearch" >}} | 2.3.0 | PostgreSQL 哈萨克语全文检索扩展 |
 | 2220 | {{< alias "psql_bm25s" >}} | 0.4.14 | PostgreSQL BM25 系列全文检索扩展，提供原生索引访问方法和 BM25 排序 |
@@ -542,6 +544,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 5290 | {{< alias "cat_tools" >}} | 0.4.0 | 用于操作 PostgreSQL 系统目录的工具集 |
 | 5300 | {{< alias "pg_living_assertions" >}} | 0.5.12 | 保存可执行 SQL 检查、核验日期和断言变更历史 |
 | 5310 | {{< alias "pg_promise_guard" >}} | 0.2.12 | 从系统目录检查未生效的约束、无效索引和已禁用的触发器 |
+| 5320 | {{< alias "pg_lock_tree" >}} | 1.5.2 | 展示根阻塞者、采样历史与告警的可读锁等待树 |
 | 5810 | {{< alias "pg_savior" >}} | 0.1.0 | 拦截无 WHERE 的 UPDATE/DELETE 与高风险 DDL，防止误操作导致数据丢失 |
 | 5815 | {{< alias "pg_circuit" >}} | 0.1.0 | 针对危险 SQL 语句提供运行时观察、告警和拦截 |
 | 5820 | {{< alias "safeupdate" >}} | 1.7 | 强制在 UPDATE 和 DELETE 时提供 Where 条件 |
@@ -629,6 +632,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 |:---:|:---|:---|:---|
 | 7000 | {{< alias "passwordcheck_cracklib" >}} | 3.2.1 | 使用cracklib加固PG用户密码 |
 | 7010 | {{< alias "supautils" >}} | 4.0.1 | 用于在云环境中确保数据库集群的安全 |
+| 7015 | {{< alias "aiven_extras" >}} | 1.1.22 | Aiven 的 PostgreSQL 附加扩展，让非超级用户使用部分受限的数据库功能。 |
 | 7020 | {{< alias "pgsodium" >}} | 3.1.11 | libsodium 加密函数、密钥管理与透明列加密 |
 | 7030 | {{< alias "column_encrypt" >}} | 4.0 | 透明列级加密扩展，提供 encrypted_text 与 encrypted_bytea 类型 |
 | 7035 | {{< alias "encsearch" >}} | 0.1.1 | 使用 AEAD 加密与盲索引的实验性密文文本搜索 |

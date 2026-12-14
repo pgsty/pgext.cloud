@@ -4,7 +4,7 @@ weight: 100
 page_width: full
 ---
 
-The 632 packaged PostgreSQL extensions span 16 categories. There are 462 independent package families, excluding contrib.
+The 636 packaged PostgreSQL extensions span 16 categories. There are 465 independent package families, excluding contrib.
 
 
 
@@ -75,6 +75,7 @@ GeoSpatial Data Types, Operators, and Indexes, Hexagonal Indexing, OGR Data FDW,
 | 1690 | {{< alias "earthdistance" >}} | 1.2 | calculate great-circle distances on the surface of the Earth |
 | 1700 | {{< alias "qdgc" >}} | 0.1.0 | Encode, decode, navigate, and fill Extended Quarter Degree Grid Cell codes in pure SQL. |
 | 1710 | {{< alias "qdgc_postgis" "qdgc" >}} | 0.1.0 | Add PostGIS geometry and geography bindings plus area-to-cell fills for QDGC. |
+| 2569 | {{< alias "pg_lake_spatial" "pg_lake" >}} | 3.7 | Adds geospatial file-format and spatial-function support to pg_lake through PostGIS and GDAL-backed workflows. |
 {.wide .expand}
 
 ## RAG
@@ -120,6 +121,7 @@ ElasticSearch Alternative with BM25, 2-gram/3-gram Fuzzy Search, Zhparser & Huns
 | 2170 | {{< alias "pg_tokenizer" >}} | 1.3.0 | Tokenizers for full-text search |
 | 2180 | {{< alias "biscuit" "pg_biscuit" >}} | 3.1.1 | IAM-LIKE pattern matching with bitmap indexing |
 | 2190 | {{< alias "pg_textsearch" >}} | 1.6.1 | Full-text search with BM25 ranking |
+| 2195 | {{< alias "bm25_native" "pgx-bm25" >}} | 1.0 | Native PostgreSQL BM25/BM25F ranked full-text index access method. |
 | 2200 | {{< alias "pg_pinyin" >}} | 0.0.10 | Pinyin romanization and search helpers for PostgreSQL |
 | 2210 | {{< alias "pg_kazsearch" >}} | 2.3.0 | Kazakh full-text search extension for PostgreSQL |
 | 2220 | {{< alias "psql_bm25s" >}} | 0.4.14 | PostgreSQL extension for BM25-family lexical retrieval |
@@ -542,6 +544,7 @@ Utilities for Bloat Control, DirtyRead, BufferInspect, DDL Generate, ChecksumVer
 | 5290 | {{< alias "cat_tools" >}} | 0.4.0 | Tools for interfacing with the PostgreSQL catalog |
 | 5300 | {{< alias "pg_living_assertions" >}} | 0.5.12 | Executable SQL checks with verdict dates and assertion history |
 | 5310 | {{< alias "pg_promise_guard" >}} | 0.2.12 | Detect unenforced constraints, invalid indexes and disabled triggers in the PostgreSQL catalogs |
+| 5320 | {{< alias "pg_lock_tree" >}} | 1.5.2 | Readable lock-wait trees with root blockers, sampled history and alerts |
 | 5810 | {{< alias "pg_savior" >}} | 0.1.0 | Prevent accidental data loss and risky schema changes |
 | 5815 | {{< alias "pg_circuit" >}} | 0.1.0 | Runtime observation, warnings and blocking for dangerous SQL statements |
 | 5820 | {{< alias "safeupdate" >}} | 1.7 | Require criteria for UPDATE and DELETE |
@@ -629,6 +632,7 @@ Auditing Logs, Enforce Passwords, Keep Secrets, TDE, SM Algorithm, Login Hooks, 
 |:---:|:---|:---|:---|
 | 7000 | {{< alias "passwordcheck_cracklib" >}} | 3.2.1 | Strengthen PostgreSQL user password checks with cracklib |
 | 7010 | {{< alias "supautils" >}} | 4.0.1 | Extension that secures a cluster on a cloud environment |
+| 7015 | {{< alias "aiven_extras" >}} | 1.1.22 | Aiven PostgreSQL extras for non-superuser access to selected database features. |
 | 7020 | {{< alias "pgsodium" >}} | 3.1.11 | Postgres extension for libsodium functions |
 | 7030 | {{< alias "column_encrypt" >}} | 4.0 | Transparent column-level encryption with encrypted_text and encrypted_bytea types |
 | 7035 | {{< alias "encsearch" >}} | 0.1.1 | Experimental encrypted text search using AEAD ciphers and keyed blind indexes |
