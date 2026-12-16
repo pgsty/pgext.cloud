@@ -12,14 +12,14 @@ repos: ["PGDG"]
 page_width: full
 ---
 
-[**multicorn**](https://github.com/pgsql-io/multicorn2) · Fetch foreign data in Python in your PostgreSQL server.
+[**multicorn**](https://github.com/ShaheedHaque/multicorn2/tree/91d26f01a3ab6da47770fe1a530d184e7ebe11ee) · Fetch foreign data in Python in your PostgreSQL server.
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **8510** | {{< badge content="multicorn" link="https://github.com/pgsql-io/multicorn2" >}} | {{< ext "multicorn" >}} | `3.2` | {{< category "FDW" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
+| **8510** | {{< badge content="multicorn" link="https://github.com/ShaheedHaque/multicorn2/tree/91d26f01a3ab6da47770fe1a530d184e7ebe11ee" >}} | {{< ext "multicorn" >}} | `3.2` | {{< category "FDW" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 
@@ -32,6 +32,8 @@ page_width: full
 | **Relationships** |   |
 |:-----------------:|:----|
 |   **See Also**    | {{< ext "odbc_fdw" >}} {{< ext "wrappers" >}} {{< ext "jdbc_fdw" >}} |
+
+> [!Note] Use separate PL/Python sessions on PG15–18.
 
 
 ## Packages
@@ -74,16 +76,16 @@ page_width: full
 | `multicorn2_19` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 193.3 KiB | [multicorn2_19-3.2-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/multicorn2_19-3.2-1PGSTY.el9.aarch64.rpm) |
 | `multicorn2_19` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 194.9 KiB | [multicorn2_19-3.2-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/multicorn2_19-3.2-1PGSTY.el10.x86_64.rpm) |
 | `multicorn2_19` | `3.2` | [el10.aarch64](/os/el10.aarch64) | pigsty | 193.6 KiB | [multicorn2_19-3.2-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/multicorn2_19-3.2-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-19-multicorn` | `3.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 82.3 KiB | [postgresql-19-multicorn_3.2-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-19-multicorn` | `3.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 80.3 KiB | [postgresql-19-multicorn_3.2-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-19-multicorn` | `3.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 83.2 KiB | [postgresql-19-multicorn_3.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~trixie_amd64.deb) |
-| `postgresql-19-multicorn` | `3.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 81.5 KiB | [postgresql-19-multicorn_3.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~trixie_arm64.deb) |
-| `postgresql-19-multicorn` | `3.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 88.5 KiB | [postgresql-19-multicorn_3.2-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~jammy_amd64.deb) |
-| `postgresql-19-multicorn` | `3.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 87.8 KiB | [postgresql-19-multicorn_3.2-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~jammy_arm64.deb) |
-| `postgresql-19-multicorn` | `3.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 86.4 KiB | [postgresql-19-multicorn_3.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~noble_amd64.deb) |
-| `postgresql-19-multicorn` | `3.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 84.8 KiB | [postgresql-19-multicorn_3.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~noble_arm64.deb) |
-| `postgresql-19-multicorn` | `3.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 85.6 KiB | [postgresql-19-multicorn_3.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~resolute_amd64.deb) |
-| `postgresql-19-multicorn` | `3.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 84.4 KiB | [postgresql-19-multicorn_3.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-19-multicorn_3.2-1PGSTY~resolute_arm64.deb) |
+| `postgresql-19-multicorn` | `3.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 82.6 KiB | [postgresql-19-multicorn_3.2-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-multicorn` | `3.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 80.7 KiB | [postgresql-19-multicorn_3.2-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-multicorn` | `3.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 83.6 KiB | [postgresql-19-multicorn_3.2-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~trixie_amd64.deb) |
+| `postgresql-19-multicorn` | `3.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 81.8 KiB | [postgresql-19-multicorn_3.2-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~trixie_arm64.deb) |
+| `postgresql-19-multicorn` | `3.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 88.9 KiB | [postgresql-19-multicorn_3.2-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~jammy_amd64.deb) |
+| `postgresql-19-multicorn` | `3.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 88.1 KiB | [postgresql-19-multicorn_3.2-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~jammy_arm64.deb) |
+| `postgresql-19-multicorn` | `3.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 86.7 KiB | [postgresql-19-multicorn_3.2-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~noble_amd64.deb) |
+| `postgresql-19-multicorn` | `3.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 85.1 KiB | [postgresql-19-multicorn_3.2-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~noble_arm64.deb) |
+| `postgresql-19-multicorn` | `3.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 85.8 KiB | [postgresql-19-multicorn_3.2-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~resolute_amd64.deb) |
+| `postgresql-19-multicorn` | `3.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 84.7 KiB | [postgresql-19-multicorn_3.2-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-19-multicorn_3.2-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -97,20 +99,20 @@ page_width: full
 | `multicorn2_18` | `3.2` | [el8.aarch64](/os/el8.aarch64) | pgdg | 142.5 KiB | [multicorn2_18-3.2-10PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-aarch64/multicorn2_18-3.2-10PGDG.rhel8.10.aarch64.rpm) |
 | `multicorn2_18` | `3.2` | [el8.aarch64](/os/el8.aarch64) | pgdg | 136.3 KiB | [multicorn2_18-3.2-1PGDG.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-aarch64/multicorn2_18-3.2-1PGDG.rhel8.aarch64.rpm) |
 | `multicorn2_18` | `3.1` | [el8.aarch64](/os/el8.aarch64) | pgdg | 133.9 KiB | [multicorn2_18-3.1-1PGDG.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-aarch64/multicorn2_18-3.1-1PGDG.rhel8.aarch64.rpm) |
-| `multicorn2_18` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 141.9 KiB | [multicorn2_18-3.2-10PGDG.rhel9.8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/multicorn2_18-3.2-10PGDG.rhel9.8.x86_64.rpm) |
 | `multicorn2_18` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pgdg | 141.9 KiB | [multicorn2_18-3.2-10PGDG.rhel9.8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-x86_64/multicorn2_18-3.2-10PGDG.rhel9.8.x86_64.rpm) |
+| `multicorn2_18` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 141.9 KiB | [multicorn2_18-3.2-10PGDG.rhel9.8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/multicorn2_18-3.2-10PGDG.rhel9.8.x86_64.rpm) |
 | `multicorn2_18` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pgdg | 141.9 KiB | [multicorn2_18-3.2-10PGDG.rhel9.7.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-x86_64/multicorn2_18-3.2-10PGDG.rhel9.7.x86_64.rpm) |
 | `multicorn2_18` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pgdg | 134.6 KiB | [multicorn2_18-3.2-3PGDG.rhel9.8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-x86_64/multicorn2_18-3.2-3PGDG.rhel9.8.x86_64.rpm) |
 | `multicorn2_18` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pgdg | 134.6 KiB | [multicorn2_18-3.2-1PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-x86_64/multicorn2_18-3.2-1PGDG.rhel9.x86_64.rpm) |
 | `multicorn2_18` | `3.1` | [el9.x86_64](/os/el9.x86_64) | pgdg | 111.0 KiB | [multicorn2_18-3.1-1PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-x86_64/multicorn2_18-3.1-1PGDG.rhel9.x86_64.rpm) |
-| `multicorn2_18` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 140.7 KiB | [multicorn2_18-3.2-10PGDG.rhel9.8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/multicorn2_18-3.2-10PGDG.rhel9.8.aarch64.rpm) |
 | `multicorn2_18` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pgdg | 140.7 KiB | [multicorn2_18-3.2-10PGDG.rhel9.8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-aarch64/multicorn2_18-3.2-10PGDG.rhel9.8.aarch64.rpm) |
+| `multicorn2_18` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 140.7 KiB | [multicorn2_18-3.2-10PGDG.rhel9.8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/multicorn2_18-3.2-10PGDG.rhel9.8.aarch64.rpm) |
 | `multicorn2_18` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pgdg | 140.7 KiB | [multicorn2_18-3.2-10PGDG.rhel9.7.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-aarch64/multicorn2_18-3.2-10PGDG.rhel9.7.aarch64.rpm) |
 | `multicorn2_18` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pgdg | 133.8 KiB | [multicorn2_18-3.2-3PGDG.rhel9.8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-aarch64/multicorn2_18-3.2-3PGDG.rhel9.8.aarch64.rpm) |
 | `multicorn2_18` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pgdg | 133.5 KiB | [multicorn2_18-3.2-1PGDG.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-aarch64/multicorn2_18-3.2-1PGDG.rhel9.aarch64.rpm) |
 | `multicorn2_18` | `3.1` | [el9.aarch64](/os/el9.aarch64) | pgdg | 110.0 KiB | [multicorn2_18-3.1-1PGDG.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-aarch64/multicorn2_18-3.1-1PGDG.rhel9.aarch64.rpm) |
-| `multicorn2_18` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 142.5 KiB | [multicorn2_18-3.2-10PGDG.rhel10.2.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/multicorn2_18-3.2-10PGDG.rhel10.2.x86_64.rpm) |
 | `multicorn2_18` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 142.5 KiB | [multicorn2_18-3.2-10PGDG.rhel10.2.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-x86_64/multicorn2_18-3.2-10PGDG.rhel10.2.x86_64.rpm) |
+| `multicorn2_18` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 142.5 KiB | [multicorn2_18-3.2-10PGDG.rhel10.2.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/multicorn2_18-3.2-10PGDG.rhel10.2.x86_64.rpm) |
 | `multicorn2_18` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 142.5 KiB | [multicorn2_18-3.2-10PGDG.rhel10.1.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-x86_64/multicorn2_18-3.2-10PGDG.rhel10.1.x86_64.rpm) |
 | `multicorn2_18` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 135.2 KiB | [multicorn2_18-3.2-3PGDG.rhel10.2.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-x86_64/multicorn2_18-3.2-3PGDG.rhel10.2.x86_64.rpm) |
 | `multicorn2_18` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 135.5 KiB | [multicorn2_18-3.2-1PGDG.rhel10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-x86_64/multicorn2_18-3.2-1PGDG.rhel10.x86_64.rpm) |
@@ -120,16 +122,16 @@ page_width: full
 | `multicorn2_18` | `3.2` | [el10.aarch64](/os/el10.aarch64) | pgdg | 134.4 KiB | [multicorn2_18-3.2-3PGDG.rhel10.2.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-aarch64/multicorn2_18-3.2-3PGDG.rhel10.2.aarch64.rpm) |
 | `multicorn2_18` | `3.2` | [el10.aarch64](/os/el10.aarch64) | pgdg | 134.6 KiB | [multicorn2_18-3.2-1PGDG.rhel10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-aarch64/multicorn2_18-3.2-1PGDG.rhel10.aarch64.rpm) |
 | `multicorn2_18` | `3.1` | [el10.aarch64](/os/el10.aarch64) | pgdg | 131.9 KiB | [multicorn2_18-3.1-1PGDG.rhel10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-aarch64/multicorn2_18-3.1-1PGDG.rhel10.aarch64.rpm) |
-| `postgresql-18-multicorn` | `3.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 82.2 KiB | [postgresql-18-multicorn_3.2-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-multicorn` | `3.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 80.4 KiB | [postgresql-18-multicorn_3.2-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-multicorn` | `3.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 83.3 KiB | [postgresql-18-multicorn_3.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-multicorn` | `3.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 81.6 KiB | [postgresql-18-multicorn_3.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-multicorn` | `3.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 88.5 KiB | [postgresql-18-multicorn_3.2-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-multicorn` | `3.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 87.8 KiB | [postgresql-18-multicorn_3.2-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-multicorn` | `3.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 86.3 KiB | [postgresql-18-multicorn_3.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-multicorn` | `3.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 85.2 KiB | [postgresql-18-multicorn_3.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-multicorn` | `3.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 85.7 KiB | [postgresql-18-multicorn_3.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-multicorn` | `3.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 84.5 KiB | [postgresql-18-multicorn_3.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-18-multicorn_3.2-1PGSTY~resolute_arm64.deb) |
+| `postgresql-18-multicorn` | `3.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 82.5 KiB | [postgresql-18-multicorn_3.2-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-multicorn` | `3.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 80.6 KiB | [postgresql-18-multicorn_3.2-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-multicorn` | `3.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 83.5 KiB | [postgresql-18-multicorn_3.2-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~trixie_amd64.deb) |
+| `postgresql-18-multicorn` | `3.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 82.0 KiB | [postgresql-18-multicorn_3.2-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~trixie_arm64.deb) |
+| `postgresql-18-multicorn` | `3.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 88.9 KiB | [postgresql-18-multicorn_3.2-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~jammy_amd64.deb) |
+| `postgresql-18-multicorn` | `3.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 88.1 KiB | [postgresql-18-multicorn_3.2-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~jammy_arm64.deb) |
+| `postgresql-18-multicorn` | `3.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 86.6 KiB | [postgresql-18-multicorn_3.2-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~noble_amd64.deb) |
+| `postgresql-18-multicorn` | `3.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 85.4 KiB | [postgresql-18-multicorn_3.2-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~noble_arm64.deb) |
+| `postgresql-18-multicorn` | `3.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 86.0 KiB | [postgresql-18-multicorn_3.2-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~resolute_amd64.deb) |
+| `postgresql-18-multicorn` | `3.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 84.8 KiB | [postgresql-18-multicorn_3.2-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-18-multicorn_3.2-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -145,22 +147,22 @@ page_width: full
 | `multicorn2_17` | `3.2` | [el8.aarch64](/os/el8.aarch64) | pgdg | 136.3 KiB | [multicorn2_17-3.2-1PGDG.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-aarch64/multicorn2_17-3.2-1PGDG.rhel8.aarch64.rpm) |
 | `multicorn2_17` | `3.1` | [el8.aarch64](/os/el8.aarch64) | pgdg | 133.9 KiB | [multicorn2_17-3.1-1PGDG.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-aarch64/multicorn2_17-3.1-1PGDG.rhel8.aarch64.rpm) |
 | `multicorn2_17` | `3.0` | [el8.aarch64](/os/el8.aarch64) | pgdg | 113.1 KiB | [multicorn2_17-3.0-1PGDG.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-aarch64/multicorn2_17-3.0-1PGDG.rhel8.aarch64.rpm) |
-| `multicorn2_17` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 141.8 KiB | [multicorn2_17-3.2-10PGDG.rhel9.8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/multicorn2_17-3.2-10PGDG.rhel9.8.x86_64.rpm) |
 | `multicorn2_17` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pgdg | 141.8 KiB | [multicorn2_17-3.2-10PGDG.rhel9.8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-x86_64/multicorn2_17-3.2-10PGDG.rhel9.8.x86_64.rpm) |
+| `multicorn2_17` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 141.8 KiB | [multicorn2_17-3.2-10PGDG.rhel9.8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/multicorn2_17-3.2-10PGDG.rhel9.8.x86_64.rpm) |
 | `multicorn2_17` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pgdg | 141.9 KiB | [multicorn2_17-3.2-10PGDG.rhel9.7.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-x86_64/multicorn2_17-3.2-10PGDG.rhel9.7.x86_64.rpm) |
 | `multicorn2_17` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pgdg | 134.8 KiB | [multicorn2_17-3.2-3PGDG.rhel9.8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-x86_64/multicorn2_17-3.2-3PGDG.rhel9.8.x86_64.rpm) |
 | `multicorn2_17` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pgdg | 134.6 KiB | [multicorn2_17-3.2-1PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-x86_64/multicorn2_17-3.2-1PGDG.rhel9.x86_64.rpm) |
 | `multicorn2_17` | `3.1` | [el9.x86_64](/os/el9.x86_64) | pgdg | 111.0 KiB | [multicorn2_17-3.1-1PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-x86_64/multicorn2_17-3.1-1PGDG.rhel9.x86_64.rpm) |
 | `multicorn2_17` | `3.0` | [el9.x86_64](/os/el9.x86_64) | pgdg | 110.5 KiB | [multicorn2_17-3.0-1PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-x86_64/multicorn2_17-3.0-1PGDG.rhel9.x86_64.rpm) |
-| `multicorn2_17` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 140.9 KiB | [multicorn2_17-3.2-10PGDG.rhel9.8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/multicorn2_17-3.2-10PGDG.rhel9.8.aarch64.rpm) |
 | `multicorn2_17` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pgdg | 140.9 KiB | [multicorn2_17-3.2-10PGDG.rhel9.8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-aarch64/multicorn2_17-3.2-10PGDG.rhel9.8.aarch64.rpm) |
+| `multicorn2_17` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 140.9 KiB | [multicorn2_17-3.2-10PGDG.rhel9.8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/multicorn2_17-3.2-10PGDG.rhel9.8.aarch64.rpm) |
 | `multicorn2_17` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pgdg | 140.6 KiB | [multicorn2_17-3.2-10PGDG.rhel9.7.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-aarch64/multicorn2_17-3.2-10PGDG.rhel9.7.aarch64.rpm) |
 | `multicorn2_17` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pgdg | 133.7 KiB | [multicorn2_17-3.2-3PGDG.rhel9.8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-aarch64/multicorn2_17-3.2-3PGDG.rhel9.8.aarch64.rpm) |
 | `multicorn2_17` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pgdg | 133.5 KiB | [multicorn2_17-3.2-1PGDG.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-aarch64/multicorn2_17-3.2-1PGDG.rhel9.aarch64.rpm) |
 | `multicorn2_17` | `3.1` | [el9.aarch64](/os/el9.aarch64) | pgdg | 109.9 KiB | [multicorn2_17-3.1-1PGDG.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-aarch64/multicorn2_17-3.1-1PGDG.rhel9.aarch64.rpm) |
 | `multicorn2_17` | `3.0` | [el9.aarch64](/os/el9.aarch64) | pgdg | 109.6 KiB | [multicorn2_17-3.0-1PGDG.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-aarch64/multicorn2_17-3.0-1PGDG.rhel9.aarch64.rpm) |
-| `multicorn2_17` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 142.5 KiB | [multicorn2_17-3.2-10PGDG.rhel10.2.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/multicorn2_17-3.2-10PGDG.rhel10.2.x86_64.rpm) |
 | `multicorn2_17` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 142.5 KiB | [multicorn2_17-3.2-10PGDG.rhel10.2.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-x86_64/multicorn2_17-3.2-10PGDG.rhel10.2.x86_64.rpm) |
+| `multicorn2_17` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 142.5 KiB | [multicorn2_17-3.2-10PGDG.rhel10.2.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/multicorn2_17-3.2-10PGDG.rhel10.2.x86_64.rpm) |
 | `multicorn2_17` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 142.5 KiB | [multicorn2_17-3.2-10PGDG.rhel10.1.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-x86_64/multicorn2_17-3.2-10PGDG.rhel10.1.x86_64.rpm) |
 | `multicorn2_17` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 135.3 KiB | [multicorn2_17-3.2-3PGDG.rhel10.2.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-x86_64/multicorn2_17-3.2-3PGDG.rhel10.2.x86_64.rpm) |
 | `multicorn2_17` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 135.5 KiB | [multicorn2_17-3.2-1PGDG.rhel10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-x86_64/multicorn2_17-3.2-1PGDG.rhel10.x86_64.rpm) |
@@ -172,16 +174,16 @@ page_width: full
 | `multicorn2_17` | `3.2` | [el10.aarch64](/os/el10.aarch64) | pgdg | 134.6 KiB | [multicorn2_17-3.2-1PGDG.rhel10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-aarch64/multicorn2_17-3.2-1PGDG.rhel10.aarch64.rpm) |
 | `multicorn2_17` | `3.1` | [el10.aarch64](/os/el10.aarch64) | pgdg | 132.0 KiB | [multicorn2_17-3.1-1PGDG.rhel10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-aarch64/multicorn2_17-3.1-1PGDG.rhel10.aarch64.rpm) |
 | `multicorn2_17` | `3.0` | [el10.aarch64](/os/el10.aarch64) | pgdg | 131.6 KiB | [multicorn2_17-3.0-2PGDG.rhel10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-aarch64/multicorn2_17-3.0-2PGDG.rhel10.aarch64.rpm) |
-| `postgresql-17-multicorn` | `3.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 82.1 KiB | [postgresql-17-multicorn_3.2-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-17-multicorn` | `3.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 80.1 KiB | [postgresql-17-multicorn_3.2-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-17-multicorn` | `3.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 83.1 KiB | [postgresql-17-multicorn_3.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~trixie_amd64.deb) |
-| `postgresql-17-multicorn` | `3.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 81.5 KiB | [postgresql-17-multicorn_3.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~trixie_arm64.deb) |
-| `postgresql-17-multicorn` | `3.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 107.3 KiB | [postgresql-17-multicorn_3.2-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~jammy_amd64.deb) |
-| `postgresql-17-multicorn` | `3.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 106.5 KiB | [postgresql-17-multicorn_3.2-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~jammy_arm64.deb) |
-| `postgresql-17-multicorn` | `3.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 86.2 KiB | [postgresql-17-multicorn_3.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~noble_amd64.deb) |
-| `postgresql-17-multicorn` | `3.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 84.7 KiB | [postgresql-17-multicorn_3.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~noble_arm64.deb) |
-| `postgresql-17-multicorn` | `3.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 85.6 KiB | [postgresql-17-multicorn_3.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~resolute_amd64.deb) |
-| `postgresql-17-multicorn` | `3.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 84.2 KiB | [postgresql-17-multicorn_3.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-17-multicorn_3.2-1PGSTY~resolute_arm64.deb) |
+| `postgresql-17-multicorn` | `3.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 82.5 KiB | [postgresql-17-multicorn_3.2-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-17-multicorn` | `3.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 80.5 KiB | [postgresql-17-multicorn_3.2-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-17-multicorn` | `3.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 83.5 KiB | [postgresql-17-multicorn_3.2-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~trixie_amd64.deb) |
+| `postgresql-17-multicorn` | `3.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 81.7 KiB | [postgresql-17-multicorn_3.2-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~trixie_arm64.deb) |
+| `postgresql-17-multicorn` | `3.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 107.6 KiB | [postgresql-17-multicorn_3.2-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~jammy_amd64.deb) |
+| `postgresql-17-multicorn` | `3.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 106.8 KiB | [postgresql-17-multicorn_3.2-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~jammy_arm64.deb) |
+| `postgresql-17-multicorn` | `3.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 86.6 KiB | [postgresql-17-multicorn_3.2-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~noble_amd64.deb) |
+| `postgresql-17-multicorn` | `3.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 85.1 KiB | [postgresql-17-multicorn_3.2-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~noble_arm64.deb) |
+| `postgresql-17-multicorn` | `3.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 85.9 KiB | [postgresql-17-multicorn_3.2-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~resolute_amd64.deb) |
+| `postgresql-17-multicorn` | `3.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 84.6 KiB | [postgresql-17-multicorn_3.2-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-17-multicorn_3.2-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -197,22 +199,22 @@ page_width: full
 | `multicorn2_16` | `3.2` | [el8.aarch64](/os/el8.aarch64) | pgdg | 136.4 KiB | [multicorn2_16-3.2-1PGDG.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-aarch64/multicorn2_16-3.2-1PGDG.rhel8.aarch64.rpm) |
 | `multicorn2_16` | `3.1` | [el8.aarch64](/os/el8.aarch64) | pgdg | 134.0 KiB | [multicorn2_16-3.1-1PGDG.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-aarch64/multicorn2_16-3.1-1PGDG.rhel8.aarch64.rpm) |
 | `multicorn2_16` | `3.0` | [el8.aarch64](/os/el8.aarch64) | pgdg | 113.2 KiB | [multicorn2_16-3.0-1PGDG.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-aarch64/multicorn2_16-3.0-1PGDG.rhel8.aarch64.rpm) |
-| `multicorn2_16` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 141.8 KiB | [multicorn2_16-3.2-10PGDG.rhel9.8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/multicorn2_16-3.2-10PGDG.rhel9.8.x86_64.rpm) |
 | `multicorn2_16` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pgdg | 141.8 KiB | [multicorn2_16-3.2-10PGDG.rhel9.8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-x86_64/multicorn2_16-3.2-10PGDG.rhel9.8.x86_64.rpm) |
+| `multicorn2_16` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 141.8 KiB | [multicorn2_16-3.2-10PGDG.rhel9.8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/multicorn2_16-3.2-10PGDG.rhel9.8.x86_64.rpm) |
 | `multicorn2_16` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pgdg | 141.8 KiB | [multicorn2_16-3.2-10PGDG.rhel9.7.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-x86_64/multicorn2_16-3.2-10PGDG.rhel9.7.x86_64.rpm) |
 | `multicorn2_16` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pgdg | 134.6 KiB | [multicorn2_16-3.2-3PGDG.rhel9.8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-x86_64/multicorn2_16-3.2-3PGDG.rhel9.8.x86_64.rpm) |
 | `multicorn2_16` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pgdg | 134.6 KiB | [multicorn2_16-3.2-1PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-x86_64/multicorn2_16-3.2-1PGDG.rhel9.x86_64.rpm) |
 | `multicorn2_16` | `3.1` | [el9.x86_64](/os/el9.x86_64) | pgdg | 111.0 KiB | [multicorn2_16-3.1-1PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-x86_64/multicorn2_16-3.1-1PGDG.rhel9.x86_64.rpm) |
 | `multicorn2_16` | `3.0` | [el9.x86_64](/os/el9.x86_64) | pgdg | 110.6 KiB | [multicorn2_16-3.0-1PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-x86_64/multicorn2_16-3.0-1PGDG.rhel9.x86_64.rpm) |
-| `multicorn2_16` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 140.8 KiB | [multicorn2_16-3.2-10PGDG.rhel9.8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/multicorn2_16-3.2-10PGDG.rhel9.8.aarch64.rpm) |
 | `multicorn2_16` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pgdg | 140.8 KiB | [multicorn2_16-3.2-10PGDG.rhel9.8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-aarch64/multicorn2_16-3.2-10PGDG.rhel9.8.aarch64.rpm) |
+| `multicorn2_16` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 140.8 KiB | [multicorn2_16-3.2-10PGDG.rhel9.8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/multicorn2_16-3.2-10PGDG.rhel9.8.aarch64.rpm) |
 | `multicorn2_16` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pgdg | 140.7 KiB | [multicorn2_16-3.2-10PGDG.rhel9.7.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-aarch64/multicorn2_16-3.2-10PGDG.rhel9.7.aarch64.rpm) |
 | `multicorn2_16` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pgdg | 133.8 KiB | [multicorn2_16-3.2-3PGDG.rhel9.8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-aarch64/multicorn2_16-3.2-3PGDG.rhel9.8.aarch64.rpm) |
 | `multicorn2_16` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pgdg | 133.6 KiB | [multicorn2_16-3.2-1PGDG.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-aarch64/multicorn2_16-3.2-1PGDG.rhel9.aarch64.rpm) |
 | `multicorn2_16` | `3.1` | [el9.aarch64](/os/el9.aarch64) | pgdg | 110.1 KiB | [multicorn2_16-3.1-1PGDG.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-aarch64/multicorn2_16-3.1-1PGDG.rhel9.aarch64.rpm) |
 | `multicorn2_16` | `3.0` | [el9.aarch64](/os/el9.aarch64) | pgdg | 109.8 KiB | [multicorn2_16-3.0-1PGDG.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-aarch64/multicorn2_16-3.0-1PGDG.rhel9.aarch64.rpm) |
-| `multicorn2_16` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 142.6 KiB | [multicorn2_16-3.2-10PGDG.rhel10.2.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/multicorn2_16-3.2-10PGDG.rhel10.2.x86_64.rpm) |
 | `multicorn2_16` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 142.6 KiB | [multicorn2_16-3.2-10PGDG.rhel10.2.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-x86_64/multicorn2_16-3.2-10PGDG.rhel10.2.x86_64.rpm) |
+| `multicorn2_16` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 142.6 KiB | [multicorn2_16-3.2-10PGDG.rhel10.2.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/multicorn2_16-3.2-10PGDG.rhel10.2.x86_64.rpm) |
 | `multicorn2_16` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 142.6 KiB | [multicorn2_16-3.2-10PGDG.rhel10.1.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-x86_64/multicorn2_16-3.2-10PGDG.rhel10.1.x86_64.rpm) |
 | `multicorn2_16` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 135.3 KiB | [multicorn2_16-3.2-3PGDG.rhel10.2.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-x86_64/multicorn2_16-3.2-3PGDG.rhel10.2.x86_64.rpm) |
 | `multicorn2_16` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 135.5 KiB | [multicorn2_16-3.2-1PGDG.rhel10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-x86_64/multicorn2_16-3.2-1PGDG.rhel10.x86_64.rpm) |
@@ -224,16 +226,16 @@ page_width: full
 | `multicorn2_16` | `3.2` | [el10.aarch64](/os/el10.aarch64) | pgdg | 134.8 KiB | [multicorn2_16-3.2-1PGDG.rhel10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-aarch64/multicorn2_16-3.2-1PGDG.rhel10.aarch64.rpm) |
 | `multicorn2_16` | `3.1` | [el10.aarch64](/os/el10.aarch64) | pgdg | 132.1 KiB | [multicorn2_16-3.1-1PGDG.rhel10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-aarch64/multicorn2_16-3.1-1PGDG.rhel10.aarch64.rpm) |
 | `multicorn2_16` | `3.0` | [el10.aarch64](/os/el10.aarch64) | pgdg | 131.8 KiB | [multicorn2_16-3.0-2PGDG.rhel10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-aarch64/multicorn2_16-3.0-2PGDG.rhel10.aarch64.rpm) |
-| `postgresql-16-multicorn` | `3.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 82.2 KiB | [postgresql-16-multicorn_3.2-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-16-multicorn` | `3.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 80.2 KiB | [postgresql-16-multicorn_3.2-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-16-multicorn` | `3.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 83.3 KiB | [postgresql-16-multicorn_3.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~trixie_amd64.deb) |
-| `postgresql-16-multicorn` | `3.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 81.4 KiB | [postgresql-16-multicorn_3.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~trixie_arm64.deb) |
-| `postgresql-16-multicorn` | `3.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 107.3 KiB | [postgresql-16-multicorn_3.2-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~jammy_amd64.deb) |
-| `postgresql-16-multicorn` | `3.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 106.0 KiB | [postgresql-16-multicorn_3.2-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~jammy_arm64.deb) |
-| `postgresql-16-multicorn` | `3.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 86.4 KiB | [postgresql-16-multicorn_3.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~noble_amd64.deb) |
-| `postgresql-16-multicorn` | `3.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 85.1 KiB | [postgresql-16-multicorn_3.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~noble_arm64.deb) |
-| `postgresql-16-multicorn` | `3.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 85.8 KiB | [postgresql-16-multicorn_3.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~resolute_amd64.deb) |
-| `postgresql-16-multicorn` | `3.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 84.4 KiB | [postgresql-16-multicorn_3.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-16-multicorn_3.2-1PGSTY~resolute_arm64.deb) |
+| `postgresql-16-multicorn` | `3.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 82.5 KiB | [postgresql-16-multicorn_3.2-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-16-multicorn` | `3.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 80.4 KiB | [postgresql-16-multicorn_3.2-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-16-multicorn` | `3.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 83.5 KiB | [postgresql-16-multicorn_3.2-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~trixie_amd64.deb) |
+| `postgresql-16-multicorn` | `3.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 81.7 KiB | [postgresql-16-multicorn_3.2-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~trixie_arm64.deb) |
+| `postgresql-16-multicorn` | `3.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 107.7 KiB | [postgresql-16-multicorn_3.2-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~jammy_amd64.deb) |
+| `postgresql-16-multicorn` | `3.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 106.4 KiB | [postgresql-16-multicorn_3.2-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~jammy_arm64.deb) |
+| `postgresql-16-multicorn` | `3.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 86.6 KiB | [postgresql-16-multicorn_3.2-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~noble_amd64.deb) |
+| `postgresql-16-multicorn` | `3.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 85.4 KiB | [postgresql-16-multicorn_3.2-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~noble_arm64.deb) |
+| `postgresql-16-multicorn` | `3.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 86.0 KiB | [postgresql-16-multicorn_3.2-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~resolute_amd64.deb) |
+| `postgresql-16-multicorn` | `3.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 84.7 KiB | [postgresql-16-multicorn_3.2-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-16-multicorn_3.2-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -253,8 +255,8 @@ page_width: full
 | `multicorn2_15` | `3.0` | [el8.aarch64](/os/el8.aarch64) | pgdg | 114.2 KiB | [multicorn2_15-3.0-1PGDG.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-aarch64/multicorn2_15-3.0-1PGDG.rhel8.aarch64.rpm) |
 | `multicorn2_15` | `2.4` | [el8.aarch64](/os/el8.aarch64) | pgdg | 110.0 KiB | [multicorn2_15-2.4-2.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-aarch64/multicorn2_15-2.4-2.rhel8.aarch64.rpm) |
 | `multicorn2_15` | `2.4` | [el8.aarch64](/os/el8.aarch64) | pgdg | 35.4 KiB | [multicorn2_15-2.4-1.rhel8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-aarch64/multicorn2_15-2.4-1.rhel8.aarch64.rpm) |
-| `multicorn2_15` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 145.6 KiB | [multicorn2_15-3.2-10PGDG.rhel9.8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/multicorn2_15-3.2-10PGDG.rhel9.8.x86_64.rpm) |
 | `multicorn2_15` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pgdg | 145.6 KiB | [multicorn2_15-3.2-10PGDG.rhel9.8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-x86_64/multicorn2_15-3.2-10PGDG.rhel9.8.x86_64.rpm) |
+| `multicorn2_15` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pigsty | 145.6 KiB | [multicorn2_15-3.2-10PGDG.rhel9.8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/multicorn2_15-3.2-10PGDG.rhel9.8.x86_64.rpm) |
 | `multicorn2_15` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pgdg | 145.6 KiB | [multicorn2_15-3.2-10PGDG.rhel9.7.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-x86_64/multicorn2_15-3.2-10PGDG.rhel9.7.x86_64.rpm) |
 | `multicorn2_15` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pgdg | 138.5 KiB | [multicorn2_15-3.2-3PGDG.rhel9.8.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-x86_64/multicorn2_15-3.2-3PGDG.rhel9.8.x86_64.rpm) |
 | `multicorn2_15` | `3.2` | [el9.x86_64](/os/el9.x86_64) | pgdg | 138.5 KiB | [multicorn2_15-3.2-1PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-x86_64/multicorn2_15-3.2-1PGDG.rhel9.x86_64.rpm) |
@@ -262,8 +264,8 @@ page_width: full
 | `multicorn2_15` | `3.0` | [el9.x86_64](/os/el9.x86_64) | pgdg | 114.6 KiB | [multicorn2_15-3.0-1PGDG.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-x86_64/multicorn2_15-3.0-1PGDG.rhel9.x86_64.rpm) |
 | `multicorn2_15` | `2.4` | [el9.x86_64](/os/el9.x86_64) | pgdg | 109.9 KiB | [multicorn2_15-2.4-2.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-x86_64/multicorn2_15-2.4-2.rhel9.x86_64.rpm) |
 | `multicorn2_15` | `2.4` | [el9.x86_64](/os/el9.x86_64) | pgdg | 37.4 KiB | [multicorn2_15-2.4-1.rhel9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-x86_64/multicorn2_15-2.4-1.rhel9.x86_64.rpm) |
-| `multicorn2_15` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 143.9 KiB | [multicorn2_15-3.2-10PGDG.rhel9.8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/multicorn2_15-3.2-10PGDG.rhel9.8.aarch64.rpm) |
 | `multicorn2_15` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pgdg | 143.9 KiB | [multicorn2_15-3.2-10PGDG.rhel9.8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-aarch64/multicorn2_15-3.2-10PGDG.rhel9.8.aarch64.rpm) |
+| `multicorn2_15` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pigsty | 143.9 KiB | [multicorn2_15-3.2-10PGDG.rhel9.8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/multicorn2_15-3.2-10PGDG.rhel9.8.aarch64.rpm) |
 | `multicorn2_15` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pgdg | 143.9 KiB | [multicorn2_15-3.2-10PGDG.rhel9.7.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-aarch64/multicorn2_15-3.2-10PGDG.rhel9.7.aarch64.rpm) |
 | `multicorn2_15` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pgdg | 136.9 KiB | [multicorn2_15-3.2-3PGDG.rhel9.8.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-aarch64/multicorn2_15-3.2-3PGDG.rhel9.8.aarch64.rpm) |
 | `multicorn2_15` | `3.2` | [el9.aarch64](/os/el9.aarch64) | pgdg | 136.7 KiB | [multicorn2_15-3.2-1PGDG.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-aarch64/multicorn2_15-3.2-1PGDG.rhel9.aarch64.rpm) |
@@ -271,8 +273,8 @@ page_width: full
 | `multicorn2_15` | `3.0` | [el9.aarch64](/os/el9.aarch64) | pgdg | 112.9 KiB | [multicorn2_15-3.0-1PGDG.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-aarch64/multicorn2_15-3.0-1PGDG.rhel9.aarch64.rpm) |
 | `multicorn2_15` | `2.4` | [el9.aarch64](/os/el9.aarch64) | pgdg | 108.2 KiB | [multicorn2_15-2.4-2.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-aarch64/multicorn2_15-2.4-2.rhel9.aarch64.rpm) |
 | `multicorn2_15` | `2.4` | [el9.aarch64](/os/el9.aarch64) | pgdg | 35.8 KiB | [multicorn2_15-2.4-1.rhel9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-aarch64/multicorn2_15-2.4-1.rhel9.aarch64.rpm) |
-| `multicorn2_15` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 146.2 KiB | [multicorn2_15-3.2-10PGDG.rhel10.2.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/multicorn2_15-3.2-10PGDG.rhel10.2.x86_64.rpm) |
 | `multicorn2_15` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 146.2 KiB | [multicorn2_15-3.2-10PGDG.rhel10.2.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-x86_64/multicorn2_15-3.2-10PGDG.rhel10.2.x86_64.rpm) |
+| `multicorn2_15` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pigsty | 146.2 KiB | [multicorn2_15-3.2-10PGDG.rhel10.2.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/multicorn2_15-3.2-10PGDG.rhel10.2.x86_64.rpm) |
 | `multicorn2_15` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 146.2 KiB | [multicorn2_15-3.2-10PGDG.rhel10.1.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-x86_64/multicorn2_15-3.2-10PGDG.rhel10.1.x86_64.rpm) |
 | `multicorn2_15` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 139.0 KiB | [multicorn2_15-3.2-3PGDG.rhel10.2.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-x86_64/multicorn2_15-3.2-3PGDG.rhel10.2.x86_64.rpm) |
 | `multicorn2_15` | `3.2` | [el10.x86_64](/os/el10.x86_64) | pgdg | 139.3 KiB | [multicorn2_15-3.2-1PGDG.rhel10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-x86_64/multicorn2_15-3.2-1PGDG.rhel10.x86_64.rpm) |
@@ -284,16 +286,16 @@ page_width: full
 | `multicorn2_15` | `3.2` | [el10.aarch64](/os/el10.aarch64) | pgdg | 137.9 KiB | [multicorn2_15-3.2-1PGDG.rhel10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-aarch64/multicorn2_15-3.2-1PGDG.rhel10.aarch64.rpm) |
 | `multicorn2_15` | `3.1` | [el10.aarch64](/os/el10.aarch64) | pgdg | 135.5 KiB | [multicorn2_15-3.1-1PGDG.rhel10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-aarch64/multicorn2_15-3.1-1PGDG.rhel10.aarch64.rpm) |
 | `multicorn2_15` | `3.0` | [el10.aarch64](/os/el10.aarch64) | pgdg | 134.8 KiB | [multicorn2_15-3.0-2PGDG.rhel10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-aarch64/multicorn2_15-3.0-2PGDG.rhel10.aarch64.rpm) |
-| `postgresql-15-multicorn` | `3.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 83.3 KiB | [postgresql-15-multicorn_3.2-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-15-multicorn` | `3.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 81.2 KiB | [postgresql-15-multicorn_3.2-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-15-multicorn` | `3.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 84.3 KiB | [postgresql-15-multicorn_3.2-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~trixie_amd64.deb) |
-| `postgresql-15-multicorn` | `3.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 82.5 KiB | [postgresql-15-multicorn_3.2-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~trixie_arm64.deb) |
-| `postgresql-15-multicorn` | `3.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 108.9 KiB | [postgresql-15-multicorn_3.2-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~jammy_amd64.deb) |
-| `postgresql-15-multicorn` | `3.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 107.7 KiB | [postgresql-15-multicorn_3.2-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~jammy_arm64.deb) |
-| `postgresql-15-multicorn` | `3.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 88.2 KiB | [postgresql-15-multicorn_3.2-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~noble_amd64.deb) |
-| `postgresql-15-multicorn` | `3.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 87.6 KiB | [postgresql-15-multicorn_3.2-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~noble_arm64.deb) |
-| `postgresql-15-multicorn` | `3.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 87.6 KiB | [postgresql-15-multicorn_3.2-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~resolute_amd64.deb) |
-| `postgresql-15-multicorn` | `3.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 86.0 KiB | [postgresql-15-multicorn_3.2-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-15-multicorn_3.2-1PGSTY~resolute_arm64.deb) |
+| `postgresql-15-multicorn` | `3.2` | [d12.x86_64](/os/d12.x86_64) | pigsty | 83.6 KiB | [postgresql-15-multicorn_3.2-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~bookworm_amd64.deb) |
+| `postgresql-15-multicorn` | `3.2` | [d12.aarch64](/os/d12.aarch64) | pigsty | 81.5 KiB | [postgresql-15-multicorn_3.2-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~bookworm_arm64.deb) |
+| `postgresql-15-multicorn` | `3.2` | [d13.x86_64](/os/d13.x86_64) | pigsty | 84.7 KiB | [postgresql-15-multicorn_3.2-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~trixie_amd64.deb) |
+| `postgresql-15-multicorn` | `3.2` | [d13.aarch64](/os/d13.aarch64) | pigsty | 82.7 KiB | [postgresql-15-multicorn_3.2-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~trixie_arm64.deb) |
+| `postgresql-15-multicorn` | `3.2` | [u22.x86_64](/os/u22.x86_64) | pigsty | 109.4 KiB | [postgresql-15-multicorn_3.2-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~jammy_amd64.deb) |
+| `postgresql-15-multicorn` | `3.2` | [u22.aarch64](/os/u22.aarch64) | pigsty | 108.2 KiB | [postgresql-15-multicorn_3.2-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~jammy_arm64.deb) |
+| `postgresql-15-multicorn` | `3.2` | [u24.x86_64](/os/u24.x86_64) | pigsty | 88.4 KiB | [postgresql-15-multicorn_3.2-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~noble_amd64.deb) |
+| `postgresql-15-multicorn` | `3.2` | [u24.aarch64](/os/u24.aarch64) | pigsty | 87.9 KiB | [postgresql-15-multicorn_3.2-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~noble_arm64.deb) |
+| `postgresql-15-multicorn` | `3.2` | [u26.x86_64](/os/u26.x86_64) | pigsty | 87.8 KiB | [postgresql-15-multicorn_3.2-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~resolute_amd64.deb) |
+| `postgresql-15-multicorn` | `3.2` | [u26.aarch64](/os/u26.aarch64) | pigsty | 86.3 KiB | [postgresql-15-multicorn_3.2-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/m/multicorn/postgresql-15-multicorn_3.2-2PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -301,7 +303,7 @@ page_width: full
 ## Source
 
 {{< cards cols=3 >}}
-{{< card link="https://github.com/pgsql-io/multicorn2" title="Repository" icon="github" subtitle="github.com/pgsql-io/multicorn2" />}}
+{{< card link="https://github.com/ShaheedHaque/multicorn2/tree/91d26f01a3ab6da47770fe1a530d184e7ebe11ee" title="Repository" icon="github" subtitle="github.com/ShaheedHaque/multicorn2/tree/91d26f01a3ab6da47770fe1a530d184e7ebe11ee" />}}
 {{< card link="https://repo.pigsty.io/ext/src/multicorn2-3.2.tar.gz" title="Source file" icon="clipboard-list" subtitle="multicorn2-3.2.tar.gz" />}}
 {{< /cards >}}
 
@@ -339,14 +341,15 @@ pig install multicorn -v 15;   # install for PG 15
 CREATE EXTENSION "multicorn";
 ```
 
-
-
-
 ## Usage
 
-Sources: [README](https://github.com/pgsql-io/multicorn2/blob/v3.2/README.md), [CHANGELOG](https://github.com/pgsql-io/multicorn2/blob/v3.2/CHANGELOG)
+Sources:
 
-Multicorn2 allows you to write Foreign Data Wrappers in Python. You implement a Python class that inherits from `multicorn.ForeignDataWrapper`, and Multicorn handles bridging it to PostgreSQL's FDW interface. Version 3.2 is tested with PostgreSQL 14-18 and Python 3.9-3.13, though upstream recommends Python 3.10-3.12 for near-term distro compatibility.
+- [README.md](https://github.com/ShaheedHaque/multicorn2/blob/91d26f01a3ab6da47770fe1a530d184e7ebe11ee/README.md)
+- [multicorn.control](https://github.com/ShaheedHaque/multicorn2/blob/91d26f01a3ab6da47770fe1a530d184e7ebe11ee/multicorn.control)
+- [CHANGELOG](https://github.com/ShaheedHaque/multicorn2/blob/91d26f01a3ab6da47770fe1a530d184e7ebe11ee/CHANGELOG)
+
+`multicorn` 3.2 lets PostgreSQL query foreign data using Python classes derived from `multicorn.ForeignDataWrapper`. Install the matching `python3-multicorn` package on Debian and Ubuntu. The linked fork preserves the 3.2 source at `91d26f01`. An official move has not been confirmed.
 
 ### Define a Python FDW Class
 
@@ -364,18 +367,6 @@ class MyFDW(ForeignDataWrapper):
     def execute(self, quals, columns):
         """Yield rows as dictionaries. quals contains WHERE pushdown info."""
         yield {"id": 1, "name": "example"}
-
-    def insert(self, new_values):
-        """Handle INSERT operations."""
-        pass
-
-    def update(self, old_values, new_values):
-        """Handle UPDATE operations."""
-        pass
-
-    def delete(self, old_values):
-        """Handle DELETE operations."""
-        pass
 ```
 
 ### Create Server and Foreign Table
@@ -432,4 +423,4 @@ Multicorn 3.2 adds basic OFFSET/LIMIT pushdown and LDAP paging support, and fixe
 
 ### Caveats
 
-Multicorn2 and PL/Python are incompatible in the same PostgreSQL database on Python 3.12 due to CPython limitations. They can be installed on the same system, but avoid enabling both in one database.
+Upstream warns about mixing Multicorn with PL/Python under Python 3.12. On PostgreSQL 19, the PGSTY DEB revision `3.2-2PGSTY` fixes Python initialization and passed tests with either load order. On PostgreSQL 15–18, use separate sessions. Calling PL/Python after a foreign table query terminated a PostgreSQL 15 backend in testing. Use separate sessions on PostgreSQL 19 RPM builds until both orders have been verified there.

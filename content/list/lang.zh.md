@@ -18,7 +18,7 @@ weight: 200
 |:-------:|:-----:|:--------------|
 | {{< language "C" >}} | 443 | 传统的 PostgreSQL 扩展开发语言 |
 | {{< language "SQL" >}} | 87 | 纯 SQL 扩展和函数 |
-| {{< language "Rust" >}} | 70 | 使用 pgrx 框架用 Rust 编写的扩展 |
+| {{< language "Rust" >}} | 71 | 使用 pgrx 框架用 Rust 编写的扩展 |
 | {{< language "C++" >}} | 18 | 使用 C++ 特性和库的扩展 |
 | {{< language "Data" >}} | 10 | 仅包含数据的扩展 |
 | {{< language "PLpgSQL" >}} | 5 | 使用 PLpgSQL 编写的扩展 |
@@ -98,7 +98,7 @@ weight: 200
 | 2567 | {{< alias "pg_lake_copy" "pg_lake" >}} | 在 PostgreSQL 与对象存储数据湖文件之间执行 COPY 的扩展 |
 | 2569 | {{< alias "pg_lake_spatial" "pg_lake" >}} | 通过 PostGIS 与基于 GDAL 的流程为 pg_lake 增加地理空间文件格式和空间函数支持。 |
 | 2590 | {{< alias "tablefunc" >}} | 交叉表函数 |
-| 2600 | {{< alias "age" >}} | Apache AGE，图数据库扩展 （Deb可用） |
+| 2600 | {{< alias "age" >}} | Apache AGE 图数据库扩展 |
 | 2610 | {{< alias "pg_liquid" >}} | 受 Liquid 启发的 Datalog 图查询扩展 |
 | 2620 | {{< alias "onesparse" "one_sparse" >}} | PostgreSQL 18 的稀疏线性代数与图算法扩展 |
 | 2650 | {{< alias "pgq" >}} | 通用队列的PG实现 |
@@ -578,7 +578,7 @@ weight: 200
 
 ## Rust
 
-{{< language "Rust" >}} {{< badge content="70 个扩展" color="gray" icon="cube" >}}
+{{< language "Rust" >}} {{< badge content="71 个扩展" color="gray" icon="cube" >}}
 
 使用 pgrx 框架用 Rust 编写的扩展
 
@@ -600,6 +600,7 @@ weight: 200
 | 1940 | {{< alias "pgml" >}} | PostgresML：用SQL运行机器学习算法并训练模型 |
 | 1960 | {{< alias "pgcontext" >}} | 在 PostgreSQL 权威数据表上提供向量检索、过滤感知 HNSW 与混合检索。 |
 | 1980 | {{< alias "pg_turbovec" >}} | 基于 TurboQuant 压缩量化的 PostgreSQL 向量类型与 ANN 索引访问方法。 |
+| 1995 | {{< alias "pg_pinecone" >}} | 在 PostgreSQL 内提供 Pinecone 兼容的向量、全文与远程搜索引擎 |
 | 2100 | {{< alias "pg_search" >}} | 使用 BM25 的 PostgreSQL 全文、分面与混合检索扩展 |
 | 2150 | {{< alias "pg_bestmatch" >}} | 在数据库内生成BM25稀疏向量 |
 | 2160 | {{< alias "vchord_bm25" >}} | BM25排序算法 |
@@ -608,7 +609,7 @@ weight: 200
 | 2210 | {{< alias "pg_kazsearch" >}} | PostgreSQL 哈萨克语全文检索扩展 |
 | 2310 | {{< alias "tin" "lead" >}} | 用于开发测试的 TIN 兼容文本搜索扩展 |
 | 2320 | {{< alias "stannum" >}} | 提供 TINQL、BM25 与分段索引的实验性文本搜索扩展 |
-| 2440 | {{< alias "pg_mooncake" >}} | PostgreSQL列式存储表 |
+| 2440 | {{< alias "pg_mooncake" >}} | 为 PostgreSQL 表创建只读列存镜像 |
 | 2480 | {{< alias "pg_parquet" >}} | 在PostgreSQL与本地/S3中的Parquet文件复制数据 |
 | 2570 | {{< alias "pg_table_range" >}} | 基于每个分区的数据范围在规划阶段裁剪分区，并支持非分区键列。 |
 | 2580 | {{< alias "pg_improv" >}} | 基于 PostgreSQL 表的增量多维模型与公式函数。 |

@@ -12,14 +12,14 @@ repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**pg_qos**](https://github.com/appstonia/pg_qos) · PostgreSQL QoS 资源治理扩展（会话与查询限流/隔离）
+[**pg_qos**](https://github.com/procyberian/pg_qos/tree/fd3462b7fa81f8bb8aed2113a1f75bcf0e5dfe00) · PostgreSQL QoS 资源治理扩展（会话与查询限流/隔离）
 
 
 ## 概览
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **5240** | {{< badge content="qos" link="https://github.com/appstonia/pg_qos" >}} | {{< ext "qos" "pg_qos" >}} | `1.1.0` | {{< category "ADMIN" >}} | {{< license "GPL-3.0-or-later" >}} | {{< language "C" >}} |
+| **5240** | {{< badge content="qos" link="https://github.com/procyberian/pg_qos/tree/fd3462b7fa81f8bb8aed2113a1f75bcf0e5dfe00" >}} | {{< ext "qos" "pg_qos" >}} | `1.1.0` | {{< category "ADMIN" >}} | {{< license "GPL-3.0-or-later" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 
@@ -72,10 +72,10 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_qos_19` | `1.1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 101.8 KiB | [pg_qos_19-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_qos_19-1.1.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_qos_19` | `1.1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 100.5 KiB | [pg_qos_19-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_qos_19-1.1.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_qos_19` | `1.1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 102.7 KiB | [pg_qos_19-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_qos_19-1.1.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_qos_19` | `1.1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 101.2 KiB | [pg_qos_19-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_qos_19-1.1.0-1PGSTY.el10.aarch64.rpm) |
+| `pg_qos_19` | `1.1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 102.0 KiB | [pg_qos_19-1.1.0-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_qos_19-1.1.0-2PGSTY.el9.x86_64.rpm) |
+| `pg_qos_19` | `1.1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 100.6 KiB | [pg_qos_19-1.1.0-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_qos_19-1.1.0-2PGSTY.el9.aarch64.rpm) |
+| `pg_qos_19` | `1.1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 102.5 KiB | [pg_qos_19-1.1.0-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_qos_19-1.1.0-2PGSTY.el10.x86_64.rpm) |
+| `pg_qos_19` | `1.1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 101.3 KiB | [pg_qos_19-1.1.0-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_qos_19-1.1.0-2PGSTY.el10.aarch64.rpm) |
 | `postgresql-19-qos` | `1.1.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 101.6 KiB | [postgresql-19-qos_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qos/postgresql-19-qos_1.1.0-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-19-qos` | `1.1.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 99.2 KiB | [postgresql-19-qos_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qos/postgresql-19-qos_1.1.0-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-19-qos` | `1.1.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 101.9 KiB | [postgresql-19-qos_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/q/qos/postgresql-19-qos_1.1.0-1PGSTY~trixie_amd64.deb) |
@@ -95,10 +95,10 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_qos_18` | `1.1.0` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 100.1 KiB | [pg_qos_18-1.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_qos_18-1.1.0-1PGSTY.el8.x86_64.rpm) |
 | `pg_qos_18` | `1.1.0` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 98.8 KiB | [pg_qos_18-1.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_qos_18-1.1.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_qos_18` | `1.1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 101.0 KiB | [pg_qos_18-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_qos_18-1.1.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_qos_18` | `1.1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 100.5 KiB | [pg_qos_18-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_qos_18-1.1.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_qos_18` | `1.1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 101.9 KiB | [pg_qos_18-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_qos_18-1.1.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_qos_18` | `1.1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 101.2 KiB | [pg_qos_18-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_qos_18-1.1.0-1PGSTY.el10.aarch64.rpm) |
+| `pg_qos_18` | `1.1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 101.2 KiB | [pg_qos_18-1.1.0-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_qos_18-1.1.0-2PGSTY.el9.x86_64.rpm) |
+| `pg_qos_18` | `1.1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 100.6 KiB | [pg_qos_18-1.1.0-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_qos_18-1.1.0-2PGSTY.el9.aarch64.rpm) |
+| `pg_qos_18` | `1.1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 101.7 KiB | [pg_qos_18-1.1.0-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_qos_18-1.1.0-2PGSTY.el10.x86_64.rpm) |
+| `pg_qos_18` | `1.1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 101.3 KiB | [pg_qos_18-1.1.0-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_qos_18-1.1.0-2PGSTY.el10.aarch64.rpm) |
 | `postgresql-18-qos` | `1.1.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 100.5 KiB | [postgresql-18-qos_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qos/postgresql-18-qos_1.1.0-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-18-qos` | `1.1.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 99.1 KiB | [postgresql-18-qos_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qos/postgresql-18-qos_1.1.0-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-18-qos` | `1.1.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 100.8 KiB | [postgresql-18-qos_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/q/qos/postgresql-18-qos_1.1.0-1PGSTY~trixie_amd64.deb) |
@@ -118,10 +118,10 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_qos_17` | `1.1.0` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 100.1 KiB | [pg_qos_17-1.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_qos_17-1.1.0-1PGSTY.el8.x86_64.rpm) |
 | `pg_qos_17` | `1.1.0` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 98.8 KiB | [pg_qos_17-1.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_qos_17-1.1.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_qos_17` | `1.1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 101.1 KiB | [pg_qos_17-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_qos_17-1.1.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_qos_17` | `1.1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 100.6 KiB | [pg_qos_17-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_qos_17-1.1.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_qos_17` | `1.1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 102.0 KiB | [pg_qos_17-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_qos_17-1.1.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_qos_17` | `1.1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 101.3 KiB | [pg_qos_17-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_qos_17-1.1.0-1PGSTY.el10.aarch64.rpm) |
+| `pg_qos_17` | `1.1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 101.3 KiB | [pg_qos_17-1.1.0-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_qos_17-1.1.0-2PGSTY.el9.x86_64.rpm) |
+| `pg_qos_17` | `1.1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 100.8 KiB | [pg_qos_17-1.1.0-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_qos_17-1.1.0-2PGSTY.el9.aarch64.rpm) |
+| `pg_qos_17` | `1.1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 102.0 KiB | [pg_qos_17-1.1.0-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_qos_17-1.1.0-2PGSTY.el10.x86_64.rpm) |
+| `pg_qos_17` | `1.1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 101.4 KiB | [pg_qos_17-1.1.0-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_qos_17-1.1.0-2PGSTY.el10.aarch64.rpm) |
 | `postgresql-17-qos` | `1.1.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 100.6 KiB | [postgresql-17-qos_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qos/postgresql-17-qos_1.1.0-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-17-qos` | `1.1.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 99.1 KiB | [postgresql-17-qos_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qos/postgresql-17-qos_1.1.0-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-17-qos` | `1.1.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 100.8 KiB | [postgresql-17-qos_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/q/qos/postgresql-17-qos_1.1.0-1PGSTY~trixie_amd64.deb) |
@@ -141,10 +141,10 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_qos_16` | `1.1.0` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 100.0 KiB | [pg_qos_16-1.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_qos_16-1.1.0-1PGSTY.el8.x86_64.rpm) |
 | `pg_qos_16` | `1.1.0` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 98.6 KiB | [pg_qos_16-1.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_qos_16-1.1.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_qos_16` | `1.1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 100.9 KiB | [pg_qos_16-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_qos_16-1.1.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_qos_16` | `1.1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 100.4 KiB | [pg_qos_16-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_qos_16-1.1.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_qos_16` | `1.1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 101.8 KiB | [pg_qos_16-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_qos_16-1.1.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_qos_16` | `1.1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 101.2 KiB | [pg_qos_16-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_qos_16-1.1.0-1PGSTY.el10.aarch64.rpm) |
+| `pg_qos_16` | `1.1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 101.1 KiB | [pg_qos_16-1.1.0-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_qos_16-1.1.0-2PGSTY.el9.x86_64.rpm) |
+| `pg_qos_16` | `1.1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 100.6 KiB | [pg_qos_16-1.1.0-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_qos_16-1.1.0-2PGSTY.el9.aarch64.rpm) |
+| `pg_qos_16` | `1.1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 101.8 KiB | [pg_qos_16-1.1.0-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_qos_16-1.1.0-2PGSTY.el10.x86_64.rpm) |
+| `pg_qos_16` | `1.1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 101.3 KiB | [pg_qos_16-1.1.0-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_qos_16-1.1.0-2PGSTY.el10.aarch64.rpm) |
 | `postgresql-16-qos` | `1.1.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 100.5 KiB | [postgresql-16-qos_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qos/postgresql-16-qos_1.1.0-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-16-qos` | `1.1.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 99.0 KiB | [postgresql-16-qos_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qos/postgresql-16-qos_1.1.0-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-16-qos` | `1.1.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 100.7 KiB | [postgresql-16-qos_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/q/qos/postgresql-16-qos_1.1.0-1PGSTY~trixie_amd64.deb) |
@@ -164,10 +164,10 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_qos_15` | `1.1.0` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 99.9 KiB | [pg_qos_15-1.1.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pg_qos_15-1.1.0-1PGSTY.el8.x86_64.rpm) |
 | `pg_qos_15` | `1.1.0` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 98.4 KiB | [pg_qos_15-1.1.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pg_qos_15-1.1.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_qos_15` | `1.1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 101.5 KiB | [pg_qos_15-1.1.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_qos_15-1.1.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_qos_15` | `1.1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 101.1 KiB | [pg_qos_15-1.1.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_qos_15-1.1.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_qos_15` | `1.1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 102.0 KiB | [pg_qos_15-1.1.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_qos_15-1.1.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_qos_15` | `1.1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 101.6 KiB | [pg_qos_15-1.1.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_qos_15-1.1.0-1PGSTY.el10.aarch64.rpm) |
+| `pg_qos_15` | `1.1.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 101.6 KiB | [pg_qos_15-1.1.0-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_qos_15-1.1.0-2PGSTY.el9.x86_64.rpm) |
+| `pg_qos_15` | `1.1.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 101.3 KiB | [pg_qos_15-1.1.0-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pg_qos_15-1.1.0-2PGSTY.el9.aarch64.rpm) |
+| `pg_qos_15` | `1.1.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 101.9 KiB | [pg_qos_15-1.1.0-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_qos_15-1.1.0-2PGSTY.el10.x86_64.rpm) |
+| `pg_qos_15` | `1.1.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 101.6 KiB | [pg_qos_15-1.1.0-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pg_qos_15-1.1.0-2PGSTY.el10.aarch64.rpm) |
 | `postgresql-15-qos` | `1.1.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 100.6 KiB | [postgresql-15-qos_1.1.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qos/postgresql-15-qos_1.1.0-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-15-qos` | `1.1.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 99.3 KiB | [postgresql-15-qos_1.1.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/q/qos/postgresql-15-qos_1.1.0-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-15-qos` | `1.1.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 100.8 KiB | [postgresql-15-qos_1.1.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/q/qos/postgresql-15-qos_1.1.0-1PGSTY~trixie_amd64.deb) |
@@ -185,7 +185,7 @@ page_width: full
 ## 源码
 
 {{< cards cols=3 >}}
-{{< card link="https://github.com/appstonia/pg_qos" title="上游仓库" icon="github" subtitle="github.com/appstonia/pg_qos" />}}
+{{< card link="https://github.com/procyberian/pg_qos/tree/fd3462b7fa81f8bb8aed2113a1f75bcf0e5dfe00" title="上游仓库" icon="github" subtitle="github.com/procyberian/pg_qos/tree/fd3462b7fa81f8bb8aed2113a1f75bcf0e5dfe00" />}}
 {{< card link="https://repo.pigsty.cc/ext/src/pg_qos-1.1.0.tar.gz" title="源文件" icon="clipboard-list" subtitle="pg_qos-1.1.0.tar.gz" />}}
 {{< /cards >}}
 
@@ -235,10 +235,10 @@ CREATE EXTENSION "qos";
 
 来源：
 
-- [README.md](https://github.com/appstonia/pg_qos/blob/fd3462b7fa81f8bb8aed2113a1f75bcf0e5dfe00/README.md)
-- [qos.control](https://github.com/appstonia/pg_qos/blob/fd3462b7fa81f8bb8aed2113a1f75bcf0e5dfe00/qos.control)
-- [qos--1.0--1.1.sql](https://github.com/appstonia/pg_qos/blob/fd3462b7fa81f8bb8aed2113a1f75bcf0e5dfe00/qos--1.0--1.1.sql)
-- [qos--1.1.sql](https://github.com/appstonia/pg_qos/blob/fd3462b7fa81f8bb8aed2113a1f75bcf0e5dfe00/qos--1.1.sql)
+- [README.md](https://github.com/procyberian/pg_qos/blob/fd3462b7fa81f8bb8aed2113a1f75bcf0e5dfe00/README.md)
+- [qos.control](https://github.com/procyberian/pg_qos/blob/fd3462b7fa81f8bb8aed2113a1f75bcf0e5dfe00/qos.control)
+- [qos--1.0--1.1.sql](https://github.com/procyberian/pg_qos/blob/fd3462b7fa81f8bb8aed2113a1f75bcf0e5dfe00/qos--1.0--1.1.sql)
+- [qos--1.1.sql](https://github.com/procyberian/pg_qos/blob/fd3462b7fa81f8bb8aed2113a1f75bcf0e5dfe00/qos--1.1.sql)
 
 `qos` 1.1（发行包 1.1.0）在 PostgreSQL 15+ 上按角色与数据库限制资源。先将 `qos` 加入 `shared_preload_libraries` 并重启，再由管理员创建 SQL 对象。CPU 亲和性限制要求 Linux。
 
@@ -263,3 +263,7 @@ SELECT * FROM qos_stat_rate;
 `qos_stat_rate` 暴露实时窗口，其他 `qos_stat` 视图提供活动与计数器。`qos_prometheus_metrics()` 输出 Prometheus 文本格式，计数器在服务重启后重置。1.1 用这些视图替换旧的占位函数 `qos_get_stats()`。
 
 升级会改变共享内存布局，因此必须替换库并重启 PostgreSQL，再在各数据库执行 `ALTER EXTENSION qos UPDATE TO '1.1'`。新速率限制在配置前保持禁用。这些控制不能替代应用准入限制或操作系统隔离。
+
+### 源码与软件包版本
+
+上方链接指向保留 `pg_qos` 1.1.0 原始源码的分叉提交 `fd3462b7`，尚无官方迁移确认。PGSTY 的第二版 RPM 移除了 EL10 上多余的库搜索路径，SQL 版本仍为 `1.1`。

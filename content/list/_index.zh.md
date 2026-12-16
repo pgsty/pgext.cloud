@@ -6,16 +6,16 @@ search_exclude: true
 comments: false
 ---
 
-PostgreSQL 已打包扩展目录包含 **636** 个扩展和 **465** 个软件包。
-PGEXT.CLOUD 总目录收录 **2941** 个扩展。
+PostgreSQL 已打包扩展目录包含 **637** 个扩展和 **466** 个软件包。
+PGEXT.CLOUD 总目录收录 **2956** 个扩展。
 
 ## 扩展统计
 
 | **分类** | **All** | **PGDG** | **PIGSTY** | **CONTRIB** | **MISS** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:---------|--------:|--------:|----------:|-----------:|--------:|--------:|--------:|--------:|--------:|--------:|
-| **ALL** | 636 | 171 | 471 | 73 | 0 | 561 | 628 | 617 | 596 | 561 |
-| **EL** | 635 | 145 | 417 | 73 | 1 | 560 | 627 | 616 | 598 | 565 |
-| **Debian** | 629 | 114 | 442 | 73 | 7 | 556 | 621 | 610 | 592 | 560 |
+| **ALL** | 637 | 172 | 472 | 73 | 0 | 563 | 629 | 618 | 596 | 561 |
+| **EL** | 636 | 145 | 418 | 73 | 1 | 562 | 628 | 617 | 598 | 565 |
+| **Debian** | 630 | 115 | 442 | 73 | 7 | 558 | 622 | 611 | 592 | 560 |
 {.wide .expand}
 
 ## 扩展包统计
@@ -24,9 +24,9 @@ PGEXT.CLOUD 总目录收录 **2941** 个扩展。
 
 | **分类** | **All** | **PGDG** | **PIGSTY** | **CONTRIB** | **MISS** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:---------|--------:|--------:|----------:|-----------:|--------:|--------:|--------:|--------:|--------:|--------:|
-| **ALL** | 465 | 158 | 381 | 0 | 0 | 434 | 461 | 453 | 435 | 413 |
-| **EL** | 464 | 136 | 328 | 0 | 1 | 433 | 460 | 452 | 436 | 416 |
-| **Debian** | 458 | 102 | 356 | 0 | 7 | 429 | 454 | 446 | 430 | 411 |
+| **ALL** | 466 | 159 | 382 | 0 | 0 | 436 | 462 | 454 | 435 | 413 |
+| **EL** | 465 | 136 | 329 | 0 | 1 | 435 | 461 | 453 | 436 | 416 |
+| **Debian** | 459 | 103 | 356 | 0 | 7 | 431 | 455 | 447 | 430 | 411 |
 {.wide .expand}
 
 ## 分类
@@ -35,7 +35,7 @@ PGEXT.CLOUD 总目录收录 **2941** 个扩展。
 |:--------:|:---------|
 | {{< category time >}} | {{< ext "timescaledb" >}} {{< ext "timescaledb_toolkit" >}} {{< ext "timeseries" >}} {{< ext "periods" >}} {{< ext "temporal_tables" >}} {{< ext "emaj" >}} {{< ext "table_version" >}} {{< ext "pg_cron" >}} {{< ext "pg_task" >}} {{< ext "pg_later" >}} {{< ext "pg_dispatch" >}} {{< ext "pg_background" >}} {{< ext "pg_when" >}} {{< ext "edtf_postgres" >}} {{< ext "pg_stl" >}} {{< ext "cron_utils" >}} |
 | {{< category gis >}} | {{< ext "postgis" >}} {{< ext "postgis_topology" >}} {{< ext "postgis_raster" >}} {{< ext "postgis_sfcgal" >}} {{< ext "postgis_tiger_geocoder" >}} {{< ext "address_standardizer" >}} {{< ext "address_standardizer_data_us" >}} {{< ext "pgrouting" >}} {{< ext "pointcloud" >}} {{< ext "pointcloud_postgis" >}} {{< ext "h3" >}} {{< ext "h3_postgis" >}} {{< ext "q3c" >}} {{< ext "ogr_fdw" >}} {{< ext "geoip" >}} {{< ext "pg_polyline" >}} {{< ext "pg_eviltransform" >}} {{< ext "pg_geohash" >}} {{< ext "pghydro" >}} {{< ext "pgh_raster" >}} {{< ext "pgh_hgm" >}} {{< ext "pgh_output" >}} {{< ext "pgh_output_en_au" >}} {{< ext "pgh_output_pt_br" >}} {{< ext "pgh_consistency" >}} {{< ext "mobilitydb" >}} {{< ext "mobilitydb_datagen" >}} {{< ext "tzf" >}} {{< ext "earthdistance" >}} {{< ext "qdgc" >}} {{< ext "qdgc_postgis" >}} {{< ext "pg_lake_spatial" >}} |
-| {{< category rag >}} | {{< ext "vector" >}} {{< ext "vchord" >}} {{< ext "vectorscale" >}} {{< ext "vectorize" >}} {{< ext "pg_similarity" >}} {{< ext "pg_rrf" >}} {{< ext "smlar" >}} {{< ext "pg_summarize" >}} {{< ext "pg_tiktoken" >}} {{< ext "pg_tiktoken_c" >}} {{< ext "pg_grammar_guard" >}} {{< ext "jev" >}} {{< ext "pg4ml" >}} {{< ext "pgml" >}} {{< ext "pgmnemo" >}} {{< ext "pgcontext" >}} {{< ext "pg_turbovec" >}} {{< ext "pg_vectorsearch" >}} |
+| {{< category rag >}} | {{< ext "vector" >}} {{< ext "vchord" >}} {{< ext "vectorscale" >}} {{< ext "vectorize" >}} {{< ext "pg_similarity" >}} {{< ext "pg_rrf" >}} {{< ext "smlar" >}} {{< ext "pg_summarize" >}} {{< ext "pg_tiktoken" >}} {{< ext "pg_tiktoken_c" >}} {{< ext "pg_grammar_guard" >}} {{< ext "jev" >}} {{< ext "pg4ml" >}} {{< ext "pgml" >}} {{< ext "pgmnemo" >}} {{< ext "pgcontext" >}} {{< ext "pg_turbovec" >}} {{< ext "pg_vectorsearch" >}} {{< ext "pg_pinecone" >}} |
 | {{< category fts >}} | {{< ext "pg_search" >}} {{< ext "pgroonga" >}} {{< ext "pgroonga_database" >}} {{< ext "pg_bigm" >}} {{< ext "vgram" >}} {{< ext "zhparser" >}} {{< ext "pg_bestmatch" >}} {{< ext "vchord_bm25" >}} {{< ext "pg_tokenizer" >}} {{< ext "biscuit" >}} {{< ext "pg_textsearch" >}} {{< ext "bm25_native" >}} {{< ext "pg_pinyin" >}} {{< ext "pg_kazsearch" >}} {{< ext "psql_bm25s" >}} {{< ext "pg_fts" >}} {{< ext "pg_cjk_parser" >}} {{< ext "pg_jieba" >}} {{< ext "acdat" >}} {{< ext "addressing_dictionary" >}} {{< ext "hunspell_cs_cz" >}} {{< ext "hunspell_de_de" >}} {{< ext "hunspell_en_us" >}} {{< ext "hunspell_fr" >}} {{< ext "hunspell_ne_np" >}} {{< ext "hunspell_nl_nl" >}} {{< ext "hunspell_nn_no" >}} {{< ext "hunspell_pt_pt" >}} {{< ext "hunspell_ru_ru" >}} {{< ext "hunspell_ru_ru_aot" >}} {{< ext "textsearch_intl" >}} {{< ext "pg_icu_parser" >}} {{< ext "tin" >}} {{< ext "stannum" >}} {{< ext "pg_tre" >}} {{< ext "fuzzystrmatch" >}} {{< ext "pg_trgm" >}} |
 | {{< category olap >}} | {{< ext "citus" >}} {{< ext "citus_columnar" >}} {{< ext "columnar" >}} {{< ext "pg_duckdb" >}} {{< ext "pg_mooncake" >}} {{< ext "storage_engine" >}} {{< ext "pg_clickhouse" >}} {{< ext "duckdb_fdw" >}} {{< ext "pg_parquet" >}} {{< ext "pg_ducklake" >}} {{< ext "pg_fkpart" >}} {{< ext "pg_partman" >}} {{< ext "plproxy" >}} {{< ext "pg_strom" >}} {{< ext "pg_orca" >}} {{< ext "pg_sorted_heap" >}} {{< ext "pg_lake" >}} {{< ext "pg_extension_base" >}} {{< ext "pg_extension_updater" >}} {{< ext "pg_map" >}} {{< ext "pg_lake_engine" >}} {{< ext "pg_lake_iceberg" >}} {{< ext "pg_lake_table" >}} {{< ext "pg_lake_copy" >}} {{< ext "pg_table_range" >}} {{< ext "pg_improv" >}} {{< ext "tablefunc" >}} |
 | {{< category feat >}} | {{< ext "age" >}} {{< ext "pg_liquid" >}} {{< ext "onesparse" >}} {{< ext "graph" >}} {{< ext "pgrdf" >}} {{< ext "pg_warren" >}} {{< ext "pgq" >}} {{< ext "pgq_node" >}} {{< ext "pgmq" >}} {{< ext "pgmb" >}} {{< ext "ulak" >}} {{< ext "fsm_core" >}} {{< ext "pg_statecharts" >}} {{< ext "pg_statecharts_dev" >}} {{< ext "hll" >}} {{< ext "rum" >}} {{< ext "pg_lion" >}} {{< ext "pg_lion_citext" >}} {{< ext "pg_lion_vector" >}} {{< ext "pg_ai_query" >}} {{< ext "pg_ttl_index" >}} {{< ext "pg_graphql" >}} {{< ext "pg_jsonschema" >}} {{< ext "jsonschema" >}} {{< ext "is_jsonb_valid" >}} {{< ext "jsquery" >}} {{< ext "pg_hint_plan" >}} {{< ext "hypopg" >}} {{< ext "index_advisor" >}} {{< ext "plan_filter" >}} {{< ext "pg_variables" >}} {{< ext "imgsmlr" >}} {{< ext "pg_ivm" >}} {{< ext "pg_incremental" >}} {{< ext "pg_trickle" >}} {{< ext "pg_durable" >}} {{< ext "pg_disorder" >}} {{< ext "pg_local_cache" >}} {{< ext "pg_kv" >}} {{< ext "provsql" >}} {{< ext "orioledb" >}} {{< ext "pg_cardano" >}} {{< ext "rdkit" >}} {{< ext "omni" >}} {{< ext "omni_auth" >}} {{< ext "omni_aws" >}} {{< ext "omni_cloudevents" >}} {{< ext "omni_containers" >}} {{< ext "omni_credentials" >}} {{< ext "omni_csv" >}} {{< ext "omni_datasets" >}} {{< ext "omni_email" >}} {{< ext "omni_http" >}} {{< ext "omni_httpc" >}} {{< ext "omni_httpd" >}} {{< ext "omni_id" >}} {{< ext "omni_json" >}} {{< ext "omni_kube" >}} {{< ext "omni_ledger" >}} {{< ext "omni_manifest" >}} {{< ext "omni_mimetypes" >}} {{< ext "omni_os" >}} {{< ext "omni_polyfill" >}} {{< ext "omni_python" >}} {{< ext "omni_regex" >}} {{< ext "omni_rest" >}} {{< ext "omni_schema" >}} {{< ext "omni_seq" >}} {{< ext "omni_service" >}} {{< ext "omni_session" >}} {{< ext "omni_shmem" >}} {{< ext "omni_sql" >}} {{< ext "omni_sqlite" >}} {{< ext "omni_test" >}} {{< ext "omni_txn" >}} {{< ext "omni_types" >}} {{< ext "omni_var" >}} {{< ext "omni_vfs" >}} {{< ext "omni_vfs_types_v1" >}} {{< ext "omni_web" >}} {{< ext "omni_worker" >}} {{< ext "omni_xml" >}} {{< ext "omni_yaml" >}} {{< ext "pg_mentat" >}} {{< ext "pg_plan_advice" >}} {{< ext "pg_stash_advice" >}} {{< ext "bloom" >}} |

@@ -18,7 +18,7 @@ weight: 200
 |:-------:|:-----:|:--------------|
 | {{< language "C" >}} | 443 | The traditional PostgreSQL extension language |
 | {{< language "SQL" >}} | 87 | Pure SQL extensions and functions |
-| {{< language "Rust" >}} | 70 | Extensions written in Rust with the pgrx framework |
+| {{< language "Rust" >}} | 71 | Extensions written in Rust with the pgrx framework |
 | {{< language "C++" >}} | 18 | Extensions leveraging C++ features and libraries |
 | {{< language "Data" >}} | 10 | Data-only extensions |
 | {{< language "PLpgSQL" >}} | 5 | Extensions written in PLpgSQL |
@@ -578,7 +578,7 @@ Pure SQL extensions and functions
 
 ## Rust
 
-{{< language "Rust" >}} {{< badge content="70 Extensions" color="gray" icon="cube" >}}
+{{< language "Rust" >}} {{< badge content="71 Extensions" color="gray" icon="cube" >}}
 
 Extensions written in Rust with the pgrx framework
 
@@ -600,6 +600,7 @@ Extensions written in Rust with the pgrx framework
 | 1940 | {{< alias "pgml" >}} | Run AI/ML workloads with SQL interface |
 | 1960 | {{< alias "pgcontext" >}} | Vector, filter-aware HNSW, and hybrid retrieval over authoritative PostgreSQL tables. |
 | 1980 | {{< alias "pg_turbovec" >}} | TurboQuant-compressed vector type and ANN index access method for PostgreSQL. |
+| 1995 | {{< alias "pg_pinecone" >}} | Pinecone-compatible vector, full-text and remote search engines inside PostgreSQL |
 | 2100 | {{< alias "pg_search" >}} | Full text search for PostgreSQL using BM25 |
 | 2150 | {{< alias "pg_bestmatch" >}} | Generate BM25 sparse vector inside PostgreSQL |
 | 2160 | {{< alias "vchord_bm25" >}} | A postgresql extension for bm25 ranking algorithm |
@@ -608,7 +609,7 @@ Extensions written in Rust with the pgrx framework
 | 2210 | {{< alias "pg_kazsearch" >}} | Kazakh full-text search extension for PostgreSQL |
 | 2310 | {{< alias "tin" "lead" >}} | TIN-compatible text search for development and testing |
 | 2320 | {{< alias "stannum" >}} | Experimental TINQL text search with BM25 and segmented indexes |
-| 2440 | {{< alias "pg_mooncake" >}} | Columnstore Table in Postgres |
+| 2440 | {{< alias "pg_mooncake" >}} | Read-only columnstore mirrors of PostgreSQL tables |
 | 2480 | {{< alias "pg_parquet" >}} | copy data between Postgres and Parquet |
 | 2570 | {{< alias "pg_table_range" >}} | Planning-time partition pruning by per-partition data ranges, including non-key columns. |
 | 2580 | {{< alias "pg_improv" >}} | Incremental multidimensional models and formula functions over PostgreSQL tables. |

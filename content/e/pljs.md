@@ -19,7 +19,7 @@ page_width: full
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **3011** | {{< badge content="pljs" link="https://github.com/plv8/pljs" >}} | {{< ext "pljs" >}} | `1.0.6` | {{< category "LANG" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
+| **3011** | {{< badge content="pljs" link="https://github.com/plv8/pljs" >}} | {{< ext "pljs" >}} | `1.0.7` | {{< category "LANG" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 
@@ -39,20 +39,20 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.6` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pljs` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.6` | {{< bg "19" "pljs_19" "green" >}} {{< bg "18" "pljs_18" "green" >}} {{< bg "17" "pljs_17" "green" >}} {{< bg "16" "pljs_16" "green" >}} {{< bg "15" "pljs_15" "green" >}} | `pljs_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.6` | {{< bg "19" "postgresql-19-pljs" "green" >}} {{< bg "18" "postgresql-18-pljs" "green" >}} {{< bg "17" "postgresql-17-pljs" "green" >}} {{< bg "16" "postgresql-16-pljs" "green" >}} {{< bg "15" "postgresql-15-pljs" "green" >}} | `postgresql-$v-pljs` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.7` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pljs` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.0.7` | {{< bg "19" "pljs_19" "green" >}} {{< bg "18" "pljs_18" "green" >}} {{< bg "17" "pljs_17" "green" >}} {{< bg "16" "pljs_16" "green" >}} {{< bg "15" "pljs_15" "green" >}} | `pljs_$v` | - |
+| **DEB** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `1.0.7` | {{< bg "19" "postgresql-19-pljs" "green" >}} {{< bg "18" "postgresql-18-pljs" "green" >}} {{< bg "17" "postgresql-17-pljs" "green" >}} {{< bg "16" "postgresql-16-pljs" "green" >}} {{< bg "15" "postgresql-15-pljs" "green" >}} | `postgresql-$v-pljs` | - |
 {.packages .wide .expand}
 
 
 | **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pljs_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.6" "pljs_18 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_17 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_16 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_15 : AVAIL 2" "green" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pljs_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.0.6" "pljs_18 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_17 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_16 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_15 : AVAIL 2" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.6" "pljs_19 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_18 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_17 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_16 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_15 : AVAIL 2" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.6" "pljs_19 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_18 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_17 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_16 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_15 : AVAIL 2" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.6" "pljs_19 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_18 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_17 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_16 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_15 : AVAIL 2" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.6" "pljs_19 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_18 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_17 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_16 : AVAIL 2" "green" >}} | {{< bg "PIGSTY 1.0.6" "pljs_15 : AVAIL 2" "green" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pljs_19 : N/A 0" "gray" >}} | {{< bg "PGDG 1.0.7" "pljs_18 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.7" "pljs_17 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.7" "pljs_16 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.7" "pljs_15 : AVAIL 3" "blue" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pljs_19 : N/A 0" "gray" >}} | {{< bg "PGDG 1.0.7" "pljs_18 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.7" "pljs_17 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.7" "pljs_16 : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.7" "pljs_15 : AVAIL 3" "blue" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.0.7" "pljs_19 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.0.7" "pljs_18 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.0.7" "pljs_17 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.0.7" "pljs_16 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.0.7" "pljs_15 : AVAIL 3" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.0.7" "pljs_19 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.0.7" "pljs_18 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.0.7" "pljs_17 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.0.7" "pljs_16 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.0.7" "pljs_15 : AVAIL 3" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.0.7" "pljs_19 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.0.7" "pljs_18 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.0.7" "pljs_17 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.0.7" "pljs_16 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.0.7" "pljs_15 : AVAIL 3" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.0.7" "pljs_19 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.0.7" "pljs_18 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.0.7" "pljs_17 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.0.7" "pljs_16 : AVAIL 3" "green" >}} | {{< bg "PIGSTY 1.0.7" "pljs_15 : AVAIL 3" "green" >}} |
 | {{< os "d12.x86_64" >}} | {{< bg "PGDG 1.0.7" "postgresql-19-pljs : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.7" "postgresql-18-pljs : AVAIL 4" "blue" >}} | {{< bg "PGDG 1.0.7" "postgresql-17-pljs : AVAIL 4" "blue" >}} | {{< bg "PGDG 1.0.7" "postgresql-16-pljs : AVAIL 4" "blue" >}} | {{< bg "PGDG 1.0.7" "postgresql-15-pljs : AVAIL 4" "blue" >}} |
 | {{< os "d12.aarch64" >}} | {{< bg "PGDG 1.0.7" "postgresql-19-pljs : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.7" "postgresql-18-pljs : AVAIL 4" "blue" >}} | {{< bg "PGDG 1.0.7" "postgresql-17-pljs : AVAIL 4" "blue" >}} | {{< bg "PGDG 1.0.7" "postgresql-16-pljs : AVAIL 4" "blue" >}} | {{< bg "PGDG 1.0.7" "postgresql-15-pljs : AVAIL 4" "blue" >}} |
 | {{< os "d13.x86_64" >}} | {{< bg "PGDG 1.0.7" "postgresql-19-pljs : AVAIL 3" "blue" >}} | {{< bg "PGDG 1.0.7" "postgresql-18-pljs : AVAIL 4" "blue" >}} | {{< bg "PGDG 1.0.7" "postgresql-17-pljs : AVAIL 4" "blue" >}} | {{< bg "PGDG 1.0.7" "postgresql-16-pljs : AVAIL 4" "blue" >}} | {{< bg "PGDG 1.0.7" "postgresql-15-pljs : AVAIL 4" "blue" >}} |
@@ -71,13 +71,17 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pljs_19` | `1.0.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 520.1 KiB | [pljs_19-1.0.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pljs_19-1.0.6-1PGSTY.el9.x86_64.rpm) |
+| `pljs_19` | `1.0.7` | [el9.x86_64](/os/el9.x86_64) | pigsty | 519.5 KiB | [pljs_19-1.0.7-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pljs_19-1.0.7-1PGSTY.el9.x86_64.rpm) |
+| `pljs_19` | `1.0.7` | [el9.x86_64](/os/el9.x86_64) | pgdg | 408.0 KiB | [pljs_19-1.0.7-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-9-x86_64/pljs_19-1.0.7-1PGDG.rhel9.9.x86_64.rpm) |
 | `pljs_19` | `1.0.6` | [el9.x86_64](/os/el9.x86_64) | pgdg | 407.8 KiB | [pljs_19-1.0.6-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-9-x86_64/pljs_19-1.0.6-1PGDG.rhel9.9.x86_64.rpm) |
-| `pljs_19` | `1.0.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 506.7 KiB | [pljs_19-1.0.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pljs_19-1.0.6-1PGSTY.el9.aarch64.rpm) |
+| `pljs_19` | `1.0.7` | [el9.aarch64](/os/el9.aarch64) | pigsty | 504.7 KiB | [pljs_19-1.0.7-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pljs_19-1.0.7-1PGSTY.el9.aarch64.rpm) |
+| `pljs_19` | `1.0.7` | [el9.aarch64](/os/el9.aarch64) | pgdg | 394.9 KiB | [pljs_19-1.0.7-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-9-aarch64/pljs_19-1.0.7-1PGDG.rhel9.9.aarch64.rpm) |
 | `pljs_19` | `1.0.6` | [el9.aarch64](/os/el9.aarch64) | pgdg | 394.6 KiB | [pljs_19-1.0.6-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-9-aarch64/pljs_19-1.0.6-1PGDG.rhel9.9.aarch64.rpm) |
-| `pljs_19` | `1.0.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 552.3 KiB | [pljs_19-1.0.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pljs_19-1.0.6-1PGSTY.el10.x86_64.rpm) |
+| `pljs_19` | `1.0.7` | [el10.x86_64](/os/el10.x86_64) | pigsty | 550.1 KiB | [pljs_19-1.0.7-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pljs_19-1.0.7-1PGSTY.el10.x86_64.rpm) |
+| `pljs_19` | `1.0.7` | [el10.x86_64](/os/el10.x86_64) | pgdg | 439.0 KiB | [pljs_19-1.0.7-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-10-x86_64/pljs_19-1.0.7-1PGDG.rhel10.3.x86_64.rpm) |
 | `pljs_19` | `1.0.6` | [el10.x86_64](/os/el10.x86_64) | pgdg | 438.7 KiB | [pljs_19-1.0.6-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-10-x86_64/pljs_19-1.0.6-1PGDG.rhel10.3.x86_64.rpm) |
-| `pljs_19` | `1.0.6` | [el10.aarch64](/os/el10.aarch64) | pigsty | 521.5 KiB | [pljs_19-1.0.6-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pljs_19-1.0.6-1PGSTY.el10.aarch64.rpm) |
+| `pljs_19` | `1.0.7` | [el10.aarch64](/os/el10.aarch64) | pigsty | 518.2 KiB | [pljs_19-1.0.7-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pljs_19-1.0.7-1PGSTY.el10.aarch64.rpm) |
+| `pljs_19` | `1.0.7` | [el10.aarch64](/os/el10.aarch64) | pgdg | 408.3 KiB | [pljs_19-1.0.7-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-10-aarch64/pljs_19-1.0.7-1PGDG.rhel10.3.aarch64.rpm) |
 | `pljs_19` | `1.0.6` | [el10.aarch64](/os/el10.aarch64) | pgdg | 408.1 KiB | [pljs_19-1.0.6-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/19/redhat/rhel-10-aarch64/pljs_19-1.0.6-1PGDG.rhel10.3.aarch64.rpm) |
 | `postgresql-19-pljs` | `1.0.7` | [d12.x86_64](/os/d12.x86_64) | pgdg | 495.7 KiB | [postgresql-19-pljs_1.0.7-1.pgdg12+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/p/pljs/postgresql-19-pljs_1.0.7-1.pgdg12+1_amd64.deb) |
 | `postgresql-19-pljs` | `1.0.6` | [d12.x86_64](/os/d12.x86_64) | pgdg | 495.9 KiB | [postgresql-19-pljs_1.0.6-3.pgdg12+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/p/pljs/postgresql-19-pljs_1.0.6-3.pgdg12+1_amd64.deb) |
@@ -116,17 +120,23 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pljs_18` | `1.0.7` | [el8.x86_64](/os/el8.x86_64) | pgdg | 413.9 KiB | [pljs_18-1.0.7-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-x86_64/pljs_18-1.0.7-1PGDG.rhel8.10.x86_64.rpm) |
 | `pljs_18` | `1.0.6` | [el8.x86_64](/os/el8.x86_64) | pigsty | 525.2 KiB | [pljs_18-1.0.6-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pljs_18-1.0.6-1PGSTY.el8.x86_64.rpm) |
 | `pljs_18` | `1.0.6` | [el8.x86_64](/os/el8.x86_64) | pgdg | 413.7 KiB | [pljs_18-1.0.6-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-x86_64/pljs_18-1.0.6-1PGDG.rhel8.10.x86_64.rpm) |
+| `pljs_18` | `1.0.7` | [el8.aarch64](/os/el8.aarch64) | pgdg | 379.6 KiB | [pljs_18-1.0.7-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-aarch64/pljs_18-1.0.7-1PGDG.rhel8.10.aarch64.rpm) |
 | `pljs_18` | `1.0.6` | [el8.aarch64](/os/el8.aarch64) | pigsty | 489.6 KiB | [pljs_18-1.0.6-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pljs_18-1.0.6-1PGSTY.el8.aarch64.rpm) |
 | `pljs_18` | `1.0.6` | [el8.aarch64](/os/el8.aarch64) | pgdg | 379.3 KiB | [pljs_18-1.0.6-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-8-aarch64/pljs_18-1.0.6-1PGDG.rhel8.10.aarch64.rpm) |
-| `pljs_18` | `1.0.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 520.6 KiB | [pljs_18-1.0.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pljs_18-1.0.6-1PGSTY.el9.x86_64.rpm) |
+| `pljs_18` | `1.0.7` | [el9.x86_64](/os/el9.x86_64) | pigsty | 519.8 KiB | [pljs_18-1.0.7-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pljs_18-1.0.7-1PGSTY.el9.x86_64.rpm) |
+| `pljs_18` | `1.0.7` | [el9.x86_64](/os/el9.x86_64) | pgdg | 408.0 KiB | [pljs_18-1.0.7-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-x86_64/pljs_18-1.0.7-1PGDG.rhel9.9.x86_64.rpm) |
 | `pljs_18` | `1.0.6` | [el9.x86_64](/os/el9.x86_64) | pgdg | 407.8 KiB | [pljs_18-1.0.6-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-x86_64/pljs_18-1.0.6-1PGDG.rhel9.9.x86_64.rpm) |
-| `pljs_18` | `1.0.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 506.5 KiB | [pljs_18-1.0.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pljs_18-1.0.6-1PGSTY.el9.aarch64.rpm) |
+| `pljs_18` | `1.0.7` | [el9.aarch64](/os/el9.aarch64) | pigsty | 504.7 KiB | [pljs_18-1.0.7-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pljs_18-1.0.7-1PGSTY.el9.aarch64.rpm) |
+| `pljs_18` | `1.0.7` | [el9.aarch64](/os/el9.aarch64) | pgdg | 394.8 KiB | [pljs_18-1.0.7-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-aarch64/pljs_18-1.0.7-1PGDG.rhel9.9.aarch64.rpm) |
 | `pljs_18` | `1.0.6` | [el9.aarch64](/os/el9.aarch64) | pgdg | 394.7 KiB | [pljs_18-1.0.6-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-9-aarch64/pljs_18-1.0.6-1PGDG.rhel9.9.aarch64.rpm) |
-| `pljs_18` | `1.0.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 552.5 KiB | [pljs_18-1.0.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pljs_18-1.0.6-1PGSTY.el10.x86_64.rpm) |
+| `pljs_18` | `1.0.7` | [el10.x86_64](/os/el10.x86_64) | pigsty | 550.3 KiB | [pljs_18-1.0.7-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pljs_18-1.0.7-1PGSTY.el10.x86_64.rpm) |
+| `pljs_18` | `1.0.7` | [el10.x86_64](/os/el10.x86_64) | pgdg | 439.0 KiB | [pljs_18-1.0.7-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-x86_64/pljs_18-1.0.7-1PGDG.rhel10.3.x86_64.rpm) |
 | `pljs_18` | `1.0.6` | [el10.x86_64](/os/el10.x86_64) | pgdg | 438.7 KiB | [pljs_18-1.0.6-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-x86_64/pljs_18-1.0.6-1PGDG.rhel10.3.x86_64.rpm) |
-| `pljs_18` | `1.0.6` | [el10.aarch64](/os/el10.aarch64) | pigsty | 521.4 KiB | [pljs_18-1.0.6-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pljs_18-1.0.6-1PGSTY.el10.aarch64.rpm) |
+| `pljs_18` | `1.0.7` | [el10.aarch64](/os/el10.aarch64) | pigsty | 518.2 KiB | [pljs_18-1.0.7-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pljs_18-1.0.7-1PGSTY.el10.aarch64.rpm) |
+| `pljs_18` | `1.0.7` | [el10.aarch64](/os/el10.aarch64) | pgdg | 408.4 KiB | [pljs_18-1.0.7-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-aarch64/pljs_18-1.0.7-1PGDG.rhel10.3.aarch64.rpm) |
 | `pljs_18` | `1.0.6` | [el10.aarch64](/os/el10.aarch64) | pgdg | 408.2 KiB | [pljs_18-1.0.6-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/18/redhat/rhel-10-aarch64/pljs_18-1.0.6-1PGDG.rhel10.3.aarch64.rpm) |
 | `postgresql-18-pljs` | `1.0.7` | [d12.x86_64](/os/d12.x86_64) | pgdg | 496.1 KiB | [postgresql-18-pljs_1.0.7-1.pgdg12+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/p/pljs/postgresql-18-pljs_1.0.7-1.pgdg12+1_amd64.deb) |
 | `postgresql-18-pljs` | `1.0.6` | [d12.x86_64](/os/d12.x86_64) | pgdg | 495.9 KiB | [postgresql-18-pljs_1.0.6-3.pgdg12+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/p/pljs/postgresql-18-pljs_1.0.6-3.pgdg12+1_amd64.deb) |
@@ -175,17 +185,23 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pljs_17` | `1.0.7` | [el8.x86_64](/os/el8.x86_64) | pgdg | 413.7 KiB | [pljs_17-1.0.7-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-x86_64/pljs_17-1.0.7-1PGDG.rhel8.10.x86_64.rpm) |
 | `pljs_17` | `1.0.6` | [el8.x86_64](/os/el8.x86_64) | pigsty | 524.6 KiB | [pljs_17-1.0.6-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pljs_17-1.0.6-1PGSTY.el8.x86_64.rpm) |
 | `pljs_17` | `1.0.6` | [el8.x86_64](/os/el8.x86_64) | pgdg | 413.4 KiB | [pljs_17-1.0.6-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-x86_64/pljs_17-1.0.6-1PGDG.rhel8.10.x86_64.rpm) |
+| `pljs_17` | `1.0.7` | [el8.aarch64](/os/el8.aarch64) | pgdg | 379.6 KiB | [pljs_17-1.0.7-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-aarch64/pljs_17-1.0.7-1PGDG.rhel8.10.aarch64.rpm) |
 | `pljs_17` | `1.0.6` | [el8.aarch64](/os/el8.aarch64) | pigsty | 489.4 KiB | [pljs_17-1.0.6-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pljs_17-1.0.6-1PGSTY.el8.aarch64.rpm) |
 | `pljs_17` | `1.0.6` | [el8.aarch64](/os/el8.aarch64) | pgdg | 379.4 KiB | [pljs_17-1.0.6-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-8-aarch64/pljs_17-1.0.6-1PGDG.rhel8.10.aarch64.rpm) |
-| `pljs_17` | `1.0.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 520.0 KiB | [pljs_17-1.0.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pljs_17-1.0.6-1PGSTY.el9.x86_64.rpm) |
+| `pljs_17` | `1.0.7` | [el9.x86_64](/os/el9.x86_64) | pigsty | 519.1 KiB | [pljs_17-1.0.7-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pljs_17-1.0.7-1PGSTY.el9.x86_64.rpm) |
+| `pljs_17` | `1.0.7` | [el9.x86_64](/os/el9.x86_64) | pgdg | 408.0 KiB | [pljs_17-1.0.7-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-x86_64/pljs_17-1.0.7-1PGDG.rhel9.9.x86_64.rpm) |
 | `pljs_17` | `1.0.6` | [el9.x86_64](/os/el9.x86_64) | pgdg | 407.8 KiB | [pljs_17-1.0.6-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-x86_64/pljs_17-1.0.6-1PGDG.rhel9.9.x86_64.rpm) |
-| `pljs_17` | `1.0.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 506.4 KiB | [pljs_17-1.0.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pljs_17-1.0.6-1PGSTY.el9.aarch64.rpm) |
+| `pljs_17` | `1.0.7` | [el9.aarch64](/os/el9.aarch64) | pigsty | 504.6 KiB | [pljs_17-1.0.7-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pljs_17-1.0.7-1PGSTY.el9.aarch64.rpm) |
+| `pljs_17` | `1.0.7` | [el9.aarch64](/os/el9.aarch64) | pgdg | 394.9 KiB | [pljs_17-1.0.7-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-aarch64/pljs_17-1.0.7-1PGDG.rhel9.9.aarch64.rpm) |
 | `pljs_17` | `1.0.6` | [el9.aarch64](/os/el9.aarch64) | pgdg | 394.8 KiB | [pljs_17-1.0.6-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-9-aarch64/pljs_17-1.0.6-1PGDG.rhel9.9.aarch64.rpm) |
-| `pljs_17` | `1.0.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 552.2 KiB | [pljs_17-1.0.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pljs_17-1.0.6-1PGSTY.el10.x86_64.rpm) |
+| `pljs_17` | `1.0.7` | [el10.x86_64](/os/el10.x86_64) | pigsty | 549.8 KiB | [pljs_17-1.0.7-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pljs_17-1.0.7-1PGSTY.el10.x86_64.rpm) |
+| `pljs_17` | `1.0.7` | [el10.x86_64](/os/el10.x86_64) | pgdg | 438.9 KiB | [pljs_17-1.0.7-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-x86_64/pljs_17-1.0.7-1PGDG.rhel10.3.x86_64.rpm) |
 | `pljs_17` | `1.0.6` | [el10.x86_64](/os/el10.x86_64) | pgdg | 438.7 KiB | [pljs_17-1.0.6-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-x86_64/pljs_17-1.0.6-1PGDG.rhel10.3.x86_64.rpm) |
-| `pljs_17` | `1.0.6` | [el10.aarch64](/os/el10.aarch64) | pigsty | 521.1 KiB | [pljs_17-1.0.6-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pljs_17-1.0.6-1PGSTY.el10.aarch64.rpm) |
+| `pljs_17` | `1.0.7` | [el10.aarch64](/os/el10.aarch64) | pigsty | 518.0 KiB | [pljs_17-1.0.7-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pljs_17-1.0.7-1PGSTY.el10.aarch64.rpm) |
+| `pljs_17` | `1.0.7` | [el10.aarch64](/os/el10.aarch64) | pgdg | 408.4 KiB | [pljs_17-1.0.7-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-aarch64/pljs_17-1.0.7-1PGDG.rhel10.3.aarch64.rpm) |
 | `pljs_17` | `1.0.6` | [el10.aarch64](/os/el10.aarch64) | pgdg | 408.2 KiB | [pljs_17-1.0.6-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/17/redhat/rhel-10-aarch64/pljs_17-1.0.6-1PGDG.rhel10.3.aarch64.rpm) |
 | `postgresql-17-pljs` | `1.0.7` | [d12.x86_64](/os/d12.x86_64) | pgdg | 495.6 KiB | [postgresql-17-pljs_1.0.7-1.pgdg12+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/p/pljs/postgresql-17-pljs_1.0.7-1.pgdg12+1_amd64.deb) |
 | `postgresql-17-pljs` | `1.0.6` | [d12.x86_64](/os/d12.x86_64) | pgdg | 495.5 KiB | [postgresql-17-pljs_1.0.6-3.pgdg12+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/p/pljs/postgresql-17-pljs_1.0.6-3.pgdg12+1_amd64.deb) |
@@ -234,17 +250,23 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pljs_16` | `1.0.7` | [el8.x86_64](/os/el8.x86_64) | pgdg | 413.5 KiB | [pljs_16-1.0.7-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-x86_64/pljs_16-1.0.7-1PGDG.rhel8.10.x86_64.rpm) |
 | `pljs_16` | `1.0.6` | [el8.x86_64](/os/el8.x86_64) | pigsty | 524.7 KiB | [pljs_16-1.0.6-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pljs_16-1.0.6-1PGSTY.el8.x86_64.rpm) |
 | `pljs_16` | `1.0.6` | [el8.x86_64](/os/el8.x86_64) | pgdg | 413.3 KiB | [pljs_16-1.0.6-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-x86_64/pljs_16-1.0.6-1PGDG.rhel8.10.x86_64.rpm) |
+| `pljs_16` | `1.0.7` | [el8.aarch64](/os/el8.aarch64) | pgdg | 379.4 KiB | [pljs_16-1.0.7-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-aarch64/pljs_16-1.0.7-1PGDG.rhel8.10.aarch64.rpm) |
 | `pljs_16` | `1.0.6` | [el8.aarch64](/os/el8.aarch64) | pigsty | 489.5 KiB | [pljs_16-1.0.6-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pljs_16-1.0.6-1PGSTY.el8.aarch64.rpm) |
 | `pljs_16` | `1.0.6` | [el8.aarch64](/os/el8.aarch64) | pgdg | 379.1 KiB | [pljs_16-1.0.6-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-8-aarch64/pljs_16-1.0.6-1PGDG.rhel8.10.aarch64.rpm) |
-| `pljs_16` | `1.0.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 519.9 KiB | [pljs_16-1.0.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pljs_16-1.0.6-1PGSTY.el9.x86_64.rpm) |
+| `pljs_16` | `1.0.7` | [el9.x86_64](/os/el9.x86_64) | pigsty | 519.1 KiB | [pljs_16-1.0.7-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pljs_16-1.0.7-1PGSTY.el9.x86_64.rpm) |
+| `pljs_16` | `1.0.7` | [el9.x86_64](/os/el9.x86_64) | pgdg | 407.7 KiB | [pljs_16-1.0.7-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-x86_64/pljs_16-1.0.7-1PGDG.rhel9.9.x86_64.rpm) |
 | `pljs_16` | `1.0.6` | [el9.x86_64](/os/el9.x86_64) | pgdg | 407.5 KiB | [pljs_16-1.0.6-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-x86_64/pljs_16-1.0.6-1PGDG.rhel9.9.x86_64.rpm) |
-| `pljs_16` | `1.0.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 506.1 KiB | [pljs_16-1.0.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pljs_16-1.0.6-1PGSTY.el9.aarch64.rpm) |
+| `pljs_16` | `1.0.7` | [el9.aarch64](/os/el9.aarch64) | pigsty | 504.3 KiB | [pljs_16-1.0.7-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pljs_16-1.0.7-1PGSTY.el9.aarch64.rpm) |
+| `pljs_16` | `1.0.7` | [el9.aarch64](/os/el9.aarch64) | pgdg | 394.4 KiB | [pljs_16-1.0.7-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-aarch64/pljs_16-1.0.7-1PGDG.rhel9.9.aarch64.rpm) |
 | `pljs_16` | `1.0.6` | [el9.aarch64](/os/el9.aarch64) | pgdg | 394.3 KiB | [pljs_16-1.0.6-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-9-aarch64/pljs_16-1.0.6-1PGDG.rhel9.9.aarch64.rpm) |
-| `pljs_16` | `1.0.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 551.8 KiB | [pljs_16-1.0.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pljs_16-1.0.6-1PGSTY.el10.x86_64.rpm) |
+| `pljs_16` | `1.0.7` | [el10.x86_64](/os/el10.x86_64) | pigsty | 549.5 KiB | [pljs_16-1.0.7-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pljs_16-1.0.7-1PGSTY.el10.x86_64.rpm) |
+| `pljs_16` | `1.0.7` | [el10.x86_64](/os/el10.x86_64) | pgdg | 438.4 KiB | [pljs_16-1.0.7-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-x86_64/pljs_16-1.0.7-1PGDG.rhel10.3.x86_64.rpm) |
 | `pljs_16` | `1.0.6` | [el10.x86_64](/os/el10.x86_64) | pgdg | 438.1 KiB | [pljs_16-1.0.6-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-x86_64/pljs_16-1.0.6-1PGDG.rhel10.3.x86_64.rpm) |
-| `pljs_16` | `1.0.6` | [el10.aarch64](/os/el10.aarch64) | pigsty | 520.9 KiB | [pljs_16-1.0.6-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pljs_16-1.0.6-1PGSTY.el10.aarch64.rpm) |
+| `pljs_16` | `1.0.7` | [el10.aarch64](/os/el10.aarch64) | pigsty | 517.8 KiB | [pljs_16-1.0.7-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pljs_16-1.0.7-1PGSTY.el10.aarch64.rpm) |
+| `pljs_16` | `1.0.7` | [el10.aarch64](/os/el10.aarch64) | pgdg | 408.0 KiB | [pljs_16-1.0.7-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-aarch64/pljs_16-1.0.7-1PGDG.rhel10.3.aarch64.rpm) |
 | `pljs_16` | `1.0.6` | [el10.aarch64](/os/el10.aarch64) | pgdg | 407.8 KiB | [pljs_16-1.0.6-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/16/redhat/rhel-10-aarch64/pljs_16-1.0.6-1PGDG.rhel10.3.aarch64.rpm) |
 | `postgresql-16-pljs` | `1.0.7` | [d12.x86_64](/os/d12.x86_64) | pgdg | 495.3 KiB | [postgresql-16-pljs_1.0.7-1.pgdg12+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/p/pljs/postgresql-16-pljs_1.0.7-1.pgdg12+1_amd64.deb) |
 | `postgresql-16-pljs` | `1.0.6` | [d12.x86_64](/os/d12.x86_64) | pgdg | 495.4 KiB | [postgresql-16-pljs_1.0.6-3.pgdg12+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/p/pljs/postgresql-16-pljs_1.0.6-3.pgdg12+1_amd64.deb) |
@@ -293,17 +315,23 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pljs_15` | `1.0.7` | [el8.x86_64](/os/el8.x86_64) | pgdg | 414.6 KiB | [pljs_15-1.0.7-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-x86_64/pljs_15-1.0.7-1PGDG.rhel8.10.x86_64.rpm) |
 | `pljs_15` | `1.0.6` | [el8.x86_64](/os/el8.x86_64) | pigsty | 525.3 KiB | [pljs_15-1.0.6-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pljs_15-1.0.6-1PGSTY.el8.x86_64.rpm) |
 | `pljs_15` | `1.0.6` | [el8.x86_64](/os/el8.x86_64) | pgdg | 414.4 KiB | [pljs_15-1.0.6-1PGDG.rhel8.10.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-x86_64/pljs_15-1.0.6-1PGDG.rhel8.10.x86_64.rpm) |
+| `pljs_15` | `1.0.7` | [el8.aarch64](/os/el8.aarch64) | pgdg | 380.4 KiB | [pljs_15-1.0.7-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-aarch64/pljs_15-1.0.7-1PGDG.rhel8.10.aarch64.rpm) |
 | `pljs_15` | `1.0.6` | [el8.aarch64](/os/el8.aarch64) | pigsty | 489.9 KiB | [pljs_15-1.0.6-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pljs_15-1.0.6-1PGSTY.el8.aarch64.rpm) |
 | `pljs_15` | `1.0.6` | [el8.aarch64](/os/el8.aarch64) | pgdg | 380.1 KiB | [pljs_15-1.0.6-1PGDG.rhel8.10.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-8-aarch64/pljs_15-1.0.6-1PGDG.rhel8.10.aarch64.rpm) |
-| `pljs_15` | `1.0.6` | [el9.x86_64](/os/el9.x86_64) | pigsty | 521.2 KiB | [pljs_15-1.0.6-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pljs_15-1.0.6-1PGSTY.el9.x86_64.rpm) |
+| `pljs_15` | `1.0.7` | [el9.x86_64](/os/el9.x86_64) | pigsty | 520.6 KiB | [pljs_15-1.0.7-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pljs_15-1.0.7-1PGSTY.el9.x86_64.rpm) |
+| `pljs_15` | `1.0.7` | [el9.x86_64](/os/el9.x86_64) | pgdg | 410.1 KiB | [pljs_15-1.0.7-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-x86_64/pljs_15-1.0.7-1PGDG.rhel9.9.x86_64.rpm) |
 | `pljs_15` | `1.0.6` | [el9.x86_64](/os/el9.x86_64) | pgdg | 409.8 KiB | [pljs_15-1.0.6-1PGDG.rhel9.9.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-x86_64/pljs_15-1.0.6-1PGDG.rhel9.9.x86_64.rpm) |
-| `pljs_15` | `1.0.6` | [el9.aarch64](/os/el9.aarch64) | pigsty | 507.8 KiB | [pljs_15-1.0.6-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pljs_15-1.0.6-1PGSTY.el9.aarch64.rpm) |
+| `pljs_15` | `1.0.7` | [el9.aarch64](/os/el9.aarch64) | pigsty | 505.6 KiB | [pljs_15-1.0.7-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pljs_15-1.0.7-1PGSTY.el9.aarch64.rpm) |
+| `pljs_15` | `1.0.7` | [el9.aarch64](/os/el9.aarch64) | pgdg | 396.7 KiB | [pljs_15-1.0.7-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-aarch64/pljs_15-1.0.7-1PGDG.rhel9.9.aarch64.rpm) |
 | `pljs_15` | `1.0.6` | [el9.aarch64](/os/el9.aarch64) | pgdg | 396.4 KiB | [pljs_15-1.0.6-1PGDG.rhel9.9.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-9-aarch64/pljs_15-1.0.6-1PGDG.rhel9.9.aarch64.rpm) |
-| `pljs_15` | `1.0.6` | [el10.x86_64](/os/el10.x86_64) | pigsty | 553.0 KiB | [pljs_15-1.0.6-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pljs_15-1.0.6-1PGSTY.el10.x86_64.rpm) |
+| `pljs_15` | `1.0.7` | [el10.x86_64](/os/el10.x86_64) | pigsty | 551.1 KiB | [pljs_15-1.0.7-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pljs_15-1.0.7-1PGSTY.el10.x86_64.rpm) |
+| `pljs_15` | `1.0.7` | [el10.x86_64](/os/el10.x86_64) | pgdg | 441.0 KiB | [pljs_15-1.0.7-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-x86_64/pljs_15-1.0.7-1PGDG.rhel10.3.x86_64.rpm) |
 | `pljs_15` | `1.0.6` | [el10.x86_64](/os/el10.x86_64) | pgdg | 440.8 KiB | [pljs_15-1.0.6-1PGDG.rhel10.3.x86_64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-x86_64/pljs_15-1.0.6-1PGDG.rhel10.3.x86_64.rpm) |
-| `pljs_15` | `1.0.6` | [el10.aarch64](/os/el10.aarch64) | pigsty | 521.9 KiB | [pljs_15-1.0.6-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pljs_15-1.0.6-1PGSTY.el10.aarch64.rpm) |
+| `pljs_15` | `1.0.7` | [el10.aarch64](/os/el10.aarch64) | pigsty | 519.2 KiB | [pljs_15-1.0.7-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pljs_15-1.0.7-1PGSTY.el10.aarch64.rpm) |
+| `pljs_15` | `1.0.7` | [el10.aarch64](/os/el10.aarch64) | pgdg | 410.0 KiB | [pljs_15-1.0.7-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-aarch64/pljs_15-1.0.7-1PGDG.rhel10.3.aarch64.rpm) |
 | `pljs_15` | `1.0.6` | [el10.aarch64](/os/el10.aarch64) | pgdg | 409.8 KiB | [pljs_15-1.0.6-1PGDG.rhel10.3.aarch64.rpm](https://download.postgresql.org/pub/repos/yum/15/redhat/rhel-10-aarch64/pljs_15-1.0.6-1PGDG.rhel10.3.aarch64.rpm) |
 | `postgresql-15-pljs` | `1.0.7` | [d12.x86_64](/os/d12.x86_64) | pgdg | 496.5 KiB | [postgresql-15-pljs_1.0.7-1.pgdg12+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/p/pljs/postgresql-15-pljs_1.0.7-1.pgdg12+1_amd64.deb) |
 | `postgresql-15-pljs` | `1.0.6` | [d12.x86_64](/os/d12.x86_64) | pgdg | 496.0 KiB | [postgresql-15-pljs_1.0.6-3.pgdg12+1_amd64.deb](https://apt.postgresql.org/pub/repos/apt/pool/main/p/pljs/postgresql-15-pljs_1.0.6-3.pgdg12+1_amd64.deb) |
@@ -353,7 +381,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/plv8/pljs" title="Repository" icon="github" subtitle="github.com/plv8/pljs" />}}
-{{< card link="https://repo.pigsty.io/ext/src/pljs-1.0.6.tar.gz" title="Source file" icon="clipboard-list" subtitle="pljs-1.0.6.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pljs-1.0.7.tar.gz" title="Source file" icon="clipboard-list" subtitle="pljs-1.0.7.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -394,16 +422,18 @@ CREATE EXTENSION "pljs";
 
 Sources:
 
-- [README.md](https://github.com/plv8/pljs/blob/v1.0.6/README.md)
-- [pljs.control](https://github.com/plv8/pljs/blob/v1.0.6/pljs.control)
-- [pljs.sql](https://github.com/plv8/pljs/blob/v1.0.6/pljs.sql)
-- [docs/FUNCTIONS.md](https://github.com/plv8/pljs/blob/v1.0.6/docs/FUNCTIONS.md)
-- [docs/TYPES.md](https://github.com/plv8/pljs/blob/v1.0.6/docs/TYPES.md)
-- [docs/CHANGELOG.md](https://github.com/plv8/pljs/blob/v1.0.6/docs/CHANGELOG.md)
-- [src/pljs.c](https://github.com/plv8/pljs/blob/v1.0.6/src/pljs.c)
-- [.github/workflows/build_and_test.yml](https://github.com/plv8/pljs/blob/v1.0.6/.github/workflows/build_and_test.yml)
+- [PGSTY 1.0.7 RPM for PG18 on EL9](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pljs_18-1.0.7-1PGSTY.el9.x86_64.rpm)
+- [PGDG DEB packages](https://apt.postgresql.org/pub/repos/apt/pool/main/p/pljs/)
+- [README.md](https://api.pgxn.org/src/pljs/pljs-1.0.7/README.md)
+- [pljs.control](https://api.pgxn.org/src/pljs/pljs-1.0.7/pljs.control)
+- [pljs.sql](https://api.pgxn.org/src/pljs/pljs-1.0.7/pljs.sql)
+- [Makefile](https://api.pgxn.org/src/pljs/pljs-1.0.7/Makefile)
+- [FUNCTIONS.md](https://api.pgxn.org/src/pljs/pljs-1.0.7/docs/FUNCTIONS.md)
+- [TYPES.md](https://api.pgxn.org/src/pljs/pljs-1.0.7/docs/TYPES.md)
+- [CHANGELOG.md](https://api.pgxn.org/src/pljs/pljs-1.0.7/docs/CHANGELOG.md)
+- [pljs.c](https://api.pgxn.org/src/pljs/pljs-1.0.7/src/pljs.c)
 
-`pljs` 1.0.6 runs PostgreSQL functions in the QuickJS JavaScript engine. The upstream README describes PostgreSQL 14 and later; this release explicitly adds PostgreSQL 19 and its CI matrix covers 16–19. Review the conversion changes below before upgrading existing functions.
+`pljs` 1.0.7 runs PostgreSQL functions in the QuickJS JavaScript engine. The upstream README describes PostgreSQL 14 and later; PostgreSQL 19 support was added in 1.0.6, and 1.0.7 extends the test matrix to 14 and 15. Review the conversion changes below before upgrading existing functions.
 
 ### Create Functions
 
@@ -459,3 +489,19 @@ Review existing JavaScript for these behavior changes:
 - Domains follow their base conversions and enforce constraints. A domain over JSON now supplies a parsed value, and a domain over boolean supplies a boolean. Type modifiers are checked on returned composite/trigger columns.
 
 Test affected functions and stored data conversions before replacing an older installation; fixing a converter does not repair data previously altered by it.
+
+
+### Version 1.0.7
+
+Version 1.0.7 fixes issues in 1.0.6, improves big-endian handling and adds PostgreSQL 14/15 to the test matrix. Retest affected conversions and replace sessions that still use the old library.
+
+The PGSTY and PGDG 1.0.7 packages include `pljs--1.0.7.sql` for new installations. They omit the upgrade script from 1.0.6. Check for an update path before planning an in-place upgrade. An empty result means PostgreSQL has no path between these versions. Preserve existing PL/JS functions and their dependencies.
+
+```sql
+SELECT p.path
+FROM pg_available_extensions AS a
+CROSS JOIN LATERAL pg_extension_update_paths(a.name) AS p
+WHERE a.name = 'pljs'
+  AND p.source = '1.0.6' AND p.target = '1.0.7'
+  AND p.path IS NOT NULL;
+```

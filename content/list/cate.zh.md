@@ -4,7 +4,7 @@ weight: 100
 page_width: full
 ---
 
-636 个已打包 PostgreSQL 扩展分为 16 个分类，独立扩展包族共 465 个（不含 contrib）。
+637 个已打包 PostgreSQL 扩展分为 16 个分类，独立扩展包族共 466 个（不含 contrib）。
 
 
 
@@ -102,6 +102,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 1960 | {{< alias "pgcontext" >}} | 0.3.0 | 在 PostgreSQL 权威数据表上提供向量检索、过滤感知 HNSW 与混合检索。 |
 | 1980 | {{< alias "pg_turbovec" >}} | 2.17.1 | 基于 TurboQuant 压缩量化的 PostgreSQL 向量类型与 ANN 索引访问方法。 |
 | 1990 | {{< alias "pg_vectorsearch" >}} | 0.2.0 | 使用 PRISM 索引与 RaBitQ 量化的近似向量检索 |
+| 1995 | {{< alias "pg_pinecone" >}} | 0.15.0 | 在 PostgreSQL 内提供 Pinecone 兼容的向量、全文与远程搜索引擎 |
 {.wide .expand}
 
 ## FTS
@@ -125,7 +126,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 2200 | {{< alias "pg_pinyin" >}} | 0.0.10 | PostgreSQL 拼音转写与检索辅助扩展 |
 | 2210 | {{< alias "pg_kazsearch" >}} | 2.3.0 | PostgreSQL 哈萨克语全文检索扩展 |
 | 2220 | {{< alias "psql_bm25s" >}} | 0.4.14 | PostgreSQL BM25 系列全文检索扩展，提供原生索引访问方法和 BM25 排序 |
-| 2230 | {{< alias "pg_fts" >}} | 1.18.6 | 提供 BM25、BM25F 排序与专用倒排索引的全文检索扩展 |
+| 2230 | {{< alias "pg_fts" >}} | 1.18.7 | 提供 BM25、BM25F 排序与专用倒排索引的全文检索扩展 |
 | 2240 | {{< alias "pg_cjk_parser" >}} | 0.1.0 | 基于 PostgreSQL 默认解析器的中日韩二字组全文检索分词器 |
 | 2250 | {{< alias "pg_jieba" >}} | 1.1.0 | 基于 cppjieba 的中文全文检索分词器 |
 | 2260 | {{< alias "acdat" >}} | 0.1.1 | 在 PostgreSQL 中编译 Aho-Corasick 双数组机，实现精确多模式匹配与替换 |
@@ -158,13 +159,13 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 2400 | {{< alias "citus" >}} | 15.0.0 | 将 PostgreSQL 横向扩展为分布式数据库 |
 | 2401 | {{< alias "citus_columnar" "citus" >}} | 15.0.0 | Citus 列式存储引擎 |
 | 2410 | {{< alias "columnar" "hydra" >}} | 1.1.2 | 开源列式存储扩展 |
-| 2430 | {{< alias "pg_duckdb" >}} | 1.2.2 | 在PostgreSQL中的嵌入式DuckDB扩展 |
-| 2440 | {{< alias "pg_mooncake" >}} | 0.3.4 | PostgreSQL列式存储表 |
+| 2430 | {{< alias "pg_duckdb" >}} | 1.2.3 | 在PostgreSQL中的嵌入式DuckDB扩展 |
+| 2440 | {{< alias "pg_mooncake" >}} | 0.3.5 | 为 PostgreSQL 表创建只读列存镜像 |
 | 2450 | {{< alias "storage_engine" >}} | 2.4.0 | 带向量化执行的 colcompress 与 rowcompress 表访问方法 |
 | 2460 | {{< alias "pg_clickhouse" >}} | 0.11 | 从PostgreSQL中查询ClickHouse的接口 |
 | 2470 | {{< alias "duckdb_fdw" >}} | 2.0.2 | DuckDB 外部数据源包装器 |
 | 2480 | {{< alias "pg_parquet" >}} | 0.6.2 | 在PostgreSQL与本地/S3中的Parquet文件复制数据 |
-| 2490 | {{< alias "pg_ducklake" >}} | 1.0.3 | 基于 DuckDB 与 Parquet 的 DuckLake 湖仓一体扩展 |
+| 2490 | {{< alias "pg_ducklake" >}} | 1.1.0 | 基于 DuckDB 与 Parquet 的 DuckLake 湖仓一体扩展 |
 | 2500 | {{< alias "pg_fkpart" >}} | 1.7.0 | 按外键实用程序进行表分区的扩展 |
 | 2510 | {{< alias "pg_partman" >}} | 5.5.1 | 用于按时间或 ID 管理分区表的扩展 |
 | 2520 | {{< alias "plproxy" >}} | 2.12.0 | 作为过程语言实现的数据库分区 |
@@ -190,18 +191,18 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 
 | ID | 扩展/包 | 版本 | 描述 |
 |:---:|:---|:---|:---|
-| 2600 | {{< alias "age" >}} | 1.8.0 | Apache AGE，图数据库扩展 （Deb可用） |
+| 2600 | {{< alias "age" >}} | 1.8.0 | Apache AGE 图数据库扩展 |
 | 2610 | {{< alias "pg_liquid" >}} | 0.1.7 | 受 Liquid 启发的 Datalog 图查询扩展 |
 | 2620 | {{< alias "onesparse" "one_sparse" >}} | 0.1.0 | PostgreSQL 18 的稀疏线性代数与图算法扩展 |
 | 2630 | {{< alias "graph" "pggraph" >}} | 1.2.1 | PostgreSQL 图查询与遍历扩展 |
 | 2640 | {{< alias "pgrdf" >}} | 0.6.41 | PostgreSQL 内 RDF、SPARQL、SHACL 与 OWL 推理扩展 |
 | 2645 | {{< alias "pg_warren" >}} | 0.8.0 | 基于 PostgreSQL 表的版本化图遍历与图计算 |
-| 2650 | {{< alias "pgq" >}} | 3.5.2 | 通用队列的PG实现 |
-| 2655 | {{< alias "pgq_node" >}} | 3.5 | 为级联 PgQ 队列注册节点并跟踪消费进度 |
+| 2650 | {{< alias "pgq" >}} | 3.5.3 | 通用队列的PG实现 |
+| 2655 | {{< alias "pgq_node" >}} | 3.5.1 | 为级联 PgQ 队列注册节点并跟踪消费进度 |
 | 2660 | {{< alias "pgmq" >}} | 1.13.2 | 基于Postgres实现类似AWS SQS/RSMQ的消息队列 |
 | 2670 | {{< alias "pgmb" >}} | 1.0.0 | 一个简单的PostgreSQL消息代理系统 |
 | 2680 | {{< alias "ulak" >}} | 0.3.0 | 支持可靠异步投递的 PostgreSQL 事务型 Outbox 扩展 |
-| 2690 | {{< alias "fsm_core" >}} | 1.4.1 | PostgreSQL 有限状态机工具包 |
+| 2690 | {{< alias "fsm_core" >}} | 1.5.0 | PostgreSQL 有限状态机工具包 |
 | 2695 | {{< alias "pg_statecharts" >}} | 0.2.0 | 层次状态机与事务性事件处理 |
 | 2696 | {{< alias "pg_statecharts_dev" "pg_statecharts" >}} | 0.2.0 | pg_statecharts 的 SCXML 导入与迁移开发工具 |
 | 2700 | {{< alias "hll" >}} | 2.21 | hyperloglog 数据类型 |
@@ -287,7 +288,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 |:---:|:---|:---|:---|
 | 3000 | {{< alias "pg_tle" >}} | 1.5.3 | AWS 可信语言扩展 |
 | 3010 | {{< alias "plv8" >}} | 3.2.5 | PL/JavaScript (v8) 可信过程程序语言 |
-| 3011 | {{< alias "pljs" >}} | 1.0.6 | PL/JS 可信过程程序语言 |
+| 3011 | {{< alias "pljs" >}} | 1.0.7 | PL/JS 可信过程程序语言 |
 | 3020 | {{< alias "pllua" >}} | 2.0 | Lua 程序语言 |
 | 3021 | {{< alias "hstore_pllua" "pllua" >}} | 1.0 | Lua 程序语言的Hstore适配扩展 |
 | 3030 | {{< alias "plluau" "pllua" >}} | 2.0 | Lua 程序语言（不受信任的） |

@@ -4,7 +4,7 @@ weight: 100
 page_width: full
 ---
 
-The 636 packaged PostgreSQL extensions span 16 categories. There are 465 independent package families, excluding contrib.
+The 637 packaged PostgreSQL extensions span 16 categories. There are 466 independent package families, excluding contrib.
 
 
 
@@ -102,6 +102,7 @@ Vector Database with Ivfflat, HNSW, DiskANN Indexes, AI & ML in SQL interface, S
 | 1960 | {{< alias "pgcontext" >}} | 0.3.0 | Vector, filter-aware HNSW, and hybrid retrieval over authoritative PostgreSQL tables. |
 | 1980 | {{< alias "pg_turbovec" >}} | 2.17.1 | TurboQuant-compressed vector type and ANN index access method for PostgreSQL. |
 | 1990 | {{< alias "pg_vectorsearch" >}} | 0.2.0 | Approximate vector search with PRISM indexes and RaBitQ quantization |
+| 1995 | {{< alias "pg_pinecone" >}} | 0.15.0 | Pinecone-compatible vector, full-text and remote search engines inside PostgreSQL |
 {.wide .expand}
 
 ## FTS
@@ -125,7 +126,7 @@ ElasticSearch Alternative with BM25, 2-gram/3-gram Fuzzy Search, Zhparser & Huns
 | 2200 | {{< alias "pg_pinyin" >}} | 0.0.10 | Pinyin romanization and search helpers for PostgreSQL |
 | 2210 | {{< alias "pg_kazsearch" >}} | 2.3.0 | Kazakh full-text search extension for PostgreSQL |
 | 2220 | {{< alias "psql_bm25s" >}} | 0.4.14 | PostgreSQL extension for BM25-family lexical retrieval |
-| 2230 | {{< alias "pg_fts" >}} | 1.18.6 | Full-text search with BM25 and BM25F ranking |
+| 2230 | {{< alias "pg_fts" >}} | 1.18.7 | Full-text search with BM25 and BM25F ranking |
 | 2240 | {{< alias "pg_cjk_parser" >}} | 0.1.0 | CJK bigram parser derived from PostgreSQL full-text search |
 | 2250 | {{< alias "pg_jieba" >}} | 1.1.0 | Chinese full-text search parser based on cppjieba |
 | 2260 | {{< alias "acdat" >}} | 0.1.1 | Compiled Aho-Corasick double-array machines for exact multi-pattern matching and replacement in PostgreSQL |
@@ -158,13 +159,13 @@ DuckDB Integration with FDW & PG Lakehouse, Access Parquet from File/S3, Shardin
 | 2400 | {{< alias "citus" >}} | 15.0.0 | Distributed PostgreSQL as an extension |
 | 2401 | {{< alias "citus_columnar" "citus" >}} | 15.0.0 | Citus columnar storage engine |
 | 2410 | {{< alias "columnar" "hydra" >}} | 1.1.2 | Hydra Columnar extension |
-| 2430 | {{< alias "pg_duckdb" >}} | 1.2.2 | DuckDB Embedded in Postgres |
-| 2440 | {{< alias "pg_mooncake" >}} | 0.3.4 | Columnstore Table in Postgres |
+| 2430 | {{< alias "pg_duckdb" >}} | 1.2.3 | DuckDB Embedded in Postgres |
+| 2440 | {{< alias "pg_mooncake" >}} | 0.3.5 | Read-only columnstore mirrors of PostgreSQL tables |
 | 2450 | {{< alias "storage_engine" >}} | 2.4.0 | colcompress and rowcompress Table Access Methods with vectorized execution |
 | 2460 | {{< alias "pg_clickhouse" >}} | 0.11 | Interfaces to query ClickHouse databases from PostgreSQL |
 | 2470 | {{< alias "duckdb_fdw" >}} | 2.0.2 | DuckDB Foreign Data Wrapper |
 | 2480 | {{< alias "pg_parquet" >}} | 0.6.2 | copy data between Postgres and Parquet |
-| 2490 | {{< alias "pg_ducklake" >}} | 1.0.3 | DuckLake lakehouse extension for PostgreSQL, backed by DuckDB and Parquet |
+| 2490 | {{< alias "pg_ducklake" >}} | 1.1.0 | DuckLake lakehouse extension for PostgreSQL, backed by DuckDB and Parquet |
 | 2500 | {{< alias "pg_fkpart" >}} | 1.7.0 | Table partitioning by foreign key utility |
 | 2510 | {{< alias "pg_partman" >}} | 5.5.1 | Extension to manage partitioned tables by time or ID |
 | 2520 | {{< alias "plproxy" >}} | 2.12.0 | Database partitioning implemented as procedural language |
@@ -196,12 +197,12 @@ OpenCypher with AGE, GraphQL, JsonSchema, Hints & Hypo Index, HLL, Rum, IVM, Che
 | 2630 | {{< alias "graph" "pggraph" >}} | 1.2.1 | Graph database capabilities for PostgreSQL |
 | 2640 | {{< alias "pgrdf" >}} | 0.6.41 | RDF, SPARQL, SHACL, and OWL reasoning for PostgreSQL |
 | 2645 | {{< alias "pg_warren" >}} | 0.8.0 | Versioned graph traversal and computation over PostgreSQL tables |
-| 2650 | {{< alias "pgq" >}} | 3.5.2 | Generic queue for PostgreSQL |
-| 2655 | {{< alias "pgq_node" >}} | 3.5 | Node registration and watermark tracking for cascaded PgQ queues |
+| 2650 | {{< alias "pgq" >}} | 3.5.3 | Generic queue for PostgreSQL |
+| 2655 | {{< alias "pgq_node" >}} | 3.5.1 | Node registration and watermark tracking for cascaded PgQ queues |
 | 2660 | {{< alias "pgmq" >}} | 1.13.2 | A lightweight message queue. Like AWS SQS and RSMQ but on Postgres. |
 | 2670 | {{< alias "pgmb" >}} | 1.0.0 | A simple PostgreSQL Message Broker system |
 | 2680 | {{< alias "ulak" >}} | 0.3.0 | Transactional Outbox extension for PostgreSQL with reliable asynchronous delivery |
-| 2690 | {{< alias "fsm_core" >}} | 1.4.1 | Finite state machine toolkit for PostgreSQL |
+| 2690 | {{< alias "fsm_core" >}} | 1.5.0 | Finite state machine toolkit for PostgreSQL |
 | 2695 | {{< alias "pg_statecharts" >}} | 0.2.0 | Hierarchical state machines and transactional event handling |
 | 2696 | {{< alias "pg_statecharts_dev" "pg_statecharts" >}} | 0.2.0 | SCXML import and migration tooling for pg_statecharts |
 | 2700 | {{< alias "hll" >}} | 2.21 | type for storing hyperloglog data |
@@ -287,7 +288,7 @@ Develop, Test, Package, and Deliver Stored Procedures written in various PL/Lang
 |:---:|:---|:---|:---|
 | 3000 | {{< alias "pg_tle" >}} | 1.5.3 | Trusted Language Extensions for PostgreSQL |
 | 3010 | {{< alias "plv8" >}} | 3.2.5 | PL/JavaScript (v8) trusted procedural language |
-| 3011 | {{< alias "pljs" >}} | 1.0.6 | PL/JS trusted procedural language |
+| 3011 | {{< alias "pljs" >}} | 1.0.7 | PL/JS trusted procedural language |
 | 3020 | {{< alias "pllua" >}} | 2.0 | Lua as a procedural language |
 | 3021 | {{< alias "hstore_pllua" "pllua" >}} | 1.0 | Hstore transform for Lua |
 | 3030 | {{< alias "plluau" "pllua" >}} | 2.0 | Lua as an untrusted procedural language |

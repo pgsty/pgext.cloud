@@ -20,7 +20,7 @@ PostgreSQL extension categorized by license.
 | License | Count | Reference | Description |
 |:--------|:-----:|:-------:|:-----------|
 | {{< license "PostgreSQL" >}} | 285 | [License Text](https://opensource.org/licenses/postgresql) | Very liberal license based on the BSD license, allowing almost unlimited freedom. |
-| {{< license "Apache-2.0" >}} | 116 | [License Text](https://opensource.org/licenses/Apache-2.0) | Permissive license with patent protection and attribution requirements. |
+| {{< license "Apache-2.0" >}} | 117 | [License Text](https://opensource.org/licenses/Apache-2.0) | Permissive license with patent protection and attribution requirements. |
 | {{< license "MIT" >}} | 115 | [License Text](https://opensource.org/licenses/MIT) | A permissive license that allows commercial use, modification, and private use. |
 | {{< license "BSD-3-Clause" >}} | 28 | [License Text](https://opensource.org/license/bsd-3-clause) | Permissive license with attribution and endorsement restriction clauses. |
 | {{< license "GPL-2.0" >}} | 15 | [License Text](https://opensource.org/licenses/GPL-2.0) | Strong copyleft license requiring derivative works to be open source. |
@@ -347,7 +347,7 @@ PostgreSQL extension categorized by license.
 
 
 
-| {{< license "Apache-2.0" >}} | {{< badge content="116 Extensions" color="gray" icon="cube" >}}  |
+| {{< license "Apache-2.0" >}} | {{< badge content="117 Extensions" color="gray" icon="cube" >}}  |
 |:----|:---|
 | {{< badge content="License Text" color="gray" link="https://opensource.org/licenses/Apache-2.0" icon="scale" >}} | Permissive license with patent protection and attribution requirements. |
 
@@ -363,6 +363,7 @@ PostgreSQL extension categorized by license.
 | 1950 | {{< alias "pgmnemo" >}} | Single-plan multimodal agent memory for PostgreSQL |
 | 1960 | {{< alias "pgcontext" >}} | Vector, filter-aware HNSW, and hybrid retrieval over authoritative PostgreSQL tables. |
 | 1980 | {{< alias "pg_turbovec" >}} | TurboQuant-compressed vector type and ANN index access method for PostgreSQL. |
+| 1995 | {{< alias "pg_pinecone" >}} | Pinecone-compatible vector, full-text and remote search engines inside PostgreSQL |
 | 2150 | {{< alias "pg_bestmatch" >}} | Generate BM25 sparse vector inside PostgreSQL |
 | 2170 | {{< alias "pg_tokenizer" >}} | Tokenizers for full-text search |
 | 2220 | {{< alias "psql_bm25s" >}} | PostgreSQL extension for BM25-family lexical retrieval |
@@ -499,7 +500,7 @@ PostgreSQL extension categorized by license.
 | 2270 | {{< alias "addressing_dictionary" >}} | Address-aware text search dictionaries and configurations |
 | 2330 | {{< alias "pg_tre" >}} | Native PostgreSQL index access method for approximate regular-expression matching |
 | 2430 | {{< alias "pg_duckdb" >}} | DuckDB Embedded in Postgres |
-| 2440 | {{< alias "pg_mooncake" >}} | Columnstore Table in Postgres |
+| 2440 | {{< alias "pg_mooncake" >}} | Read-only columnstore mirrors of PostgreSQL tables |
 | 2470 | {{< alias "duckdb_fdw" >}} | DuckDB Foreign Data Wrapper |
 | 2490 | {{< alias "pg_ducklake" >}} | DuckLake lakehouse extension for PostgreSQL, backed by DuckDB and Parquet |
 | 2570 | {{< alias "pg_table_range" >}} | Planning-time partition pruning by per-partition data ranges, including non-key columns. |

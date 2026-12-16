@@ -20,7 +20,7 @@ page_width: full
 | 许可证 | 数量 | 参考 | 描述 |
 |:--------|:-----:|:-------:|:-----------|
 | {{< license "PostgreSQL" >}} | 285 | [许可证文本](https://opensource.org/licenses/postgresql) | Very liberal license based on the BSD license, allowing almost unlimited freedom. |
-| {{< license "Apache-2.0" >}} | 116 | [许可证文本](https://opensource.org/licenses/Apache-2.0) | Permissive license with patent protection and attribution requirements. |
+| {{< license "Apache-2.0" >}} | 117 | [许可证文本](https://opensource.org/licenses/Apache-2.0) | Permissive license with patent protection and attribution requirements. |
 | {{< license "MIT" >}} | 115 | [许可证文本](https://opensource.org/licenses/MIT) | A permissive license that allows commercial use, modification, and private use. |
 | {{< license "BSD-3-Clause" >}} | 28 | [许可证文本](https://opensource.org/license/bsd-3-clause) | Permissive license with attribution and endorsement restriction clauses. |
 | {{< license "GPL-2.0" >}} | 15 | [许可证文本](https://opensource.org/licenses/GPL-2.0) | Strong copyleft license requiring derivative works to be open source. |
@@ -347,7 +347,7 @@ page_width: full
 
 
 
-| {{< license "Apache-2.0" >}} | {{< badge content="116 个扩展" color="gray" icon="cube" >}}  |
+| {{< license "Apache-2.0" >}} | {{< badge content="117 个扩展" color="gray" icon="cube" >}}  |
 |:----|:---|
 | {{< badge content="许可证文本" color="gray" link="https://opensource.org/licenses/Apache-2.0" icon="scale" >}} | Permissive license with patent protection and attribution requirements. |
 
@@ -363,6 +363,7 @@ page_width: full
 | 1950 | {{< alias "pgmnemo" >}} | PostgreSQL 单计划多模态智能体记忆扩展 |
 | 1960 | {{< alias "pgcontext" >}} | 在 PostgreSQL 权威数据表上提供向量检索、过滤感知 HNSW 与混合检索。 |
 | 1980 | {{< alias "pg_turbovec" >}} | 基于 TurboQuant 压缩量化的 PostgreSQL 向量类型与 ANN 索引访问方法。 |
+| 1995 | {{< alias "pg_pinecone" >}} | 在 PostgreSQL 内提供 Pinecone 兼容的向量、全文与远程搜索引擎 |
 | 2150 | {{< alias "pg_bestmatch" >}} | 在数据库内生成BM25稀疏向量 |
 | 2170 | {{< alias "pg_tokenizer" >}} | 用于全文检索的分词器 |
 | 2220 | {{< alias "psql_bm25s" >}} | PostgreSQL BM25 系列全文检索扩展，提供原生索引访问方法和 BM25 排序 |
@@ -378,7 +379,7 @@ page_width: full
 | 2566 | {{< alias "pg_lake_table" "pg_lake" >}} | 数据湖表和 Iceberg 表 |
 | 2567 | {{< alias "pg_lake_copy" "pg_lake" >}} | 在 PostgreSQL 与对象存储数据湖文件之间执行 COPY 的扩展 |
 | 2569 | {{< alias "pg_lake_spatial" "pg_lake" >}} | 通过 PostGIS 与基于 GDAL 的流程为 pg_lake 增加地理空间文件格式和空间函数支持。 |
-| 2600 | {{< alias "age" >}} | Apache AGE，图数据库扩展 （Deb可用） |
+| 2600 | {{< alias "age" >}} | Apache AGE 图数据库扩展 |
 | 2620 | {{< alias "onesparse" "one_sparse" >}} | PostgreSQL 18 的稀疏线性代数与图算法扩展 |
 | 2630 | {{< alias "graph" "pggraph" >}} | PostgreSQL 图查询与遍历扩展 |
 | 2645 | {{< alias "pg_warren" >}} | 基于 PostgreSQL 表的版本化图遍历与图计算 |
@@ -499,7 +500,7 @@ page_width: full
 | 2270 | {{< alias "addressing_dictionary" >}} | 面向地址缩写归一化的全文检索词典与配置 |
 | 2330 | {{< alias "pg_tre" >}} | 面向近似正则匹配的 PostgreSQL 原生索引访问方法 |
 | 2430 | {{< alias "pg_duckdb" >}} | 在PostgreSQL中的嵌入式DuckDB扩展 |
-| 2440 | {{< alias "pg_mooncake" >}} | PostgreSQL列式存储表 |
+| 2440 | {{< alias "pg_mooncake" >}} | 为 PostgreSQL 表创建只读列存镜像 |
 | 2470 | {{< alias "duckdb_fdw" >}} | DuckDB 外部数据源包装器 |
 | 2490 | {{< alias "pg_ducklake" >}} | 基于 DuckDB 与 Parquet 的 DuckLake 湖仓一体扩展 |
 | 2570 | {{< alias "pg_table_range" >}} | 基于每个分区的数据范围在规划阶段裁剪分区，并支持非分区键列。 |

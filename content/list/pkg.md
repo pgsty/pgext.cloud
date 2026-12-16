@@ -12,9 +12,9 @@ Independent package families are counted by lead extension and exclude contrib. 
 
 | **Category** | **All** | **PGDG** | **PIGSTY** | **CONTRIB** | **MISS** | **PG19** | **PG18** | **PG17** | **PG16** | **PG15** |
 |:---------|--------:|--------:|----------:|-----------:|--------:|--------:|--------:|--------:|--------:|--------:|
-| **ALL** | 465 | 158 | 381 | 0 | 0 | 434 | 461 | 453 | 435 | 413 |
-| **EL** | 464 | 136 | 328 | 0 | 1 | 433 | 460 | 452 | 436 | 416 |
-| **Debian** | 458 | 102 | 356 | 0 | 7 | 429 | 454 | 446 | 430 | 411 |
+| **ALL** | 466 | 159 | 382 | 0 | 0 | 436 | 462 | 454 | 435 | 413 |
+| **EL** | 465 | 136 | 329 | 0 | 1 | 435 | 461 | 453 | 436 | 416 |
+| **Debian** | 459 | 103 | 356 | 0 | 7 | 431 | 455 | 447 | 430 | 411 |
 {.wide .expand}
 
 ## Categories
@@ -23,7 +23,7 @@ Independent package families are counted by lead extension and exclude contrib. 
 |:------------:|:---------:|:---------------|
 | {{< category time >}} | 16 | {{< ext "timescaledb" "timescaledb" >}} {{< ext "timescaledb_toolkit" "timescaledb_toolkit" >}} {{< ext "timeseries" "pg_timeseries" >}} {{< ext "periods" "periods" >}} {{< ext "temporal_tables" "temporal_tables" >}} {{< ext "emaj" "emaj" >}} {{< ext "table_version" "table_version" >}} {{< ext "pg_cron" "pg_cron" >}} {{< ext "pg_task" "pg_task" >}} {{< ext "pg_later" "pg_later" >}} {{< ext "pg_dispatch" "pg_dispatch" >}} {{< ext "pg_background" "pg_background" >}} {{< ext "pg_when" "pg_when" >}} {{< ext "edtf_postgres" "edtf_postgres" >}} {{< ext "pg_stl" "pg_stl" >}} {{< ext "cron_utils" "cron_utils" >}} |
 | {{< category gis >}} | 16 | {{< ext "postgis" "postgis" >}} {{< ext "postgis_tiger_geocoder" "postgis_tiger_geocoder" >}} {{< ext "address_standardizer" "address_standardizer" >}} {{< ext "pgrouting" "pgrouting" >}} {{< ext "pointcloud" "pointcloud" >}} {{< ext "h3" "pg_h3" >}} {{< ext "q3c" "q3c" >}} {{< ext "ogr_fdw" "ogr_fdw" >}} {{< ext "geoip" "geoip" >}} {{< ext "pg_polyline" "pg_polyline" >}} {{< ext "pg_eviltransform" "pg_eviltransform" >}} {{< ext "pg_geohash" "pg_geohash" >}} {{< ext "pghydro" "pghydro" >}} {{< ext "mobilitydb" "mobilitydb" >}} {{< ext "tzf" "pg_tzf" >}} {{< ext "qdgc" "qdgc" >}} |
-| {{< category rag >}} | 18 | {{< ext "vector" "pgvector" >}} {{< ext "vchord" "vchord" >}} {{< ext "vectorscale" "pgvectorscale" >}} {{< ext "vectorize" "pg_vectorize" >}} {{< ext "pg_similarity" "pg_similarity" >}} {{< ext "pg_rrf" "pg_rrf" >}} {{< ext "smlar" "smlar" >}} {{< ext "pg_summarize" "pg_summarize" >}} {{< ext "pg_tiktoken" "pg_tiktoken" >}} {{< ext "pg_tiktoken_c" "pg_tiktoken_c" >}} {{< ext "pg_grammar_guard" "pg_grammar_guard" >}} {{< ext "jev" "jev" >}} {{< ext "pg4ml" "pg4ml" >}} {{< ext "pgml" "pgml" >}} {{< ext "pgmnemo" "pgmnemo" >}} {{< ext "pgcontext" "pgcontext" >}} {{< ext "pg_turbovec" "pg_turbovec" >}} {{< ext "pg_vectorsearch" "pg_vectorsearch" >}} |
+| {{< category rag >}} | 19 | {{< ext "vector" "pgvector" >}} {{< ext "vchord" "vchord" >}} {{< ext "vectorscale" "pgvectorscale" >}} {{< ext "vectorize" "pg_vectorize" >}} {{< ext "pg_similarity" "pg_similarity" >}} {{< ext "pg_rrf" "pg_rrf" >}} {{< ext "smlar" "smlar" >}} {{< ext "pg_summarize" "pg_summarize" >}} {{< ext "pg_tiktoken" "pg_tiktoken" >}} {{< ext "pg_tiktoken_c" "pg_tiktoken_c" >}} {{< ext "pg_grammar_guard" "pg_grammar_guard" >}} {{< ext "jev" "jev" >}} {{< ext "pg4ml" "pg4ml" >}} {{< ext "pgml" "pgml" >}} {{< ext "pgmnemo" "pgmnemo" >}} {{< ext "pgcontext" "pgcontext" >}} {{< ext "pg_turbovec" "pg_turbovec" >}} {{< ext "pg_vectorsearch" "pg_vectorsearch" >}} {{< ext "pg_pinecone" "pg_pinecone" >}} |
 | {{< category fts >}} | 25 | {{< ext "pg_search" "pg_search" >}} {{< ext "pgroonga" "pgroonga" >}} {{< ext "pg_bigm" "pg_bigm" >}} {{< ext "vgram" "vgram" >}} {{< ext "zhparser" "zhparser" >}} {{< ext "pg_bestmatch" "pg_bestmatch" >}} {{< ext "vchord_bm25" "vchord_bm25" >}} {{< ext "pg_tokenizer" "pg_tokenizer" >}} {{< ext "biscuit" "pg_biscuit" >}} {{< ext "pg_textsearch" "pg_textsearch" >}} {{< ext "bm25_native" "pgx-bm25" >}} {{< ext "pg_pinyin" "pg_pinyin" >}} {{< ext "pg_kazsearch" "pg_kazsearch" >}} {{< ext "psql_bm25s" "psql_bm25s" >}} {{< ext "pg_fts" "pg_fts" >}} {{< ext "pg_cjk_parser" "pg_cjk_parser" >}} {{< ext "pg_jieba" "pg_jieba" >}} {{< ext "acdat" "acdat" >}} {{< ext "addressing_dictionary" "addressing_dictionary" >}} {{< ext "hunspell_cs_cz" "hunspell" >}} {{< ext "textsearch_intl" "textsearch_intl" >}} {{< ext "pg_icu_parser" "pg_icu_parser" >}} {{< ext "tin" "lead" >}} {{< ext "stannum" "stannum" >}} {{< ext "pg_tre" "pg_tre" >}} |
 | {{< category olap >}} | 18 | {{< ext "citus" "citus" >}} {{< ext "columnar" "hydra" >}} {{< ext "pg_duckdb" "pg_duckdb" >}} {{< ext "pg_mooncake" "pg_mooncake" >}} {{< ext "storage_engine" "storage_engine" >}} {{< ext "pg_clickhouse" "pg_clickhouse" >}} {{< ext "duckdb_fdw" "duckdb_fdw" >}} {{< ext "pg_parquet" "pg_parquet" >}} {{< ext "pg_ducklake" "pg_ducklake" >}} {{< ext "pg_fkpart" "pg_fkpart" >}} {{< ext "pg_partman" "pg_partman" >}} {{< ext "plproxy" "plproxy" >}} {{< ext "pg_strom" "pg_strom" >}} {{< ext "pg_orca" "pg_orca" >}} {{< ext "pg_sorted_heap" "pg_sorted_heap" >}} {{< ext "pg_lake" "pg_lake" >}} {{< ext "pg_table_range" "pg_table_range" >}} {{< ext "pg_improv" "pg_improv" >}} |
 | {{< category feat >}} | 42 | {{< ext "age" "age" >}} {{< ext "pg_liquid" "pg_liquid" >}} {{< ext "onesparse" "one_sparse" >}} {{< ext "graph" "pggraph" >}} {{< ext "pgrdf" "pgrdf" >}} {{< ext "pg_warren" "pg_warren" >}} {{< ext "pgq" "pgq" >}} {{< ext "pgq_node" "pgq_node" >}} {{< ext "pgmq" "pgmq" >}} {{< ext "pgmb" "pgmb" >}} {{< ext "ulak" "ulak" >}} {{< ext "fsm_core" "fsm_core" >}} {{< ext "pg_statecharts" "pg_statecharts" >}} {{< ext "hll" "hll" >}} {{< ext "rum" "rum" >}} {{< ext "pg_lion" "pg_lion" >}} {{< ext "pg_ai_query" "pg_ai_query" >}} {{< ext "pg_ttl_index" "pg_ttl_index" >}} {{< ext "pg_graphql" "pg_graphql" >}} {{< ext "pg_jsonschema" "pg_jsonschema" >}} {{< ext "jsonschema" "jsonschema" >}} {{< ext "is_jsonb_valid" "is_jsonb_valid" >}} {{< ext "jsquery" "jsquery" >}} {{< ext "pg_hint_plan" "pg_hint_plan" >}} {{< ext "hypopg" "hypopg" >}} {{< ext "index_advisor" "index_advisor" >}} {{< ext "plan_filter" "pg_plan_filter" >}} {{< ext "pg_variables" "pg_variables" >}} {{< ext "imgsmlr" "imgsmlr" >}} {{< ext "pg_ivm" "pg_ivm" >}} {{< ext "pg_incremental" "pg_incremental" >}} {{< ext "pg_trickle" "pg_trickle" >}} {{< ext "pg_durable" "pg_durable" >}} {{< ext "pg_disorder" "pg_disorder" >}} {{< ext "pg_local_cache" "pg_local_cache" >}} {{< ext "pg_kv" "pg_kv" >}} {{< ext "provsql" "provsql" >}} {{< ext "orioledb" "orioledb" >}} {{< ext "pg_cardano" "pg_cardano" >}} {{< ext "rdkit" "rdkit" >}} {{< ext "omni" "omnigres" >}} {{< ext "pg_mentat" "pg_mentat" >}} |
@@ -41,7 +41,7 @@ Independent package families are counted by lead extension and exclude contrib. 
 
 ## Packages
 
-There are 465 available PostgreSQL packages:
+There are 466 available PostgreSQL packages:
 
 | Package | Version | Repo | Category | RPM | DEB |
 |:--------|:--------|:-----|:---------|:-----|:-----|
@@ -95,6 +95,7 @@ There are 465 available PostgreSQL packages:
 | {{< ext "pgcontext" >}} | `0.3.0` | {{< badge content="Link" link="https://pgxn.org/dist/pgcontext/0.3.0/" >}} | {{< category "RAG" >}} | `pgcontext_$v` | `postgresql-$v-pgcontext` |
 | {{< ext "pg_turbovec" >}} | `2.17.1` | {{< badge content="Link" link="https://codeberg.org/gregburd/pg_turbovec" >}} | {{< category "RAG" >}} | `pg_turbovec_$v` | `postgresql-$v-pg-turbovec` |
 | {{< ext "pg_vectorsearch" >}} | `0.2.0` | {{< badge content="Link" link="https://github.com/timescale/pg_vectorsearch" >}} | {{< category "RAG" >}} | `pg_vectorsearch_$v` | `postgresql-$v-vectorsearch` |
+| {{< ext "pg_pinecone" >}} | `0.15.0` | {{< badge content="Link" link="https://github.com/pinecone-io/pg_pinecone" >}} | {{< category "RAG" >}} | `pg_pinecone_$v` | `postgresql-$v-pg-pinecone` |
 | {{< ext "pg_search" >}} | `0.28.0` | {{< badge content="Link" link="https://github.com/paradedb/paradedb/tree/main/pg_search" >}} | {{< category "FTS" >}} | `pg_search_$v` | `postgresql-$v-pg-search` |
 | {{< ext "pgroonga" >}} | `4.1.1` | {{< badge content="Link" link="https://github.com/pgroonga/pgroonga" >}} | {{< category "FTS" >}} | `pgroonga_$v` | `postgresql-$v-pgroonga` |
 | {{< ext "pg_bigm" >}} | `1.2` | {{< badge content="Link" link="https://github.com/pgbigm/pg_bigm" >}} | {{< category "FTS" >}} | `pg_bigm_$v` | `postgresql-$v-pg-bigm` |
@@ -109,7 +110,7 @@ There are 465 available PostgreSQL packages:
 | {{< ext "pg_pinyin" >}} | `0.0.10` | {{< badge content="Link" link="https://github.com/aiyou178/pg_pinyin" >}} | {{< category "FTS" >}} | `pg_pinyin_$v` | `postgresql-$v-pinyin` |
 | {{< ext "pg_kazsearch" >}} | `2.3.0` | {{< badge content="Link" link="https://github.com/darkhanakh/pg-kazsearch" >}} | {{< category "FTS" >}} | `pg_kazsearch_$v` | `postgresql-$v-pg-kazsearch` |
 | {{< ext "psql_bm25s" >}} | `0.4.14` | {{< badge content="Link" link="https://github.com/Intelligent-Internet/Evoke" >}} | {{< category "FTS" >}} | `psql_bm25s_$v` | `postgresql-$v-psql-bm25s` |
-| {{< ext "pg_fts" >}} | `1.18.6` | {{< badge content="Link" link="https://codeberg.org/gregburd/pg_fts" >}} | {{< category "FTS" >}} | `pg_fts_$v` | `postgresql-$v-pg-fts` |
+| {{< ext "pg_fts" >}} | `1.18.7` | {{< badge content="Link" link="https://codeberg.org/gregburd/pg_fts" >}} | {{< category "FTS" >}} | `pg_fts_$v` | `postgresql-$v-pg-fts` |
 | {{< ext "pg_cjk_parser" >}} | `0.1.0` | {{< badge content="Link" link="https://github.com/huangjimmy/pg_cjk_parser" >}} | {{< category "FTS" >}} | `pg_cjk_parser_$v` | `postgresql-$v-pg-cjk-parser` |
 | {{< ext "pg_jieba" >}} | `1.1.0` | {{< badge content="Link" link="https://github.com/jaiminpan/pg_jieba" >}} | {{< category "FTS" >}} | `pg_jieba_$v` | `postgresql-$v-pg-jieba` |
 | {{< ext "acdat" >}} | `0.1.1` | {{< badge content="Link" link="https://github.com/pgsty/acdat" >}} | {{< category "FTS" >}} | `acdat_$v` | `postgresql-$v-acdat` |
@@ -122,13 +123,13 @@ There are 465 available PostgreSQL packages:
 | {{< ext "pg_tre" >}} | `4.6.7` | {{< badge content="Link" link="https://codeberg.org/gregburd/pg_tre" >}} | {{< category "FTS" >}} | `pg_tre_$v` | `postgresql-$v-pg-tre` |
 | {{< ext "citus" >}} | `15.0.0` | {{< badge content="Link" link="https://github.com/citusdata/citus" >}} | {{< category "OLAP" >}} | `citus_$v` | `postgresql-$v-citus` |
 | {{< ext "columnar" "hydra" >}} | `1.1.2` | {{< badge content="Link" link="https://github.com/hydradatabase/columnar" >}} | {{< category "OLAP" >}} | `hydra_$v` | `postgresql-$v-hydra` |
-| {{< ext "pg_duckdb" >}} | `1.2.2` | {{< badge content="Link" link="https://github.com/duckdb/pg_duckdb" >}} | {{< category "OLAP" >}} | `pg_duckdb_$v` | `postgresql-$v-pg-duckdb` |
-| {{< ext "pg_mooncake" >}} | `0.3.4` | {{< badge content="Link" link="https://github.com/pgsty/pg_mooncake" >}} | {{< category "OLAP" >}} | `pg_mooncake_$v` | `postgresql-$v-pg-mooncake` |
+| {{< ext "pg_duckdb" >}} | `1.2.3` | {{< badge content="Link" link="https://github.com/duckdb/pg_duckdb" >}} | {{< category "OLAP" >}} | `pg_duckdb_$v` | `postgresql-$v-pg-duckdb` |
+| {{< ext "pg_mooncake" >}} | `0.3.5` | {{< badge content="Link" link="https://github.com/pgsty/pg_mooncake" >}} | {{< category "OLAP" >}} | `pg_mooncake_$v` | `postgresql-$v-pg-mooncake` |
 | {{< ext "storage_engine" >}} | `2.4.0` | {{< badge content="Link" link="https://github.com/saulojb/storage_engine" >}} | {{< category "OLAP" >}} | `storage_engine_$v` | `postgresql-$v-storage-engine` |
 | {{< ext "pg_clickhouse" >}} | `0.11` | {{< badge content="Link" link="https://github.com/ClickHouse/pg_clickhouse" >}} | {{< category "OLAP" >}} | `pg_clickhouse_$v` | `postgresql-$v-clickhouse` |
 | {{< ext "duckdb_fdw" >}} | `2.0.2` | {{< badge content="Link" link="https://github.com/alitrack/duckdb_fdw" >}} | {{< category "OLAP" >}} | `duckdb_fdw_$v` | `postgresql-$v-duckdb-fdw` |
 | {{< ext "pg_parquet" >}} | `0.6.2` | {{< badge content="Link" link="https://github.com/CrunchyData/pg_parquet/" >}} | {{< category "OLAP" >}} | `pg_parquet_$v` | `postgresql-$v-pg-parquet` |
-| {{< ext "pg_ducklake" >}} | `1.0.3` | {{< badge content="Link" link="https://github.com/relytcloud/pg_ducklake" >}} | {{< category "OLAP" >}} | `pg_ducklake_$v` | `postgresql-$v-pg-ducklake` |
+| {{< ext "pg_ducklake" >}} | `1.1.0` | {{< badge content="Link" link="https://github.com/relytcloud/pg_ducklake" >}} | {{< category "OLAP" >}} | `pg_ducklake_$v` | `postgresql-$v-pg-ducklake` |
 | {{< ext "pg_fkpart" >}} | `1.7.0` | {{< badge content="Link" link="https://github.com/lemoineat/pg_fkpart" >}} | {{< category "OLAP" >}} | `pg_fkpart_$v` | `postgresql-$v-pg-fkpart` |
 | {{< ext "pg_partman" >}} | `5.5.1` | {{< badge content="Link" link="https://github.com/pgpartman/pg_partman" >}} | {{< category "OLAP" >}} | `pg_partman_$v` | `postgresql-$v-partman` |
 | {{< ext "plproxy" >}} | `2.12.0` | {{< badge content="Link" link="https://github.com/plproxy/plproxy" >}} | {{< category "OLAP" >}} | `plproxy_$v` | `postgresql-$v-plproxy` |
@@ -144,12 +145,12 @@ There are 465 available PostgreSQL packages:
 | {{< ext "graph" "pggraph" >}} | `1.2.1` | {{< badge content="Link" link="https://github.com/evokoa/pggraph" >}} | {{< category "FEAT" >}} | `pggraph_$v` | `postgresql-$v-pggraph` |
 | {{< ext "pgrdf" >}} | `0.6.41` | {{< badge content="Link" link="https://github.com/styk-tv/pgRDF" >}} | {{< category "FEAT" >}} | `pgrdf_$v` | `postgresql-$v-pgrdf` |
 | {{< ext "pg_warren" >}} | `0.8.0` | {{< badge content="Link" link="https://github.com/ExaDev/pg_warren" >}} | {{< category "FEAT" >}} | `pg_warren_$v` | `postgresql-$v-pg-warren` |
-| {{< ext "pgq" >}} | `3.5.2` | {{< badge content="Link" link="https://github.com/pgq/pgq" >}} | {{< category "FEAT" >}} | `pgq_$v` | `postgresql-$v-pgq3` |
-| {{< ext "pgq_node" >}} | `3.5` | {{< badge content="Link" link="https://github.com/pgq/pgq-node" >}} | {{< category "FEAT" >}} | `pgq_node_$v` | `postgresql-$v-pgq-node` |
+| {{< ext "pgq" >}} | `3.5.3` | {{< badge content="Link" link="https://github.com/pgq/pgq" >}} | {{< category "FEAT" >}} | `pgq_$v` | `postgresql-$v-pgq3` |
+| {{< ext "pgq_node" >}} | `3.5.1` | {{< badge content="Link" link="https://github.com/pgq/pgq-node" >}} | {{< category "FEAT" >}} | `pgq_node_$v` | `postgresql-$v-pgq-node` |
 | {{< ext "pgmq" >}} | `1.13.2` | {{< badge content="Link" link="https://github.com/pgmq/pgmq" >}} | {{< category "FEAT" >}} | `pgmq_$v` | `postgresql-$v-pgmq` |
 | {{< ext "pgmb" >}} | `1.0.0` | {{< badge content="Link" link="https://github.com/fraruiz/pgmb" >}} | {{< category "FEAT" >}} | `pgmb_$v` | `postgresql-$v-pgmb` |
 | {{< ext "ulak" >}} | `0.3.0` | {{< badge content="Link" link="https://github.com/zeybek/ulak" >}} | {{< category "FEAT" >}} | `ulak_$v` | `postgresql-$v-ulak` |
-| {{< ext "fsm_core" >}} | `1.4.1` | {{< badge content="Link" link="https://github.com/pgfsm/fsm/tree/fsm_core-v1.4.1/packages/database-src" >}} | {{< category "FEAT" >}} | `fsm_core_$v` | `postgresql-$v-fsm-core` |
+| {{< ext "fsm_core" >}} | `1.5.0` | {{< badge content="Link" link="https://github.com/pgfsm/fsm/tree/fsm_core-v1.5.0/packages/database-src" >}} | {{< category "FEAT" >}} | `fsm_core_$v` | `postgresql-$v-fsm-core` |
 | {{< ext "pg_statecharts" >}} | `0.2.0` | {{< badge content="Link" link="https://github.com/kronor-io/statecharts" >}} | {{< category "FEAT" >}} | `pg_statecharts_$v` | `postgresql-$v-pg-statecharts` |
 | {{< ext "hll" >}} | `2.21` | {{< badge content="Link" link="https://github.com/citusdata/postgresql-hll" >}} | {{< category "FEAT" >}} | `hll_$v` | `postgresql-$v-hll` |
 | {{< ext "rum" >}} | `1.3.15` | {{< badge content="Link" link="https://github.com/postgrespro/rum" >}} | {{< category "FEAT" >}} | `rum_$v` | `postgresql-$v-rum` |
@@ -182,7 +183,7 @@ There are 465 available PostgreSQL packages:
 | {{< ext "pg_mentat" >}} | `1.22.0` | {{< badge content="Link" link="https://codeberg.org/gregburd/mentat" >}} | {{< category "FEAT" >}} | `pg_mentat_$v` | `postgresql-$v-pg-mentat` |
 | {{< ext "pg_tle" >}} | `1.5.3` | {{< badge content="Link" link="https://github.com/aws/pg_tle" >}} | {{< category "LANG" >}} | `pg_tle_$v` | `postgresql-$v-pg-tle` |
 | {{< ext "plv8" >}} | `3.2.5` | {{< badge content="Link" link="https://github.com/plv8/plv8" >}} | {{< category "LANG" >}} | `plv8_$v` | `postgresql-$v-plv8` |
-| {{< ext "pljs" >}} | `1.0.6` | {{< badge content="Link" link="https://github.com/plv8/pljs" >}} | {{< category "LANG" >}} | `pljs_$v` | `postgresql-$v-pljs` |
+| {{< ext "pljs" >}} | `1.0.7` | {{< badge content="Link" link="https://github.com/plv8/pljs" >}} | {{< category "LANG" >}} | `pljs_$v` | `postgresql-$v-pljs` |
 | {{< ext "pllua" >}} | `2.0` | {{< badge content="Link" link="https://github.com/pllua/pllua" >}} | {{< category "LANG" >}} | `pllua_$v` | `postgresql-$v-pllua` |
 | {{< ext "plprql" >}} | `18.0.2` | {{< badge content="Link" link="https://github.com/kaspermarstal/plprql" >}} | {{< category "LANG" >}} | `plprql_$v` | `postgresql-$v-plprql` |
 | {{< ext "pldbgapi" "pldebugger" >}} | `1.11` | {{< badge content="Link" link="https://github.com/EnterpriseDB/pldebugger" >}} | {{< category "LANG" >}} | `pldebugger_$v` | `postgresql-$v-pldebugger` |
@@ -354,7 +355,7 @@ There are 465 available PostgreSQL packages:
 | {{< ext "macavity" >}} | `0.2.1` | {{< badge content="Link" link="https://github.com/CrystallineCore/Macavity" >}} | {{< category "ADMIN" >}} | `macavity_$v` | `postgresql-$v-macavity` |
 | {{< ext "pg_cheat_funcs" >}} | `1.0` | {{< badge content="Link" link="https://github.com/MasaoFujii/pg_cheat_funcs" >}} | {{< category "ADMIN" >}} | `pg_cheat_funcs_$v` | `postgresql-$v-pg-cheat-funcs` |
 | {{< ext "fio" "pg_fio" >}} | `1.0` | {{< badge content="Link" link="https://github.com/csimsek/pgsql-fio" >}} | {{< category "ADMIN" >}} | `pg_fio_$v` | `postgresql-$v-pg-fio` |
-| {{< ext "qos" "pg_qos" >}} | `1.1.0` | {{< badge content="Link" link="https://github.com/appstonia/pg_qos" >}} | {{< category "ADMIN" >}} | `pg_qos_$v` | `postgresql-$v-qos` |
+| {{< ext "qos" "pg_qos" >}} | `1.1.0` | {{< badge content="Link" link="https://github.com/procyberian/pg_qos/tree/fd3462b7fa81f8bb8aed2113a1f75bcf0e5dfe00" >}} | {{< category "ADMIN" >}} | `pg_qos_$v` | `postgresql-$v-qos` |
 | {{< ext "pg_pathcheck" >}} | `0.9.1` | {{< badge content="Link" link="https://github.com/danolivo/pg_pathcheck" >}} | {{< category "ADMIN" >}} | `pg_pathcheck_$v` | `postgresql-$v-pg-pathcheck` |
 | {{< ext "pgdisablelogerror" >}} | `1.0` | {{< badge content="Link" link="https://github.com/fmbiete/pgdisablelogerror" >}} | {{< category "ADMIN" >}} | `pgdisablelogerror_$v` | `postgresql-$v-pgdisablelogerror` |
 | {{< ext "online_advisor" >}} | `1.0` | {{< badge content="Link" link="https://github.com/knizhnik/online_advisor" >}} | {{< category "ADMIN" >}} | `online_advisor_$v` | `postgresql-$v-online-advisor` |
@@ -448,7 +449,7 @@ There are 465 available PostgreSQL packages:
 | {{< ext "pg_tde" >}} | `2.3.0` | {{< badge content="Link" link="https://github.com/percona/pg_tde" >}} | {{< category "SEC" >}} | `pgtde-$v` | `pgtde-$v` |
 | {{< ext "pg_vault_tde" >}} | `1.7.2` | {{< badge content="Link" link="https://github.com/labmiriade/pg_vault_tde" >}} | {{< category "SEC" >}} | `pg_vault_tde_$v` | `postgresql-$v-pg-vault-tde` |
 | {{< ext "wrappers" >}} | `0.6.4` | {{< badge content="Link" link="https://github.com/supabase/wrappers" >}} | {{< category "FDW" >}} | `wrappers_$v` | `postgresql-$v-wrappers` |
-| {{< ext "multicorn" >}} | `3.2` | {{< badge content="Link" link="https://github.com/pgsql-io/multicorn2" >}} | {{< category "FDW" >}} | `multicorn2_$v` | `postgresql-$v-multicorn` |
+| {{< ext "multicorn" >}} | `3.2` | {{< badge content="Link" link="https://github.com/ShaheedHaque/multicorn2/tree/91d26f01a3ab6da47770fe1a530d184e7ebe11ee" >}} | {{< category "FDW" >}} | `multicorn2_$v` | `postgresql-$v-multicorn` |
 | {{< ext "odbc_fdw" >}} | `0.5.2` | {{< badge content="Link" link="https://github.com/devrimgunduz/odbc_fdw" >}} | {{< category "FDW" >}} | `odbc_fdw_$v` | `postgresql-$v-odbc-fdw` |
 | {{< ext "jdbc_fdw" >}} | `1.2` | {{< badge content="Link" link="https://github.com/pgspider/jdbc_fdw" >}} | {{< category "FDW" >}} | `jdbc_fdw_$v` | `postgresql-$v-jdbc-fdw` |
 | {{< ext "pgspider_ext" >}} | `1.3.0` | {{< badge content="Link" link="https://github.com/pgspider/pgspider_ext" >}} | {{< category "FDW" >}} | `pgspider_ext_$v` | `postgresql-$v-pgspider-ext` |

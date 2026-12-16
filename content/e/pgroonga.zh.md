@@ -34,7 +34,7 @@ page_width: full
 | **相关扩展** | {{< ext "pg_search" >}} {{< ext "pg_textsearch" >}} {{< ext "pg_fts" >}} {{< ext "pg_bigm" >}} {{< ext "zhparser" >}} {{< ext "pg_tokenizer" >}} {{< ext "pg_cjk_parser" >}} {{< ext "vchord_bm25" >}} {{< ext "pg_bestmatch" >}} {{< ext "pg_jieba" >}} {{< ext "dict_xsyn" >}} {{< ext "unaccent" >}} |
 | **同包扩展** | {{< ext "pgroonga_database" >}} |
 
-> [!Note] PG15-19 packages require Groonga >=16.1.8 (Debian 12: >=16.0.5).
+> [!Note] Groonga ≥16.1.9 on EL9/10, ≥16.1.8 on DEB (Debian 12 ≥16.0.5).
 
 
 ## 软件包
@@ -73,10 +73,10 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pgroonga_19` | `4.1.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 253.2 KiB | [pgroonga_19-4.1.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgroonga_19-4.1.1-1PGSTY.el9.x86_64.rpm) |
-| `pgroonga_19` | `4.1.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 244.5 KiB | [pgroonga_19-4.1.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgroonga_19-4.1.1-1PGSTY.el9.aarch64.rpm) |
-| `pgroonga_19` | `4.1.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 255.9 KiB | [pgroonga_19-4.1.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgroonga_19-4.1.1-1PGSTY.el10.x86_64.rpm) |
-| `pgroonga_19` | `4.1.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 245.5 KiB | [pgroonga_19-4.1.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgroonga_19-4.1.1-1PGSTY.el10.aarch64.rpm) |
+| `pgroonga_19` | `4.1.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 253.6 KiB | [pgroonga_19-4.1.1-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgroonga_19-4.1.1-2PGSTY.el9.x86_64.rpm) |
+| `pgroonga_19` | `4.1.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 244.8 KiB | [pgroonga_19-4.1.1-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgroonga_19-4.1.1-2PGSTY.el9.aarch64.rpm) |
+| `pgroonga_19` | `4.1.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 256.1 KiB | [pgroonga_19-4.1.1-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgroonga_19-4.1.1-2PGSTY.el10.x86_64.rpm) |
+| `pgroonga_19` | `4.1.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 245.9 KiB | [pgroonga_19-4.1.1-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgroonga_19-4.1.1-2PGSTY.el10.aarch64.rpm) |
 | `postgresql-19-pgroonga` | `4.1.1` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 185.7 KiB | [postgresql-19-pgroonga_4.1.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-19-pgroonga_4.1.1-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-19-pgroonga` | `4.1.1` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 166.9 KiB | [postgresql-19-pgroonga_4.1.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-19-pgroonga_4.1.1-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-19-pgroonga` | `4.1.1` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 187.1 KiB | [postgresql-19-pgroonga_4.1.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgroonga/postgresql-19-pgroonga_4.1.1-1PGSTY~trixie_amd64.deb) |
@@ -96,10 +96,10 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgroonga_18` | `4.1.1` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 253.2 KiB | [pgroonga_18-4.1.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgroonga_18-4.1.1-1PGSTY.el8.x86_64.rpm) |
 | `pgroonga_18` | `4.1.1` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 230.6 KiB | [pgroonga_18-4.1.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgroonga_18-4.1.1-1PGSTY.el8.aarch64.rpm) |
-| `pgroonga_18` | `4.1.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 252.9 KiB | [pgroonga_18-4.1.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgroonga_18-4.1.1-1PGSTY.el9.x86_64.rpm) |
-| `pgroonga_18` | `4.1.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 244.9 KiB | [pgroonga_18-4.1.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgroonga_18-4.1.1-1PGSTY.el9.aarch64.rpm) |
-| `pgroonga_18` | `4.1.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 256.1 KiB | [pgroonga_18-4.1.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgroonga_18-4.1.1-1PGSTY.el10.x86_64.rpm) |
-| `pgroonga_18` | `4.1.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 246.0 KiB | [pgroonga_18-4.1.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgroonga_18-4.1.1-1PGSTY.el10.aarch64.rpm) |
+| `pgroonga_18` | `4.1.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 253.1 KiB | [pgroonga_18-4.1.1-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgroonga_18-4.1.1-2PGSTY.el9.x86_64.rpm) |
+| `pgroonga_18` | `4.1.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 245.2 KiB | [pgroonga_18-4.1.1-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgroonga_18-4.1.1-2PGSTY.el9.aarch64.rpm) |
+| `pgroonga_18` | `4.1.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 256.2 KiB | [pgroonga_18-4.1.1-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgroonga_18-4.1.1-2PGSTY.el10.x86_64.rpm) |
+| `pgroonga_18` | `4.1.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 246.4 KiB | [pgroonga_18-4.1.1-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgroonga_18-4.1.1-2PGSTY.el10.aarch64.rpm) |
 | `postgresql-18-pgroonga` | `4.1.1` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 186.0 KiB | [postgresql-18-pgroonga_4.1.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-18-pgroonga_4.1.1-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-18-pgroonga` | `4.1.1` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 166.9 KiB | [postgresql-18-pgroonga_4.1.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-18-pgroonga_4.1.1-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-18-pgroonga` | `4.1.1` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 187.3 KiB | [postgresql-18-pgroonga_4.1.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgroonga/postgresql-18-pgroonga_4.1.1-1PGSTY~trixie_amd64.deb) |
@@ -119,10 +119,10 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgroonga_17` | `4.1.1` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 253.5 KiB | [pgroonga_17-4.1.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgroonga_17-4.1.1-1PGSTY.el8.x86_64.rpm) |
 | `pgroonga_17` | `4.1.1` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 230.7 KiB | [pgroonga_17-4.1.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgroonga_17-4.1.1-1PGSTY.el8.aarch64.rpm) |
-| `pgroonga_17` | `4.1.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 252.7 KiB | [pgroonga_17-4.1.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgroonga_17-4.1.1-1PGSTY.el9.x86_64.rpm) |
-| `pgroonga_17` | `4.1.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 244.3 KiB | [pgroonga_17-4.1.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgroonga_17-4.1.1-1PGSTY.el9.aarch64.rpm) |
-| `pgroonga_17` | `4.1.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 256.0 KiB | [pgroonga_17-4.1.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgroonga_17-4.1.1-1PGSTY.el10.x86_64.rpm) |
-| `pgroonga_17` | `4.1.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 245.7 KiB | [pgroonga_17-4.1.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgroonga_17-4.1.1-1PGSTY.el10.aarch64.rpm) |
+| `pgroonga_17` | `4.1.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 252.7 KiB | [pgroonga_17-4.1.1-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgroonga_17-4.1.1-2PGSTY.el9.x86_64.rpm) |
+| `pgroonga_17` | `4.1.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 244.6 KiB | [pgroonga_17-4.1.1-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgroonga_17-4.1.1-2PGSTY.el9.aarch64.rpm) |
+| `pgroonga_17` | `4.1.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 256.2 KiB | [pgroonga_17-4.1.1-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgroonga_17-4.1.1-2PGSTY.el10.x86_64.rpm) |
+| `pgroonga_17` | `4.1.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 246.1 KiB | [pgroonga_17-4.1.1-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgroonga_17-4.1.1-2PGSTY.el10.aarch64.rpm) |
 | `postgresql-17-pgroonga` | `4.1.1` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 186.0 KiB | [postgresql-17-pgroonga_4.1.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-17-pgroonga_4.1.1-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-17-pgroonga` | `4.1.1` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 166.7 KiB | [postgresql-17-pgroonga_4.1.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-17-pgroonga_4.1.1-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-17-pgroonga` | `4.1.1` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 187.0 KiB | [postgresql-17-pgroonga_4.1.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgroonga/postgresql-17-pgroonga_4.1.1-1PGSTY~trixie_amd64.deb) |
@@ -142,10 +142,10 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgroonga_16` | `4.1.1` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 251.1 KiB | [pgroonga_16-4.1.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgroonga_16-4.1.1-1PGSTY.el8.x86_64.rpm) |
 | `pgroonga_16` | `4.1.1` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 228.9 KiB | [pgroonga_16-4.1.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgroonga_16-4.1.1-1PGSTY.el8.aarch64.rpm) |
-| `pgroonga_16` | `4.1.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 250.3 KiB | [pgroonga_16-4.1.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgroonga_16-4.1.1-1PGSTY.el9.x86_64.rpm) |
-| `pgroonga_16` | `4.1.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 242.9 KiB | [pgroonga_16-4.1.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgroonga_16-4.1.1-1PGSTY.el9.aarch64.rpm) |
-| `pgroonga_16` | `4.1.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 253.7 KiB | [pgroonga_16-4.1.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgroonga_16-4.1.1-1PGSTY.el10.x86_64.rpm) |
-| `pgroonga_16` | `4.1.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 243.5 KiB | [pgroonga_16-4.1.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgroonga_16-4.1.1-1PGSTY.el10.aarch64.rpm) |
+| `pgroonga_16` | `4.1.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 250.7 KiB | [pgroonga_16-4.1.1-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgroonga_16-4.1.1-2PGSTY.el9.x86_64.rpm) |
+| `pgroonga_16` | `4.1.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 243.1 KiB | [pgroonga_16-4.1.1-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgroonga_16-4.1.1-2PGSTY.el9.aarch64.rpm) |
+| `pgroonga_16` | `4.1.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 254.0 KiB | [pgroonga_16-4.1.1-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgroonga_16-4.1.1-2PGSTY.el10.x86_64.rpm) |
+| `pgroonga_16` | `4.1.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 243.8 KiB | [pgroonga_16-4.1.1-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgroonga_16-4.1.1-2PGSTY.el10.aarch64.rpm) |
 | `postgresql-16-pgroonga` | `4.1.1` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 184.0 KiB | [postgresql-16-pgroonga_4.1.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-16-pgroonga_4.1.1-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-16-pgroonga` | `4.1.1` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 165.3 KiB | [postgresql-16-pgroonga_4.1.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-16-pgroonga_4.1.1-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-16-pgroonga` | `4.1.1` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 184.6 KiB | [postgresql-16-pgroonga_4.1.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgroonga/postgresql-16-pgroonga_4.1.1-1PGSTY~trixie_amd64.deb) |
@@ -165,10 +165,10 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pgroonga_15` | `4.1.1` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 250.9 KiB | [pgroonga_15-4.1.1-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/pgroonga_15-4.1.1-1PGSTY.el8.x86_64.rpm) |
 | `pgroonga_15` | `4.1.1` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 228.7 KiB | [pgroonga_15-4.1.1-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/pgroonga_15-4.1.1-1PGSTY.el8.aarch64.rpm) |
-| `pgroonga_15` | `4.1.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 249.6 KiB | [pgroonga_15-4.1.1-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgroonga_15-4.1.1-1PGSTY.el9.x86_64.rpm) |
-| `pgroonga_15` | `4.1.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 242.1 KiB | [pgroonga_15-4.1.1-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgroonga_15-4.1.1-1PGSTY.el9.aarch64.rpm) |
-| `pgroonga_15` | `4.1.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 253.3 KiB | [pgroonga_15-4.1.1-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgroonga_15-4.1.1-1PGSTY.el10.x86_64.rpm) |
-| `pgroonga_15` | `4.1.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 243.1 KiB | [pgroonga_15-4.1.1-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgroonga_15-4.1.1-1PGSTY.el10.aarch64.rpm) |
+| `pgroonga_15` | `4.1.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 249.9 KiB | [pgroonga_15-4.1.1-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pgroonga_15-4.1.1-2PGSTY.el9.x86_64.rpm) |
+| `pgroonga_15` | `4.1.1` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 242.5 KiB | [pgroonga_15-4.1.1-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/pgroonga_15-4.1.1-2PGSTY.el9.aarch64.rpm) |
+| `pgroonga_15` | `4.1.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 253.6 KiB | [pgroonga_15-4.1.1-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pgroonga_15-4.1.1-2PGSTY.el10.x86_64.rpm) |
+| `pgroonga_15` | `4.1.1` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 243.4 KiB | [pgroonga_15-4.1.1-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/pgroonga_15-4.1.1-2PGSTY.el10.aarch64.rpm) |
 | `postgresql-15-pgroonga` | `4.1.1` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 183.5 KiB | [postgresql-15-pgroonga_4.1.1-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-15-pgroonga_4.1.1-1PGSTY~bookworm_amd64.deb) |
 | `postgresql-15-pgroonga` | `4.1.1` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 164.3 KiB | [postgresql-15-pgroonga_4.1.1-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/p/pgroonga/postgresql-15-pgroonga_4.1.1-1PGSTY~bookworm_arm64.deb) |
 | `postgresql-15-pgroonga` | `4.1.1` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 184.6 KiB | [postgresql-15-pgroonga_4.1.1-1PGSTY~trixie_amd64.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/p/pgroonga/postgresql-15-pgroonga_4.1.1-1PGSTY~trixie_amd64.deb) |
@@ -228,13 +228,14 @@ CREATE EXTENSION "pgroonga";
 
 来源：
 
+- [PGSTY 4.1.1-2 RPM（PG18，EL9）](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pgroonga_18-4.1.1-2PGSTY.el9.x86_64.rpm)
 - [PGroonga 4.1.1 发布说明](https://github.com/pgroonga/pgroonga/releases/tag/4.1.1)
 - [扩展控制文件](https://github.com/pgroonga/pgroonga/blob/4.1.1/pgroonga.control)
 - [SQL 运算符与函数](https://github.com/pgroonga/pgroonga/blob/4.1.1/data/pgroonga.sql)
 - [检索教程](https://pgroonga.github.io/tutorial/)
 - [升级指南](https://pgroonga.github.io/upgrade/)
 - [4.1.0 维护修复](https://github.com/pgroonga/pgroonga/releases/tag/4.1.0)
-- [Pigsty 的 EL 9 Groonga 运行库](https://repo.pigsty.io/yum/pgsql/el9.x86_64/groonga-libs-16.1.8-2PGSTY.el9.x86_64.rpm)
+- [Groonga 16.1.9](https://github.com/groonga/groonga/commit/de887589c276211128648c84a67d54fa43f92c6e)
 - [Bookworm 运行库](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/g/groonga/libgroonga0_16.0.5-1_amd64.deb)
 - [Noble 运行库](https://repo.pigsty.io/apt/pgsql/noble/pool/main/g/groonga/libgroonga0_16.1.8-1_amd64.deb)
 
@@ -270,7 +271,7 @@ PGroonga 除表数据外还管理派生索引文件，应据此规划磁盘容�
 
 ### Groonga 与 PostGIS Raster
 
-Pigsty 的 EL 9 Groonga 16.1.8-2 运行库链接 Arrow 26 和 Arrow Compute 26。Ubuntu Noble 的运行库也使用 Arrow 26，Debian 12 则使用 Groonga 16.0.5 和 Arrow 24。在同一后端使用 PGroonga 与 PostGIS Raster 时，应核对 Groonga 和 GDAL 实际加载的依赖。较早的 EL 8/9 组合曾因 Arrow 库不匹配在后端退出时崩溃。验证本机组合时，除了测试查询，还应检查会话能否正常退出。
+在 EL9 和 EL10 上，PGSTY 的 4.1.1-2 RPM 要求 Groonga 16.1.9 或更高版本。Groonga 16.1.9 运行库使用 Arrow 和 Arrow Compute 26.0.1。Ubuntu Noble 的运行库也使用 Arrow 26，Debian 12 则使用 Groonga 16.0.5 和 Arrow 24。在同一后端使用 PGroonga 与 PostGIS Raster 时，应核对 Groonga 和 GDAL 实际加载的依赖。较早的 EL 8/9 组合曾因 Arrow 库不匹配在后端退出时崩溃。验证本机组合时，除了测试查询，还应检查会话能否正常退出。
 
 MeCab 分词还需要匹配的 Groonga 分词插件和词典。仅安装 PostgreSQL 扩展并不会提供全部可选分词器；在建立指定分词器的索引前，应确认它可用。
 
