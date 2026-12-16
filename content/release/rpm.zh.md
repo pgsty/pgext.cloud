@@ -6,6 +6,29 @@ weight: 200
 
 参阅 [PGSQL 仓库](/zh/repo/pgsql)，了解如何使用 PGSQL YUM/DNF 仓库。
 
+## 2026-12-16
+
+PGSTY 为 EL9 和 EL10 的 x86_64 和 ARM64 平台提供了 12 个 `pg_pinecone` RPM 包。
+
+| 名称 | 旧版本 | 新版本 | 备注 |
+| :--- | :---: | :---: | :--- |
+| pg_pinecone | - | 0.15.0 | 新增 PG17–19 包，依赖 pgvector，须先启用 vector。PGSTY 使用 pgrx 0.20.1 适配 PG19 |
+{.wide .expand}
+
+## 2026-12-15
+
+| 名称 | 旧版本 | 新版本 | 备注 |
+| :--- | :---: | :---: | :--- |
+| fsm_core | 1.4.1 | 1.4.2 | 支持 PG15–19，包含从 1.4.1 升级的 SQL 脚本 |
+| groonga | 16.1.8-2 | 16.1.9-1 | EL9/10 包采用上游 Package 工作流源码，使用 Arrow 26.0.1 构建 |
+| ivorysql-18-contrib | 5.6-5 | 5.6-6 | 使用 Groonga 16.1.9 重建内置的 PGroonga |
+| pg_ducklake | 1.0.3 | 1.1.0 | 新增 PG19 支持，PG19 上建议与 pg_duckdb 分实例运行 |
+| pg_lake | 3.7.4 | 3.7.5 | 支持 PG16–19，同步更新 pgduck_server 和已安装的 pg_lake_spatial 子包。SQL 仍为 3.7，pg_lake_benchmark 仅提供源码 |
+| pg_qos | 1.1.0-1 | 1.1.0-2 | 移除多余的 PGXS RUNPATH，兼容 EL10。qos 的 SQL 版本仍为 1.1 |
+| pgq_node | 3.5 | 3.5.1 | EL9/10 支持 PG15–19，为定义者权限函数设置 search_path。EL8 RPM 与 PGDG DEB 仍为 3.5 |
+| pgroonga | 4.1.1-1 | 4.1.1-2 | 使用 Groonga 16.1.9 重建 PG15–19 包，包含 pgroonga_database |
+{.wide .expand}
+
 ## 2026-12-14
 
 本地仓库已收录 Mimus 19.0.2 正式版，覆盖 EL9 和 EL10 的 x86_64 和 ARM64。17 个外部扩展均使用本次 SDK 重建。升级时，请在同一笔事务中更新内核和已安装的 Mimus 组件。
@@ -32,6 +55,13 @@ weight: 200
 | mimus-19-vchord | 1.5.0-7 | 1.5.0-10 | 使用 Mimus 19.0.2 SDK 重建 |
 | mimus-19-vector | 1.0.0-7 | 1.0.0-10 | 使用 Mimus 19.0.2 SDK 重建 |
 | mimus-19-wal2json | 2.7-7 | 2.7-10 | 使用 Mimus 19.0.2 SDK 重建 |
+| pg_duckdb | 1.2.2 | 1.2.3 | 支持 PG15–19，内嵌 DuckDB 2.0.1。新增外部服务器 duckdb，将 duckdb.json 更名为 duckdb.any_json |
+| pg_fts | 1.18.6 | 1.18.7 | 支持 PG17–19，从 1.18.6 升级无需重建索引 |
+| pg_mooncake | 0.3.4 | 0.3.5 | PGSTY 包支持 PG15–19，依赖 pg_duckdb 1.2.3 及以上版本和扫描器 0.0.6。镜像支持 COPY TO |
+| pgpool | 4.7.3 | 4.7.4 | PGDG 提供 PG15–19 包，修复 pgpool_regclass 在 PG19 上的编译问题。SQL 版本保持不变，pgpool_adm 1.6、pgpool_recovery 1.4、pgpool_regclass 1.0 |
+| pgq | 3.5.2 | 3.5.3 | PGDG 提供 PG15–19 包，为定义者权限函数设置 search_path。逐库更新 pgq，pgq_node 需单独升级 |
+| pljs | 1.0.6 | 1.0.7 | 支持 PG15–19，DEB 由 PGDG 提供。软件包仅含安装 SQL，未提供从 1.0.6 升级的脚本 |
+{.wide .expand}
 
 ## 2026-12-13
 
@@ -81,6 +111,20 @@ weight: 200
 | pgtde-19                 |     19.0-3     |     19.0-5     | pg_tde 2.3.0，拆分 -core 和 -core-contrib                            |
 | pgtde-19-contrib         |     19.0-3     |     19.0-5     | 修复 PostGIS CVE-2026-144604、CVE-2026-144605                        |
 | timescaledb              |     2.28.3     |     2.28.5     | 仅 PG15 TSL，修复 PG15.20 任务调度                                   |
+{.wide .expand}
+
+## 2026-12-11
+
+| 名称 | 旧版本 | 新版本 | 备注 |
+| :--- | :---: | :---: | :--- |
+| decoderbufs | 3.7.1 | 3.8.0.Beta1 | PGDG 的 PG15–18 RPM 更新至 3.8.0~Beta1。旧版本 3.7.1 指 PG19 的 PGSTY RPM，该包未变 |
+{.wide .expand}
+
+## 2026-12-10
+
+| 名称 | 旧版本 | 新版本 | 备注 |
+| :--- | :---: | :---: | :--- |
+| pgvector | 0.8.7 | 1.0.0 | PGDG 提供 PG15–19 包。须更新 vector 扩展。HNSW 默认启用迭代扫描，IVFFlat 默认探测 sqrt(lists) 个列表 |
 {.wide .expand}
 
 ## 2026-12-09

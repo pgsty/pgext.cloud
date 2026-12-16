@@ -6,6 +6,25 @@ weight: 300
 
 Check [PGSQL Repo](/repo/pgsql) to learn how to use the PGSQL APT repo.
 
+## 2026-12-16
+
+PGSTY provides 30 `pg_pinecone` DEBs for Debian 12 and 13 and Ubuntu 22.04, 24.04 and 26.04 on x86_64 and ARM64.
+
+| Name | Old | New | Comment |
+| :--- | :---: | :---: | :--- |
+| pg_pinecone | - | 0.15.0 | New for PG17–19. Requires pgvector. Enable vector first. PGSTY uses pgrx 0.20.1 for PG19 support |
+{.wide .expand}
+
+## 2026-12-15
+
+| Name | Old | New | Comment |
+| :--- | :---: | :---: | :--- |
+| fsm_core | 1.4.1 | 1.4.2 | PG15–19. Includes the SQL upgrade from 1.4.1 |
+| multicorn | 3.2-1 | 3.2-2 | Fix Python initialization on PG19. Install the matching python3-multicorn package on PG15–19 |
+| pg_ducklake | 1.0.3 | 1.1.0 | Adds PG19. Use a separate instance from pg_duckdb on PG19 |
+| pg_lake | 3.7.4 | 3.7.5 | PG16–19. Update pgduck_server and any installed pg_lake_spatial package together. SQL stays at 3.7. pg_lake_benchmark is source-only |
+{.wide .expand}
+
 ## 2026-12-14
 
 The local repository now includes Mimus 19.0.2 for Debian 12, Debian 13, and Ubuntu 22.04, 24.04, and 26.04 on x86_64 and ARM64. All 17 external extensions were rebuilt with the matching SDK. Upgrade the kernel and all installed Mimus components in one transaction.
@@ -32,6 +51,13 @@ The local repository now includes Mimus 19.0.2 for Debian 12, Debian 13, and Ubu
 | mimus-19-vchord | 1.5.0-7 | 1.5.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
 | mimus-19-vector | 1.0.0-7 | 1.0.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
 | mimus-19-wal2json | 2.7-7 | 2.7-10 | Rebuilt with the Mimus 19.0.2 SDK |
+| pg_duckdb | 1.2.2 | 1.2.3 | PG15–19 with DuckDB 2.0.1. Adds the duckdb foreign server and renames duckdb.json to duckdb.any_json |
+| pg_fts | 1.18.6 | 1.18.7 | PG17–19. No reindex needed when upgrading from 1.18.6 |
+| pg_mooncake | 0.3.4 | 0.3.5 | PGSTY packages for PG15–19 require pg_duckdb 1.2.3 or later and scanner 0.0.6. Mirrors support COPY TO |
+| pgpool | 4.7.3 | 4.7.4 | PGDG, PG15–19. Fixes the pgpool_regclass build on PG19. SQL versions remain pgpool_adm 1.6, pgpool_recovery 1.4 and pgpool_regclass 1.0 |
+| pgq | 3.5.2 | 3.5.3 | PGDG, PG15–19. Sets search_path for security definer functions. Upgrade pgq in each database separately from pgq_node |
+| pljs | 1.0.6 | 1.0.7 | PG15–19. PGDG supplies the DEBs. Packages include installation SQL only, with no update script from 1.0.6 |
+{.wide .expand}
 
 ## 2026-12-13
 
@@ -78,6 +104,22 @@ The local repository now includes Mimus 19.0.2 for Debian 12, Debian 13, and Ubu
 | pgtde-19                  |     19.0-3     |     19.0-5     | pg_tde 2.3.0, separate -core and -core-contrib         |
 | pgtde-19-contrib          |     19.0-3     |     19.0-5     | Fixed PostGIS CVE-2026-144604 and CVE-2026-144605      |
 | timescaledb               |     2.28.3     |     2.28.5     | PG15 TSL only, fixed job scheduling on PG15.20         |
+{.wide .expand}
+
+## 2026-12-11
+
+The old version, 3.7.1, refers to the PGSTY `decoderbufs` package for PG19.
+
+| Name | Old | New | Comment |
+| :--- | :---: | :---: | :--- |
+| decoderbufs | 3.7.1 | 3.8.0.Beta1 | PGDG DEBs for PG15–19 move to 3.8.0~beta1. The control version remains 0.1.0 |
+{.wide .expand}
+
+## 2026-12-10
+
+| Name | Old | New | Comment |
+| :--- | :---: | :---: | :--- |
+| pgvector | 0.8.7 | 1.0.0 | PGDG, PG15–19. Update the vector extension. HNSW iterative scans are on by default. IVFFlat defaults to sqrt(lists) probes |
 {.wide .expand}
 
 ## 2026-12-09
