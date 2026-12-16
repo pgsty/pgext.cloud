@@ -1,57 +1,60 @@
 ---
-title: "CMD: build"
-description: How to setup building infrastructure with pig build subcommand?
+title: "pig build"
+description: "Build RPM and DEB packages for PostgreSQL extensions from source, using the recipes behind the Pigsty repository"
 icon: fa-solid fa-terminal
-weight: 640
+weight: 630
+upstream_link: https://pig.pgsty.com/build/
 ---
 
-> **Active build policy:** Since 2026-11-21, both PGEXT and PIG target PostgreSQL **15–19** (with **15–18** on EL8) and keep **PG18** as the default configuration/tool target. PostgreSQL 19 builds use standard stable repositories without `--beta`.
+`pig build` turns an extension's source into an RPM or DEB package, using the same recipes that
+produce the Pigsty extension repository. You need it when the package you want is not in the
+repository yet: a newer upstream release, a PostgreSQL major or platform the catalog does not cover,
+a patched build, or a package you maintain yourself. If `pig ext avail NAME` already lists a package
+for your platform, install it with [`pig ext add`](/pig/cmd/ext/#ext-add) instead.
 
+Each package goes through three stages: download the source tarball, install its build
+dependencies, and build the RPM or DEB from its recipe. `pig build pkg` runs all three; the stage commands
+`get`, `dep`, and `ext` let you rerun one stage after fixing a problem. Builds run on EL, Debian, and
+Ubuntu. The Rust, pgrx, and Xray client setup commands also work on macOS.
 
-`pig build` downloads sources, installs dependencies, and produces RPM/DEB packages using Pigsty build recipes. Use it on an EL, Debian, or Ubuntu build host. Rust, pgrx, and the Xray client also support their respective macOS workflows.
+## Quick start {#quick-start}
 
-| Command | Description | Notes |
+Use a dedicated build host or VM. Run the commands as a regular user with sudo privileges: PIG calls
+`sudo` to install packages, and builds the packages under your home directory.
+
+```bash
+pig build repo               # replace repos with node, infra, pgsql
+pig build tool               # compilers, packagers, PG dev packages
+pig build spec               # download the build recipes
+pig build pkg citus --pg 18  # fetch, install deps, build for PG 18
+ls ~/ext/pkg/                # results; RPMs may be in arch subdirs
+```
+
+> [!WARNING]
+> `pig build repo` runs [`pig repo set`](/pig/cmd/repo/#repo-set): it moves the host's existing repository
+> definitions to a backup directory before writing new ones. Skip it on a host whose repository
+> configuration you want to keep, and add the PostgreSQL repositories with `pig repo add pgsql -u`
+> instead.
+
+To install what you built, see [Build and install a local package](#build-and-install-a-local-package).
+
+| Command | Purpose | Runs as |
 |:---|:---|:---|
-| `build spec` | Initialize build specification directory | |
-| `build repo` | Initialize required repositories | Requires sudo or root |
-| `build tool` | Initialize build tools | Requires sudo or root |
-| `build rust` | Install Rust toolchain | Current user |
-| `build pgrx` | Install and initialize pgrx | Current user |
-| `build proxy` | Set up Xray clients and servers | Linux: root; macOS client: regular user |
-| `build get` | Download source tarballs | |
-| `build dep` | Install extension build dependencies | Requires sudo or root |
-| `build ext` | Build extension packages | Current user |
-| `build pkg` | Complete pipeline: get, dep, ext | Requires sudo or root |
-{.full-width .wide .expand}
+| `build repo` | Configure the repositories a build needs | sudo |
+| `build tool` | Install compilers, packaging tools, and PostgreSQL development packages | sudo |
+| `build spec` | Download recipes and create the build directories | current user |
+| `build rust` | Install the Rust toolchain | current user |
+| `build pgrx` | Install and initialize pgrx for Rust extensions | current user |
+| `build get` | Download source tarballs | current user |
+| `build dep` | Install a package's build dependencies | sudo |
+| `build ext` | Build packages from downloaded sources | current user |
+| `build pkg` | Run `get`, `dep`, and `ext` for each package | current user, sudo for `dep` |
+| `build proxy` | Set up an Xray proxy for restricted networks | root on Linux, current user on macOS |
+{.wide .expand}
 
-## Quick Start
+## Build Infrastructure {#build-infrastructure}
 
-If the build host needs package repositories, run `pig build repo`. This backs up and replaces existing repository definitions.
-Skip this step if suitable repositories are already configured.
-
-Then install the build tools, download the recipes, and build an extension:
-
-```bash
-pig build tool                  # install build tools and PostgreSQL development packages
-pig build spec                  # download recipes and prepare directories
-pig build pkg citus --pg 18     # download, install dependencies, and build for PG 18
-```
-
-Packages are written under `~/ext/pkg/`; RPM outputs may be in architecture subdirectories.
-
-To run each build stage separately:
-
-```bash
-pig build get citus
-pig build dep citus --pg 18
-pig build ext citus --pg 18
-```
-
-`build pkg` combines these three stages. It does not install the general build tools or download build recipes.
-
-## Build Infrastructure
-
-### Directory Layout
+### Directory Layout {#directory-layout}
 
 ```filetree {title="PIG build directories"}
 - ~/ext/
@@ -73,312 +76,223 @@ pig build ext citus --pg 18
   - BUILD/   {open=false}
 ```
 
-`~/ext/` is the real working directory: `pkg` stores built packages, `src` stores source tarballs, and `log` / `tmp` hold build logs and temporary files. The platform-specific trees link their output and source directories back into it.
+`~/ext/` holds everything a build produces: source tarballs in `src`, packages in `pkg`, and one log
+per build target in `log`. The recipes live in `~/rpmbuild` on EL or `~/debbuild` on Debian and
+Ubuntu, whose `Makefile` defines one target per package. Their `RPMS`/`DEBS` and `SOURCES`
+directories link back into `~/ext`.
 
-**Build output locations:**
+Source tarballs come from the Pigsty repository (`repo.pigsty.io/ext/src/`, or `repo.pigsty.cc`
+with `-m`), not from each upstream project, so the download step does not need access to GitHub or
+other upstream hosts.
 
-- **EL systems**: `~/ext/pkg/`, also accessible through `~/rpmbuild/RPMS/`
-- **Debian systems**: `~/ext/pkg/`, also accessible through `~/debbuild/DEBS/`
+## build spec {#build-spec}
 
-## build spec
-
-Set up build specifications and directory layout.
-
-```bash
-pig build spec                   # initialize ~/ext at the default location
-pig build spec -f                # force re-download of the build spec tarball
-pig build spec -m                # prefer the pigsty.cc China mirror
-```
-
-**What it does:**
-
-1. Downloads the RPM or DEB build specification tarball.
-2. Creates `~/ext/{pkg,src,log,tmp}` and the platform build directory.
-3. Links `RPMS`/`DEBS` and `SOURCES` to `~/ext/pkg` and `~/ext/src`.
-4. Syncs makefiles, specs, and Debian packaging files with incremental `rsync`.
-
-**Working directory:** `~/ext/` stores sources, packages, logs, and temporary files. The platform packaging directory is `~/rpmbuild/` or `~/debbuild/`.
-
-## build repo
-
-Initialize package repositories required for building extensions.
+Download the recipe tarball for this platform and create the directory layout above.
 
 ```bash
-pig build repo                   # equivalent to: pig repo set
-pig build repo -m                # select the bundled China-region mirrors
-pig build repo --beta            # also enable the legacy testing repo module
+pig build spec     # set up ~/ext and ~/rpmbuild or ~/debbuild
+pig build spec -f  # download the recipe tarball again
+pig build spec -m  # download from the pigsty.cc mirror first
 ```
 
-**What it does:** initializes build repositories with `pig repo set`: remove old repositories, add required repositories, and refresh package caches. `--beta/-b` appends the optional `beta` module for upstream testing repositories; PostgreSQL 19 GA uses the regular `pgsql` repositories on EL9/EL10 and Debian/Ubuntu.
+The tarball is kept in `~/ext/` and synced into the recipe directory with `rsync`. A later run reuses
+the downloaded tarball; add `-f` to fetch the current recipes. Syncing overwrites recipe files that
+also exist in the tarball and keeps extra recipe files.
 
-**Options:**
+> [!WARNING]
+> Before using `-f`, check `SOURCES` and `RPMS` or `DEBS` in the build tree. If these are real directories, `-f` removes them and their contents before creating links to `~/ext`. A normal run migrates their contents first.
 
-- `-b|--beta`: additionally enable PostgreSQL beta repository modules
-- `-m|--mirror`: select the bundled `china` repository definitions
+## build repo {#build-repo}
 
-## build tool
-
-Install development tools and compilers.
+Configure the repositories needed to build extensions. This is
+[`pig repo set`](/pig/cmd/repo/#repo-set) with the default `all` module set: back up and remove existing
+definitions, add `node`, `infra`, and `pgsql`, then refresh the package cache.
 
 ```bash
-pig build tool                   # install default toolset
-pig build tool mini              # minimal toolset
-pig build tool full              # full toolset
-pig build rust                   # install Rust separately
+pig build repo         # node + infra + pgsql
+pig build repo -m      # use the China-region mirrors
+pig build repo --beta  # also add the PostgreSQL 20 testing repository
 ```
 
-**Toolsets:**
-
-- **Minimal (`mini`)**: build tools and libraries, with PostgreSQL and PGDG packages removed from the install list.
-- **Default / `full`**: Make, CMake, development libraries, packaging tools, and PostgreSQL build dependencies. EL9/EL10 select PG15–19 server/devel packages, EL8 selects PG15–18 server/devel packages, and Debian/Ubuntu uses `postgresql-all` and `postgresql-server-dev-all`.
-- **`--beta`**: retained as a compatibility flag when upstream beta packages are configured; `mini` still excludes PostgreSQL packages.
-
-## build rust
-
-Install the Rust toolchain required by Rust-based extensions.
-
-```bash
-pig build rust                   # install if Cargo is absent
-pig build rust -y                # force reinstall Rust toolchain
-pig build rust -m                # use China mirror mode and write Cargo mirror config
-```
-
-PIG installs Rust through rustup for the current user, without an interactive prompt. If `~/.cargo/bin/cargo` exists, it skips installation unless `-y` is set. `-m` uses `rsproxy.cn` for rustup and writes Cargo mirror configuration, including when Rust is already installed.
-
-## build pgrx
-
-Install and initialize PGRX, the PostgreSQL extension framework for Rust.
-
-```bash
-pig build pgrx                   # install default version (0.19.3)
-pig build pgrx -v 0.19.3         # install a specific pgrx version
-pig build pgrx --pg 19,18,17     # initialize pgrx for selected PG versions
-pig build pgrx --pg init         # run cargo pgrx init without PG arguments
-```
-
-**Prerequisites:** Rust toolchain and PostgreSQL development headers must be installed first. Default auto-detection covers active PostgreSQL 15–19 installations (`15–18` on EL8); pass `--pg` to target specific majors explicitly.
-
-## build proxy
-
-A matching macOS LaunchAgent generated by the older source without a management comment can
-upgrade without `--replace`. Recognition compares the complete generated plist; a comment alone
-does not grant ownership. Foreign or edited service files require `--replace --yes`. After the
-one-time comment migration, identical execution leaves the service running without a restart.
-This compatibility statement covers the verified old source format, not every released binary.
-
-Set up Xray clients and servers for build environments with restricted internet access.
-The `x` alias is retained. With no arguments, `pig build proxy` installs or verifies Xray only.
-See the [Xray design record](https://pig.pgsty.com/design/xray-client-server/) for the design rationale.
-
-### Client
-
-One command installs Xray if needed, writes the client configuration, starts its service, and checks
-HTTPS through both HTTP and SOCKS. The first listener defaults to **`127.0.0.1:12345`**, with HTTP
-and SOCKS sharing that port. An omitted `--listen` preserves the listener of an existing supported
-client. The protocol is VLESS over RAW/TCP, REALITY, and `xtls-rprx-vision`, with a Chrome fingerprint
-and multiplexing disabled.
-
-```bash
-pig build proxy client 'vless://UUID@proxy.example.com:443?encryption=none&security=reality&type=tcp&flow=xtls-rprx-vision&sni=www.sraoss.co.jp&fp=chrome&pbk=PUBLIC_KEY&sid=SHORT_ID&pqv=VERIFY_KEY'
-pig build proxy client --server proxy.example.com:443 --id UUID --sni www.sraoss.co.jp --public-key PUBLIC_KEY --short-id SHORT_ID --pqv VERIFY_KEY
-pig build proxy client --from ./client.uri
-pig build proxy client --from ./client.uri --listen 127.0.0.1:8888
-pig build proxy client --from ./client.uri --plan
-```
-
-Choose one connection input: a positional URI, direct connection flags, or `--from FILE/-`.
-`client.uri` is simply a text file containing one standard `vless://` URI, with an optional trailing
-newline; its name is arbitrary. `--from -` reads stdin. Do not mix input forms. `--pqv` supplies
-ML-DSA-65 verification when enabled on the server. Unsupported transports, duplicate URI parameters,
-and ambiguous inputs are rejected before setup.
-
-On **Linux**, run setup as root or with `sudo`, with systemd running and a repository providing the
-Pigsty `xray` package configured first, for example `sudo pig repo add infra -u`. Setup uses
-`/etc/xray.json` with mode 0640 and ownership `root:xray`, the `xray` service account, and a PIG-owned
-systemd drop-in. On **macOS**, run as your regular user with Homebrew available. Setup uses
-`~/.config/xray/pig-proxy.json` with mode 0600 and its own `com.pigsty.xray-proxy` LaunchAgent.
-
-For an existing server, pass its connection URI directly to client setup:
-
-```bash
-# Linux client: the remote command only reads and exports the existing server connection.
-ssh root@proxy.example.com 'pig build proxy server --host proxy.example.com --export-only --export -' | sudo pig build proxy client --from -
-# macOS client: omit sudo.
-ssh root@proxy.example.com 'pig build proxy server --host proxy.example.com --export-only --export -' | pig build proxy client --from -
-```
-
-Repeated setup reuses matching configuration and service state. To replace a different client configuration, use `--replace --yes`. Use `--plan` to preview the operation.
-
-After setup, PIG requests `https://www.google.com/generate_204` through both HTTP and SOCKS and requires HTTP 204. If the checks fail, PIG restores the previous configuration and service state. Any installed package remains.
-
-The generated shell file defines `po`, `px`, and `pck`. To enable proxy variables in the calling shell:
-
-```bash
-# Linux
-source /etc/profile.d/proxy.sh
-po
-# macOS
-source ~/.config/xray/proxy.sh
-po
-```
-
-### Server
-
-Server setup supports Linux with the same package, root, and systemd requirements. Require the
-advertised public `--host` and REALITY camouflage `--target host:port`. The first direct listener
-defaults to `0.0.0.0:443`; `--port` changes the advertised public port and first direct listener.
-`--listen` sets an independent bind endpoint. The target must support TLS 1.3 and HTTP/2.
-
-```bash
-# Direct public listener; explicitly export a protected client URI file.
-sudo pig build proxy server --host proxy.example.com --target www.sraoss.co.jp:443 --export ./client.uri
-# Backend behind an already configured trusted PROXY-protocol ingress: 127.0.0.1:9443.
-sudo pig build proxy server --host proxy.example.com --target www.sraoss.co.jp:443 --proxy-protocol --export ./client.uri
-# Read an existing supported server and print its connection without changing the deployment.
-sudo pig build proxy server --host proxy.example.com --export-only --export -
-```
-
-First setup generates a UUID, X25519 key pair, short ID, and ML-DSA-65 seed and verification key. SNI defaults to the `--target` hostname. Repeated setup preserves these credentials. If you omit `--listen`, it also preserves the listener; specify `--listen` to change it. Matching configuration does not restart the service. Conflicting targets or unsupported existing configurations produce an error.
-
-Connection export options:
-
-| Option | Purpose |
+| Option | Description |
 |:---|:---|
-| `--export FILE` | Write a client URI with mode `0600`; identical content can be exported again, but different content is not overwritten |
-| `--export -` | Print the complete client URI on stdout and diagnostics on stderr |
-| `--export-only` | Read and export existing configuration without changing files or services; requires `--export` |
-| `--plan` | Preview setup |
+| `-b`, `--beta` | Add the `beta` module for PostgreSQL 20 testing packages |
+| `-m`, `--mirror` | Use the bundled `china` repository definitions |
+{.wide .expand}
 
-Export requires text output. The URI contains client credentials, so pass it through a file or stdin. It does not contain the server's private key or seed. When exporting an existing server, `--host` and `--port` specify the public endpoint the client reaches, not the backend listener.
+Module names given as arguments replace the default set. `--beta` selects the PGDG testing repository for PostgreSQL 20. Installing or building for 20 requires published packages for your platform. The repository definition exists on EL 9/10,
+Debian 12/13, and Ubuntu 22.04/24.04/26.04. On `el8`, PGDG publishes neither PostgreSQL 19 nor 20,
+so builds there cover PostgreSQL 15–18.
 
-After setup, test connectivity from a real client. Open the required firewall or cloud security-group rules. `--proxy-protocol` requires an existing trusted frontend and a loopback listener. PIG does not stop another service that occupies the port or remove an existing V2Ray installation.
+## build tool {#build-tool}
 
-### Historical VMess form
-
-The historical positional grammar keeps its V2Ray/VMess behavior and first client port 12345:
-
-```bash
-pig build proxy user@host:8080
-pig build proxy user@host:8080 127.0.0.1:1080
-```
-
-This Linux compatibility path still needs a repository providing `vray`, writes `/etc/v2ray.json`
-and `/etc/profile.d/proxy.sh`, and restarts `v2ray`. It requires root or `sudo`; a failed HTTPS check
-returns nonzero. The remote user ID is a credential and is redacted from ordinary results.
-
-## build get
-
-Download extension source tarballs.
+Install the compilers, libraries, and packaging tools used by the recipes.
 
 ```bash
-pig build get citus              # single extension
-pig build get citus pgvector     # multiple extensions
-pig build get pdu pgdog          # use built-in source aliases
-pig build get citus -f           # re-download even if the file already exists
-pig build get citus -m           # prefer the pigsty.cc China mirror
+pig build tool         # full toolset (same as: pig build tool full)
+pig build tool mini    # toolset without PostgreSQL packages
+pig build tool --beta  # request testing packages for PostgreSQL 20 on supported targets
 ```
 
-Arguments to `pig build get` are extension names, package names, or source filenames. Unknown names are treated as source filenames. It does not expand `all` or `std` into built-in package sets; list the target package names explicitly for batch downloads.
+The full toolset includes Make, CMake, Ninja, common development libraries, `rpmdevtools` or
+`debhelper`/`devscripts`, and PostgreSQL server and development packages for every major the OS
+supports: `postgresqlN-server` and `postgresqlN-devel` on EL, `postgresql-all` and
+`postgresql-server-dev-all` on Debian and Ubuntu. `mini` leaves out the PostgreSQL and PGDG
+packages. Install the Rust toolchain separately with `pig build rust`.
 
-Some source packages do not map directly to extension names, so `pig build get` includes special aliases for direct source downloads.
+## build rust {#build-rust}
+
+Install the Rust toolchain for the current user. Rust-based extensions, such as those built with
+pgrx, need it.
 
 ```bash
-pig build get pdu                # download pdu-3.0.25.12.tar.gz
-pig build get pgdog              # download pgdog-0.1.32.tar.gz
-pig build get pgedge             # download both PostgreSQL and spock sources
-pig build get onesparse          # download onesparse, graphblas, and lagraph
+pig build rust     # install with rustup if ~/.cargo/bin/cargo is absent
+pig build rust -y  # reinstall even if Cargo exists
+pig build rust -m  # use the rsproxy.cn mirror and write a Cargo mirror config
 ```
 
-Common special source aliases include: `babelfish`, `agensgraph`, `orioledb`, `cloudberry`, `pgedge`, `pdu`, `pgdog`, `rdkit`, `onesparse`, and `libpgfeutils`.
+PIG runs the rustup installer without prompting. `-m` also writes the Cargo mirror configuration
+when Rust is already installed.
 
-## build dep
+## build pgrx {#build-pgrx}
 
-Install dependencies required to build extensions.
+Install [pgrx](https://github.com/pgcentralfoundation/pgrx), the Rust framework for PostgreSQL
+extensions, and initialize it against the local PostgreSQL installations.
 
 ```bash
-pig build dep citus              # single extension
-pig build dep citus pgvector     # multiple extensions
-pig build dep citus --pg 17,16   # for selected PG versions
+pig build pgrx                # pinned version; init detected majors
+pig build pgrx -v 0.16.1      # install the pgrx version a recipe requires
+pig build pgrx --pg 19,18,17  # init only these majors
+pig build pgrx --pg init      # run cargo pgrx init without arguments
+pig build pgrx -b             # also init PostgreSQL 20 beta when present
 ```
 
-**Options:**
+Install Rust and the PostgreSQL development packages first. PIG installs `cargo-pgrx` with
+`cargo install --locked`, then runs `cargo pgrx init` with the `pg_config` of each selected major.
+Without `--pg`, it uses the installed majors that the OS supports. On Linux, each major given with
+`--pg` must have its `pg_config` installed.
 
-- `--pg`: specify one or more PostgreSQL major versions. If omitted, pig infers versions from extension metadata or local PostgreSQL installations.
+## build get {#build-get}
 
-For a list such as `--pg 17,16`, version-specific dependency names are expanded for every
-selected major version and duplicates are removed before installation. The same dependency
-step is used by `build pkg`.
-
-## build ext
-
-Compile extensions and create installation packages.
-
-For `build ext` and `build pkg`, omitting `--pg` retains version selection from extension
-metadata and platform exceptions; Debian/Ubuntu also consider locally installed PG versions.
-Package-matrix gaps do not remove build targets. An explicit `--pg` selects the requested versions.
-Debian/Ubuntu builds preserve the inherited `PATH` order and append the current user's
-`~/.cargo/bin` when that directory exists, so an explicitly selected toolchain keeps precedence.
-
-Debug packages are enabled by default. Compiled RPM builds normally add `debuginfo` and
-`debugsource` packages, while Debhelper-based builds normally add a `dbgsym` package. Pure SQL,
-architecture-independent, or recipe-specific builds may have no debug payload to split. A package
-recipe can also make a narrower explicit choice; PIG does not rewrite spec files or `debian/rules`.
+Download source tarballs into `~/ext/src`. Existing files are skipped unless you add `-f`.
 
 ```bash
-pig build ext citus              # build one extension
-pig build ext citus pgvector     # build multiple extensions
-pig build ext citus --pg 17      # build for a selected PG version
-pig build ext citus --nodbg      # explicitly omit automatic debug packages
+pig build get citus           # one extension
+pig build get citus pgvector  # several extensions
+pig build get citus -f        # download again
+pig build get citus -m        # try the pigsty.cc mirror first
 ```
 
-**Options:**
+Arguments are extension names, package names, or source file names; an unknown name is treated as a
+file name. There is no `all` shortcut: list each package you want.
 
-- `--pg`: specify one or more PostgreSQL major versions.
-- `--nodbg`: disable automatic `debuginfo` / `debugsource` packages on RPM builds and `dbgsym`
-  packages on DEB builds.
+Some recipes need sources that do not map to a single extension name. These aliases download them:
+`babelfish`, `agensgraph`, `orioledb`, `cloudberry`, `pgedge`, `pdu`, `pgdog`, `rdkit`, `onesparse`,
+and `libpgfeutils`. For example, `pgedge` downloads both the PostgreSQL and Spock sources.
 
-## build pkg
+### PGTDE and versioned kernel recipes {#versioned-kernels}
 
-Download sources, install dependencies, then build each requested package. A source-download failure stops that package. A dependency-install failure produces a warning and the build still runs, because the dependencies may already be present.
+`pig build pkg pgtde --pg 19` fetches the files listed in the PG 19 checksum manifest, prepares the PGTDE dependencies and runs `make pgtde-19`. Use `--pg 18` for the PG 18 recipe. With no selector, PGTDE builds 19 on platforms that supply PG 19 packages and 18 on EL 8. The extension spelling `pg_tde` selects the same kernel build.
+
+To build both, run `pig build pkg pgtde-18 pgtde-19`. To fetch only the PG 19 sources, use `pig build get pgtde-19`. Each versioned kernel goal takes one major. IvorySQL supports 15–19 and defaults to 19 (6.0), including on EL 8. pgEdge (15–19) and OrioleDB (16–18) default to 18. Babelfish (17–19, with an alpha build for 19) defaults to 17. Source downloads, build dependencies and Make all use that same major. For other standalone Make goals, omit `--pg` and use the recipe's own target name.
+
+### OpenHalo kernel {#openhalo}
+
+`openhalo-19` builds the OpenHalo kernel together with its bundled `aux_mysql` extension. The names
+`openhalo`, `openhalodb`, `openhalo19`, `openhalodb-19`, and `aux_mysql` select the same recipe.
+OpenHalo builds only for PostgreSQL 19: omit `--pg` or pass `--pg 19`.
 
 ```bash
-pig build pkg citus              # build one extension
-pig build pkg citus pgvector     # build multiple extensions
-pig build pkg citus --pg 17,16   # build for multiple PG versions
-pig build pkg citus --nodbg      # explicitly omit automatic debug packages
-pig build pkg citus -m           # prefer the pigsty.cc China mirror for sources
+pig build pkg openhalo-19  # build from source
+pig install openhalo-19    # or install the published package
 ```
 
-**Options:**
+## build dep {#build-dep}
 
-- `--pg`: specify one or more PostgreSQL major versions.
-- `--nodbg`: disable automatic `debuginfo` / `debugsource` packages on RPM builds and `dbgsym`
-  packages on DEB builds.
-- `-m|--mirror`: prefer the `pigsty.cc` mirror when downloading source files.
+Install the build dependencies declared by a package's recipe: the `.spec` file on EL, or
+`debian/control.in` on Debian and Ubuntu, falling back to `debian/control`.
 
-## Common Workflows
+```bash
+pig build dep citus             # one extension
+pig build dep citus pgvector    # several extensions
+pig build dep citus --pg 19,18  # dependencies for these PostgreSQL majors
+```
 
-### Build and install a local package
+| Option | Description |
+|:---|:---|
+| `--pg` | Comma-separated PostgreSQL majors; each must be supported on this OS |
+{.wide .expand}
 
-After preparing the environment in Quick Start, build for the target PostgreSQL version:
+On EL, without `--pg`, PIG reads the catalog's ordered `rpm_pg` list and prefers the first installable major for the OS. Recipes without a catalog version can supply `pgmajorversion` in the spec. On Debian and Ubuntu, dependencies containing `PGVERSION` use installed, compatible majors when they overlap the declared targets, otherwise the declared compatible majors.
+
+## build ext {#build-ext}
+
+For a catalog extension on EL, PIG runs `rpmbuild -ba` with its spec for each selected PostgreSQL major. On Debian and Ubuntu it runs `make` in the package's recipe directory under `~/debbuild`. Standalone Makefile targets run in `~/rpmbuild` or `~/debbuild`. Build logs go to `~/ext/log/`.
+
+```bash
+pig build ext citus           # one extension
+pig build ext citus pgvector  # several extensions
+pig build ext citus --pg 18   # build for PostgreSQL 18 only
+pig build ext citus --nodbg   # skip debug packages
+```
+
+| Option | Description |
+|:---|:---|
+| `--pg` | Comma-separated PostgreSQL majors to build |
+| `--nodbg` | Do not produce debug packages |
+{.wide .expand}
+
+For catalog extensions without `--pg`, the target majors come from the extension's catalog metadata, limited to the majors
+the OS supports. On Debian and Ubuntu, when PIG detects local majors, it intersects them with the catalog targets. If no
+major remains, the build fails instead of producing nothing. On Debian and Ubuntu, an explicit
+`--pg` is passed to the recipe as `PG_VERSIONS`.
+
+Debug packages are built by default: `debuginfo` and `debugsource` RPMs, or a `dbgsym` DEB, when the
+build has compiled code to split. `--nodbg` turns them off. A recipe may make its own narrower
+choice; PIG does not rewrite spec files or `debian/rules`. The
+[design record](https://pig.pgsty.com/design/debug-packages-by-default/) explains why debug packages are the default.
+
+## build pkg {#build-pkg}
+
+Run the whole pipeline for each package: download the source, install dependencies, and build.
+
+```bash
+pig build pkg citus             # one extension
+pig build pkg citus pgvector    # several extensions
+pig build pkg citus --pg 19,18  # build for two PostgreSQL majors
+pig build pkg citus --nodbg     # skip debug packages
+pig build pkg citus -m          # download sources from the pigsty.cc mirror first
+```
+
+| Option | Description |
+|:---|:---|
+| `--pg` | Comma-separated PostgreSQL majors to build |
+| `--nodbg` | Do not produce debug packages |
+| `-m`, `--mirror` | Download sources from the `pigsty.cc` mirror first |
+{.wide .expand}
+
+A failed source download stops that package. A failed dependency installation only prints a
+warning and the build continues, since the dependencies may already be present. `build pkg` does not
+install the general toolset or download recipes; run `build tool` and `build spec` first.
+
+## Common Workflows {#common-workflows}
+
+### Build and install a local package {#build-and-install-a-local-package}
 
 ```bash
 pig build pkg pg_partman --pg 18
 find ~/ext/pkg -type f -name '*partman*'
 ```
 
-Select the package that matches the target PostgreSQL version and architecture, then install it with the system package manager. Replace these placeholder paths with the actual package path:
+Pick the file that matches the target PostgreSQL major and architecture, then install it by path.
+`pig ext add` installs from repositories, so it would not pick up your local build.
 
 ```bash
-sudo dnf install /absolute/path/to/package.rpm   # EL
-sudo apt install /absolute/path/to/package.deb   # Debian / Ubuntu
+sudo dnf install /absolute/path/to/package.rpm  # EL
+sudo apt install /absolute/path/to/package.deb  # Debian / Ubuntu
 ```
 
-`pig ext add NAME` installs from configured repositories. Use a file path as shown above to install the package you just built.
-
-### Build a Rust extension
-
-In a prepared build environment, install Rust and the pgrx version required by the recipe for the current user:
+### Build a Rust extension {#build-a-rust-extension}
 
 ```bash
 pig build rust
@@ -386,37 +300,145 @@ pig build pgrx --pg 18
 pig build pkg pgmq --pg 18
 ```
 
-Add `-m` to `build rust` to use China mirrors. If the recipe requires a specific pgrx version, run `pig build pgrx -v VERSION --pg 18`. Install the local package as described above.
+If the recipe pins a pgrx version, install that one with `pig build pgrx -v VERSION --pg 18`.
 
-### Build for multiple PostgreSQL versions
+### Build for multiple PostgreSQL versions {#build-for-multiple-postgresql-versions}
 
 ```bash
 pig build pkg citus --pg 15,16,17
 ```
 
-PIG produces packages for each major version. Each version needs matching development packages and recipe support.
+EL builds each selected major separately. On Debian and Ubuntu one recipe invocation handles the selected majors. The recipe determines the packages produced and requires development files for its target versions.
 
-### Build for PostgreSQL 19
-
-On EL9/EL10 or Debian/Ubuntu with stable repositories configured:
+### Build for PostgreSQL 19 {#build-for-postgresql-19}
 
 ```bash
 pig build repo
 pig build tool
-pig build pgrx --pg 19           # only for Rust/pgrx extensions
+pig build pgrx --pg 19  # only for Rust/pgrx extensions
 pig build pkg EXTENSION --pg 19
 ```
 
-Replace `EXTENSION` with a recipe that supports PG19. PG18 remains the default configuration target; PG19 is unavailable on EL8, and PG14 has left the active build lifecycle.
+Use EL 9/10, Debian 12/13, or Ubuntu 22.04/24.04/26.04 for PostgreSQL 19. Once PGDG publishes PostgreSQL 20 packages for
+your platform, request them with `--beta` on `build repo` and
+`build tool`. For pgrx extensions, initialize pgrx with `--beta` as well, then pass `--pg 20` to `build pkg`.
 
-## Troubleshooting
+## Troubleshooting {#troubleshooting}
 
 | Problem | Action |
 |:---|:---|
-| Missing build tools | Run `pig build tool`; install any additional compiler required by the recipe |
-| Missing extension dependencies | Run `pig build dep NAME --pg MAJOR`; check the reported packages and repositories |
-| PostgreSQL headers not found | Run `pig ext add pg18-devel`, then select the matching target with `--pg 18` |
-| Wrong pgrx version | Run `pig build pgrx -v VERSION --pg MAJOR` with the version required by the recipe |
-| Stale source archive | Run `pig build get NAME -f`; first check that the catalog's source version matches the recipe |
+| Missing build tools | Run `pig build tool`; install any extra compiler the recipe needs |
+| Missing extension dependencies | Run `pig build dep NAME --pg MAJOR` and check which packages or repositories are missing |
+| PostgreSQL headers not found | Run `pig ext add pg18-devel`, then build with `--pg 18` |
+| Wrong pgrx version | Run `pig build pgrx -v VERSION --pg MAJOR` with the version the recipe requires |
+| Stale source tarball | Run `pig build get NAME -f`, after checking that the catalog's source version matches the recipe |
+| Stale recipes | Run `pig build spec -f` |
+{.wide .expand}
 
-Build logs are in `~/ext/log/`. Build time depends on the recipe, CPU, memory, parallelism, and caches. PostGIS, pg_duckdb, and Rust extensions usually need more resources.
+Build logs are in `~/ext/log/`. PostGIS, pg_duckdb, and Rust extensions need noticeably more CPU,
+memory, and time than most extensions.
+
+## build proxy {#build-proxy}
+
+Some builds fetch more than the source tarball, such as Rust crates or Go modules from upstream
+hosts. On a build host whose network blocks or throttles those hosts, `pig build proxy` sets up an
+[Xray](https://github.com/XTLS/Xray-core) proxy client, and can also set up the server it connects
+to. Run without arguments, it only installs or verifies Xray. The alias is `pig build x`.
+
+```bash
+sudo pig build proxy client --from ./client.uri  # use an existing server
+source /etc/profile.d/proxy.sh && po             # proxy this shell
+```
+
+The [Xray design record](https://pig.pgsty.com/design/xray-client-server/) explains the protocol choices.
+
+### Client {#client}
+
+The client command installs Xray when needed, writes its configuration, starts the service, and
+checks HTTPS access through both HTTP and SOCKS. Both listen on one local port, `127.0.0.1:12345`
+by default. The connection uses VLESS with REALITY and `xtls-rprx-vision`.
+
+```bash
+pig build proxy client 'vless://UUID@proxy.example.com:443?encryption=none&security=reality&type=tcp&flow=xtls-rprx-vision&sni=www.sraoss.co.jp&fp=chrome&pbk=PUBLIC_KEY&sid=SHORT_ID&pqv=VERIFY_KEY'
+pig build proxy client --server proxy.example.com:443 --id UUID --sni www.sraoss.co.jp --public-key PUBLIC_KEY --short-id SHORT_ID --pqv VERIFY_KEY
+pig build proxy client --from ./client.uri                          # URI from a file
+pig build proxy client --from ./client.uri --listen 127.0.0.1:8888  # other local port
+pig build proxy client --from ./client.uri --plan                   # preview only
+```
+
+Give the connection in one way only: a `vless://` URI argument, the connection flags, or
+`--from FILE` (`--from -` reads stdin). A URI file holds a single `vless://` line. `--pqv` is the
+ML-DSA-65 verification key, needed when the server enables it.
+
+| Platform | Requirements | Files |
+|:---|:---|:---|
+| Linux | root or `sudo`, systemd, and a repository that provides the `xray` package, such as `sudo pig repo add infra -u` | `/etc/xray.json`, `/etc/profile.d/proxy.sh` |
+| macOS | Regular user with Homebrew | `~/.config/xray/pig-proxy.json`, `~/.config/xray/proxy.sh`, LaunchAgent `com.pigsty.xray-proxy` |
+{.wide .expand}
+
+The check requests `https://www.google.com/generate_204` through both protocols. If it fails, PIG
+restores the previous configuration and service state; an Xray package it installed stays.
+Running the command again with the same settings changes nothing, and without `--listen` it keeps
+the existing listener. To replace a different client configuration, add `--replace --yes`.
+
+The generated shell file defines three aliases: `po` sets the proxy environment variables, `px`
+clears them, and `pck` tests access.
+
+```bash
+source /etc/profile.d/proxy.sh  # Linux
+source ~/.config/xray/proxy.sh  # macOS
+po                              # enable the proxy in this shell
+```
+
+To connect to a server you already run, export its connection on the server and pipe it in:
+
+```bash
+ssh root@proxy.example.com 'pig build proxy server --host proxy.example.com --export-only --export -' | sudo pig build proxy client --from -
+```
+
+On macOS, drop `sudo`. `--export-only` reads the existing server configuration without changing it.
+
+### Server {#server}
+
+The server runs on Linux, with the same root, systemd, and package requirements as the client. It
+needs the public address clients use (`--host`) and a REALITY camouflage target (`--target
+host:port`) that supports TLS 1.3 and HTTP/2.
+
+```bash
+# Listen directly on 0.0.0.0:443 and write the client URI to a file
+sudo pig build proxy server --host proxy.example.com --target www.sraoss.co.jp:443 --export ./client.uri
+# Listen on 127.0.0.1:9443 behind an existing ingress that sends the PROXY protocol
+sudo pig build proxy server --host proxy.example.com --target www.sraoss.co.jp:443 --proxy-protocol --export ./client.uri
+# Print the connection of an existing server without changing it
+sudo pig build proxy server --host proxy.example.com --export-only --export -
+```
+
+The first setup generates the client UUID, REALITY key pair, short ID, and ML-DSA-65 keys; SNI
+defaults to the target's host name. Later runs keep these credentials and the listener, so existing
+clients keep working; pass `--listen` to change the listener. `--port` sets the public port clients
+connect to, which is also the direct listener's port.
+
+| Option | Purpose |
+|:---|:---|
+| `--export FILE` | Write the client URI to a file with mode `0600`; if the file exists with different content, the command fails and leaves it unchanged |
+| `--export -` | Print the client URI on stdout |
+| `--export-only` | Export the existing configuration without changing files or services; requires `--export` |
+| `--plan` | Preview the setup |
+{.wide .expand}
+
+The exported URI contains client credentials, but not the server's private key. Export works only
+with text output. After setup, open the port in the firewall or cloud security group and test from a
+real client. PIG does not stop another service that holds the port, and does not remove an existing
+V2Ray installation.
+
+### Historical VMess form {#historical-vmess-form}
+
+The older form `pig build proxy ID@HOST:PORT [LOCAL]` still configures a V2Ray VMess client on Linux,
+listening on `127.0.0.1:12345` unless you give `LOCAL`. It needs root and a repository that provides
+the `vray` package, and writes `/etc/v2ray.json` and `/etc/profile.d/proxy.sh`. Use `client` for new
+setups.
+
+```bash
+pig build proxy user@host:8080
+pig build proxy user@host:8080 127.0.0.1:1080
+```

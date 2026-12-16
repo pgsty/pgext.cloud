@@ -1,14 +1,29 @@
 ---
 title: PIG 变更记录
-description: pig 发布说明与变更记录
+description: PIG 各版本的变更、升级说明与发布文件校验和
 weight: 100
 breadcrumb: false
+annotation: true
+upstream_link: https://pig.pgsty.com/zh/release/
+upstream_name: "PIG 发布注记"
+upstream_copyright: "冯若航 (Vonng) @ PGSTY"
+upstream_license: CC-BY-4.0
+upstream_notice: https://github.com/pgsty/pig.pgsty.com/blob/83f41aca0b09a46a8f41f6c22763770d5165700d/LICENSE
+upstream_ref: 83f41ac
+upstream_modified: true
 ---
 
-以下记录 [v1.10.4](#v1104) 及历史版本的变更。
+PIG [v{{< param pig_version >}}](#v1141) 于 2026 年 12 月 16 日发布。升级前请[核对恢复目标](#v1141-recovery)。从 v1.11.0 升级时，请先阅读[仓库、扩展目录和 CMDB 迁移步骤](#v1120-upgrade)。
 
 |       版本        |     日期     | 摘要                                              |                                                     GitHub |
 |:---------------:|:----------:|-------------------------------------------------|-----------------------------------------------------------:|
+| [v1.14.1](#v1141) | 2026-12-16 | 恢复目标校验、清单键类型比较、部署预览，新增 `pg_pinecone`，共 637 条目录记录。 | [v1.14.1](https://github.com/pgsty/pig/releases/tag/v1.14.1) |
+| [v1.14.0](#v1140) | 2026-12-14 | 新增五个 Pigsty 模块的 59 条命令，支持查看部署进度和核验服务，目录增至 636 条。 | [v1.14.0](https://github.com/pgsty/pig/releases/tag/v1.14.0) |
+| [v1.13.0](#v1130) | 2026-12-11 | 支持 Mimus 19 软件包和实例，修复清单继承校验，本机 SSH 改用 P-384 密钥。 | [v1.13.0](https://github.com/pgsty/pig/releases/tag/v1.13.0) |
+| [v1.12.2](#v1122) | 2026-12-09 | 支持 PG 19 的 Citus 配置和 EL 8 上的 IvorySQL 19，更新七个扩展的版本。 | [v1.12.2](https://github.com/pgsty/pig/releases/tag/v1.12.2) |
+| [v1.12.1](#v1121) | 2026-12-08 | 更新 30 个扩展的版本，补齐 PG 19 的 26 个缺包组合。 | [v1.12.1](https://github.com/pgsty/pig/releases/tag/v1.12.1) |
+| [v1.12.0](#v1120) | 2026-12-06 | PG 19 进入常规支持，在线仓库按发布方验签，具名删源须确认，提供 CMDB 迁移步骤，目录增至 632 条。 | [v1.12.0](https://github.com/pgsty/pig/releases/tag/v1.12.0) |
+| [v1.11.0](#v1110) | 2026-11-12 | 对齐 Pigsty 4.6.0，支持按名称查找配置模板，保护核心软件包免遭误删，目录共 625 条。 | [v1.11.0](https://github.com/pgsty/pig/releases/tag/v1.11.0) |
 | [v1.10.4](#v1104) | 2026-11-06 | 新增七个目录条目，刷新包元数据，修复目标版本别名解析，目录增至 626 个条目。 | [v1.10.4](https://github.com/pgsty/pig/releases/tag/v1.10.4) |
 | [v1.10.3](#v1103) | 2026-10-29 | 新增四个扩展，刷新目录元数据，620 个目录条目 | [v1.10.3](https://github.com/pgsty/pig/releases/tag/v1.10.3) |
 | [v1.10.2](#v1102) | 2026-10-24 | 新增 pg_nanotime，更新扩展版本与包信息，616 个目录条目 | [v1.10.2](https://github.com/pgsty/pig/releases/tag/v1.10.2) |
@@ -38,19 +53,19 @@ breadcrumb: false
 | [v0.9.0](#v090) | 2025-12-28 | 重命名 sty deploy 并扩展 sty conf 参数 | [v0.9.0](https://github.com/pgsty/pig/releases/tag/v0.9.0) |
 | [v0.8.1](https://pig.pgsty.com/zh/release/pig-0.8.1/) | 2025-12-27 | 将 llvmjit 恢复到 pgsql-full 别名 | [v0.8.1](https://github.com/pgsty/pig/releases/tag/v0.8.1) |
 | [v0.8.0](#v080) | 2025-12-26 | 440 extensions，移除 sysupdate 仓库                  | [v0.8.0](https://github.com/pgsty/pig/releases/tag/v0.8.0) |
-| [v0.7.5](#v075) | 2025-12-12 | 常规扩展更新，使用修复后的阿里云镜像                              | [v0.7.5](https://github.com/pgsty/pig/releases/tag/v0.7.5) |
+| [v0.7.5](#v075) | 2025-12-15 | 常规扩展更新，使用修复后的阿里云镜像                              | [v0.7.5](https://github.com/pgsty/pig/releases/tag/v0.7.5) |
 | [v0.7.4](#v074) | 2025-12-01 | 更新 ivory/pgtde 内核与 pgdg extras 仓库               | [v0.7.4](https://github.com/pgsty/pig/releases/tag/v0.7.4) |
-| [v0.7.3](#v073) | 2025-11-24 | 修复 el10 & debian13 仓库配置                         | [v0.7.3](https://github.com/pgsty/pig/releases/tag/v0.7.3) |
+| [v0.7.3](#v073) | 2025-11-25 | 修复 el10 & debian13 仓库配置                         | [v0.7.3](https://github.com/pgsty/pig/releases/tag/v0.7.3) |
 | [v0.7.2](#v072) | 2025-11-20 | 437 个扩展，修复 pig build 的一些问题                      | [v0.7.2](https://github.com/pgsty/pig/releases/tag/v0.7.2) |
 | [v0.7.1](#v071) | 2025-11-10 | 新网站，改进容器内的使用体验                                  | [v0.7.1](https://github.com/pgsty/pig/releases/tag/v0.7.1) |
-| [v0.7.0](#v070) | 2025-11-05 | 强化 build 能力，大批量包更新                              | [v0.7.0](https://github.com/pgsty/pig/releases/tag/v0.7.0) |
+| [v0.7.0](#v070) | 2025-11-07 | 强化 build 能力，大批量包更新                              | [v0.7.0](https://github.com/pgsty/pig/releases/tag/v0.7.0) |
 | [v0.6.2](#v062) | 2025-10-03 | 正式提供 PG 18 支持                                   | [v0.6.2](https://github.com/pgsty/pig/releases/tag/v0.6.2) |
 | [v0.6.1](#v061) | 2025-08-14 | CI/CD, el10 存根，PGDG 中国镜像                        | [v0.6.1](https://github.com/pgsty/pig/releases/tag/v0.6.1) |
 | [v0.6.0](#v060) | 2025-07-17 | 423 个扩展，percona pg_tde，mcp 工具箱                  | [v0.6.0](https://github.com/pgsty/pig/releases/tag/v0.6.0) |
 | [v0.5.0](#v050) | 2025-06-30 | 422 个扩展，新的扩展目录                                  | [v0.5.0](https://github.com/pgsty/pig/releases/tag/v0.5.0) |
 | [v0.4.2](#v042) | 2025-05-27 | 421 个扩展，halo 和 oriole deb                       | [v0.4.2](https://github.com/pgsty/pig/releases/tag/v0.4.2) |
 | [v0.4.1](#v041) | 2025-05-07 | 414 个扩展，pg18 别名支持                               | [v0.4.1](https://github.com/pgsty/pig/releases/tag/v0.4.1) |
-| [v0.4.0](#v040) | 2025-05-01 | do 和 pt 子命令，halo 和 orioledb                     | [v0.4.0](https://github.com/pgsty/pig/releases/tag/v0.4.0) |
+| [v0.4.0](#v040) | 2025-04-27 | do 和 pt 子命令，halo 和 orioledb                     | [v0.4.0](https://github.com/pgsty/pig/releases/tag/v0.4.0) |
 | [v0.3.4](#v034) | 2025-04-05 | 常规更新                                            | [v0.3.4](https://github.com/pgsty/pig/releases/tag/v0.3.4) |
 | [v0.3.3](#v033) | 2025-03-25 | 别名、仓库、依赖                                        | [v0.3.3](https://github.com/pgsty/pig/releases/tag/v0.3.3) |
 | [v0.3.2](#v032) | 2025-03-21 | 新扩展                                             | [v0.3.2](https://github.com/pgsty/pig/releases/tag/v0.3.2) |
@@ -65,6 +80,597 @@ breadcrumb: false
 | [v0.1.0](#v010) | 2024-12-29 | repo、ext、sty 和自更新                               | [v0.1.0](https://github.com/pgsty/pig/releases/tag/v0.1.0) |
 | [v0.0.1](#v001) | 2024-12-23 | 创世发布                                            | [v0.0.1](https://github.com/pgsty/pig/releases/tag/v0.0.1) |
 {.wide .expand}
+
+--------
+
+## v1.14.1
+
+PIG v1.14.1 在恢复前拦截有歧义的事务 ID，修复了清单比较漏报变更的问题，并让脚本能直接读取 Pigsty 下载包的版本、来源和本地路径。[查看自 v1.14.0 以来的变更](https://github.com/pgsty/pig/compare/v1.14.0...v1.14.1)
+
+### 核对恢复目标 {#v1141-recovery}
+
+[`pig pb restore`](/zh/pig/cmd/pb/#pb-restore) 和 [`pig pitr`](/zh/pig/cmd/pitr/#recovery-target) 的 `--xid` 只接受 `1` 到 `4294967295` 之间的十进制事务 ID，且不能带前导零。PostgreSQL 可能把 `02000` 当作八进制数，回放到事务 **1024** 就停止。要恢复到事务 **2000**，请写 `--xid 2000`。
+
+请检查恢复脚本是否会给事务 ID 补零，执行前重新核对计划。过去如果用过补零的 ID，请核对恢复日志和恢复出的数据，确认回放实际停在哪里。PIG 现在也会报告写入 PITR 操作指引时遇到的错误。
+
+### 检查清单变更 {#v1141-inventory}
+
+- [`pig inv diff`](/zh/pig/cmd/inventory/#inv-diff) 能识别 YAML 键的类型变化，包括列表内的映射。把整数键 `6379` 改为字符串键 `"6379"`，现在会显示差异。
+- 命令行补全从本地 YAML 中选取无歧义的路径。若两个键写法相同，请编辑上一级映射。显式传入空选择器时，命令以退出码 2 结束。
+- `pig inv edit`、`pig inv cmdb dump` 和 `pig sty conf` 在替换文件前会再次检查目标。如果其他进程已修改文件，请先核对最新内容再重试。命令元数据将 `cmdb dump` 归为写操作。
+
+### 预览部署与核对下载包 {#v1141-sty}
+
+[模块命令](/zh/pig/cmd/ops/)和服务检查会纳入与 `all` 并列声明的组。[`pig sty deploy --plan`](/zh/pig/cmd/sty/#sty-deploy) 无法可靠估算 play 的直接目标时，会显示 `deferred`。[`pig sty conf`](/zh/pig/cmd/sty/#sty-conf) 在写入前完整校验清单。使用 `-s` 或 `build/*` 模板时，会跳过本机和管理地址两处的 SSH 与 sudo 探测。`pig sty setup -s` 仍会准备控制节点。
+
+[`pig sty get`](/zh/pig/cmd/sty/#sty-get) 省略版本时下载最新版。查看 `sty list` 和 `sty get` 的 JSON 或 YAML 输出，`data.result.source` 给出版本清单来源，`data.result.releases` 列出选中的版本。使用镜像时，以各版本的 `download_url` 为准。`sty get` 还在 `data.result.path` 中返回压缩包的本地路径。
+
+### 软件包与升级 {#v1141-upgrade}
+
+[内嵌目录](/zh/pig/cmd/ext/#catalog-count)增至 637 个条目。新增的 [`pg_pinecone`](/zh/e/pg_pinecone/) 0.15.0 依赖 `vector`，在支持的平台上适用于 PostgreSQL 17–19。PIG 现在按需加载目录，软件包别名与 Pigsty 保持一致，PGDG APT 仓库改用 HTTPS。
+
+在通过 RPM 或 DEB 安装的 Linux 主机上，执行 `sudo pig update -v 1.14.1`，再用 `pig version` 核对版本。本地缓存可能仍显示旧的条目数。请先备份自定义内容，再用日常运行 PIG 的账号执行 [`pig ext reload`](/zh/pig/cmd/ext/#ext-reload)。详见[安装指南](/zh/pig/install/)。
+
+### SHA-256 校验和 {#v1141-checksums}
+
+[发布文件](https://github.com/pgsty/pig/releases/tag/v1.14.1) · [SHA-256 校验清单](https://github.com/pgsty/pig/releases/download/v1.14.1/checksums.txt)
+
+```text
+49c79191cb5b1e0bfe84fced8c1fa6b570d16b466bd32c7fbe1f45eaf77a4bbc  pig-1.14.1-1.aarch64.rpm
+ab6d5efeed4c4ad823288614615672ffaa4f79e4b8969cb370f747c391dc84dd  pig-1.14.1-1.x86_64.rpm
+55e6b45f7eb60fe0e4ae94ae3bc15cc8e5174b36932a1a0524475fb60b00fd20  pig-v1.14.1.darwin-amd64.tar.gz
+481ea3f24c20de188fe7fbcd443b0bc442c4192acb788fff62d8d2a41aabc551  pig-v1.14.1.darwin-arm64.tar.gz
+1a74a753cb324e6b32fe6338b7bb51c3a860db31142f1006c646eeda4112f1e0  pig-v1.14.1.linux-amd64.tar.gz
+60fe782f731787f30e1cb2380e49809840d0fe48a2c3a4e84784ab218765c3cd  pig-v1.14.1.linux-arm64.tar.gz
+c9170d639747bebacef07e8bbaeec42c787cc1b8eee75356cd7911be92a291d6  pig_1.14.1-1_amd64.deb
+32f225cd7eade1fbfde260d0d823b7638704cb2d6399a18d9385c5638366d9cf  pig_1.14.1-1_arm64.deb
+```
+
+--------
+
+## v1.14.0
+
+PIG v1.14.0 为 PostgreSQL 集群、机器节点、基础设施、etcd 和 Redis 新增 59 条命令。可以直接使用清单里的名称选择目标，先预览范围，执行时跟踪任务，完成后核对服务状态。[查看自 v1.13.0 以来的变更](https://github.com/pgsty/pig/compare/v1.13.0...v1.14.0)
+
+### 管理 Pigsty 集群 {#v1140-modules}
+
+每个[模块](/zh/pig/cmd/ops/)都可以用 `list` 查看声明，用 `status` 检查实时状态。49 条变更均支持纯静态 `--plan`。直接目标用位置参数或 `-l` 二选一。操作数据库或用户时，在命令后写对象名，用 `-l` 指定集群。
+
+```bash
+pig pgsql list pg-test -H . -i lab.yml --explain
+pig pgsql status pg-test -H . -i lab.yml -o json
+pig pgsql add-db app -l pg-test -H . -i lab.yml --plan
+pig redis del-ins redis-ms-1-6380 -H . -i lab.yml --plan
+```
+
+新增用户或数据库默认先保存声明，再读取并应用。已保存的声明可用 `set-user` 或 `set-db` 重放。确认删除后，清单保留 `state: absent` 标记。删除失败用原来的 `del` 命令重试。只有写入声明的四条新增和删除命令支持 `--no-apply`。设置密码时推荐使用 `--password-stdin` 或单独传 `-p` 隐藏输入。默认保存 SCRAM 校验串。Citus 的密码分发需单独处理。
+
+加入 PostgreSQL 副本后会刷新已有成员的服务定义，移除副本前会复核实际主库。etcd 变更会核对健康票数。Redis 单实例操作保留主机和端口的对应关系。退役进程后请先修改清单，再重新注册节点。原生 Redis Cluster 的槽位迁移仍需单独进行。
+
+### 准备、部署与核验 {#v1140-deployment}
+
+用 [`pig sty template`](/zh/pig/cmd/sty/) 挑选配置，用 [`pig sty setup`](/zh/pig/cmd/sty/#sty-setup) 准备控制端和清单，再用 `pig sty check` 检查部署条件。[`pig inv desc`](/zh/pig/cmd/inventory/) 可以查看候选清单中每台机器及其模块。
+
+```bash
+pig sty setup full 10.10.10.10 10.10.10.11 10.10.10.12 10.10.10.13 --plan
+pig sty check -H . -i lab.yml
+pig sty deploy -H . -i lab.yml --plan
+pig sty status -H . -i lab.yml
+```
+
+第一条命令只预览准备步骤。后三条命令假定已有项目和清单。执行时，[任务进度表](/zh/pig/cmd/ops/#progress)显示阶段、当前任务和涉及的主机。用 `-v`、`-vv`、`-vvv` 逐级增加细节。[部署](/zh/pig/cmd/sty/#sty-deploy)完成后会检查实际服务，也可以用 `pig sty status` 单独复查。
+
+### 其他变化 {#v1140-other-changes}
+
+- [PostgreSQL](/zh/pig/cmd/pg/) 维护和停机操作在预览与执行时使用同一实例。[pgBackRest](/zh/pig/cmd/pb/) 会先确认备份完成，再返回元数据。[PITR](/zh/pig/cmd/pitr/) 按选定的恢复目标执行。
+- [Exporter](/zh/pig/cmd/pe/) 在各种输出格式中保留完整结果。[自动化工具](/zh/pig/cmd/#automation)可以从结构化帮助读取必填选项。命令用法错误返回退出码 2。
+- [扩展目录](/zh/pig/cmd/ext/)从 632 条增至 636 条，新增 `aiven_extras`、`bm25_native`、`pg_lake_spatial` 和 `pg_lock_tree`。准备 PostgreSQL 19 项目时保留 TimescaleDB 和 Citus 配置。
+
+### 升级注意事项 {#v1140-upgrade}
+
+在通过 RPM 或 DEB 安装 PIG 的 Linux 主机上，运行 `sudo pig update -v 1.14.0`，再用 `pig version` 确认版本。[安装指南](/zh/pig/install/)
+
+1. 检查控制端的 [Pigsty 项目](/zh/pig/cmd/ops/#compatibility)。早期同名 v4.7.0 包缺少三条数据库操作、基础设施扩容和仪表盘刷新所需的任务。请整套更新项目。静态计划会把兼容性检查标为待执行。
+2. [`pig do`](/zh/pig/cmd/do/) 的 `pgsql-rm`、`pgmon-rm`、`node-rm` 和 `redis-rm` 现在必须确认。自动化脚本应单独执行 `--plan`，审核范围后再用 `-y` 执行。管理本地 PostgreSQL 继续用 `pig pg`，操作 Patroni 继续用 `pig pt`。
+3. 新脚本请使用 `pig inv info` 和 `pig sty check`。旧的 `inv status`/`st` 与 `inv check`/`ck` 仍可调用，帮助和补全中已隐藏。结构化帮助将 `pg tune` 标为当前用户可执行的安全查询。
+4. 已有扩展缓存可能仍显示 632 条。刷新前请备份本地修改，再以实际使用 PIG 的账号运行 `pig ext reload`。
+
+### SHA-256 校验和 {#v1140-checksums}
+
+[发布文件](https://github.com/pgsty/pig/releases/tag/v1.14.0) · [SHA-256 校验清单](https://github.com/pgsty/pig/releases/download/v1.14.0/checksums.txt)
+
+```text
+c1efcc9b96e052d797321430835feafaf7fca421be49a26780ace3d126dfd70e  pig-1.14.0-1.aarch64.rpm
+c3d728f67eec2c9f5a0abe513eefe1110659e469d1874c4d9e344ac4df2721ae  pig-1.14.0-1.x86_64.rpm
+bbb898dc7572518ddeebac05fa8bd04370733b0503d24cbf30d6d46192eea232  pig-v1.14.0.darwin-amd64.tar.gz
+281f64f66faaf10b59483b72bfb712285d6b1331815a91f33e1a32539b7fbc16  pig-v1.14.0.darwin-arm64.tar.gz
+c3ea2b3a1451c8218e08690b56c6b50a499196bdaf1becb7ffa7ab44ca251db5  pig-v1.14.0.linux-amd64.tar.gz
+0f3f785963028ec0000eb440960c8fa60bbe179ab1bef7d708a0e104d4826b80  pig-v1.14.0.linux-arm64.tar.gz
+8cd65634354f389d1858be5d997cf60bc083e2a3d1d23f797367bf7f20a672c2  pig_1.14.0-1_amd64.deb
+839debf768424d3074fec0e6f02a1874f717bac4ced3c5015a17934bfa38ce16  pig_1.14.0-1_arm64.deb
+```
+
+--------
+
+## v1.13.0
+
+PIG v1.13.0 支持安装 Mimus 19 软件包和管理其实例，修复了两类合法 Pigsty Inventory 被误报的问题，并调整了 `pig sty boot` 配置本机 SSH 的方式。[与 v1.12.2 的完整差异](https://github.com/pgsty/pig/compare/v1.12.2...v1.13.0)
+
+### Mimus 19 {#v1130-mimus}
+
+`pig install mimus` 安装内核和 contrib，加上 `mimus-extra` 可安装全部 17 个原生扩展包。两个包组均支持 EL 9/10、Debian 12/13、Ubuntu 22.04/24.04/26.04 的 x86_64 和 aarch64 平台。给 Mimus 单装 pgvector 时用 `mimus-19-vector`。通用别名 `vector` 会选择标准 PostgreSQL 的扩展包。[Mimus 包组](/zh/pig/cmd/ext/#mimus)
+
+```bash
+pig install mimus mimus-extra --plan
+pig ext import mimus mimus-extra
+```
+
+一台主机同时安装 PGDG 19 和 Mimus 19 时，PIG 根据实例 `postmaster.opts` 中记录的服务端路径选择内核，再执行启停。新数据目录需要先用所属内核的 `pg_ctl` 绝对路径启动一次。如果 Pigsty 工作目录含有 `fork/mimus` 模板，可用 `pig sty conf fork/mimus -v 19` 选用。[实例控制](/zh/pig/cmd/pg/#service-control-commands) · [Pigsty 配置](/zh/pig/cmd/sty/)
+
+### Inventory 校验 {#v1130-inventory}
+
+PostgreSQL 集群成员可从所在组、上级组或 `all.vars` 继承 `pg_seq` 和 `pg_role`，主机自身的声明优先。原样的 `build/oss.yml` 因此可以给七个独立构建集群分别使用序号 1 和 primary 角色。同一集群内重复的序号仍会报错。
+
+数据库的 `schemas` 列表既可以写模式名，也可以写 `{name: app, owner: app_owner}` 这样的映射。可选的 `state` 取值为 `create` 或 `absent`。[Inventory 校验](/zh/pig/cmd/inventory/#inv-validate)
+
+### 本机 SSH {#v1130-ssh}
+
+`pig sty boot` 优先尝试现有 ECDSA、Ed25519 和 RSA 密钥。需要生成新密钥时，以调用用户的身份创建 ECDSA P-384 密钥对。已有的密钥文件和公钥授权限制均予保留。[Pigsty 引导](/zh/pig/cmd/sty/#sty-boot)
+
+### 扩展目录 {#v1130-catalog}
+
+目录仍有 632 条记录。与 v1.12.2 相比，29 条记录有变化，其中 10 条更新了扩展版本。TimescaleDB 升至 2.32.3，PGroonga 升至 4.1.1，HypoPG 升至 1.4.6，三个 Pgpool 扩展均升至 4.7.4。pgvector 的 DEB 和 RPM 包版本现均为 1.0.0。[内嵌目录](https://github.com/pgsty/pig/blob/v1.13.0/cli/ext/assets/extension.csv)
+
+### 升级 {#v1130-upgrade}
+
+通过 RPM 或 DEB 安装 PIG 的 Linux 主机可运行 `sudo pig update -v 1.13.0`，再用 `pig version` 确认版本。如需运行 `pig ext reload` 刷新本地目录，请先备份对 `~/.pig/extension.csv` 的自定义修改。[安装指南](/zh/pig/install/)
+
+### SHA-256 校验和 {#v1130-checksums}
+
+[发布文件](https://github.com/pgsty/pig/releases/tag/v1.13.0) · [SHA-256 校验清单](https://github.com/pgsty/pig/releases/download/v1.13.0/checksums.txt)
+
+```text
+77256e15aabf5154ece29efe6a892fb163b583cdcaa0b48f74701206269a4eae  pig-1.13.0-1.aarch64.rpm
+8b9500ebe8ed45916cbbbfb17934bf6bc61d724110e4f9eff631ee238e59aa9a  pig-1.13.0-1.x86_64.rpm
+89282ccfc66410fda7ec6ce6ffd8e83f2c3a7be6eb32ffbaa41eae79e8e7ad19  pig-v1.13.0.darwin-amd64.tar.gz
+db9fa75c408ab6f45df3b92543dd4952aa9434a6be9b309fa09663edcb58f007  pig-v1.13.0.darwin-arm64.tar.gz
+69a7cde919f7c648971f15d822d886cc87b4920bbdd771fc4bcfac748a732703  pig-v1.13.0.linux-amd64.tar.gz
+fd668088d594b66fdb4295d1012d3e6ad68dd4ea0e94fe1b7eb906ba1cce0785  pig-v1.13.0.linux-arm64.tar.gz
+3eaf5964344be18ebb025bcf2668d1d91f8a20103d1543dc510feb4c864df376  pig_1.13.0-1_amd64.deb
+5e3e7b7eb3321153312b0b3f75eef349f45433bac33b4ce659b883ade68e7fcb  pig_1.13.0-1_arm64.deb
+```
+
+--------
+
+## v1.12.2
+
+PIG v1.12.2 支持生成 PostgreSQL 19 的 Citus 集群配置，也能在 EL 8 上选择 IvorySQL 19 软件包。内置目录同步了 Pigsty 使用的软件包组，并为 EL 9 和 EL 10 的 x86_64 主机补上 PGDG 19 non-free 仓库。[查看自 v1.12.1 以来的全部改动](https://github.com/pgsty/pig/compare/v1.12.1...v1.12.2)
+
+### Pigsty 配置生成 {#v1122-templates}
+
+执行 `pig sty conf ha/citus -v 19` 时，生成的 Inventory 会保留 Citus 软件包、预加载库和数据库扩展声明。生成 PG 19 配置时仍会移除可选的 TimescaleDB 软件包及相关声明。要查询仓库实际提供哪些包，可以运行 `pig ext avail`。
+
+显式传入 `-v` 时，PIG 会先检查模板支持的 PostgreSQL 大版本，再选择 IP 地址、执行 SSH 和 sudo 预检。各模板接受的版本如下：
+
+| 模板 | 可指定的 PostgreSQL 大版本 |
+|:---|:---|
+| `fat`、`rich`、`vibe`、`docker`、`supabase`、`app/supa`、`fork/pgsql`、`demo/demo`、`demo/saas` | 15–18 |
+| `ha/citus`、`build/oss` | 15–19 |
+| `app/jumpserver` | 16–19 |
+| `pg19` | 19 |
+| `demo/kernel` | 省略 `-v`，各集群分别指定大版本。 |
+
+如果本机的 IvorySQL 模板声明了 PG 19，也可以用 `-v 18` 选择 PG 18 软件包组。[Pigsty 配置参考](/zh/pig/cmd/sty/)
+
+### 内核安装与构建 {#v1122-kernels}
+
+- `pig install ivorysql18` 选择 `ivorysql-18` 和单独的 `ivorysql-18-contrib`。`pig install ivorysql19` 只需安装已包含 contrib 的 `ivorysql-19`。不带版本号的 `ivorysql` 别名按选定的 PostgreSQL 大版本展开。
+- 在 EL 8 的 x86_64 和 aarch64 主机上，`pig ext avail` 可以列出 IvorySQL 19。EL 8 的标准 PostgreSQL 软件包仍以 PG 18 为上限。可以先运行 `pig install ivorysql19 --plan` 查看将要安装的软件包。
+- `pig build get ivorysql` 默认选择 PG 19 对应的 IvorySQL 6.0 源码。PG 15、16、17、18 的版本化构建目标分别选择 IvorySQL 2.3、3.4、4.6、5.6。构建 PG 19 版本的 Babelfish 和 pgEdge 时，可以分别指定 `babelfish-19`（7.0.0 alpha1）和 `pgedge-19`。[构建参考](/zh/pig/cmd/build/)
+
+### 仓库与软件包组 {#v1122-packages}
+
+EL 9 和 EL 10 的 x86_64 主机可以通过 `extra` 模块启用 `pgdg19-nonfree`。用 `pig repo info pgdg19-nonfree` 查看仓库定义，执行 `pig repo add extra -u` 启用模块并刷新包管理器缓存。[仓库参考](/zh/pig/cmd/repo/)
+
+Pigsty Inventory 中的 `node-package1`、`node-package2`、`node-package3`、`infra-package`、`infra-addons`、`extra-modules` 和 `pgsql-utility` 现在都可直接用作 PIG 软件包别名。通用节点包组加入 `wg`，通用基础设施包组把 Certbot 及其 nginx 插件换成 `lego`。EL 7 沿用独立的包列表。`openbao` 和 `kes` 从 `infra` 移到 `infra-extra`。升级前可运行 `pig install node infra-package --plan` 查看当前主机会安装哪些包。
+
+### 扩展目录 {#v1122-catalog}
+
+对比 `v1.12.1` 和 `v1.12.2` 的内置文件 `cli/ext/assets/extension.csv`，两个版本收录的 632 个扩展名称和 ID 完全相同。按 ID 比对，有 30 条记录发生变化，其中 7 条更新了 `version` 字段。下表单列 RPM 和 DEB 包版本存在差异的情形。[v1.12.2 扩展目录](https://github.com/pgsty/pig/blob/v1.12.2/cli/ext/assets/extension.csv)
+
+| 扩展 | v1.12.1 | v1.12.2 | 软件包说明 |
+|:---|:---|:---|:---|
+| `db2_fdw` | 18.2.0 | 19.0.0 | 新增 PG 19 RPM 支持，需安装 IBM Db2 客户端。 |
+| `edtf_postgres` | 2.0.0 | 2.0.1 | RPM 和 DEB 均为 2.0.1。 |
+| `pg_search` | 0.27.1 | 0.28.0 | 新增 PG 19 支持，移除 pgvector 依赖，保留 OpenBLAS 依赖。 |
+| `pg_turbovec` | 2.17.0 | 2.17.1 | RPM 和 DEB 均为 2.17.1。 |
+| `plpgsql_check` | 2.11 | 2.12 | RPM 为 2.12.1，DEB 为 2.11.1。 |
+| `redis_fdw` | 2.0 | 2.1 | RPM 和 DEB 包版本均为 3.0.0。 |
+| `vector`（pgvector） | 0.8.7 | 1.0.0 | RPM 为 1.0.0，DEB 为 0.8.7。 |
+
+### 从 v1.12.1 升级 {#v1122-upgrade}
+
+Linux 主机可执行 `sudo pig update -v 1.12.2`，再用 `pig version` 核对版本。如果使用缓存目录，先备份对 `~/.pig/extension.csv` 和 `~/.pig/repo.yml` 的本地修改。要刷新目录，以使用对应缓存的账户分别运行 `pig ext reload` 和 `pig repo reload`。这两个命令会覆盖各自的缓存文件。[安装说明](/zh/pig/install/) · [扩展目录](/zh/pig/cmd/ext/#ext-reload) · [仓库目录](/zh/pig/cmd/repo/#repo-reload)
+
+源码构建需要 Go 1.27.5，发布构建使用 GoReleaser 2.20.5。Debian 13 Dockerfile 默认从软件仓库下载 1.12.2 的 DEB 包。要使用其他已发布版本，可在构建镜像时传入 `--build-arg PIG_VERSION=<version>`。
+
+### SHA-256 校验和 {#v1122-checksums}
+
+[发布文件](https://github.com/pgsty/pig/releases/tag/v1.12.2) · [SHA-256 校验清单](https://github.com/pgsty/pig/releases/download/v1.12.2/checksums.txt)
+
+```text
+0f78caba50bb930a7973132d4005f6901fd04ce7ae291a386859358591ea28f3  pig-1.12.2-1.aarch64.rpm
+040e2bcb65b68c16135c114bb4a56ac91b6dead9c10e95729f244266664a5e17  pig-1.12.2-1.x86_64.rpm
+86b8cb6263a791f07d3e048924873f1770b9a7c65e23ce8f7acf56fe6c99b9db  pig-v1.12.2.darwin-amd64.tar.gz
+1639e7052861a5e8de317627639620ab037b5e7f4b061c381ac6c6e6507410b7  pig-v1.12.2.darwin-arm64.tar.gz
+701c452c94339d00f6d2571650b259f8b4f3b0b366556166a2ce779bd036aebe  pig-v1.12.2.linux-amd64.tar.gz
+a69109e0c2774be82351b6a8e59b5697b3b636a81d050f3174dc4163d977718d  pig-v1.12.2.linux-arm64.tar.gz
+490a08727aa82f6d73075d9bb8c51f248eaa75881d914bb21a6e8e49359926ce  pig_1.12.2-1_amd64.deb
+58ce39765223dee5a30729e45246e8e2d8e6959f8f20742e6022e655ad85bc77  pig_1.12.2-1_arm64.deb
+```
+
+--------
+
+## v1.12.1
+
+PIG v1.12.1 更新了内置扩展目录。12 月 8 日的快照保留了原有 632 个条目的名称和 ID，更新了 161 条记录，其中 30 个扩展的版本号有变化。[与 v1.12.0 的差异](https://github.com/pgsty/pig/compare/v1.12.0...v1.12.1)
+
+### PostgreSQL 19 软件包 {#v1121-packages}
+
+上一版目录里，5 个包族在 PostgreSQL 19 上共有 26 个缺包组合。本版已全部补齐，覆盖 x86_64 和 aarch64 两种架构。
+
+| 平台 | 新补齐的 PG 19 软件包 |
+|:---|:---|
+| Debian 12/13、Ubuntu 22.04/24.04/26.04 | `pg_variables` |
+| EL 9/10 | `jsquery`、`pg_failover_slots`、`pllua`、`plprofiler` |
+
+462 个非 contrib 包族、16 种系统与架构组合、PG 15–19 五个大版本，共有 33,707 个组合有包，3,253 个组合不适用。用 `pig ext avail <名称>` 可以查看单个软件包的情况。[可用性查询](/zh/pig/cmd/ext/#ext-avail)
+
+### 升级时留意 {#v1121-upgrades}
+
+- Citus 按 PostgreSQL 大版本提供不同的软件包。PG 17–19 对应 15.0.0，PG 16 对应 14.4.1，PG 15 对应 13.6.0。上游没有为 `citus` 和 `citus_columnar` 提供从 14.3-1 直接升至 15.0-1 的 SQL 脚本，换包前请先确认迁移路径。
+- IvorySQL 6.0 在 EL 8 的两种架构上都提供了自己的 PG 19 内核。Babelfish 的 PG 19 包采用 7.0.0-alpha1 开发版。
+- MobilityDB 1.3.3 包含 `mobilitydb_datagen`，上游没有为这个组件提供从 1.3.2 升至 1.3.3 的 SQL 脚本。已安装 `anon` 的数据库需要按 PostgreSQL Anonymizer 3.4 的升级说明重建扩展。[打包记录](https://github.com/pgsty/pgext/blob/3f78bffee4a19a1903a32f6da016b1f18f310d17/db/changelog.csv)
+
+用 `pig sty conf` 生成 Pigsty 配置时，如果为 Citus 集群指定 PG 19 或 20，PIG 会沿用模板原有的大版本。Babelfish 模板可选 PG 17、18。[配置模板的版本规则](/zh/pig/cmd/sty/#structural-mutations)
+
+全新安装会读取内置快照。如果用的是 v1.12.0 的目录缓存，请先备份对 `~/.pig/extension.csv` 的本地修改，再用实际运行 PIG 的账号执行 `pig ext reload`。[安装或更新 PIG](/zh/pig/install/) · [刷新扩展目录](/zh/pig/cmd/ext/#ext-reload)
+
+### 扩展版本变化 {#v1121-versions}
+
+内置 CSV 于 12 月 8 日从 `pgext.pig` 视图导出。下表按扩展名对比两版目录的 `version` 字段。[PGEXT 导出命令与数据版本](https://github.com/pgsty/pgext/blob/3f78bffee4a19a1903a32f6da016b1f18f310d17/Makefile#L64) · [内置 CSV](https://github.com/pgsty/pig/blob/v1.12.1/cli/ext/assets/extension.csv)
+
+| 扩展 | v1.12.0 目录 | v1.12.1 目录 |
+|:---|:---|:---|
+| `anon` | `3.3.2` | `3.4.0` |
+| `babelfishpg_common` | `6.2.0` | `7.0.0` |
+| `babelfishpg_tsql` | `6.2.0` | `7.0.0` |
+| `citus` | `14.3.0` | `15.0.0` |
+| `citus_columnar` | `14.3.0` | `15.0.0` |
+| `fsm_core` | `1.2.0` | `1.4.0` |
+| `ivorysql_ora` | `1.0` | `1.1` |
+| `mobilitydb` | `1.3.2` | `1.3.3` |
+| `mobilitydb_datagen` | `1.3.2` | `1.3.3` |
+| `pg_agent_gate` | `0.4.4` | `0.4.5` |
+| `pg_cardano` | `1.2.1` | `1.2.3` |
+| `pg_dbms_job` | `2.0` | `2.1.0` |
+| `pg_fts` | `1.18.1` | `1.18.6` |
+| `pg_grammar_guard` | `0.4.10` | `0.5.0` |
+| `pg_kpart` | `1.0` | `2.0` |
+| `pg_living_assertions` | `0.5.11` | `0.5.12` |
+| `pg_local_cache` | `3.1.0` | `3.1.1` |
+| `pg_pinyin` | `0.0.9` | `0.0.10` |
+| `pg_plan_guard` | `1.1.12` | `1.2.0` |
+| `pg_promise_guard` | `0.2.11` | `0.2.12` |
+| `pg_stat_ch` | `0.4.2` | `0.4.3` |
+| `pg_textsearch` | `1.6.0` | `1.6.1` |
+| `pg_tre` | `4.6.6` | `4.6.7` |
+| `pg_turbovec` | `2.16.4` | `2.17.0` |
+| `pgx_ulid` | `0.3.0` | `0.3.1` |
+| `pljs` | `1.0.5` | `1.0.6` |
+| `provsql` | `1.14.0` | `1.14.1` |
+| `tds_fdw` | `2.0.5` | `2.0.6` |
+| `timescaledb` | `2.32.1` | `2.32.2` |
+| `timescaledb_toolkit` | `1.29.0` | `1.30.0` |
+
+### SHA-256 校验和 {#v1121-checksums}
+
+[发布文件](https://github.com/pgsty/pig/releases/tag/v1.12.1) · [SHA-256 校验清单](https://github.com/pgsty/pig/releases/download/v1.12.1/checksums.txt)
+
+```text
+bd8415400db303603a2f61fd0f8c742e41b49746b649231f5bdca759a8d9b5b9  pig-1.12.1-1.aarch64.rpm
+4ee47cab985f5e1e4195d19d454bf7bfa200605add3ab30d60a03e9e0b60e583  pig-1.12.1-1.x86_64.rpm
+e5eb8b3f09ceb7c71d6260baa75a5abdfca52e2fee514418d19781bae9fe03a2  pig-v1.12.1.darwin-amd64.tar.gz
+453a4173ce6a70df2085be678ab214966d6892aedba39cc7ddc9f2cc6c51040d  pig-v1.12.1.darwin-arm64.tar.gz
+046ce28b0ccd5cdec82fb693023543d57b07c441325b1f9fceb8e0c2af3515d0  pig-v1.12.1.linux-amd64.tar.gz
+407d221c7057758e22b2ca1e70477e60cd12ef9e98b9d4cfa4ff954cf065866d  pig-v1.12.1.linux-arm64.tar.gz
+2d69072511b704025d1c02bfde93296ddd2a2bb609687645c788a2173f14693c  pig_1.12.1-1_amd64.deb
+168a045c46d0daf87438415d150e348c1f7573f7e3224d30aebfe6bea1eb5b71  pig_1.12.1-1_arm64.deb
+```
+
+--------
+
+## v1.12.0
+
+PIG v1.12.0 将 PostgreSQL 19 纳入常规安装和构建范围，为在线仓库配置发布方签名密钥，内置扩展目录从 625 条增至 632 条。新装主机默认仍选 PostgreSQL 18。
+
+可在[下载页](https://github.com/pgsty/pig/releases/tag/v1.12.0)获取 Linux 和 macOS 安装包与二进制归档，并用 [SHA-256 校验和](#v1120-checksums)核对文件。
+
+### 从 v1.11.0 升级 {#v1120-upgrade}
+
+仍在运行 v1.11 的主机请查阅 [v1.11 手册](https://pig.pgsty.com/v1.11/zh/docs/)。
+
+1. 先从[下载页](https://github.com/pgsty/pig/releases/tag/v1.12.0)选择与主机匹配的软件包升级 PIG。Linux 主机使用的镜像已同步此版本时，也可执行 `sudo pig update -v 1.12.0`。用 `pig version` 确认升级结果。RPM 和 DEB 把程序安装在 `/usr/bin/pig`。如果仍显示旧版，用 `type -a pig` 查看命令解析顺序，用 `/usr/bin/pig version` 核对包内版本。两个版本读取同一份公共 `repo.yml`。在 EL 上，v1.11.0 读取新目录后，可能把字面量 `${admin_ip}` 写入本地源地址，或漏掉 TimescaleDB 验证仓库元数据所需的密钥。
+2. 如果用过目录缓存，先备份 `~/.pig/repo.yml` 和 `~/.pig/extension.csv` 中的自定义内容，再用实际使用缓存的账号执行 `pig repo reload` 和 `pig ext reload`。这两条命令会覆盖对应的文件。若默认扩展缓存与 v1.11.0 原版逐字节相同，PIG 会自动使用内置目录。定制过的缓存仍优先。要更新主机上已经写入的源，重新添加用到的模块，例如 `pig repo add pgsql -u`。APT 上若有多个 PIG 模块声明了同一发行源，将它们一起添加，例如 `pig repo add infra pigsty pgsql -u`。[仓库目录升级](/zh/pig/cmd/repo/#repo-reload) · [扩展目录刷新](/zh/pig/cmd/ext/#ext-reload)
+3. 脚本中的 `pig repo rm <模块>` 和 `pig repo rm all` 要加 `-y`。具名删除直接删文件，没有备份，可先加 `--plan` 查看路径。省略模块名的 `pig repo rm` 仍会自动备份全部源文件，`repo set` 替换前的备份也可无人值守执行。[删除与确认](/zh/pig/cmd/repo/#repo-rm)
+4. 如果用过 ClickHouse 服务端仓库，内置的 `click` 源模块、签名密钥和 `clickhouse` 包组均已移除。主机上已经配置的源仍会生效。需要清理时，先用 `pig repo rm click --plan` 核对文件，再执行 `pig repo rm click -y`。同名 Deb822 `.sources` 文件需单独处理。PostgreSQL 扩展 `pg_clickhouse` 仍在目录中。
+5. 如果 pgBackRest 配置中有多个 stanza，请给脚本中的 `pb restore`、`pb expire`、`pb delete` 和 `pitr` 显式加上 `-s 名称`，执行前在计划中核对目标。
+6. 已用 Pigsty CMDB 的部署，加载新 Inventory 前先检查数据库视图。[CMDB 视图迁移](#v1120-inventory)可以保留现有声明。使用静态 YAML Inventory 的部署无需迁移数据库。
+
+### PostgreSQL 版本与平台 {#v1120-postgresql}
+
+| 目标版本 | 安装与构建行为 |
+|:---|:---|
+| 15–19 | 常规支持范围由 14–18 移至 15–19。EL 9/10、Debian 12/13、Ubuntu 22.04/24.04/26.04 的 x86_64 和 aarch64 均有 PG 19 软件包。EL 8 和 Debian 11 最高为 PG 18，旧 EL 7 最高为 PG 15。 |
+| 18 | 没有活动安装、也未显式指定大版本时，常规包操作和 `pg tune` 默认选 18。主机上已有的 PostgreSQL 安装可能选中 19。PGTDE 的默认规则见[内核构建](#v1120-kernels)。 |
+| 20 | 显式选择的测试目标，适用于 `beta` 仓库、构建命令的 `--beta`、`pg20` 别名和 `sty conf -v 20`。EL 7/8 和 Debian 11 上的 `beta` 模块为空，单独执行 `repo set beta` 会在移动现有源文件前报错。 |
+| 10–14 | 有对应软件包或本地二进制时，仍可操作已有安装、显式指定带版本号的别名。PG 14 已退出默认仓库、构建范围和可用性矩阵。 |
+{.wide .expand}
+
+EL 新增正式仓库 `pgdg19`，测试仓库切换到 `pgdg20-beta`。目录移除了 `pgdg14`、`pgdg14-nonfree` 和旧的 `pgdg19-beta`。模块按主机系统和架构选择仓库，剩余 PG 15–18 的 non-free 源允许在不可用时跳过。`pig pg tune` 只为 PG 18 输出 `io_workers`，PG 19 已删除这个参数。[PostgreSQL 版本策略](https://pig.pgsty.com/zh/design/postgresql-19-lifecycle/)
+
+### 仓库验签、替换与离线源 {#v1120-repositories}
+
+- 78 条在线仓库定义均有签名策略，另有两条本地源定义。PIG 随二进制携带 37 份发布方证书，并引用 Debian 和 Ubuntu 的系统归档密钥环。添加模块时只安装所选仓库的密钥。刷新 `repo.yml` 更新仓库定义，证书续期随 PIG 二进制更新。旧缓存中的 PGDG 定义若名称和上游 URL 均匹配，且没有显式覆盖验签策略，可继承内置签名配置。两条本地源定义仍信任选定的离线包或内网仓库。[仓库签名密钥](/zh/pig/cmd/repo/#repo-key)
+- APT 通过 `signed-by` 绑定发布方，并识别已有的发行版系统密钥环。自定义目录可使用绝对路径、按指定顺序排列的 40 位十六进制指纹，以及精确匹配密钥的 `!` 后缀。PIG 检查 APT 沙箱用户能否读取密钥环。同一 URI 和 suite 的活动源若签名选项冲突，会在写文件前报错。Debian 12 和 13 的 APT 对精确签名子密钥的实际验签结果可能不同。[两个 APT 版本的验签记录](https://pig.pgsty.com/zh/design/repository-signing-keys/#verification)
+- EL 使用本地 `gpgkey` 文件。TimescaleDB 先验证仓库元数据的签名，再按元数据校验包摘要。GitLab 分别使用元数据和软件包签名密钥。自动确认密钥导入只适用于匹配的内置定义。AppStream 排除 `postgresql*` 和 `libpq*`，部分第三方源启用 `module_hotfixes`，Docker CE 使用包管理器默认优先级。
+- EL 8–10 的 DNF 优先级依次为内网源 1、Pigsty PGSQL 10、Pigsty INFRA 20、稳定版 PGDG 40，发行版仓库默认为 99。PIG 管理的 EPEL 源排除 `pgbouncer`。更新目录后，按各节点原有区域重新添加使用中的模块。EL 9、10 使用 PGDG 分别要求 9.7、10.1 或更高的小版本。Debian 11 改用已冻结、仍有签名的 `bullseye-pgdg` 归档源。[仓库定义](/zh/pig/cmd/repo/#repository-definitions)
+- `repo set` 会备份包括 `backup` 开头的仓库文件。原生包管理器刷新失败时，PIG 恢复旧文件。DNF 按 `skip_if_unavailable` 跳过不可用源时可能仍返回成功，APT 的失败条件取决于本机 `APT::Update::Error-Mode`。`repo status` 现在也列出 `/etc/apt/sources.list` 和 Deb822 `.sources` 文件。[仓库替换](/zh/pig/cmd/repo/#repo-set)
+- `repo add local -I 192.0.2.10` 和 `repo set local -I 192.0.2.10` 可让 EL、Debian 和 Ubuntu 主机使用管理节点通过 HTTP 提供的 `/pigsty` 仓库，默认地址为 `127.0.0.1`。缓存中写死了 URL 的自定义源仍使用原地址。从磁盘上的离线包部署时，`repo boot` 会写入转义后的绝对 `file:` URL，可正确处理相对目录、空格、`#` 和 `%`。[离线仓库](/zh/pig/cmd/repo/#offline-repository)
+- `repo rm` 的两种用法都支持 `--plan`。具名的 `all` 展开为 `node`、`pgsql` 和 `infra`。以 JSON/YAML 模式执行具名删除时，缺少确认会返回错误码 `111001`、退出码 7。存在同名 `.sources` 文件时会提示保留的路径。`repo list all` 的 `repos` 包含完整目录及每条记录在本机的可用性，Linux 上的 `modules` 按本机筛选。macOS 默认返回空仓库列表，可用 `all` 浏览完整目录。[仓库查询](/zh/pig/cmd/repo/#repo-list)
+
+### 扩展目录与软件包覆盖 {#v1120-catalog}
+
+原有 625 个条目的 ID 和名称全部保留。新增 7 项后，目录中共有 632 个可用条目，含随包提供的 SQL 工具。计入 contrib 时，不同包名从 518 个增至 525 个。用于统计软件包覆盖的非 contrib 包族从 457 个增至 462 个。某条目在目录中标为可用，具体平台能否安装仍要看 `pig ext avail <扩展名>`。
+
+| 新增条目 | 用途 |
+|:---|:---|
+| `pg_plan_advice` | 使用计划建议描述、复现并约束查询执行计划。 |
+| `pg_stash_advice` | 按查询 ID 存储并自动应用执行计划建议。 |
+| `pgq_node` | 为级联 PgQ 队列注册节点并跟踪消费进度。 |
+| `iban` | 国际银行账号类型，支持格式与校验位验证。 |
+| `postcode` | 英国及国际邮编类型，支持格式校验和前缀索引查询。 |
+| `pg_promise_guard` | 从系统目录检查未生效的约束、无效索引和已禁用的触发器。 |
+| `pg_plan_guard` | 捕获 PostgreSQL 查询计划基线并检测计划变化。 |
+
+`pg_plan_advice` 和 `pg_stash_advice` 随 PG 19 contrib 提供。在 PG 18 上请求这两个扩展会报目标不可用，即使仓库中存在共享的 contrib 包。[98 个既有扩展的版本变化](#v1120-extension-versions)包括 TimescaleDB 2.32.1、VectorChord 1.5.0、`pg_search` 0.27.1、`pg_duckdb` 1.2.2 和 `pg_tde` 2.3.0。
+
+462 个包族 × 8 个发行版版本 × 2 种架构 × 5 个 PostgreSQL 大版本，共 36,960 个组合。其中 33,539 个有包、3,395 个不适用、26 个缺包。26 个缺口均在 PG 19 上。Debian/Ubuntu 的 10 个缺口属于 `pg_variables`，其余 16 个是 EL 9/10 两种架构上的 `jsquery`、`pg_failover_slots`、`pllua` 和 `plprofiler`。Debian/Ubuntu 的这 10 个平台组合都有 pgpool 软件包，`pgpool_adm`、`pgpool_recovery` 和 `pgpool_regclass` 共用该包。单扩展视图把不适用的组合标为 `n/a`，与缺包区分。本机汇总只列出平台支持的大版本。[软件包可用性](/zh/pig/cmd/ext/#ext-avail)
+
+### 包安装与内核构建 {#v1120-kernels}
+
+- `pig install` 的预览和执行共用解析出的 PostgreSQL 大版本和包清单。混用原生包名和 PIG 别名，只执行一次 APT/DNF 事务。原生包名交给系统包管理器解析。PIG 能识别、但在目标平台没有包的请求会在安装前失败，错误码 `100502`、退出码 6。空参数、形似命令行选项的包名、会反转 APT 操作的后缀都会报错。合法的 Debian 修订号仍可使用。
+- `ext update` 和 `ext rm` 拒绝包名中附带的版本约束。`ext import` 先解析显式包组，发现无效或空展开时会在创建目标目录前终止。普通请求中只有部分名称能下载时，命令会列出已下载的包和失败项，退出码为 1。自定义目录存在重名、不同版本或不同提供方时，`ext info` 的文本输出也取自选中的同一条记录。[扩展命令](/zh/pig/cmd/ext/)
+- `pgtde` 包组选择 PG 18 或 19 的内核和 contrib 包，按扩展名 `pg_tde` 安装只选择内核。没有指定版本、也没有活动安装时，带有这两个名称之一的请求在有包的平台默认选 19，在 EL 8 选 18。同一条命令里其他未指定版本的包也会使用这个大版本。Debian 11 没有 PGTDE 包。可识别的旧 PG 18 专用目录项会在内存中适配，磁盘缓存与自定义配置保持原样。OpenHalo 固定在 PG 19。用 `aux_mysql` 或 `pg_tde` 扩展名执行删除时，PIG 会保护其所属内核。[内核选择与删除](/zh/pig/cmd/ext/#ext-rm)
+- 构建指定大版本的内核时，源码下载、构建依赖和 Make 目标统一使用同一版本。pgEdge 和 OrioleDB 默认构建 18，Babelfish 默认构建 17，PGTDE 可分别指定 `pgtde-18` 和 `pgtde-19`。Debian 的 Make 构建会收到对应的 PG 环境变量。`build spec` 用调用者身份建立 RPM 构建目录。[内核构建配方](/zh/pig/cmd/build/#versioned-kernels)
+- 默认 `cargo-pgrx` 从 0.19.3 升至 0.20.1。`build pgrx` 按平台查找 Cargo 和已安装的 `pg_config`，缺少目标或平台不支持时提前报错。`build tool` 安装本系统支持的大版本所需的服务器和开发包，EL 8–10 同时安装 `openssl-devel`。[构建工具](/zh/pig/cmd/build/#build-pgrx)
+
+### Pigsty 配置与 Inventory {#v1120-inventory}
+
+PIG 内嵌的 Pigsty 版本从 4.6.0 改为 4.7.0。`sty conf` 用常规仓库配置 PG 19，并会清理旧 `pg19` 模板里的 beta 源。显式选择 PG 20 才添加测试仓库。生成 PG 19 声明时，会移除尚不可用的 TimescaleDB、Citus 可选包、预加载库及数据库扩展。Citus 集群模板遇到 PG 19 或 20 请求时，会给出提示，并保留模板本身兼容的大版本。
+
+模板省略全局大版本时，`sty conf` 按 PG 18 改写包别名，并优先使用模板显式设定的 locale。`-g` 会为 MySQL 的 root、monitor 和 cluster 密码键生成新值，包括模板里已自定义的密码。内核模板能识别组和主机继承的版本约束。`fat` 模板调整实例大版本时，会保留 PG 15–18 的离线包清单和按原名指定的第三方包。`mongo` 模板会提示 PG 19 DocumentDB 软件包的平台限制。OpenHalo 模板默认用 19，Babelfish 模板默认用 18，也可指定 17。[模板选择与调整](/zh/pig/cmd/sty/#structural-mutations)
+
+`sty init` 在替换安装目录前拒绝内容为空或带有不支持条目的归档，覆盖安装时保留受保护的配置、PKI 文件，并正确设置新目录的权限。Grafana 仪表盘导出通过已选定的目录句柄写入，文件写完后再原子替换。Inventory 编辑器修改或删除 YAML 块标量时，会保留注释、类型标签和相邻的键。编辑跨行的普通标量也会一并处理续行。[Pigsty 命令](/zh/pig/cmd/sty/) · [Inventory 编辑](/zh/pig/cmd/inventory/#inv-edit)
+
+`pig inv cmdb dump` 在落盘前核对生成的 YAML 与 CMDB 声明，并把长的普通字符串写在一行。`pig inv cmdb load` 在同一事务中读回写入的声明、组成员和 `_meta.hostvars` 中的主机键，核对失败即回滚。Pigsty 修正后的 `pigsty.inventory` 视图可以处理空组、删除组内最后一台主机，以及没有主机的数据库。用新版 schema 初始化的新库会直接使用修正视图，但已有 v4.6 CMDB 升级 PIG 后仍使用旧视图。先保存现有视图定义，按 Pigsty 的 `files/migration/cmdb-inventory/README.md` 只迁移视图，再执行 `pig inv cmdb check`。对现有库执行 `cmdb init` 会替换 `pigsty` 和 `pglog` 两个 schema。[视图迁移与回滚](/zh/pig/cmd/inventory/#inv-cmdb)
+
+### 数据库运维与自动化 {#v1120-operations}
+
+- `pg init --force` 覆盖已初始化的数据目录前，会检查实例状态，并以数据库系统用户身份检查所选 `initdb`、服务端设置、外部 WAL 目录和密码文件。预检失败会保留原集群。覆盖时用 `-v` 指定大版本、用 `-D` 指定数据目录，并把密码文件放在该目录之外。数据库系统用户必须能在父目录中删除并重建数据目录。删除或初始化中途失败时，可能需要从备份恢复。`pg clone` 的源库、目标库及维护连接都要求传入数据库名。fork、clone 和恢复操作的计划、确认重试与后续命令会带上对应的路径、数据库系统用户和端口。`pg fork --list` 可不带名称，选择条件冲突时退出码为 2。[PostgreSQL 运维](/zh/pig/cmd/pg/)
+- `pig pb restore` 会区分找不到备份集、权限不足和其他 pgBackRest 错误，错误详情保留原生命令的退出状态。配置含多个 stanza 时，恢复、过期清理、删除和 PITR 均需显式指定目标。只有一个 stanza 时，计划和确认重试会带上选中的名称。`pb expire --plan` 的结构化输出列出可识别的删除动作，遇到警告或无法识别的删除记录时标记为部分预览。PIG 停止 Patroni 后，若后续停止 PostgreSQL、恢复或启动步骤失败，`pig pitr` 会报告 Patroni 已停止。预检失败时可能只返回错误。相对数据目录和配置路径会在切换用户前解析。[pgBackRest 恢复](/zh/pig/cmd/pb/) · [时间点恢复](/zh/pig/cmd/pitr/)
+- `pig pt set` 按每次调用选择 Patroni 配置和 DCS 目标。计划、日志和后续命令不会回显 DCS URL 中的凭据。原生 `patronictl` 转发仍使用其自身的提示与输出。`pig pg psql` 按字面值处理数据库名，并避免在命令回显中暴露 SQL 或无效连接参数。`pig pe` 可使用裸 IPv6 或方括号 IPv6 地址，非法端口在发起请求前以退出码 2 报错。HTTP 请求失败时报告状态码，错误详情中省去 exporter 返回的正文。[Patroni](/zh/pig/cmd/pt/) · [pg_exporter](/zh/pig/cmd/pe/)
+- `--plan` 预览不会写入持久化配置。未知命令或选项退出 2，`-o xml` 等无效输出格式退出 1。初始化 PIG 配置失败退出 8（结构化错误码 `990701`）。查找部署时，显式指定的 Pigsty 主目录即使不存在也会被选中。新安装的目的地用 `sty init -p 路径` 指定。结构化帮助用 `variadic` 标记可重复的参数，用 `required_unless` 说明 `pg fork --list` 可省略副本名。`pg init`、`pb restore` 和 `pitr` 的原生参数带有 `after_dash` 标记。`do pgsql-user` 和 `do pgsql-db` 的帮助列出两个必填参数及可选的 Ansible 参数。`pig version` 等不接受位置参数的命令省略 `args`。`pig context` 只探测选中的模块，版本与镜像探测报告本次实际选用的端点。[自动化接口](/zh/pig/cmd/#automation)
+
+#### 多实例或多仓库主机的恢复与清理 {#v1120-recovery-scope}
+
+PIG 读取 pgBackRest 主配置文件中所选 stanza 的第一条 `pg*-path`。如果 `pg2-path` 排在前面，就可能选中另一实例。运行 `pb restore` 时用 `-D` 指定目标，并核对计划。原地 PITR 还要确认受管目录及本机 `patroni` 服务实际管理的实例。[恢复目标](/zh/pig/cmd/pb/#pb-restore) · [受管目录](/zh/pig/cmd/pitr/#managed-directory-and-side-restore)
+
+`pb expire` 的预览和执行应使用相同的 `-s` 和 `-r`。省略 `-r` 时，计划的 `affects` 字段可能只写 `repo1`，而 pgBackRest 会在多个已配置仓库中执行过期清理。[备份过期清理](/zh/pig/cmd/pb/#pb-expire)
+
+### 构建与维护 {#v1120-build}
+
+源码要求 Go 1.27.4。GoReleaser 从 2.20.1 升至 2.20.3，pgx 从 5.12.0 升至 5.13.0，JWT 从 5.3.1 升至 5.4.0。PIG 自身的 YAML 处理统一采用 `go.yaml.in/yaml/v4`。各命令共用 PostgreSQL 版本和平台规则、数据库系统用户与路径处理、归档解压和结构化错误处理。写出结果或计划失败时，调用方能收到错误。同一份计划可重复渲染。保存许可证时会保留其他 YAML 文档与补充配置。
+
+测试按调用隔离环境和标志，并在乱序运行中检查包管理与命令边界。CI 和正式发布流程都会执行 `python3 bin/repo-keys.py` 核验随包证书。Make 的 `repo-copy` 和 `repo-upload` 目标共用一份 `ext/data/repo.yml` 目录。当前 `kube` 证书于 2026 年 12 月 29 日到期。上游续期后，需要随新版 PIG 分发更新的证书。[签名密钥维护](/zh/pig/cmd/repo/#repo-key)
+
+### 98 项扩展版本变化明细 {#v1120-extension-versions}
+
+下表按 `id` 对齐已有条目，比较 `version` 字段。运行 `git show v1.11.0:cli/ext/assets/extension.csv` 和 `git show v1.12.0:cli/ext/assets/extension.csv` 可取得两份原始目录。各平台原生包的修订号和可用性可能不同。依赖、包名、源码和矩阵的逐项修改可查阅源码差异。[对比 v1.11.0 与 1.12.0 源码](https://github.com/pgsty/pig/compare/v1.11.0...v1.12.0)
+
+| 扩展 | v1.11.0 目录版本 | v1.12.0 目录版本 |
+|:---|:---|:---|
+| `aux_mysql` | `1.5` | `2.0` |
+| `biscuit` | `3.1.0` | `3.1.1` |
+| `btree_gin` | `1.3` | `1.4` |
+| `btree_gist` | `1.8` | `1.9` |
+| `ddlx` | `0.31` | `0.32` |
+| `decoderbufs` | `3.7.0` | `3.7.1` |
+| `documentdb` | `1.0` | `1.2` |
+| `documentdb_core` | `1.0` | `1.2` |
+| `documentdb_extended_rum` | `1.0` | `1.2` |
+| `edtf_postgres` | `1.3.2` | `2.0.0` |
+| `fsm_core` | `1.1.0` | `1.2.0` |
+| `kafgres` | `0.3.2` | `0.3.3` |
+| `logerrors` | `2.1.5` | `2.1.6` |
+| `macavity` | `0.2.0` | `0.2.1` |
+| `mobilitydb` | `1.3.1` | `1.3.2` |
+| `mobilitydb_datagen` | `1.3.1` | `1.3.2` |
+| `mongo_fdw` | `5.5.3` | `5.6.0` |
+| `mysql_fdw` | `2.9.3` | `2.10.0` |
+| `orafce` | `4.17.1` | `4.17.3` |
+| `pg_agent_gate` | `0.4.1` | `0.4.4` |
+| `pg_background` | `2.0.4` | `2.0.5` |
+| `pg_buffercache` | `1.6` | `1.7` |
+| `pg_cardano` | `1.2.0` | `1.2.1` |
+| `pg_dbms_metadata` | `1.0.0` | `1.1.0` |
+| `pg_duckdb` | `1.2.0` | `1.2.2` |
+| `pg_eviltransform` | `0.0.7` | `0.0.9` |
+| `pg_extension_base` | `3.6` | `3.7` |
+| `pg_extension_updater` | `3.6` | `3.7` |
+| `pg_fts` | `1.16.0` | `1.18.1` |
+| `pg_grammar_guard` | `0.4.9` | `0.4.10` |
+| `pg_hint_plan` | `1.8.1` | `1.9.0` |
+| `pg_improv` | `0.14.0` | `0.15.0` |
+| `pg_integrity_checksums` | `2.2.0` | `2.9.2` |
+| `pg_lake` | `3.6` | `3.7` |
+| `pg_lake_copy` | `3.6` | `3.7` |
+| `pg_lake_engine` | `3.6` | `3.7` |
+| `pg_lake_iceberg` | `3.6` | `3.7` |
+| `pg_lake_table` | `3.6` | `3.7` |
+| `pg_later` | `0.4.0` | `0.5.0` |
+| `pg_living_assertions` | `0.5.10` | `0.5.11` |
+| `pg_map` | `3.6` | `3.7` |
+| `pg_mentat` | `1.20.0` | `1.22.0` |
+| `pg_mooncake` | `0.3.0` | `0.3.4` |
+| `pg_nanotime` | `0.3.0` | `0.4.0` |
+| `pg_orca` | `1.0.0` | `1.1.0` |
+| `pg_parquet` | `0.5.1` | `0.6.2` |
+| `pg_partman` | `5.5.0` | `5.5.1` |
+| `pg_permissions` | `1.4.1` | `1.6` |
+| `pg_pinyin` | `0.0.8` | `0.0.9` |
+| `pg_regresql` | `2.1.0` | `2.2.1` |
+| `pg_render` | `0.1.3` | `0.1.4` |
+| `pg_search` | `0.26.6` | `0.27.1` |
+| `pg_squeeze` | `1.9.4` | `1.9.6` |
+| `pg_stat_ch` | `0.4.0` | `0.4.2` |
+| `pg_stat_monitor` | `2.4.0` | `2.4.1` |
+| `pg_stat_statements` | `1.12` | `1.13` |
+| `pg_statecharts` | `0.1.0` | `0.2.0` |
+| `pg_statecharts_dev` | `0.1.0` | `0.2.0` |
+| `pg_strict` | `1.0.5` | `1.1.0` |
+| `pg_tde` | `2.2.2` | `2.3.0` |
+| `pg_textsearch` | `1.5.1` | `1.6.0` |
+| `pg_tokenizer` | `1.1.0` | `1.3.0` |
+| `pg_tre` | `4.6.2` | `4.6.6` |
+| `pg_turbovec` | `2.15.0` | `2.16.4` |
+| `pg_uuidv7` | `1.7.0` | `1.8.0` |
+| `pg_vectorsearch` | `0.1.0` | `0.2.0` |
+| `pg_when` | `0.1.10` | `0.1.11` |
+| `pgactive` | `2.1.9` | `2.1.10` |
+| `pgaudit` | `18.0` | `19.0` |
+| `pgclone` | `4.4.2` | `4.10.0` |
+| `pglite_fusion` | `0.0.7` | `0.0.8` |
+| `pgmq` | `1.13.1` | `1.13.2` |
+| `pgrdf` | `0.6.40` | `0.6.41` |
+| `pgrouting` | `4.0.2` | `4.0.3` |
+| `pgs3` | `0.1.1` | `0.1.2` |
+| `pgx_ulid` | `0.2.3` | `0.3.0` |
+| `pldbgapi` | `1.10` | `1.11` |
+| `plpgsql_check` | `2.10` | `2.11` |
+| `plr` | `8.4.8.10` | `8.4.8.12` |
+| `plx` | `2.0.1` | `3.1.0` |
+| `postgres_fdw` | `1.2` | `1.3` |
+| `pre_prepare` | `0.9` | `0.10` |
+| `provsql` | `1.13.1` | `1.14.0` |
+| `rdkit` | `202609.2` | `202609.3` |
+| `repmgr` | `5.5.1` | `5.5.2` |
+| `semver` | `0.42.0` | `0.43.0` |
+| `snowflake` | `2.6.0` | `2.6.1` |
+| `spock` | `5.0.13` | `5.0.15` |
+| `sslutils` | `1.4.1` | `1.4.2` |
+| `supautils` | `4.0.0` | `4.0.1` |
+| `timescaledb` | `2.31.0` | `2.32.1` |
+| `timescaledb_toolkit` | `1.27.0` | `1.29.0` |
+| `tzf` | `0.3.1` | `0.4.0` |
+| `uint128` | `1.2.0` | `1.4.0` |
+| `ulak` | `0.2.0` | `0.3.0` |
+| `unit` | `7.10` | `7.11` |
+| `vchord` | `1.3.0` | `1.5.0` |
+| `vchord_bm25` | `1.1.0` | `1.3.0` |
+
+### SHA-256 校验和 {#v1120-checksums}
+
+[发布文件](https://github.com/pgsty/pig/releases/tag/v1.12.0) · [SHA-256 校验清单](https://github.com/pgsty/pig/releases/download/v1.12.0/checksums.txt)
+
+```text
+41378d3c83c537362ce7967301e6c3e5b70f805a5f1aa7791a08520cf2b9a5f0  pig-1.12.0-1.aarch64.rpm
+bf39278880b38d2dd662b83b1eef2d0091f763e4cbdadf1a881c0f2c1303e505  pig-1.12.0-1.x86_64.rpm
+ce209070d2ec482b2a05c4db3d927f34d0b34ccad2e29066bc9bf1b6a25dcdb3  pig-v1.12.0.darwin-amd64.tar.gz
+c48c2b81dac73875a85f7ed1ff35ad59a687df0f98a5b067da8dc9361d8590f3  pig-v1.12.0.darwin-arm64.tar.gz
+d835d426b8fcc050ad3309488433018f04c1c91fa604b4492ab7d4568de3b2f8  pig-v1.12.0.linux-amd64.tar.gz
+636d8f3743896f16e483131d5563c46e610aeebe710a4e9e1867704bab1fe463  pig-v1.12.0.linux-arm64.tar.gz
+ed0c2e45bc1781dae49616752c95b1da1e93799688069e6e9a4f93eee464e685  pig_1.12.0-1_amd64.deb
+a89b8cadc63c341a83e3f701b5152ce9a9a90a7554e576d50070d36a26812840  pig_1.12.0-1_arm64.deb
+```
+
+--------
+
+## v1.11.0
+
+PIG `v1.11.0` 对齐内嵌 Pigsty `v4.6.0`，新增 `pig sty conf` 有序模板简写查找，全面加固 `ext`、`repo`、`do`、`pg`、`pb`、`pitr`、`sty` 与 `inventory` 的软件包及运维安全边界，并将内嵌 PostgreSQL 扩展目录更新为 **625 个条目**。
+
+### 命令与软件包安全边界 {#v1110-command-and-package-safety}
+
+- **受保护软件包卸载边界**：[`pig ext rm`](https://pig.pgsty.com/v1.11/zh/ext/#ext-rm) 现在阻止通过扩展名或分类别名意外卸载 PostgreSQL server、共享 contrib 包及受支持的替代内核（错误码 `100102`，退出码 `2`）。独立过程语言包仍可按扩展名卸载；确需卸载 server 或内核包组时，须显式使用 `pg18-server`、`pg18-contrib`（仅 EL）或 `orioledb-server` 等包组别名。详见 [受保护软件包卸载设计](https://pig.pgsty.com/zh/design/protected-package-removal/)。
+- **APT Release 级信任协调**：[`pig repo add`](https://pig.pgsty.com/v1.11/zh/repo/#trust-and-configuration-ownership) 与 `repo set` 在写入仓库文件前按 APT URI 和 suite 协调 `trusted` 与 `signed-by` 选项，在追加模块时保留 `sty boot` 已启用的签名校验策略，并在显式配置冲突时提前拒绝。
+- **Pigsty 剧本移除保护**：[`pig do pgsql-rm`](https://pig.pgsty.com/v1.11/zh/do/#postgresql-operations) 默认传递 `pg_rm_pkg=false`，仅在指定 `--uninstall` 时传递 `pg_rm_pkg=true`；`pig do pgmon-rm` 统一清理 `infra` 主机上的 `/infra/targets/pgrds/<cluster>.yml`，与 `pgmon-add` 保持一致。详见 [运维 CLI 安全契约](https://pig.pgsty.com/zh/design/ops-cli-safety/)。
+- **PostgreSQL 与恢复命令边界**：文本模式 `pig pg status` 与结构化输出保持一致的退出码，且当前用户已是目标 DBSU 时不再依赖外部 `test` 命令；`pig pg psql -f` 启用 `ON_ERROR_STOP=1` 并在切换用户前解析调用者相对路径；内部库名枚举传入 `psql -X`；`pig pg fork` 在 `postgresql.conf` 与 `postgresql.auto.conf` 中同步锁定独立的 `data_directory`、`hba_file`、`ident_file`、`port` 及归档/恢复覆盖项，并在确认重试提示中保留 `--force`；`pig pg vacuum` 与 `pig pg freeze` 在传入 `--schema` 时强制要求搭配 `--table`；`pig pg kill` 与 `pig pg tune` 拦截非法 PID、轮询间隔与浮点边界；`pig pb restore` 与 `pig pitr` 保留复合增量/差异备份标签，拒绝 `--reset-*` / `--no-*` 透传覆盖及显式空 `-D` 参数，并隐藏错误诊断中的原始选项值。
+- **结构化输出与配置保真**：早期参数错误渲染支持连写的 `-ojson` 且不跨越 `--` 转发边界；原子文件写回严格保留原有权限模式而不再回退为 `0644`；旧式包装器下载期间抑制进度条污染 stdout；有上限诊断同时保留首尾上下文，而配置与 SQL 查询保持完整读取；`pig inventory cmdb dump` 保留有符号/无符号 64 位整型与浮点标量类型，并识别多主机 PostgreSQL URI 及 `sslpassword` 凭据；`pig pt status` 在解析 Patroni 配置失败时返回结构化 JSON 错误；`pig sty grafana` 拒绝不安全的仪表盘路径分量并对异常端点 URL 脱敏。
+- **目录加载与安装路径**：`pig ext` 正确加载用户配置的目录来源，并在执行安装操作前校验 PostgreSQL 安装路径。
+
+### Pigsty 4.6.0 引导与配置 {#v1110-pigsty-bootstrap-and-configuration}
+
+- [`pig sty conf`](https://pig.pgsty.com/v1.11/zh/sty/#sty-conf) 按 Pigsty 固定顺序（`conf/`、`conf/ha/`、`conf/fork/`、`conf/app/`、`conf/demo/`、`conf/build/`）解析裸模板名，`full`、`trio`、`oss` 等简写均可继承对应模板的版本锁定与预检规则。
+- `pig sty conf` 支持将显式指定或自动探测出的 `default` 区域写回原为 `china` 的模板，确保输出文件与结构化结果一致。
+- [`pig sty boot`](https://pig.pgsty.com/v1.11/zh/sty/#sty-boot) 与 `pig repo boot` 自动发现离线包时优先检查 `/var/tmp/pkg.tgz`，仅在该路径不存在时回退至 `/tmp/pkg.tgz`，并在创建目标目录前拒绝不安全或不可读的自动候选归档。
+
+### 扩展目录与软件包别名 {#v1110-catalog-and-package-aliases}
+
+- EL 与 Debian/Ubuntu 的 `infra` 软件包组别名新增 `kes` 与 `openbao`。
+- 刷新九个内嵌目录条目的版本号：
+  - `login_hook`：`1.8` -> `1.9`
+  - `pg_curl`：`2.4.6` -> `2.5.0`
+  - `pg_improv`：`0.12.2` -> `0.14.0`
+  - `pg_integrity_checksums`：`2.1.0` -> `2.2.0`
+  - `pg_mentat`：`1.19.1` -> `1.20.0`
+  - `pg_search`：`0.26.5` -> `0.26.6`
+  - `pg_tokenizer`：`1.0.0` -> `1.1.0`
+  - `vchord`：`1.2.0` -> `1.3.0`
+  - `vchord_bm25`：`1.0.0` -> `1.1.0`
+- 移除已退役的 `documentdb_distributed` 目录记录，清理 `citus`、`documentdb` 与 `documentdb_core` 中残留的 `require_by` 引用，并将 `columnar` 状态恢复为 `available`。
+
+### 目录口径与构建版本 {#v1110-catalog-count-and-build-versions}
+
+内嵌目录包含 **625 条记录**（全部 **625 条** 均为 `available` 状态，保留已移除记录为 **0 条**）。包含 PostgreSQL contrib 模块时，共对应 **518 个不同包名**；非 contrib 包系列共 **457 个**。详见 [目录条目计数口径](https://pig.pgsty.com/v1.11/zh/ext/#catalog-count)。
+
+PIG `v1.11.0` 使用 Go `1.27.4` 构建，内嵌 Pigsty `4.6.0`，默认 `cargo-pgrx` 为 `0.19.3`。升级 PIG 请参阅 [安装文档](https://pig.pgsty.com/v1.11/zh/install/)。
+
+### 升级 {#v1110-upgrade}
+
+使用已安装的 PIG 升级到本版本：
+
+```bash
+pig update -v 1.11.0
+pig version
+```
+
+首次安装及各平台说明见[安装文档](https://pig.pgsty.com/v1.11/zh/install/)。
+
+### SHA-256 校验和 {#v1110-checksums}
+
+[发布文件](https://github.com/pgsty/pig/releases/tag/v1.11.0) · [SHA-256 校验清单](https://github.com/pgsty/pig/releases/download/v1.11.0/checksums.txt)
+
+```text
+c3c24b64dce312a13fe1b3bcb15d38101095dfd2569ed88186838a33291abcac  pig-1.11.0-1.aarch64.rpm
+2c0d05aba718957f4654cb135771610f042b6f71b7902a792b598744632736b9  pig-1.11.0-1.x86_64.rpm
+d9c0b9b3bde4e5e53d64a0df177dcda48575eed0310178adaff11f6d33a76cd9  pig-v1.11.0.darwin-amd64.tar.gz
+474788f79563e99e7443e619bb7e594f598284c9a81f22d53f33bacf03c5da27  pig-v1.11.0.darwin-arm64.tar.gz
+8f21efdd33d5a063eb7e12d2908912682af4dd94e336d82124ab9eb57808974c  pig-v1.11.0.linux-amd64.tar.gz
+4c2699618fb50d6bb5d2c0807e407442c69c9873a4d33dc3193bbab9c039bdcd  pig-v1.11.0.linux-arm64.tar.gz
+4bf90bbd4bc179391b5d88f2d51cb2d08b165212305434f59d12dcab0dc7ea5a  pig_1.11.0-1_amd64.deb
+ba4fb6cd9927712fe6ac7af237a7f96076febd972cb99c121ebf620a08664979  pig_1.11.0-1_arm64.deb
+```
 
 --------
 
@@ -426,7 +1032,7 @@ sudo pig build proxy server --host proxy.example.com --target www.sraoss.co.jp:4
 sudo pig build proxy client --from ./client.uri
 ```
 
-前置条件、macOS 配置、凭据处理与公网入口边界见 [**`pig build`**](https://pig.pgsty.com/zh/build/#build-proxy)。
+前置条件、macOS 配置、凭据处理与公网入口边界见 [**`pig build`**](/zh/pig/cmd/build/#build-proxy)。
 
 ### 仓库签名公钥
 
@@ -438,7 +1044,7 @@ sudo pig build proxy client --from ./client.uri
 - 显式指定的签名公钥引用必须有效；无效或不可用的公钥在仓库替换、缓存刷新之前报错。
   EL 通过 `rpm --import` 导入显式引用。仅选择其他仓库时，不准备 Pigsty 公钥。
 
-签名检查默认值、公钥准备与元数据刷新的区别见 [**`pig repo`**](https://pig.pgsty.com/zh/repo/#仓库定义)。
+签名检查默认值、公钥准备与元数据刷新的区别见 [**`pig repo`**](/zh/pig/cmd/repo/#repository-definitions)。
 
 ### 扩展目录与构建默认值
 

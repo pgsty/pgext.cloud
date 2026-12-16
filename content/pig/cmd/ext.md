@@ -1,320 +1,439 @@
 ---
-title: "CMD: ext"
-description: How to manage extensions with pig ext subcommand
+title: "pig ext"
+description: "Find a PostgreSQL extension and install the right package for your OS, architecture, and PostgreSQL version"
 icon: fa-solid fa-terminal
 weight: 620
+upstream_link: https://pig.pgsty.com/ext/
 ---
 
-`pig ext` searches the extension catalog and installs, updates, or removes PostgreSQL extension packages on the host. It also supports PostgreSQL server packages. After installing a package, apply the SQL and configuration required by the extension.
+PostgreSQL extensions come from several places: the PGDG repositories, the Pigsty repository,
+and vendors such as TimescaleDB and Citus. The same extension also has a different package name
+on every platform. pgvector for PostgreSQL 18 is `pgvector_18` on EL and `postgresql-18-pgvector`
+on Debian and Ubuntu, and it may not exist at all for another architecture or major version.
 
-| Command | Description | Notes |
-|:---|:---|:---|
-| `ext list` | Search extensions | |
-| `ext info` | Show extension details | |
-| `ext avail` | Show extension availability matrix | |
-| `ext status` | Show host-visible extension files/packages | Does not query every database |
-| `ext scan` | Scan installed control/library files | Does not query every database |
-| `ext add` | Install extensions | Requires sudo or root |
-| `ext rm` | Remove extensions | Requires sudo or root |
-| `ext update` | Update extensions | Requires sudo or root |
-| `ext import` | Download extensions for offline use | Requires sudo or root |
-| `ext link` | Link a PG version into PATH | Requires sudo or root |
-| `ext reload` | Refresh extension catalog | |
-{.full-width .wide .expand}
+`pig ext` reads the bundled or cached catalog to find the package that provides each
+extension on each OS, architecture, and PostgreSQL major. You name the extension; PIG resolves the
+package and hands it to `dnf` or `apt`, which still resolve dependencies and install the files.
 
-## Quick Start
+Configure the repositories first with [`pig repo`](/pig/cmd/repo/). To install ordinary OS packages
+alongside extensions, use [`pig install`](/pig/cmd/#pig-install).
 
-This example uses a running PostgreSQL 18 instance. To install and start one, follow [Getting Started](/pig/start/).
+## Quick start {#quick-start}
 
-Add the PostgreSQL repositories, inspect the extension, then install its package:
+Find an extension, check what it needs, and install it for PostgreSQL 18:
 
 ```bash
-pig repo add pgsql -u
-pig ext list vector
-pig ext info vector
-pig ext add vector -v 18
+pig repo add pgsql -u            # once per host: PGDG and Pigsty repositories
+pig ext list vector              # search the catalog
+pig ext info vector              # packages, preload, CREATE EXTENSION
+pig ext add vector -v 18         # install the package for PostgreSQL 18
 ```
 
-Enable the extension in the target database. For example:
+Then enable it in each database that needs it:
 
 ```sql
 CREATE EXTENSION vector;
 ```
 
-See the [extension list](https://pigsty.io/ext/list/) for other extensions.
-If an extension requires preloading or other configuration, complete the steps from `pig ext info NAME` before enabling it.
+Commands that change packages run the package manager through `sudo` when you are not root.
+Without `-y`, the package manager shows its transaction and asks you to confirm.
+Use `ext add --plan` or `ext rm --plan` to preview a change. For `add`, `rm`, and `update`,
+an extension name starting with `-` stops the whole request before any package changes, even after `--`.
 
-### Select a PostgreSQL installation
+## Packages and databases {#package-layer-vs-database-layer}
 
-- `-v, --version 18`: select a PostgreSQL major version.
-- `-p, --path /path/to/pg_config`: select an installation by its `pg_config` path.
-- Use one option at a time. When neither is supplied, PIG attempts local PostgreSQL detection. Set `-v` explicitly in automation.
+`pig ext` works on packages: it puts extension files on the host. Using an extension is a separate
+step inside PostgreSQL, and PIG does not do it for you.
 
-The default PGDG paths are `/usr/pgsql-18/bin/pg_config` on EL and `/usr/lib/postgresql/18/bin/pg_config` on Debian/Ubuntu. The package manager resolves RPM/DEB dependencies. `-y` confirms package operations automatically.
-
-## Package and database operations {#package-layer-vs-database-layer}
-
-| Task | PIG operation | Database operation |
+| Task | On the host (`pig ext`) | In each database (you) |
 |:---|:---|:---|
-| Install | `ext add NAME` | Configure preloading if required, then run `CREATE EXTENSION` |
-| Upgrade | `ext update NAME` | Follow the extension's upgrade instructions and run `ALTER EXTENSION ... UPDATE` |
-| Remove | `ext rm NAME` | Remove or migrate dependencies in affected databases before uninstalling the package |
-| Inspect | `ext status` / `ext scan` inspect host files | Query `pg_extension` for enabled database extensions |
-| Refresh catalog | `ext reload` updates extension metadata | None |
+| Install | `ext add NAME` | Add to `shared_preload_libraries` and restart if required, then `CREATE EXTENSION` |
+| Upgrade | `ext update NAME` | `ALTER EXTENSION ... UPDATE`, following the extension's release notes |
+| Remove | `ext rm NAME` | `DROP EXTENSION` or migrate dependents first |
+| Inspect | `ext status`, `ext scan` read files on the host | `\dx` or `pg_extension` show what a database has enabled |
 {.wide .expand}
 
-`pg_available_extensions` lists extensions available to the server. `pg_extension` lists extensions enabled in the current database.
+`pig ext info NAME` shows which database steps apply. In its attribute string, `l` means the
+extension must be preloaded, `d` means it needs `CREATE EXTENSION`, and `b` means it ships
+executables.
 
-## ext list
+### When an installed extension cannot be enabled {#troubleshoot-extension-loading}
 
-List or search extensions in the extension catalog.
+For pgvector, the SQL name is `vector`, the package alias is `pgvector`, and the PostgreSQL 18
+packages are `pgvector_18` on EL and `postgresql-18-pgvector` on Debian and Ubuntu. In the
+database where `CREATE EXTENSION vector` failed, check what that server can see:
 
-```bash
-pig ext list                     # list all extensions
-pig ext list duck                # search extensions containing "duck"
-pig ext list -v 18               # evaluate availability for PG 18
-pig ext ls olap                  # list OLAP category extensions
-pig ext ls gis -v 16             # list GIS entries with PG 16 availability
-pig ext ls rag                   # list RAG category extensions
+```sql
+SELECT version, installed FROM pg_available_extension_versions WHERE name = 'vector';
 ```
 
-Category filtering is done by passing the category name as the query. Supported categories include: `time`, `gis`, `rag`, `fts`, `olap`, `feat`, `lang`, `type`, `func`, `util`, `admin`, `stat`, `sec`, `fdw`, `sim`, and `etl`.
+- **No rows.** Check the server major with `SHOW server_version` and compare it with `pig ext info vector` and the version used for `pig ext add`. Install the matching package on the host running that server.
+- **A prerequisite is missing.** Enable it in the same database first. For example, run `CREATE EXTENSION postgis` before `CREATE EXTENSION postgis_topology`.
+- **PostgreSQL fails to start after a preload change.** Check the server log for the library that failed to load. Correct the new entry in `shared_preload_libraries` or install its matching library before restarting.
 
-**Options:**
+For a Pigsty-managed cluster, declare packages and preload settings for all its nodes in the [cluster extension guide](https://pigsty.io/docs/pgsql/admin/ext/).
 
-- `-v|--version`: select the PG version used to evaluate availability; unavailable entries remain in the list
-- `--pkg`: show package names instead of extension names, listing only leading extensions
+## Select a PostgreSQL installation {#select-a-postgresql-installation}
 
-**Status column:**
+Package operations use the PostgreSQL major to resolve package names. You can select it explicitly.
 
-- `installed`: extension is installed
-- `available`: extension is available but not installed
-- `not avail`: extension is not available on the current system
-
-Availability and text/JSON/YAML summaries use the same platform, architecture, and PostgreSQL
-version. For platforms covered by a package matrix, that matrix takes precedence; a missing cell
-is unavailable. Catalog entries without a matrix retain RPM/DEB metadata and platform-exception
-fallbacks. `amd64`/`x86_64` and `arm64`/`aarch64` are equivalent. On macOS, this status describes
-declared PostgreSQL version support, not the availability of an RPM/DEB package.
-
-### Catalog count {#catalog-count}
-
-The website and CLI count every catalog record, including packaged SQL utilities such as `pg_relation_sql` and retained records for removed extensions. The PIG v{{< param pig_version >}} catalog contains {{< param pig_catalog_count >}} entries. This total does not mean that every entry supports `CREATE EXTENSION` or is available on every platform.
-
-The unfiltered list includes every record. Its text row count and JSON/YAML `data.count` describe the rows returned; a search counts its matches, and `--pkg` counts leading package records. The global `ext avail` text summary uses the full catalog total. `ext reload` reports the number of records in the downloaded catalog through `data.extension_count`.
-
-The [counting decision](https://pig.pgsty.com/design/catalog-entry-count/) explains this shared definition. The default extension catalog is defined in [**`cli/ext/assets/extension.csv`**](https://github.com/pgsty/pig/blob/v1.11.0/cli/ext/assets/extension.csv).
-
-Use `pig ext reload` to refresh to the latest catalog. The downloaded catalog is stored at `~/.pig/extension.csv`; the latest online catalog is also published at [**repo.pigsty.io/ext/data/extension.csv**](https://repo.pigsty.io/ext/data/extension.csv).
-
-## ext info
-
-Show detailed information for selected extensions.
-
-```bash
-pig ext info postgis        # show PostGIS details
-pig ext info timescaledb    # show TimescaleDB details
-pig ext info vector postgis # show multiple extensions
-```
-
-## ext avail
-
-Show the extension availability matrix across operating systems, architectures, and PostgreSQL versions.
-
-```bash
-pig ext avail                     # show package availability on current system
-pig ext avail timescaledb         # show timescaledb availability matrix
-pig ext avail postgis pg_duckdb   # show multiple extensions
-pig ext av pgvector               # show pgvector availability
-pig ext matrix citus              # alias for avail
-```
-
-The matrix shows availability across operating systems (EL8/9/10, Debian 12/13, Ubuntu 22/24/26), architectures (x86_64/aarch64), and PostgreSQL versions (15-19; EL8 covers 15-18).
-
-## ext status
-
-Show extension files/packages visible to the selected PostgreSQL installation on this host.
-
-```bash
-pig ext status              # show installed extensions
-pig ext status -c           # include contrib extensions
-pig ext status -v 16        # show installed extensions for PG 16
-```
-
-**Options:**
-
-- `-c|--contrib`: include contrib extensions in the result
-
-## ext scan
-
-Scan the selected PostgreSQL installation's extension directories.
-
-```bash
-pig ext scan [-v version]
-```
-
-The command reads control files and related installation paths for the selected PostgreSQL installation.
-It also matches shared-library names against catalog metadata, so a catalog entry without a
-control file can still be reported as installed. This does not imply `CREATE EXTENSION` support.
-
-## ext add
-
-Install one or more PostgreSQL extensions. Aliases for `pig ext add` include `pig ext install`, `pig ext ins`, and `pig ext a`. The top-level [`pig install`](/pig/cmd/#pig-install) command also accepts extension aliases and general OS packages.
-
-```bash
-pig ext add pg_duckdb            # install pg_duckdb
-pig ext add pg_duckdb -v 18      # install for PG 18
-pig ext add pg_duckdb -y         # auto-confirm installation
-pig ext add vector postgis       # install multiple extensions
-pig ext add postgis --plan       # preview install plan without executing
-
-# Top-level package installer
-pig install pg_duckdb
-pig install pg_duckdb -v 18 -y
-
-# Install PostgreSQL packages
-pig ext add pg18                 # install PostgreSQL 18
-pig ext add pg18-client          # install client tools only
-```
-
-Use these aliases to select a PostgreSQL package group:
-
-| Alias | Packages |
+| Option | Target |
 |:---|:---|
-| `pg18` | Server, client, contrib modules, and procedural languages |
-| `pg18-server` | Server and contrib modules |
-| `pg18-client` | Client tools |
-| `pg18-devel` | Development files |
-| `pg18-basic` | pg_repack, wal2json, and pgvector |
+| `-v, --version 18` | PostgreSQL 18 |
+| `-p, --path /usr/pgsql-18/bin/pg_config` | The installation that owns this `pg_config` |
+{.wide .expand}
 
-Replace `18` with the required major version. You can also use `pgsql` with `-v 18`.
-To select a specific package version, use `NAME=VERSION` with a version available in the configured repository.
+Use one or the other. `ext status` and `ext scan` need an installed PostgreSQL. `ext avail` can show the catalog matrix across majors. Package operations use the active `pg_config` when available and normally fall back to 18.
+After installing PG 19, use `pig ext add vector -v 19` until its `pg_config` is on `PATH`. To make PG 19 active for subsequent commands, follow [ext link](#ext-link).
 
-### Category aliases {#category-aliases}
+A request containing `pgtde` or `pg_tde` selects one major for all unversioned operands. An explicit `-v` or `-p` takes precedence over the active installation. With neither, PGTDE defaults to 19 on EL 9/10, Debian 12/13 and Ubuntu 22.04/24.04/26.04, and to 18 on EL 8. Both majors are available on the listed PG 19 platforms. Debian 11 has no PGTDE package in this catalog. Pass `-v` in scripts to fix the target.
 
-Category aliases select packages from the current platform and PostgreSQL-major matrix. The
-numbered form takes its target major from the alias; `pgsql-<category> -v N` uses the same target
-major as `pgN-<category>`.
+PGDG installs `pg_config` at `/usr/pgsql-18/bin/pg_config` on EL and
+`/usr/lib/postgresql/18/bin/pg_config` on Debian and Ubuntu.
 
-```bash
-pig ext add pg14-gis --plan
-pig ext add pgsql-gis -v 14 --plan
-pig install pg14-gis --plan
-```
+## Find extensions {#find-extensions}
 
-When `pgsql-<category>` has no explicit version, the existing command version probing and default
-selection apply; the resolver uses the resulting target (latest stable when no target is supplied).
-Stable targets use their exact matrix row for the selected OS and architecture. Missing cells on a
-known OS remain unavailable, and visible leading non-contrib entries that resolve to the same
-package are deduplicated. Beta PostgreSQL targets retain the compatibility behavior of borrowing
-the latest stable matrix and keeping PGDG-origin entries only.
+### ext list {#ext-list}
 
-The package name comes from the catalog for the requested major. For example, EL PG14/15 pgaudit
-resolves through `pgaudit_14`/`pgaudit_15`, while the PostGIS 3.7 family resolves through
-`postgis37_N`; its address-standardizer and PG16+ Tiger Geocoder packages have their own catalog
-entries. The configured repository must provide the selected package.
-
-**Options:**
-
-- `-v|--version`: specify PG major version
-- `-y|--yes`: auto-confirm installation
-- `--plan`: preview the install plan without running package-manager commands
-
-Successful installation only makes the extension files available on the host. Follow the extension's `ext info` hints for preload, restart, and `CREATE EXTENSION` steps.
-
-## ext rm
-
-Remove one or more PostgreSQL extensions.
+Search the catalog by name, package, or description, or list one category:
 
 ```bash
-pig ext rm pg_duckdb             # remove pg_duckdb
-pig ext rm pg_duckdb -v 18       # remove PG 18 package
-pig ext rm pgvector -y           # auto-confirm removal
-pig ext rm pgvector --plan       # preview remove plan without executing
+pig ext list                     # the whole catalog
+pig ext list duck                # fuzzy search: pg_duckdb, duckdb_fdw, ...
+pig ext list gis -v 16           # GIS category, availability for PG 16
+pig ext list --pkg               # show only catalog entries marked as package leads
 ```
 
-**Options:**
+The status column says whether each extension is installed, available, or unavailable for the
+target PostgreSQL on this OS and architecture. Unavailable entries stay in the list. On macOS,
+availability only reflects which PostgreSQL versions an extension supports; there are no packages to
+install there.
 
-- `-v|--version`: specify PG major version
-- `-y|--yes`: auto-confirm removal
-- `--plan`: preview the remove plan without running package-manager commands
+Categories: `time` (time series), `gis`, `rag` (vectors and AI), `fts` (full-text search), `olap`,
+`feat` (features), `lang` (procedural languages), `type` (data types), `util`, `func`, `admin`,
+`stat` (monitoring), `sec` (security), `fdw` (foreign data wrappers), `sim` (compatibility with
+other databases), and `etl` (replication and ETL).
 
-This removes an OS package, not database objects. Drop or migrate dependent extensions in every affected database before removing the shared files.
+#### Catalog count {#catalog-count}
 
-## ext update
+PIG reads the catalog on demand. Commands such as `pig inv desc` and `pig sty template` can start without parsing the bundled CSV.
+Extension commands still load the selected catalog after reading configuration and use the embedded copy when the local cache is missing or invalid.
 
-Update the named packages to the versions available from the configured repositories. With no arguments, the command makes no changes.
+The [catalog bundled with PIG v{{< param pig_version >}}](https://github.com/pgsty/pig/blob/v{{< param pig_version >}}/cli/ext/assets/extension.csv) has {{< param pig_catalog_count >}} entries. Of these, 563 list PostgreSQL 19 support. They map to 529 distinct package names including PostgreSQL contrib modules. `pig ext avail` covers 466 non-contrib package families.
+
+The [entry count](https://pig.pgsty.com/design/catalog-entry-count/) includes packaged SQL utilities such as `pg_relation_sql`. A package may provide several extensions, and some entries need no `CREATE EXTENSION`. Check the [availability matrix](/os/matrix/) for your target platform and PostgreSQL major. For example, [`pg_pinecone`](/e/pg_pinecone/) 0.15.0 depends on `vector` and supports PostgreSQL 17–19 where packages are available.
+
+The CLI counts the records it loads. A [cached catalog](#ext-reload) may have a different count from the bundled snapshot. You can download the catalog from
+[repo.pigsty.io/ext/data/extension.csv](https://repo.pigsty.io/ext/data/extension.csv).
+
+In `pig ext list -o json`, `data.count` counts the rows returned. A search counts its matches,
+and `--pkg` counts only rows marked as package leads. `pig ext reload -o json` reports
+the number of records in the downloaded catalog as `data.extension_count`.
+
+### ext info {#ext-info}
+
+Show everything the catalog knows about an extension: description, license, RPM and DEB package
+names, supported PostgreSQL versions, dependencies, and the commands to install and enable it.
 
 ```bash
-pig ext update                   # no-op: explicit targets are required
-pig ext update pg_duckdb         # update one extension
-pig ext update postgis timescaledb  # update multiple extensions
-pig ext update pg_duckdb -y      # auto-confirm update
-pig ext update pg_duckdb -m      # refresh the catalog from the China mirror first
+pig ext info postgis
+pig ext info vector timescaledb
+pig ext info pg_statecharts_dev   # install the dev package, build from pg_statecharts
 ```
 
-**Options:**
+For one extension, `pig ext info postgis -o json` returns the install, configuration, SQL, and
+build commands in `data.operations`. The text table shows those same commands. Optional steps
+appear only when the extension requires them. When packages share an extension name, querying
+by package alias shows the version selected for that package.
 
-- `-v|--version`: specify PG major version
-- `-y|--yes`: auto-confirm update
-- `-m|--mirror`: refresh the extension catalog from the `pigsty.cc` mirror before updating packages; package downloads still use the configured OS repositories
+### ext avail {#ext-avail}
 
-The command does not run SQL migrations. After the package upgrade, follow the extension's release notes and run `ALTER EXTENSION ... UPDATE` in each database where appropriate.
-
-## ext import
-
-Download extension packages into a local repository for offline installation.
+Show where an extension has packages, as a matrix of OS, architecture, and PostgreSQL version.
+Alias: `matrix`.
 
 ```bash
-pig ext import postgis                # import PostGIS packages
-pig ext import timescaledb pg_cron    # import multiple extension packages
-pig ext import pg16                   # import PostgreSQL 16 packages
-pig ext import pgsql-common           # import common utility packages
-pig ext import -d /www/pigsty postgis # import to a selected path
+pig ext avail timescaledb        # one extension across all platforms
+pig ext avail postgis pg_duckdb  # several extensions
+pig ext avail                    # all extensions for this OS and arch
 ```
 
-**Options:**
+The matrix covers EL 8/9/10, Debian 12/13, and Ubuntu 22.04/24.04/26.04 on x86_64 and aarch64, for
+PostgreSQL 15–19. In a single-extension matrix, `n/a` marks an unsupported combination and an empty cell means that no package is available. On EL 8 the global table includes a PG 19 column when the catalog lists IvorySQL 19 for the selected architecture. IvorySQL 6.0 provides PG 19 on both EL 8 architectures. PGDG packages on EL 8 stop at PG 18.
 
-- `-d|--repo`: local repository directory (default: `/www/pigsty`)
+When upgrading from v1.11.0, PG 14 leaves the embedded matrix and PG 19 enters the stable window. The general default remains PG 18 when there is no explicit target or active installation. PG 20 is an opt-in testing target.
 
-If some names cannot be resolved, successfully resolved packages are still downloaded, but the
-command exits with failure. Structured output preserves `requested`, resolved `packages`,
-confirmed `downloaded` packages, and unresolved `failed` names. A native download failure can
-also leave files in the destination; it does not imply rollback or a complete download.
+`clickhouse` is a native package name. With `pig install clickhouse`, the host package manager looks it up in the enabled repositories.
 
-On Debian/Ubuntu, virtual dependency markers such as `<virtual-package>` are excluded from
-the package download list; real package dependencies remain eligible.
+## Install and remove {#install-and-remove}
 
-JSON/YAML output and `PIG_NON_INTERACTIVE=1` use non-interactive sudo. If privilege escalation
-requires a password, the command fails instead of waiting for input; configure suitable sudo access first.
+### ext add {#ext-add}
 
-## ext link
-
-Link a selected PG version into the system PATH.
+Install extension packages. Aliases: `install`, `ins`, `a`.
 
 ```bash
-pig ext link 18                  # link PG 18 to PATH
-pig ext link pg17                # strip the pg prefix and link PG 17
-pig ext link 16                  # link PG 16 to /usr/pgsql
-pig ext link /usr/pgsql-16       # link from a selected path to /usr/pgsql
-pig ext link polar               # link PolarDB / PolarPG installation
-pig ext link /usr/polar-17       # link from a selected PolarDB path
-pig ext link null                # remove current PostgreSQL link
-pig ext link none                # null / none / nil / nop / no all remove the link
+pig ext add pg_duckdb -v 18      # one extension for PostgreSQL 18
+pig ext add vector postgis       # several at once
+pig ext add postgis --plan       # show the resolved packages without installing
+pig ext add pg_duckdb -y         # let the package manager proceed without asking
+pig ext add postgis=3.5 -v 18    # pin a version the repository provides
 ```
 
-This command creates the `/usr/pgsql` symlink and writes `/etc/profile.d/pgsql.sh`. Load the profile in your current shell:
+| Option | Description |
+|:---|:---|
+| `-v, --version` | Target PostgreSQL major |
+| `-y, --yes` | Confirm the package manager's transaction automatically |
+| `--plan` | Show the native install command and the PostgreSQL services that may need a restart |
+{.wide .expand}
+
+`--plan` reports unknown names. When a request mixes known and unknown names, `ext add` can install the resolved packages and still return failure for the unknown names. `pig install` accepts the same names and also
+passes unknown names through as ordinary OS packages.
+
+The plan's `command` keeps an explicit `-p` or `-v` and includes `-y` if you supplied it.
+
+A successful install only makes the files available. Finish with the database steps in
+[Packages and databases](#package-layer-vs-database-layer).
+
+#### Package aliases {#package-aliases}
+
+Aliases install PostgreSQL itself and common groups of packages. Replace `18` with the major you
+need; `pgsql-…` with `-v 18` means the same as `pg18-…`.
+
+| Alias | Installs | Typical use |
+|:---|:---|:---|
+| `pg18` | Server, client, contrib, PL/Perl, PL/Python, PL/Tcl | A normal PostgreSQL install |
+| `pg18-mini` | Server, client, and contrib | A minimal server |
+| `pg18-main` | `pg18` plus pg_repack, wal2json, and pgvector | Pigsty's default node set |
+| `pg18-full` | `pg18` plus development files (EL also adds JIT and test packages) | Build hosts |
+| `pg18-server` | Server and contrib | Server without extra languages |
+| `pg18-client` | Client tools such as `psql` and `pg_dump` | Application or jump hosts |
+| `pg18-devel` | Headers and `pg_config` | Building extensions |
+| `pg18-contrib` | The contrib bundle (EL only; Debian and Ubuntu ship contrib in the server package) | |
+| `pg18-basic` | pg_repack, wal2json, and pgvector | Adding the basics to an existing server |
+| `pg18-gis`, `pgsql-gis` | Default packages in one catalog category | See [category aliases](#category-aliases) |
+| `pgsql-common` | Patroni, pgBouncer, pgBackRest, pg_exporter, pgbackrest_exporter, vip-manager | The HA and backup stack |
+{.wide .expand}
+
+A numbered alias always uses its own major: `pg18-server -v 17` still selects PostgreSQL 18.
+
+PostgreSQL forks have their own aliases, such as `orioledb-server`, `pgedge`, `ivorysql`,
+`babelfish`, `polardb`, and `percona-core`. `openhalo` installs OpenHalo, which is built on
+PostgreSQL 19 only: an explicit `-v` must be `19`, and packages exist for EL 9/10, Debian 12/13, and
+Ubuntu 22.04/24.04/26.04. Select the installed kernel with `-p /usr/halo-19/bin/pg_config`.
+
+Use `pig install ivorysql18` for the PG 18 kernel and its separate contrib package. Use `pig install ivorysql19` for IvorySQL 6.0, including on EL 8. The PG 19 kernel package includes contrib. The unnumbered alias `ivorysql` selects the same bundles with `-v 18` or `-v 19`.
+
+`node` installs Pigsty's default node packages. To populate an offline repository, use groups such as `pig ext import pgsql-utility infra-package infra-addons extra-modules`. The node download groups are `node-package1`, `node-package2`, and `node-package3`. EL 7 uses the first two.
+
+#### Mimus 19 {#mimus}
+
+| Alias | Packages installed under `/usr/mimus-19` |
+|:---|:---|
+| `mimus` | `mimus-19`, `mimus-19-contrib` |
+| `mimus-extra` | All 17 extensions (each prefixed with `mimus-19-`) — `pgtde`, `mysql`, `babelfish`, `spock`, `documentdb`, `postgis`, `anon`, `vchord`, `vector`, `wal2json`, `cron`, `lolor`, `snowflake`, `pgaudit`, `pg-stat-monitor`, `set-user`, `credcheck` |
+
+```bash
+pig install mimus mimus-extra --plan        # preview all 19 runtime packages
+pig install mimus mimus-extra               # install both groups
+pig ext import mimus mimus-extra            # download both groups for an offline repository
+```
+
+These groups target PG 19 on EL 9/10, Debian 12/13 and Ubuntu 22.04/24.04/26.04 on x86_64 and aarch64. For a full install, the enabled APT or YUM repositories must collectively provide all 17 extensions built for the installed kernel version. To install pgvector for Mimus, use `mimus-19-vector`. The generic `vector` alias selects the standard PostgreSQL package for the chosen major. Configure preloads per instance and create SQL extensions in the databases that need them.
+
+When there is no explicit selector or active `pg_config`, either Mimus alias or any of the 19 runtime package names selects PG 19 for unversioned operands in the same command.
+
+If Mimus and standard PostgreSQL 19 share a host, the text output of `pig status` lists both installation paths. Use `pig ext scan -p /usr/mimus-19/bin/pg_config` to inspect the Mimus installation.
+
+When every operand targets Mimus or OpenHalo on PG 19, `ext add`, `rm`, `update` and `import` report PG 19. Explicitly selecting PG 18 fails. With PG 18 active, `mimus vector` still selects both Mimus 19 and the standard PG 18 vector extension. Preview and remove each major separately. The pinned command in such a mixed plan cannot be replayed as written.
+
+#### Category aliases {#category-aliases}
+
+A category alias selects packages in that category for the target PostgreSQL major, OS, and
+architecture. It skips unavailable packages, packages marked `hide`, and contrib modules provided
+by the server. To install an optional package such as `pgrouting`, request it by name.
+For an explicit contrib module name on PG 15–19, PIG checks the majors declared by its catalog entry. For example, `pg_plan_advice` requires PG 19.
+
+After a catalog refresh, run `--plan` again to see the packages in the updated category.
+
+```bash
+pig ext add pg17-gis --plan         # default GIS packages for PostgreSQL 17
+pig ext add pgrouting -v 17 --plan  # request pgRouting explicitly
+pig ext add pgsql-olap -v 18        # select the PostgreSQL major with -v
+pig install pg18-rag --plan         # pig install accepts category aliases too
+```
+
+Without a number or `-v`, `pgsql-<category>` uses the installation chosen as described in
+[Select a PostgreSQL installation](#select-a-postgresql-installation). Check the list with `--plan`
+first: a category can hold dozens of packages.
+
+Two kinds of target resolve differently. Retired majors (`pg10`–`pg14`) resolve category aliases
+only when a cached or custom catalog still records declarations for them (the embedded PG 15–19
+catalog drops PG 10–14 declarations), and some of those packages may no longer be in the
+repositories. The beta major (`pg20`) includes only PGDG packages, because Pigsty does not build
+extensions for PostgreSQL betas. The [design record](https://pig.pgsty.com/design/category-alias-target-version/)
+explains this choice.
+
+### ext rm {#ext-rm}
+
+Remove extension packages from the host. Aliases: `remove`, `r`.
+
+```bash
+pig ext rm pg_duckdb -v 18       # remove one extension package
+pig ext rm vector --plan         # see which packages and extensions would go
+pig ext rm plpython3u -v 18      # language packages can be removed by name
+pig ext rm pg18-contrib --plan   # remove the whole contrib bundle (EL only)
+```
+
+The `pgtde` group installs or imports `pgtde-N` and `pgtde-N-contrib`. The extension name `pg_tde` selects only the kernel package. To remove the group, preview `pig ext rm pgtde -v 19 --plan` (or use `-v 18`). A removal request containing `pg_tde` is blocked.
+
+For a legacy `openhalodb-14` installation, preview removal of that exact package with the native package manager and check its dependent packages. The current OpenHalo aliases target PG 19.
+
+For Mimus, use `pig ext rm mimus -v 19 --plan` to preview removal of the kernel and contrib. Naming either physical package directly triggers removal protection. `pig ext rm mimus-extra --plan` selects the extension packages.
+
+OpenHalo accepts the physical name `openhalodb-19` for installation and import. Removing its kernel requires `openhalo`, `openhalodb`, `openhalo19` or `openhalo-19`. Including `openhalodb-19` or `aux_mysql` blocks the whole removal, even with `--yes`.
+
+The plan records the selected PostgreSQL major as `-v N`, including when you selected the
+installation by its `pg_config` path. Requests containing OpenHalo record `-v 19` whenever PG 19
+produces the exact same ordered package list, missing/unavailable items, and removal-safety
+outcome. If an implicit request mixes OpenHalo with packages whose resolution or safety guidance
+depends on another major, preview each major separately. `ext rm` does not accept `=VERSION`
+specifiers.
+
+> [!WARNING]
+> `ext rm` removes files, not database objects. Drop or migrate the extension in every database
+> that uses it first; a database that still references a removed library fails when it loads it.
+
+Some extensions ship inside a package you almost never want to remove: `pg_trgm` and
+`earthdistance` come with contrib, `plpgsql` with the server, and `spock` or `aux_mysql` with a
+replacement kernel. Removing "the package that provides `pg_trgm`" would take PostgreSQL with it.
+So an extension name or category alias never removes a server, contrib bundle, or kernel package.
+To remove one of those, name the group itself:
+
+| To remove | Use |
+|:---|:---|
+| The PostgreSQL server | `pg18-server` (on EL this includes libs and contrib) |
+| A whole PostgreSQL install | `pg18`, `pg18-mini`, `pg18-core`, `pg18-full`, or `pg18-main` |
+| The contrib bundle | `pg18-contrib` (EL only) |
+| A replacement kernel | `orioledb-server`, `pgedge`, `ivorysql`, `babelfish`, or `openhalo`, with `-v` |
+{.wide .expand}
+
+If any name in a request is blocked, PIG rejects the whole request before running anything, and
+`--yes` does not override that. The plan lists the packages and every catalog extension they
+provide, but not other packages the package manager may remove as dependents; review its
+transaction as well. The [design record](https://pig.pgsty.com/design/protected-package-removal/) has the full rules.
+
+### ext update {#ext-update}
+
+Upgrade the named extension packages to the newest version in the configured repositories.
+
+```bash
+pig ext update pg_duckdb         # one extension
+pig ext update postgis timescaledb -y
+pig ext update pg_duckdb -m      # refresh catalog from pigsty.cc first
+```
+
+Supply names without `=VERSION`. Version pins are rejected, and calling `pig ext update` with no names performs no update. Only packages are updated; run `ALTER EXTENSION ... UPDATE` in
+each database afterwards, following the extension's release notes.
+
+| Option | Description |
+|:---|:---|
+| `-v, --version` | Target PostgreSQL major |
+| `-y, --yes` | Confirm the package manager's transaction automatically |
+| `-m, --mirror` | Refresh the catalog from `pigsty.cc` first; packages still come from your repositories |
+{.wide .expand}
+
+## Inspect the host {#inspect-the-host}
+
+### ext status {#ext-status}
+
+List the extensions installed for the target PostgreSQL on this host.
+
+```bash
+pig ext status                   # the active installation
+pig ext status -v 16             # PostgreSQL 16
+pig ext status -c                # include contrib modules
+```
+
+This reads the installation's files and does not connect to any database. To see what a database
+has enabled, run `\dx` in `psql`.
+
+### ext scan {#ext-scan}
+
+Scan the target installation's extension directories and match control files and shared libraries
+against the catalog.
+
+```bash
+pig ext scan -v 18
+```
+
+Because it also matches shared libraries, `scan` can report modules that have no control file, such
+as preload-only libraries. Being listed does not mean `CREATE EXTENSION` works for it.
+
+## Offline packages and the environment {#catalog-and-environment}
+
+### ext import {#ext-import}
+
+Download extension packages and their dependencies into a local directory, for an offline
+repository. Alias: `get`.
+
+```bash
+pig ext import postgis timescaledb pg_cron   # into /www/pigsty
+pig ext import pg18 pgsql-common             # aliases work too
+pig ext import -d /srv/repo postgis          # into another directory
+```
+
+When several names resolve to the same package, PIG counts and requests it once.
+Run it on the same OS release and architecture as the hosts that will install the packages. Then
+index and pack the directory as described in [Offline repository](/pig/cmd/repo/#offline-repository).
+
+PIG resolves the full request before creating the destination directory or starting a package
+download. PIG exits 2 if a package name is invalid or a catalog entry expands to separators alone.
+If none of the requested names resolve to a package for this platform, PIG exits 6. PIG checks PGTDE, OpenHalo, and Mimus before downloading any packages. If the platform lacks the selected kernel, the whole import exits 6. Explicitly requesting a major the kernel does not support exits 2.
+
+Once these checks pass, if only some names are unknown or unavailable, PIG downloads the available packages, lists the
+downloads and failed names, and exits 1. A failed download can leave partial files behind.
+
+| Option | Description |
+|:---|:---|
+| `-d, --repo` | Destination directory (default `/www/pigsty`) |
+{.wide .expand}
+
+### ext link {#ext-link}
+
+Make one PostgreSQL installation the default on this host. PIG points `/usr/pgsql` at it and writes
+`/etc/profile.d/pgsql.sh` to put its `bin` directory on `PATH`. From then on, `psql` and
+`pg_config` resolve to that version, and PIG and build tools treat it as the active installation.
+
+```bash
+pig ext link 18                  # /usr/pgsql-18 or /usr/lib/postgresql/18
+pig ext link /usr/pgsql-16       # an explicit installation directory
+pig ext link polar               # PolarDB for PostgreSQL
+pig ext link mimus               # /usr/mimus-19
+pig ext link none                # remove the link and the profile script
+```
+
+Load the profile in your current shell:
 
 ```bash
 . /etc/profile.d/pgsql.sh
 ```
 
-## ext reload
+### ext reload {#ext-reload}
 
-Refresh extension metadata.
+Download the latest extension catalog from repo.pigsty.io, falling back to repo.pigsty.cc, into
+`~/.pig/extension.csv`.
 
 ```bash
-pig ext reload                   # refresh extension catalog
+pig ext reload
 ```
 
-The updated catalog is stored at `~/.pig/extension.csv`.
+PIG uses its embedded catalog in place of an unmodified v1.11.0 default cache so PG 19 aliases resolve after an upgrade. A customized cache takes precedence. Back it up before running `pig ext reload` as the account that uses it. Delete the file to
+go back to the catalog shipped with your PIG version. Reloading changes metadata only; installed
+packages are untouched.
+
+When upgrading from an older PIG release, PIG recognizes cached `pg_tde` entries that point to Percona system packages or the old PG 18 source bundle. It uses the bundled PGTDE metadata when loading those entries.
+
+## Design records {#design-records}
+
+- [One Catalog Entry Count for the Website and CLI](https://pig.pgsty.com/design/catalog-entry-count/)
+- [Target PostgreSQL Versions for Category Aliases](https://pig.pgsty.com/design/category-alias-target-version/)
+- [Require Explicit Kernel Aliases for Protected Package Removal](https://pig.pgsty.com/design/protected-package-removal/)

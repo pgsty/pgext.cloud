@@ -20,10 +20,21 @@ weight: 800
 
 ## PIG Releases
 
-The latest stable version is [v1.10.0](https://github.com/pgsty/pig/releases/tag/v1.10.0).
+The latest stable version is [v{{< param pig_version >}}](/release/pig/#v1141).
 
 |     Version     |    Date    | Summary                                                            |                           GitHub                           |
 |:---------------:|:----------:|--------------------------------------------------------------------|:----------------------------------------------------------:|
+| [v1.14.1](/release/pig/#v1141) | 2026-12-16 | Decimal transaction IDs, YAML key types, deployment previews and `pg_pinecone`. 637 catalog entries. | [v1.14.1](https://github.com/pgsty/pig/releases/tag/v1.14.1) |
+| [v1.14.0](/release/pig/#v1140) | 2026-12-14 | 59 commands for five Pigsty modules, deployment progress and service checks. 636 catalog entries. | [v1.14.0](https://github.com/pgsty/pig/releases/tag/v1.14.0) |
+| [v1.13.0](/release/pig/#v1130) | 2026-12-11 | Mimus 19 packages and instances, inherited host identities and P-384 keys for localhost SSH. | [v1.13.0](https://github.com/pgsty/pig/releases/tag/v1.13.0) |
+| [v1.12.2](/release/pig/#v1122) | 2026-12-09 | Citus configuration for PG 19, IvorySQL 19 on EL 8 and seven extension version updates. | [v1.12.2](https://github.com/pgsty/pig/releases/tag/v1.12.2) |
+| [v1.12.1](/release/pig/#v1121) | 2026-12-08 | 30 extension version updates and packages for all 26 gaps in PG 19 coverage. | [v1.12.1](https://github.com/pgsty/pig/releases/tag/v1.12.1) |
+| [v1.12.0](/release/pig/#v1120) | 2026-12-06 | PostgreSQL 19, publisher signing keys, repository removal confirmation and CMDB migration. 632 catalog entries. | [v1.12.0](https://github.com/pgsty/pig/releases/tag/v1.12.0) |
+| [v1.11.0](/release/pig/#v1110) | 2026-11-12 | Pigsty 4.6.0, template lookup by name and package removal safeguards. 625 catalog entries. | [v1.11.0](https://github.com/pgsty/pig/releases/tag/v1.11.0) |
+| [v1.10.4](/release/pig/#v1104) | 2026-11-06 | Seven new catalog entries, refreshed package metadata, target-version alias fixes, and 626 entries. | [v1.10.4](https://github.com/pgsty/pig/releases/tag/v1.10.4) |
+| [v1.10.3](/release/pig/#v1103) | 2026-10-29 | Four new extensions, metadata refresh, 620 catalog entries | [v1.10.3](https://github.com/pgsty/pig/releases/tag/v1.10.3) |
+| [v1.10.2](/release/pig/#v1102) | 2026-10-24 | pg_nanotime, extension and package updates, 616 catalog entries | [v1.10.2](https://github.com/pgsty/pig/releases/tag/v1.10.2) |
+| [v1.10.1](/release/pig/#v1101) | 2026-10-24 | Go 1.27.3 security fix, dependency updates, 615 catalog entries | [v1.10.1](https://github.com/pgsty/pig/releases/tag/v1.10.1) |
 | [v1.10.0](/release/pig/#v1100) | 2026-10-17 | 603 catalog entries, PostgreSQL target and recovery safety, faithful Inventory, automation fixes | [v1.10.0](https://github.com/pgsty/pig/releases/tag/v1.10.0) |
 | [v1.9.0](/release/pig/#v190) | 2026-10-06 | 600 catalog entries, Xray roles, repository keys, pgrx 0.19.3 | [v1.9.0](https://github.com/pgsty/pig/releases/tag/v1.9.0) |
 | [v1.8.1](/release/pig/#v181) | 2026-09-03 | CLI/repository safety, debug packages by default, pgrx 0.19.2 | [v1.8.1](https://github.com/pgsty/pig/releases/tag/v1.8.1) |
@@ -49,19 +60,19 @@ The latest stable version is [v1.10.0](https://github.com/pgsty/pig/releases/tag
 | [v0.9.0](/release/pig/#v090) | 2025-12-28 | Rename sty deploy and expand sty conf options | [v0.9.0](https://github.com/pgsty/pig/releases/tag/v0.9.0) |
 | [v0.8.1](https://pig.pgsty.com/release/pig-0.8.1/) | 2025-12-27 | Restore llvmjit to the pgsql-full alias | [v0.8.1](https://github.com/pgsty/pig/releases/tag/v0.8.1) |
 | [v0.8.0](/release/pig/#v080) | 2025-12-26 | 440 extensions, remove sysupdate repo                              | [v0.8.0](https://github.com/pgsty/pig/releases/tag/v0.8.0) |
-| [v0.7.5](/release/pig/#v075) | 2025-12-12 | Routine extension update, fixed aliyun mirror                      | [v0.7.5](https://github.com/pgsty/pig/releases/tag/v0.7.5) |
+| [v0.7.5](/release/pig/#v075) | 2025-12-15 | Routine extension update, fixed aliyun mirror                      | [v0.7.5](https://github.com/pgsty/pig/releases/tag/v0.7.5) |
 | [v0.7.4](/release/pig/#v074) | 2025-12-01 | Update ivory/pgtde kernel and pgdg extras                          | [v0.7.4](https://github.com/pgsty/pig/releases/tag/v0.7.4) |
-| [v0.7.3](/release/pig/#v073) | 2025-11-24 | Fix repo for el10 & debian13                                       | [v0.7.3](https://github.com/pgsty/pig/releases/tag/v0.7.3) |
+| [v0.7.3](/release/pig/#v073) | 2025-11-25 | Fix repo for el10 & debian13                                       | [v0.7.3](https://github.com/pgsty/pig/releases/tag/v0.7.3) |
 | [v0.7.2](/release/pig/#v072) | 2025-11-20 | 437 extensions, fix pig build issue                                | [v0.7.2](https://github.com/pgsty/pig/releases/tag/v0.7.2) |
 | [v0.7.1](/release/pig/#v071) | 2025-11-10 | New Website, improve in-docker experience                          | [v0.7.1](https://github.com/pgsty/pig/releases/tag/v0.7.1) |
-| [v0.7.0](/release/pig/#v070) | 2025-11-05 | Build Enhancement and massive upgrade                              | [v0.7.0](https://github.com/pgsty/pig/releases/tag/v0.7.0) |
+| [v0.7.0](/release/pig/#v070) | 2025-11-07 | Build Enhancement and massive upgrade                              | [v0.7.0](https://github.com/pgsty/pig/releases/tag/v0.7.0) |
 | [v0.6.2](/release/pig/#v062) | 2025-10-03 | PG 18 official Repo                                                | [v0.6.2](https://github.com/pgsty/pig/releases/tag/v0.6.2) |
 | [v0.6.1](/release/pig/#v061) | 2025-08-14 | CI/CD, el10 stub, PGDG CN Mirror                                   | [v0.6.1](https://github.com/pgsty/pig/releases/tag/v0.6.1) |
 | [v0.6.0](/release/pig/#v060) | 2025-07-17 | 423 extension, percona pg_tde, mcp toolbox                         | [v0.6.0](https://github.com/pgsty/pig/releases/tag/v0.6.0) |
 | [v0.5.0](/release/pig/#v050) | 2025-06-30 | 422 extension, new extension catalog                               | [v0.5.0](https://github.com/pgsty/pig/releases/tag/v0.5.0) |
 | [v0.4.2](/release/pig/#v042) | 2025-05-27 | 421 extension, halo & oriole deb                                   | [v0.4.2](https://github.com/pgsty/pig/releases/tag/v0.4.2) |
 | [v0.4.1](/release/pig/#v041) | 2025-05-07 | 414 extension, pg18 alias support                                  | [v0.4.1](https://github.com/pgsty/pig/releases/tag/v0.4.1) |
-| [v0.4.0](/release/pig/#v040) | 2025-05-01 | do & pt sub-cmd, halo & orioledb                                   | [v0.4.0](https://github.com/pgsty/pig/releases/tag/v0.4.0) |
+| [v0.4.0](/release/pig/#v040) | 2025-04-27 | do & pt sub-cmd, halo & orioledb                                   | [v0.4.0](https://github.com/pgsty/pig/releases/tag/v0.4.0) |
 | [v0.3.4](/release/pig/#v034) | 2025-04-05 | routine update                                                     | [v0.3.4](https://github.com/pgsty/pig/releases/tag/v0.3.4) |
 | [v0.3.3](/release/pig/#v033) | 2025-03-25 | alias, repo, deps                                                  | [v0.3.3](https://github.com/pgsty/pig/releases/tag/v0.3.3) |
 | [v0.3.2](/release/pig/#v032) | 2025-03-21 | new extensions                                                     | [v0.3.2](https://github.com/pgsty/pig/releases/tag/v0.3.2) |

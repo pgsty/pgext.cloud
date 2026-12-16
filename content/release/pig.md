@@ -1,14 +1,29 @@
 ---
 title: PIG Releases
-description: The pig releasenote and changelog
+description: PIG release history, upgrade instructions and checksums
 weight: 100
 breadcrumb: false
+annotation: true
+upstream_link: https://pig.pgsty.com/release/
+upstream_name: "PIG release notes"
+upstream_copyright: "Ruohang Feng (Vonng) @ PGSTY"
+upstream_license: CC-BY-4.0
+upstream_notice: https://github.com/pgsty/pig.pgsty.com/blob/83f41aca0b09a46a8f41f6c22763770d5165700d/LICENSE
+upstream_ref: 83f41ac
+upstream_modified: true
 ---
 
-Changes for [v1.10.4](#v1104) and earlier versions are listed below.
+PIG [v{{< param pig_version >}}](#v1141) was released on December 16, 2026. [Check your recovery targets](#v1141-recovery) before upgrading. If you are upgrading from v1.11.0, review the [repository, catalog and CMDB migration steps](#v1120-upgrade).
 
 |     Version     |    Date    | Summary                                                            |                           GitHub                           |
 |:---------------:|:----------:|--------------------------------------------------------------------|:----------------------------------------------------------:|
+| [v1.14.1](#v1141) | 2026-12-16 | Decimal transaction IDs, YAML key types, deployment previews and `pg_pinecone`. 637 catalog entries. | [v1.14.1](https://github.com/pgsty/pig/releases/tag/v1.14.1) |
+| [v1.14.0](#v1140) | 2026-12-14 | 59 commands for five Pigsty modules, deployment progress and service checks. 636 catalog entries. | [v1.14.0](https://github.com/pgsty/pig/releases/tag/v1.14.0) |
+| [v1.13.0](#v1130) | 2026-12-11 | Mimus 19 packages and instances, inherited host identities and P-384 keys for localhost SSH. | [v1.13.0](https://github.com/pgsty/pig/releases/tag/v1.13.0) |
+| [v1.12.2](#v1122) | 2026-12-09 | Citus configuration for PG 19, IvorySQL 19 on EL 8 and seven extension version updates. | [v1.12.2](https://github.com/pgsty/pig/releases/tag/v1.12.2) |
+| [v1.12.1](#v1121) | 2026-12-08 | 30 extension version updates and packages for all 26 gaps in PG 19 coverage. | [v1.12.1](https://github.com/pgsty/pig/releases/tag/v1.12.1) |
+| [v1.12.0](#v1120) | 2026-12-06 | PostgreSQL 19, publisher signing keys, repository removal confirmation and CMDB migration. 632 catalog entries. | [v1.12.0](https://github.com/pgsty/pig/releases/tag/v1.12.0) |
+| [v1.11.0](#v1110) | 2026-11-12 | Pigsty 4.6.0, template lookup by name and package removal safeguards. 625 catalog entries. | [v1.11.0](https://github.com/pgsty/pig/releases/tag/v1.11.0) |
 | [v1.10.4](#v1104) | 2026-11-06 | Seven new catalog entries, refreshed package metadata, target-version alias fixes, and 626 entries. | [v1.10.4](https://github.com/pgsty/pig/releases/tag/v1.10.4) |
 | [v1.10.3](#v1103) | 2026-10-29 | Four new extensions, metadata refresh, 620 catalog entries | [v1.10.3](https://github.com/pgsty/pig/releases/tag/v1.10.3) |
 | [v1.10.2](#v1102) | 2026-10-24 | pg_nanotime, extension and package updates, 616 catalog entries | [v1.10.2](https://github.com/pgsty/pig/releases/tag/v1.10.2) |
@@ -38,19 +53,19 @@ Changes for [v1.10.4](#v1104) and earlier versions are listed below.
 | [v0.9.0](#v090) | 2025-12-28 | Rename sty deploy and expand sty conf options | [v0.9.0](https://github.com/pgsty/pig/releases/tag/v0.9.0) |
 | [v0.8.1](https://pig.pgsty.com/release/pig-0.8.1/) | 2025-12-27 | Restore llvmjit to the pgsql-full alias | [v0.8.1](https://github.com/pgsty/pig/releases/tag/v0.8.1) |
 | [v0.8.0](#v080) | 2025-12-26 | 440 extensions, remove sysupdate repo                              | [v0.8.0](https://github.com/pgsty/pig/releases/tag/v0.8.0) |
-| [v0.7.5](#v075) | 2025-12-12 | Routine extension update, fixed aliyun mirror                      | [v0.7.5](https://github.com/pgsty/pig/releases/tag/v0.7.5) |
+| [v0.7.5](#v075) | 2025-12-15 | Routine extension update, fixed aliyun mirror                      | [v0.7.5](https://github.com/pgsty/pig/releases/tag/v0.7.5) |
 | [v0.7.4](#v074) | 2025-12-01 | Update ivory/pgtde kernel and pgdg extras                          | [v0.7.4](https://github.com/pgsty/pig/releases/tag/v0.7.4) |
-| [v0.7.3](#v073) | 2025-11-24 | Fix repo for el10 & debian13                                       | [v0.7.3](https://github.com/pgsty/pig/releases/tag/v0.7.3) |
+| [v0.7.3](#v073) | 2025-11-25 | Fix repo for el10 & debian13                                       | [v0.7.3](https://github.com/pgsty/pig/releases/tag/v0.7.3) |
 | [v0.7.2](#v072) | 2025-11-20 | 437 extensions, fix pig build issue                                | [v0.7.2](https://github.com/pgsty/pig/releases/tag/v0.7.2) |
 | [v0.7.1](#v071) | 2025-11-10 | New Website, improve in-docker experience                          | [v0.7.1](https://github.com/pgsty/pig/releases/tag/v0.7.1) |
-| [v0.7.0](#v070) | 2025-11-05 | Build Enhancement and massive upgrade                              | [v0.7.0](https://github.com/pgsty/pig/releases/tag/v0.7.0) |
+| [v0.7.0](#v070) | 2025-11-07 | Build Enhancement and massive upgrade                              | [v0.7.0](https://github.com/pgsty/pig/releases/tag/v0.7.0) |
 | [v0.6.2](#v062) | 2025-10-03 | PG 18 official Repo                                                | [v0.6.2](https://github.com/pgsty/pig/releases/tag/v0.6.2) |
 | [v0.6.1](#v061) | 2025-08-14 | CI/CD, el10 stub, PGDG CN Mirror                                   | [v0.6.1](https://github.com/pgsty/pig/releases/tag/v0.6.1) |
 | [v0.6.0](#v060) | 2025-07-17 | 423 extension, percona pg_tde, mcp toolbox                         | [v0.6.0](https://github.com/pgsty/pig/releases/tag/v0.6.0) |
 | [v0.5.0](#v050) | 2025-06-30 | 422 extension, new extension catalog                               | [v0.5.0](https://github.com/pgsty/pig/releases/tag/v0.5.0) |
 | [v0.4.2](#v042) | 2025-05-27 | 421 extension, halo & oriole deb                                   | [v0.4.2](https://github.com/pgsty/pig/releases/tag/v0.4.2) |
 | [v0.4.1](#v041) | 2025-05-07 | 414 extension, pg18 alias support                                  | [v0.4.1](https://github.com/pgsty/pig/releases/tag/v0.4.1) |
-| [v0.4.0](#v040) | 2025-05-01 | do & pt sub-cmd, halo & orioledb                                   | [v0.4.0](https://github.com/pgsty/pig/releases/tag/v0.4.0) |
+| [v0.4.0](#v040) | 2025-04-27 | do & pt sub-cmd, halo & orioledb                                   | [v0.4.0](https://github.com/pgsty/pig/releases/tag/v0.4.0) |
 | [v0.3.4](#v034) | 2025-04-05 | routine update                                                     | [v0.3.4](https://github.com/pgsty/pig/releases/tag/v0.3.4) |
 | [v0.3.3](#v033) | 2025-03-25 | alias, repo, deps                                                  | [v0.3.3](https://github.com/pgsty/pig/releases/tag/v0.3.3) |
 | [v0.3.2](#v032) | 2025-03-21 | new extensions                                                     | [v0.3.2](https://github.com/pgsty/pig/releases/tag/v0.3.2) |
@@ -65,6 +80,597 @@ Changes for [v1.10.4](#v1104) and earlier versions are listed below.
 | [v0.1.0](#v010) | 2024-12-29 | repo, ext, sty, and self-update                                    | [v0.1.0](https://github.com/pgsty/pig/releases/tag/v0.1.0) |
 | [v0.0.1](#v001) | 2024-12-23 | Genesis Release                                                    | [v0.0.1](https://github.com/pgsty/pig/releases/tag/v0.0.1) |
 {.wide .expand}
+
+--------
+
+## v1.14.1
+
+PIG v1.14.1 rejects ambiguous transaction IDs before recovery, catches more changes in Pigsty inventories and reports which Pigsty archive a download selected. [Changes since v1.14.0](https://github.com/pgsty/pig/compare/v1.14.0...v1.14.1)
+
+### Check recovery targets {#v1141-recovery}
+
+[`pig pb restore`](/pig/cmd/pb/#pb-restore) and [`pig pitr`](/pig/cmd/pitr/#recovery-target) now require a decimal `--xid` from `1` to `4294967295` without leading zeros. PostgreSQL can interpret `02000` as octal and stop at transaction **1024**. For transaction **2000**, use `--xid 2000`.
+
+Check scripts that pad transaction IDs and review the plan again before running a restore. If you previously used a padded ID, check the recovery log and the restored data to confirm where replay stopped. PIG also reports failures to write PITR guidance.
+
+### Review inventory changes {#v1141-inventory}
+
+- [`pig inv diff`](/pig/cmd/inventory/#inv-diff) detects changes in YAML key types, including inside lists. Changing the integer key `6379` to the string key `"6379"` now appears in the diff.
+- Shell completion suggests unambiguous selectors from local YAML. If two keys share a spelling, edit the parent mapping. An explicitly empty selector exits with code 2.
+- `pig inv edit`, `pig inv cmdb dump` and `pig sty conf` recheck the destination before replacing a file. If another writer changed it, review the current copy before retrying. Command metadata now classifies `cmdb dump` as an action.
+
+### Preview deployments and inspect downloads {#v1141-sty}
+
+[Module commands](/pig/cmd/ops/) and service checks include groups declared alongside `all`. [`pig sty deploy --plan`](/pig/cmd/sty/#sty-deploy) shows `deferred` when it cannot reliably determine the direct play targets. [`pig sty conf`](/pig/cmd/sty/#sty-conf) validates the complete inventory before writing it. The `-s` flag and `build/*` templates skip both local and admin-address SSH and sudo probes. `pig sty setup -s` still prepares the controller.
+
+[`pig sty get`](/pig/cmd/sty/#sty-get) downloads the latest release when you omit the version. In JSON and YAML, `sty list` and `sty get` report the version list source in `data.result.source` and selected releases in `data.result.releases`. For mirror downloads, read each release's `download_url`. The local archive path is in `data.result.path` for `sty get`.
+
+### Packages and upgrade {#v1141-upgrade}
+
+The [embedded catalog](/pig/cmd/ext/#catalog-count) now has 637 entries. It adds [`pg_pinecone`](/e/pg_pinecone/) 0.15.0 for PostgreSQL 17–19 on supported platforms, with `vector` as a dependency. PIG loads the catalog on demand, aligns package aliases with Pigsty and uses HTTPS for the PGDG APT repository.
+
+On Linux hosts with an RPM or DEB installation, run `sudo pig update -v 1.14.1`, then check `pig version`. A cached catalog may still show an older count. Back up local changes before running [`pig ext reload`](/pig/cmd/ext/#ext-reload) as the account that uses PIG. See the [installation guide](/pig/install/).
+
+### SHA-256 checksums {#v1141-checksums}
+
+[Release artifacts](https://github.com/pgsty/pig/releases/tag/v1.14.1) · [SHA-256 manifest](https://github.com/pgsty/pig/releases/download/v1.14.1/checksums.txt)
+
+```text
+49c79191cb5b1e0bfe84fced8c1fa6b570d16b466bd32c7fbe1f45eaf77a4bbc  pig-1.14.1-1.aarch64.rpm
+ab6d5efeed4c4ad823288614615672ffaa4f79e4b8969cb370f747c391dc84dd  pig-1.14.1-1.x86_64.rpm
+55e6b45f7eb60fe0e4ae94ae3bc15cc8e5174b36932a1a0524475fb60b00fd20  pig-v1.14.1.darwin-amd64.tar.gz
+481ea3f24c20de188fe7fbcd443b0bc442c4192acb788fff62d8d2a41aabc551  pig-v1.14.1.darwin-arm64.tar.gz
+1a74a753cb324e6b32fe6338b7bb51c3a860db31142f1006c646eeda4112f1e0  pig-v1.14.1.linux-amd64.tar.gz
+60fe782f731787f30e1cb2380e49809840d0fe48a2c3a4e84784ab218765c3cd  pig-v1.14.1.linux-arm64.tar.gz
+c9170d639747bebacef07e8bbaeec42c787cc1b8eee75356cd7911be92a291d6  pig_1.14.1-1_amd64.deb
+32f225cd7eade1fbfde260d0d823b7638704cb2d6399a18d9385c5638366d9cf  pig_1.14.1-1_arm64.deb
+```
+
+--------
+
+## v1.14.0
+
+PIG v1.14.0 adds 59 commands for PostgreSQL clusters, nodes, infrastructure, etcd and Redis. Start with a name from your inventory, preview a change, then follow the tasks and check the outcome. [Changes since v1.13.0](https://github.com/pgsty/pig/compare/v1.13.0...v1.14.0)
+
+### Manage a Pigsty deployment {#v1140-modules}
+
+Each [module](/pig/cmd/ops/) has `list` for declarations and `status` for live observations. All 49 changes support a static `--plan`. Choose a target with a positional selector or `-l`. For a database or user, specify the object name and select its cluster with `-l`.
+
+```bash
+pig pgsql list pg-test -H . -i lab.yml --explain
+pig pgsql status pg-test -H . -i lab.yml -o json
+pig pgsql add-db app -l pg-test -H . -i lab.yml --plan
+pig redis del-ins redis-ms-1-6380 -H . -i lab.yml --plan
+```
+
+Adding a user or database saves its declaration and applies it by default. Use `set-user` or `set-db` to replay a saved declaration. A confirmed removal marks it `state: absent`. Retry a failed removal with the same `del` command. Only the four commands that write these declarations support `--no-apply`. For a new password, prefer `--password-stdin` or the hidden `-p` prompt. PIG stores a SCRAM verifier by default. Citus password propagation requires a separate workflow.
+
+Replica enrollment refreshes service definitions on existing members. Replica retirement checks the current primary. Etcd changes consider healthy voters, and Redis instance operations preserve the selected host and port. After retiring a process, update the inventory before registering the node again. Native Redis Cluster slot migration remains a separate operation.
+
+### Prepare, deploy and check {#v1140-deployment}
+
+Use [`pig sty template`](/pig/cmd/sty/) to choose a configuration, [`pig sty setup`](/pig/cmd/sty/#sty-setup) to prepare a controller and inventory, and `pig sty check` to review readiness. [`pig inv desc`](/pig/cmd/inventory/) shows the machines and modules in a candidate inventory.
+
+```bash
+pig sty setup full 10.10.10.10 10.10.10.11 10.10.10.12 10.10.10.13 --plan
+pig sty check -H . -i lab.yml
+pig sty deploy -H . -i lab.yml --plan
+pig sty status -H . -i lab.yml
+```
+
+The last three commands assume an existing project. The first command only previews setup. During execution, the [task board](/pig/cmd/ops/#progress) shows stages, active tasks and hosts. Increase detail with `-v`, `-vv` or `-vvv`. [Deployment](/pig/cmd/sty/#sty-deploy) checks service health after the playbook finishes. Use `pig sty status` to repeat those checks independently.
+
+### Other changes {#v1140-other-changes}
+
+- [PostgreSQL](/pig/cmd/pg/) maintenance and shutdown commands preserve the selected instance through planning and execution. [pgBackRest](/pig/cmd/pb/) checks completed backups before reporting metadata, and [PITR](/pig/cmd/pitr/) uses the selected recovery target.
+- [Exporter](/pig/cmd/pe/) results retain all rows across output formats. [Automation](/pig/cmd/#automation) can inspect required flags in structured help. Invalid command usage returns exit code 2.
+- [The extension catalog](/pig/cmd/ext/) grows from 632 to 636 entries with `aiven_extras`, `bm25_native`, `pg_lake_spatial` and `pg_lock_tree`. Setup preserves TimescaleDB and Citus settings for PostgreSQL 19.
+
+### Upgrade notes {#v1140-upgrade}
+
+On Linux hosts with an RPM or DEB installation, run `sudo pig update -v 1.14.0`, then check `pig version`. See the [installation guide](/pig/install/).
+
+1. Check the [Pigsty project](/pig/cmd/ops/#compatibility) on the controller. An older archive also named v4.7.0 lacks required tasks for three database operations, infrastructure enrollment and dashboard refresh. Upgrade the project as a unit. A static plan leaves these checks pending.
+2. [`pig do`](/pig/cmd/do/) now requires confirmation for `pgsql-rm`, `pgmon-rm`, `node-rm` and `redis-rm`. In automation, run `--plan` separately, review the scope, then pass `-y` on the approved execution. Keep using `pig pg` for local PostgreSQL and `pig pt` for Patroni.
+3. Use `pig inv info` and `pig sty check` in new scripts. The old `inv status`/`st` and `inv check`/`ck` still run but are hidden from help and completion. Structured help classifies `pg tune` as a safe query by the current user.
+4. A cached extension catalog can still show 632 entries. Back up local changes and run `pig ext reload` as the account that uses PIG.
+
+### SHA-256 checksums {#v1140-checksums}
+
+[Release artifacts](https://github.com/pgsty/pig/releases/tag/v1.14.0) · [SHA-256 manifest](https://github.com/pgsty/pig/releases/download/v1.14.0/checksums.txt)
+
+```text
+c1efcc9b96e052d797321430835feafaf7fca421be49a26780ace3d126dfd70e  pig-1.14.0-1.aarch64.rpm
+c3d728f67eec2c9f5a0abe513eefe1110659e469d1874c4d9e344ac4df2721ae  pig-1.14.0-1.x86_64.rpm
+bbb898dc7572518ddeebac05fa8bd04370733b0503d24cbf30d6d46192eea232  pig-v1.14.0.darwin-amd64.tar.gz
+281f64f66faaf10b59483b72bfb712285d6b1331815a91f33e1a32539b7fbc16  pig-v1.14.0.darwin-arm64.tar.gz
+c3ea2b3a1451c8218e08690b56c6b50a499196bdaf1becb7ffa7ab44ca251db5  pig-v1.14.0.linux-amd64.tar.gz
+0f3f785963028ec0000eb440960c8fa60bbe179ab1bef7d708a0e104d4826b80  pig-v1.14.0.linux-arm64.tar.gz
+8cd65634354f389d1858be5d997cf60bc083e2a3d1d23f797367bf7f20a672c2  pig_1.14.0-1_amd64.deb
+839debf768424d3074fec0e6f02a1874f717bac4ced3c5015a17934bfa38ce16  pig_1.14.0-1_arm64.deb
+```
+
+--------
+
+## v1.13.0
+
+PIG v1.13.0 adds package and instance management for Mimus 19. It also fixes two cases where a valid Pigsty inventory failed validation and updates how `pig sty boot` prepares localhost SSH. [Changes since v1.12.2](https://github.com/pgsty/pig/compare/v1.12.2...v1.13.0)
+
+### Mimus 19 {#v1130-mimus}
+
+`pig install mimus` selects the kernel and contrib. Add `mimus-extra` for all 17 native extension packages. These groups support x86_64 and aarch64 on EL 9/10, Debian 12/13 and Ubuntu 22.04/24.04/26.04. To install pgvector for Mimus alone, request `mimus-19-vector`. The generic `vector` alias selects the standard PostgreSQL package. [Mimus package groups](/pig/cmd/ext/#mimus)
+
+```bash
+pig install mimus mimus-extra --plan
+pig ext import mimus mimus-extra
+```
+
+When PGDG and Mimus both provide PG 19 on one host, PIG matches the server path in the instance's `postmaster.opts` to the installed kernel before starting or stopping that instance. For a new data directory, make the first start with the owning installation's `pg_ctl` by absolute path. Pigsty checkouts that include the `fork/mimus` template can select it with `pig sty conf fork/mimus -v 19`. [Instance control](/pig/cmd/pg/#service-control-commands) · [Pigsty configuration](/pig/cmd/sty/)
+
+### Inventory validation {#v1130-inventory}
+
+PostgreSQL cluster members can inherit `pg_seq` and `pg_role` from their group, an ancestor group or `all.vars`. Host declarations take precedence. This lets the unmodified `build/oss.yml` assign sequence 1 and the primary role to each of its seven independent build clusters. Repeated sequence numbers in the same cluster still fail validation.
+
+A database's `schemas` list accepts both a schema name and a mapping such as `{name: app, owner: app_owner}`. Optional `state` values are `create` and `absent`. [Inventory validation](/pig/cmd/inventory/#inv-validate)
+
+### Localhost SSH {#v1130-ssh}
+
+`pig sty boot` first tries existing ECDSA, Ed25519 and RSA keys. When it needs a new key, it creates an ECDSA P-384 pair as the invoking user. Existing key files and restrictions on authorized keys are preserved. [Pigsty bootstrap](/pig/cmd/sty/#sty-boot)
+
+### Extension catalog {#v1130-catalog}
+
+The catalog keeps its 632 entries. Since v1.12.2, 29 records changed, including 10 extension version fields. TimescaleDB moves to 2.32.3, PGroonga to 4.1.1, HypoPG to 1.4.6 and the three Pgpool extensions to 4.7.4. The pgvector DEB package version now matches the RPM at 1.0.0. [Bundled catalog](https://github.com/pgsty/pig/blob/v1.13.0/cli/ext/assets/extension.csv)
+
+### Upgrade {#v1130-upgrade}
+
+On a Linux host with PIG installed as an RPM or DEB, run `sudo pig update -v 1.13.0` and check `pig version`. Back up any edits to `~/.pig/extension.csv` before running `pig ext reload` to refresh the local catalog. [Installation guide](/pig/install/)
+
+### SHA-256 checksums {#v1130-checksums}
+
+[Release artifacts](https://github.com/pgsty/pig/releases/tag/v1.13.0) · [SHA-256 manifest](https://github.com/pgsty/pig/releases/download/v1.13.0/checksums.txt)
+
+```text
+77256e15aabf5154ece29efe6a892fb163b583cdcaa0b48f74701206269a4eae  pig-1.13.0-1.aarch64.rpm
+8b9500ebe8ed45916cbbbfb17934bf6bc61d724110e4f9eff631ee238e59aa9a  pig-1.13.0-1.x86_64.rpm
+89282ccfc66410fda7ec6ce6ffd8e83f2c3a7be6eb32ffbaa41eae79e8e7ad19  pig-v1.13.0.darwin-amd64.tar.gz
+db9fa75c408ab6f45df3b92543dd4952aa9434a6be9b309fa09663edcb58f007  pig-v1.13.0.darwin-arm64.tar.gz
+69a7cde919f7c648971f15d822d886cc87b4920bbdd771fc4bcfac748a732703  pig-v1.13.0.linux-amd64.tar.gz
+fd668088d594b66fdb4295d1012d3e6ad68dd4ea0e94fe1b7eb906ba1cce0785  pig-v1.13.0.linux-arm64.tar.gz
+3eaf5964344be18ebb025bcf2668d1d91f8a20103d1543dc510feb4c864df376  pig_1.13.0-1_amd64.deb
+5e3e7b7eb3321153312b0b3f75eef349f45433bac33b4ce659b883ade68e7fcb  pig_1.13.0-1_arm64.deb
+```
+
+--------
+
+## v1.12.2
+
+PIG v1.12.2 can generate a PostgreSQL 19 Citus inventory and select the IvorySQL 19 package on EL 8. The bundled catalogs also update the package groups used by Pigsty and add the PGDG 19 non-free repository for x86_64 hosts on EL 9 and 10. [Full changes since v1.12.1](https://github.com/pgsty/pig/compare/v1.12.1...v1.12.2)
+
+### Pigsty configuration {#v1122-templates}
+
+`pig sty conf ha/citus -v 19` keeps Citus packages, preload entries, and database extension declarations in the generated inventory. The PG 19 configuration step still removes optional TimescaleDB packages and declarations. This affects inventory generation. Use `pig ext avail` to check package availability separately.
+
+When you pass `-v`, PIG checks the named template before selecting an IP address or running the SSH/sudo preflight. The accepted majors depend on the template:
+
+| Template | Accepted PostgreSQL majors |
+|:---|:---|
+| `fat`, `rich`, `vibe`, `docker`, `supabase`, `app/supa`, `fork/pgsql`, `demo/demo`, `demo/saas` | 15–18 |
+| `ha/citus`, `build/oss` | 15–19 |
+| `app/jumpserver` | 16–19 |
+| `pg19` | 19 |
+| `demo/kernel` | Omit `-v`. Each cluster declares its own major. |
+
+An IvorySQL template that declares PG 19 also accepts `-v 18` to select the PG 18 bundle. [Pigsty configuration](/pig/cmd/sty/)
+
+### Kernel packages and builds {#v1122-kernels}
+
+- `pig install ivorysql18` selects `ivorysql-18` and `ivorysql-18-contrib`. `pig install ivorysql19` selects the single `ivorysql-19` package, which includes contrib. The unnumbered `ivorysql` alias follows the selected PostgreSQL major.
+- On EL 8, `pig ext avail` shows IvorySQL 19 on x86_64 and aarch64. Standard PostgreSQL packages on EL 8 still stop at PG 18. Preview the native package selection with `pig install ivorysql19 --plan`.
+- `pig build get ivorysql` selects the IvorySQL 6.0 source for PG 19. The numbered recipes for PG 15, 16, 17, and 18 select IvorySQL 2.3, 3.4, 4.6, and 5.6 respectively. PG 19 source targets are also available as `babelfish-19` (7.0.0 alpha1) and `pgedge-19`. [Build reference](/pig/cmd/build/)
+
+### Repositories and package groups {#v1122-packages}
+
+The `extra` module adds `pgdg19-nonfree` on EL 9 and EL 10 x86_64. On those hosts, `pig repo info pgdg19-nonfree` shows the definition and `pig repo add extra -u` enables the module and refreshes the package metadata. [Repository reference](/pig/cmd/repo/)
+
+Pigsty inventories can use `node-package1`, `node-package2`, `node-package3`, `infra-package`, `infra-addons`, `extra-modules`, and `pgsql-utility` directly as PIG package aliases. The common node group adds `wg`. The common infrastructure lists switch from Certbot and its nginx plugin to `lego`. EL 7 keeps its own package lists. `openbao` and `kes` move from `infra` to `infra-extra`. To inspect the changes for your host before installation, run `pig install node infra-package --plan`.
+
+### Extension catalog {#v1122-catalog}
+
+The two bundled copies of `cli/ext/assets/extension.csv` at `v1.12.1` and `v1.12.2` contain the same 632 extension names and IDs. Comparing rows by ID gives 30 changed records, seven of which changed their `version` field. RPM and DEB package versions are listed separately where they differ. [v1.12.2 extension catalog](https://github.com/pgsty/pig/blob/v1.12.2/cli/ext/assets/extension.csv)
+
+| Extension | v1.12.1 | v1.12.2 | Package details |
+|:---|:---|:---|:---|
+| `db2_fdw` | 18.2.0 | 19.0.0 | Adds PG 19 RPM support. Requires the IBM Db2 client. |
+| `edtf_postgres` | 2.0.0 | 2.0.1 | RPM and DEB 2.0.1 |
+| `pg_search` | 0.27.1 | 0.28.0 | Adds PG 19. The package drops its pgvector dependency and still requires OpenBLAS. |
+| `pg_turbovec` | 2.17.0 | 2.17.1 | RPM and DEB 2.17.1 |
+| `plpgsql_check` | 2.11 | 2.12 | RPM 2.12.1, DEB 2.11.1 |
+| `redis_fdw` | 2.0 | 2.1 | RPM and DEB package version 3.0.0 |
+| `vector` (pgvector) | 0.8.7 | 1.0.0 | RPM 1.0.0, DEB 0.8.7 |
+
+### Upgrading from v1.12.1 {#v1122-upgrade}
+
+Run `sudo pig update -v 1.12.2` on Linux and check `pig version`. If you use cached catalogs, back up any edits to `~/.pig/extension.csv` and `~/.pig/repo.yml`. To refresh the catalogs, run `pig ext reload` and `pig repo reload` as the account that uses each cache. Both commands overwrite their cached files. [Installation](/pig/install/) · [Extension catalog](/pig/cmd/ext/#ext-reload) · [Repository catalog](/pig/cmd/repo/#repo-reload)
+
+Source builds require Go 1.27.5. Release builds use GoReleaser 2.20.5. The Debian 13 Dockerfile requests the published 1.12.2 DEB by default. To build the image against another published version, pass `--build-arg PIG_VERSION=<version>`.
+
+### SHA-256 checksums {#v1122-checksums}
+
+[Release artifacts](https://github.com/pgsty/pig/releases/tag/v1.12.2) · [SHA-256 manifest](https://github.com/pgsty/pig/releases/download/v1.12.2/checksums.txt)
+
+```text
+0f78caba50bb930a7973132d4005f6901fd04ce7ae291a386859358591ea28f3  pig-1.12.2-1.aarch64.rpm
+040e2bcb65b68c16135c114bb4a56ac91b6dead9c10e95729f244266664a5e17  pig-1.12.2-1.x86_64.rpm
+86b8cb6263a791f07d3e048924873f1770b9a7c65e23ce8f7acf56fe6c99b9db  pig-v1.12.2.darwin-amd64.tar.gz
+1639e7052861a5e8de317627639620ab037b5e7f4b061c381ac6c6e6507410b7  pig-v1.12.2.darwin-arm64.tar.gz
+701c452c94339d00f6d2571650b259f8b4f3b0b366556166a2ce779bd036aebe  pig-v1.12.2.linux-amd64.tar.gz
+a69109e0c2774be82351b6a8e59b5697b3b636a81d050f3174dc4163d977718d  pig-v1.12.2.linux-arm64.tar.gz
+490a08727aa82f6d73075d9bb8c51f248eaa75881d914bb21a6e8e49359926ce  pig_1.12.2-1_amd64.deb
+58ce39765223dee5a30729e45246e8e2d8e6959f8f20742e6022e655ad85bc77  pig_1.12.2-1_arm64.deb
+```
+
+--------
+
+## v1.12.1
+
+PIG v1.12.1 refreshes the bundled extension catalog. All 632 entries keep their names and IDs. The December 8 snapshot updates 161 records, including 30 extension version changes. [Changes since v1.12.0](https://github.com/pgsty/pig/compare/v1.12.0...v1.12.1)
+
+### PostgreSQL 19 packages {#v1121-packages}
+
+The previous catalog listed 26 missing PostgreSQL 19 packages across five package families. The new matrix has packages for all 26 combinations, on both x86_64 and aarch64.
+
+| Platforms | Newly available for PG 19 |
+|:---|:---|
+| Debian 12/13 and Ubuntu 22.04/24.04/26.04 | `pg_variables` |
+| EL 9/10 | `jsquery`, `pg_failover_slots`, `pllua`, `plprofiler` |
+
+Across 462 non-contrib package families, 16 platform/architecture combinations, and PostgreSQL 15–19, the matrix records **33,707 available** combinations and **3,253 inapplicable** combinations. Check individual packages with `pig ext avail <name>`. [Availability reference](/pig/cmd/ext/#ext-avail)
+
+### Changes that affect upgrades {#v1121-upgrades}
+
+- Citus packages are 15.0.0 for PG 17–19, 14.4.1 for PG 16, and 13.6.0 for PG 15. For `citus` and `citus_columnar`, upstream supplies no direct SQL upgrade script from 14.3-1 to 15.0-1. Check the migration path before changing packages.
+- IvorySQL 6.0 supplies its own PG 19 kernel on EL 8 for both architectures. The PG 19 Babelfish packages use the 7.0.0-alpha1 development port.
+- MobilityDB 1.3.3 includes `mobilitydb_datagen`. Databases using that component have no upstream SQL upgrade script from 1.3.2 to 1.3.3. Existing `anon` installations need the PostgreSQL Anonymizer 3.4 extension recreation procedure. [Packaging notes](https://github.com/pgsty/pgext/blob/3f78bffee4a19a1903a32f6da016b1f18f310d17/db/changelog.csv)
+
+When generating a Pigsty Inventory, `pig sty conf` keeps the Citus template’s original major for PG 19 or 20 requests. The Babelfish template accepts PG 17 and 18. [Inventory template behavior](/pig/cmd/sty/#structural-mutations)
+
+A fresh installation reads the bundled snapshot. If you use a cached v1.12.0 catalog, back up any edits to `~/.pig/extension.csv`, then run `pig ext reload` as the account that uses it. [Install or update PIG](/pig/install/) · [Catalog refresh](/pig/cmd/ext/#ext-reload)
+
+### Extension versions {#v1121-versions}
+
+The bundled CSV is the December 8 export of the `pgext.pig` view. The table compares its `version` column with v1.12.0. [PGEXT export command and input revision](https://github.com/pgsty/pgext/blob/3f78bffee4a19a1903a32f6da016b1f18f310d17/Makefile#L64) · [Bundled CSV](https://github.com/pgsty/pig/blob/v1.12.1/cli/ext/assets/extension.csv)
+
+| Extension | v1.12.0 catalog | v1.12.1 catalog |
+|:---|:---|:---|
+| `anon` | `3.3.2` | `3.4.0` |
+| `babelfishpg_common` | `6.2.0` | `7.0.0` |
+| `babelfishpg_tsql` | `6.2.0` | `7.0.0` |
+| `citus` | `14.3.0` | `15.0.0` |
+| `citus_columnar` | `14.3.0` | `15.0.0` |
+| `fsm_core` | `1.2.0` | `1.4.0` |
+| `ivorysql_ora` | `1.0` | `1.1` |
+| `mobilitydb` | `1.3.2` | `1.3.3` |
+| `mobilitydb_datagen` | `1.3.2` | `1.3.3` |
+| `pg_agent_gate` | `0.4.4` | `0.4.5` |
+| `pg_cardano` | `1.2.1` | `1.2.3` |
+| `pg_dbms_job` | `2.0` | `2.1.0` |
+| `pg_fts` | `1.18.1` | `1.18.6` |
+| `pg_grammar_guard` | `0.4.10` | `0.5.0` |
+| `pg_kpart` | `1.0` | `2.0` |
+| `pg_living_assertions` | `0.5.11` | `0.5.12` |
+| `pg_local_cache` | `3.1.0` | `3.1.1` |
+| `pg_pinyin` | `0.0.9` | `0.0.10` |
+| `pg_plan_guard` | `1.1.12` | `1.2.0` |
+| `pg_promise_guard` | `0.2.11` | `0.2.12` |
+| `pg_stat_ch` | `0.4.2` | `0.4.3` |
+| `pg_textsearch` | `1.6.0` | `1.6.1` |
+| `pg_tre` | `4.6.6` | `4.6.7` |
+| `pg_turbovec` | `2.16.4` | `2.17.0` |
+| `pgx_ulid` | `0.3.0` | `0.3.1` |
+| `pljs` | `1.0.5` | `1.0.6` |
+| `provsql` | `1.14.0` | `1.14.1` |
+| `tds_fdw` | `2.0.5` | `2.0.6` |
+| `timescaledb` | `2.32.1` | `2.32.2` |
+| `timescaledb_toolkit` | `1.29.0` | `1.30.0` |
+
+### SHA-256 checksums {#v1121-checksums}
+
+[Release artifacts](https://github.com/pgsty/pig/releases/tag/v1.12.1) · [SHA-256 manifest](https://github.com/pgsty/pig/releases/download/v1.12.1/checksums.txt)
+
+```text
+bd8415400db303603a2f61fd0f8c742e41b49746b649231f5bdca759a8d9b5b9  pig-1.12.1-1.aarch64.rpm
+4ee47cab985f5e1e4195d19d454bf7bfa200605add3ab30d60a03e9e0b60e583  pig-1.12.1-1.x86_64.rpm
+e5eb8b3f09ceb7c71d6260baa75a5abdfca52e2fee514418d19781bae9fe03a2  pig-v1.12.1.darwin-amd64.tar.gz
+453a4173ce6a70df2085be678ab214966d6892aedba39cc7ddc9f2cc6c51040d  pig-v1.12.1.darwin-arm64.tar.gz
+046ce28b0ccd5cdec82fb693023543d57b07c441325b1f9fceb8e0c2af3515d0  pig-v1.12.1.linux-amd64.tar.gz
+407d221c7057758e22b2ca1e70477e60cd12ef9e98b9d4cfa4ff954cf065866d  pig-v1.12.1.linux-arm64.tar.gz
+2d69072511b704025d1c02bfde93296ddd2a2bb609687645c788a2173f14693c  pig_1.12.1-1_amd64.deb
+168a045c46d0daf87438415d150e348c1f7573f7e3224d30aebfe6bea1eb5b71  pig_1.12.1-1_arm64.deb
+```
+
+--------
+
+## v1.12.0
+
+PIG v1.12.0 brings PostgreSQL 19 into the regular package and build repositories, verifies online repositories with publisher keys, and expands the extension catalog from 625 to 632 entries. On a fresh host, the default PostgreSQL major is still 18.
+
+Download the [Linux and macOS builds](https://github.com/pgsty/pig/releases/tag/v1.12.0) and verify the file against the [SHA-256 checksums](#v1120-checksums).
+
+### Upgrading from v1.11.0 {#v1120-upgrade}
+
+Use the [v1.11 manual](https://pig.pgsty.com/v1.11/docs/) for hosts still running that release.
+
+1. Upgrade PIG first with the [package for your platform](https://github.com/pgsty/pig/releases/tag/v1.12.0). On Linux, you can also run `sudo pig update -v 1.12.0` once your selected mirror carries this release. Check the result with `pig version`. RPM and DEB packages install `/usr/bin/pig`. If an older version appears, use `type -a pig` to find other copies and `/usr/bin/pig version` to check the packaged binary. Both versions fetch the same public `repo.yml`. On EL, v1.11.0 can write a literal `${admin_ip}` into the local repository URL or omit the key that TimescaleDB needs to verify metadata.
+2. If you use cached catalogs, back up any edits to `~/.pig/repo.yml` and `~/.pig/extension.csv`. Run `pig repo reload` and `pig ext reload` under the account that uses each cache. These commands overwrite the cached files. PIG automatically uses its bundled extension catalog when the default cache is a byte-for-byte copy of v1.11.0’s catalog. A customized cache still takes precedence. Re-add the modules whose on-disk definitions you want to update, for example `pig repo add pgsql -u`. On APT, select overlapping PIG modules together, for example `pig repo add infra pigsty pgsql -u`. [Repository upgrades](/pig/cmd/repo/#repo-reload) · [Extension catalogs](/pig/cmd/ext/#ext-reload)
+3. Update scripts that call `pig repo rm <module>` or `pig repo rm all` to pass `-y`. Named removal deletes the selected files without a backup. Use `--plan` to see the paths. With no names, `pig repo rm` still backs up all definitions unattended, as does the replacement step in `repo set`. [Removal and confirmation](/pig/cmd/repo/#repo-rm)
+4. If you used the ClickHouse **server** repository, the built-in `click` module, its signing key, and the `clickhouse` package group have been removed. Existing source files stay active until you change them. To retire one, run `pig repo rm click --plan`, then `pig repo rm click -y`. A same-named Deb822 `.sources` file needs separate attention. The PostgreSQL extension `pg_clickhouse` remains available in the catalog.
+5. If your pgBackRest configuration defines several stanzas, add `-s NAME` to scripts that run `pb restore`, `pb expire`, `pb delete`, or `pitr`. Check the selected stanza in the plan before running the command.
+6. If you already use Pigsty's CMDB, check the database view before loading a new inventory. The [CMDB migration](#v1120-inventory) preserves existing declarations. Static YAML inventories need no database migration.
+
+### PostgreSQL versions and platforms {#v1120-postgresql}
+
+| Target | Package and build behavior |
+|:---|:---|
+| 15–19 | The active window moves from 14–18 to 15–19. PG 19 packages are available on EL 9/10, Debian 12/13 and Ubuntu 22.04/24.04/26.04, on both x86_64 and aarch64. EL 8 and Debian 11 stop at PG 18. Legacy EL 7 stops at PG 15. |
+| 18 | Package selection and `pg tune` normally fall back to 18 when no active installation or explicit major supplies the target. A local installation can select 19. PGTDE has its own default, described [below](#v1120-kernels). |
+| 20 | Explicit testing target for the `beta` repository, build `--beta` options, `pg20` aliases and `sty conf -v 20`. On EL 7/8 and Debian 11 the module is empty. A standalone `repo set beta` fails before moving existing repositories. |
+| 10–14 | Existing installations and explicit numbered aliases remain usable where the required packages or local binaries exist. PG 14 has left the default repositories, builds, and availability reports. |
+{.wide .expand}
+
+On EL, `pgdg19` replaces `pgdg19-beta`, and `pgdg20-beta` follows PostgreSQL development. The catalog retires `pgdg14` and `pgdg14-nonfree`. Module membership follows the host OS and architecture. The remaining PG 15–18 non-free repositories can be skipped when unavailable. `pig pg tune` emits `io_workers` only for PG 18 because PG 19 removed that parameter. [PostgreSQL version policy](https://pig.pgsty.com/design/postgresql-19-lifecycle/)
+
+### Repository signing, replacement, and offline use {#v1120-repositories}
+
+- The catalog has 78 online definitions with a signing policy and two local definitions. The binary ships 37 publisher certificate files and references the Debian and Ubuntu system archive keyrings. PIG installs the keys for the selected modules. Refreshing `repo.yml` updates definitions. Renewed certificates come with the binary. An older cached PGDG definition inherits signing policy when its name and upstream URL match and it has no explicit verification override. The two local definitions still trust the selected bundle or intranet repository. [Signing keys](/pig/cmd/repo/#repo-key)
+- APT uses `signed-by` for publisher repositories and reconciles distribution sources with existing system keyrings. Custom catalogs can use absolute paths and ordered 40-hex fingerprints, including the exact-key `!` suffix. PIG checks keyring access for APT's sandbox user and rejects conflicting signing options for the same active URI and suite before writing. Debian 12 and 13 can differ when APT verifies an exact signing subkey. [Signing verification on both APT versions](https://pig.pgsty.com/design/repository-signing-keys/#verification)
+- On EL, DNF/Yum reads local `gpgkey` files. TimescaleDB authenticates repository metadata and verifies package digests against it. GitLab uses separate metadata and package keys. Unattended key import is scoped to matching built-in definitions. AppStream excludes `postgresql*` and `libpq*`, selected vendor repositories use `module_hotfixes`, and Docker CE uses the native priority.
+- On EL 8–10, DNF priorities are 1 for the optional local repository, 10 for Pigsty PGSQL, 20 for Pigsty INFRA and 40 for stable PGDG. Distribution repositories default to 99. The managed EPEL repository excludes `pgbouncer`. Reapply the modules used on each node after updating the catalog, keeping its region. PGDG requires EL 9.7+ or 10.1+ on those major releases. On Debian 11, PGDG uses the signed, frozen `bullseye-pgdg` archive. [Repository definitions](/pig/cmd/repo/#repository-definitions)
+- `repo set` backs up definitions including files whose names start with `backup`, then restores them if the native metadata refresh fails. A skipped DNF repository can still yield success under `skip_if_unavailable`. APT follows the host's `APT::Update::Error-Mode`. `repo status` now lists `/etc/apt/sources.list` and Deb822 `.sources` files. [Repository replacement](/pig/cmd/repo/#repo-set)
+- `repo add local -I 192.0.2.10` and `repo set local -I 192.0.2.10` point EL and Debian/Ubuntu at the admin node's HTTP `/pigsty` repository. The default address is `127.0.0.1`. Cached custom definitions with a fixed URL keep it. For an archive on disk, `repo boot` writes an absolute, escaped `file:` URL, including when the supplied directory is relative or contains spaces, `#`, or `%`. [Offline repositories](/pig/cmd/repo/#offline-repository)
+- Both forms of `repo rm` support `--plan`. Named `all` expands to `node`, `pgsql` and `infra`. JSON/YAML execution without consent returns code `111001` and exits 7. A retained sibling `.sources` file is reported. With `repo list all`, `repos` includes the entire catalog and its host availability. On Linux, `modules` still reflects the host. On macOS, the default repository list is empty and `all` shows the catalog for browsing. [Repository inspection](/pig/cmd/repo/#repo-list)
+
+### Extension catalog and package coverage {#v1120-catalog}
+
+All 625 previous entries retain their IDs and names. Seven additions bring the total to 632 available catalog entries, including SQL utilities. Distinct package names grow from 518 to 525 including contrib, and non-contrib package families from 457 to 462. An entry's catalog status describes the project. Use `pig ext avail <name>` to check packages for a particular host and major.
+
+| New entry | What it provides |
+|:---|:---|
+| `pg_plan_advice` | Describe, reproduce, and constrain query plans with plan advice. |
+| `pg_stash_advice` | Store and automatically apply plan advice by query ID. |
+| `pgq_node` | Node registration and watermark tracking for cascaded PgQ queues. |
+| `iban` | International Bank Account Number type with format and checksum validation. |
+| `postcode` | UK and international postal code types with validation and indexed prefix search. |
+| `pg_promise_guard` | Detect unenforced constraints, invalid indexes and disabled triggers in the PostgreSQL catalogs. |
+| `pg_plan_guard` | Detect drift from captured PostgreSQL query plan baselines. |
+
+`pg_plan_advice` and `pg_stash_advice` ship with PG 19 contrib. Requesting either on PG 18 reports an unavailable target even when the shared contrib package exists. The [98 existing entries with version changes](#v1120-extension-versions) include TimescaleDB 2.32.1, VectorChord 1.5.0, `pg_search` 0.27.1, `pg_duckdb` 1.2.2 and `pg_tde` 2.3.0.
+
+Across 462 package families, eight distributions, two architectures and five PostgreSQL majors, the bundled matrix has 36,960 cells. Of these, 33,539 have a package, 3,395 are inapplicable, and 26 are missing. All 26 gaps are on PG 19. Ten are `pg_variables` on Debian/Ubuntu. The other 16 are `jsquery`, `pg_failover_slots`, `pllua` and `plprofiler` on both architectures of EL 9/10. The ten Debian/Ubuntu combinations do have the shared package for `pgpool_adm`, `pgpool_recovery` and `pgpool_regclass`. Single-extension tables distinguish inapplicable cells (`n/a`) from missing packages, and the host summary shows only supported majors. [Availability reports](/pig/cmd/ext/#ext-avail)
+
+### Installing packages and building kernels {#v1120-kernels}
+
+- `pig install` uses the same resolved major and package list for preview and execution. A mix of native names and PIG aliases goes through one APT/DNF transaction. Raw package names are passed to the native manager. A recognized target with no package for the platform fails before installation (code `100502`, exit 6). Invalid operands, option-like names and APT suffixes that change the requested action are rejected. Valid Debian version revisions still work.
+- `ext update` and `ext rm` reject inline version pins. `ext import` resolves package groups and detects invalid or empty expansions before creating the destination. A partly satisfiable ordinary request reports downloaded packages and failed names and exits 1. `ext info` uses the selected catalog row consistently, including in text output for duplicate names, versions or providers. [Extension commands](/pig/cmd/ext/)
+- `pgtde` selects the PG 18 or 19 kernel and contrib package. The extension spelling `pg_tde` selects the kernel alone for installation. With no explicit major or active installation, a request containing either spelling defaults to 19 on platforms with the packages and to 18 on EL 8. That default applies to other unversioned names in the same request. Debian 11 has no PGTDE package. Known PG 18-only PGTDE entries from the old cache are upgraded in memory. Custom definitions and the cache file are preserved. OpenHalo is pinned to PG 19. Removing `aux_mysql` or `pg_tde` by extension name cannot remove its containing kernel. [Kernel selection and removal](/pig/cmd/ext/#ext-rm)
+- Versioned kernel builds use the same major to fetch sources, install dependencies and invoke Make. pgEdge and OrioleDB default to 18, Babelfish builds default to 17, and PGTDE supports separate `pgtde-18` and `pgtde-19` goals. Debian builds receive the requested PG environment. `build spec` creates the RPM recipe tree as the invoking user. [Kernel recipes](/pig/cmd/build/#versioned-kernels)
+- The default `cargo-pgrx` moves from 0.19.3 to 0.20.1. `build pgrx` locates Cargo and installed `pg_config` binaries for the host and rejects missing or unsupported targets early. `build tool` installs the active server/devel packages for the OS, including `openssl-devel` on EL 8–10. [Build tools](/pig/cmd/build/#build-pgrx)
+
+### Pigsty configuration and inventory {#v1120-inventory}
+
+The bundled Pigsty version changes from 4.6.0 to 4.7.0. `sty conf` uses PG 19 with the regular repositories. It removes the obsolete beta module from older `pg19` templates and adds testing repositories for an explicit PG 20 request. PG 19 declarations omit unavailable optional TimescaleDB and Citus packages, preloads and database extensions. A Citus template keeps its compatible major and warns on a 19 or 20 request.
+
+When a template omits its global major, `sty conf` starts package alias rewrites from PG 18. Explicit locale settings take precedence over generated defaults. With `-g`, the generator assigns new values to the MySQL root, monitor and cluster password keys, including keys with custom passwords. Fork configurations respect version pins inherited by groups and hosts. The `fat` template can change the instance major while preserving its PG 15–18 offline package set and literal vendor package names. `mongo` reports the platform requirements for PG 19 DocumentDB packages. OpenHalo's template targets 19. The Babelfish template defaults to 18 and also accepts 17. [Template behavior](/pig/cmd/sty/#structural-mutations)
+
+`sty init` rejects empty overlays and unsupported archive entries before replacing the installation. It preserves protected configuration and PKI files and applies the correct permissions to new directories. Grafana dashboard exports now write through the selected directory handle and replace completed files atomically. The Inventory editor preserves comments, tags and adjacent keys when editing or deleting YAML block scalars. It also edits multiline plain values without leaving continuation lines behind. [Pigsty commands](/pig/cmd/sty/) · [Inventory editing](/pig/cmd/inventory/#inv-edit)
+
+`pig inv cmdb dump` checks the generated YAML against the CMDB declaration before writing it and keeps long plain strings on one line. `pig inv cmdb load` reads back declarations, group membership and host keys in `_meta.hostvars` inside the load transaction. A mismatch rolls the replacement back. Pigsty's corrected `pigsty.inventory` view handles an empty group, deletion of its last host, and a database with no hosts. New CMDBs created with the corrected schema get the view automatically. An existing v4.6 database retains its old view after a binary upgrade. Save its current definition, apply the view-only migration from `files/migration/cmdb-inventory/README.md`, then run `pig inv cmdb check`. Running `cmdb init` on an existing database replaces the `pigsty` and `pglog` schemas. [Migration and rollback](/pig/cmd/inventory/#inv-cmdb)
+
+### Database operations and automation {#v1120-operations}
+
+- Before deleting an initialized data directory, `pg init --force` verifies that the selected server is stopped. As the database OS user, it checks the chosen `initdb` and any supplied server settings, external WAL directory or password file. A failed preflight preserves the old cluster. For replacement, specify the intended major with `-v`, select the directory with `-D` and keep the password file outside it. The database OS user must be able to remove and recreate the directory in its parent. A failure during removal or initialization can require restoring from backup. `pg clone` requires plain database names for its source, destination and maintenance connection. Fork, clone and restore plans, confirmation retries and follow-up commands retain the selected paths, database OS user and port where applicable. `pg fork --list` needs no name. Conflicting fork selectors exit 2. [PostgreSQL operations](/pig/cmd/pg/)
+- `pig pb restore` distinguishes a missing backup set, a permission error and other pgBackRest failures. Its failure detail retains the native exit status. Restore, expiration, deletion and PITR require an explicit stanza when the configuration contains several. With a single stanza, their plans and confirmation retries retain that target. Structured `pb expire --plan` lists recognized removals and reports a partial preview when the native output includes warnings or unrecognized removal records. If PIG has stopped Patroni and a subsequent PostgreSQL stop, restore or startup step fails, `pig pitr` reports that Patroni was stopped. Preflight failures can return only the error. Caller-relative data and configuration paths are resolved before switching users. [pgBackRest restore](/pig/cmd/pb/) · [Point-in-time recovery](/pig/cmd/pitr/)
+- `pig pt set` scopes the Patroni configuration and DCS target to each invocation. Plans, logs and follow-up commands keep credentials out of DCS URLs and diagnostics. Native `patronictl` forwarding retains its own prompts and output. `pig pg psql` preserves literal database names and keeps SQL and invalid connection inputs out of command echoes. `pig pe` accepts bare or bracketed IPv6 exporter addresses and rejects invalid ports with exit 2 before making a request. HTTP errors report the status without returning the exporter’s response body. [Patroni](/pig/cmd/pt/) · [pg_exporter](/pig/cmd/pe/)
+- A `--plan` preview leaves persistent PIG configuration untouched. Unknown commands and flags exit 2. Invalid output formats such as `-o xml` exit 1. Configuration initialization failures exit 8 (structured code `990701`). An explicit Pigsty home selects the deployment to look up even when its directory is missing. Use `sty init -p PATH` to set a new installation’s destination. Structured help marks repeatable operands with `variadic` and the optional name in `pg fork --list` with `required_unless`. The `after_dash` field identifies native options for `pg init`, `pb restore` and `pitr`. The help for `do pgsql-user` and `do pgsql-db` lists their two required operands and optional Ansible arguments. Commands with no operands, such as `pig version`, omit `args`. `pig context` probes only the selected modules. Release and mirror discovery report the endpoint selected for that call. [Automation reference](/pig/cmd/#automation)
+
+#### Recovery on hosts with several instances or repositories {#v1120-recovery-scope}
+
+PIG reads the first `pg*-path` in the selected stanza in the main pgBackRest configuration file. A preceding `pg2-path` can therefore select another instance. For `pb restore`, pass the intended `-D` and check the plan. For in-place PITR, also check the managed directory and which instance the local `patroni` service controls. [Restore targets](/pig/cmd/pb/#pb-restore) · [Managed directory](/pig/cmd/pitr/#managed-directory-and-side-restore)
+
+Pass the same `-s` and `-r` to `pb expire` for the preview and execution. Without `-r`, the plan’s `affects` field can show `repo1` while pgBackRest applies expiration across configured repositories. [Backup expiration](/pig/cmd/pb/#pb-expire)
+
+### Build and maintenance {#v1120-build}
+
+The source requires Go 1.27.4. GoReleaser moves from 2.20.1 to 2.20.3, pgx from 5.12.0 to 5.13.0 and JWT from 5.3.1 to 5.4.0. PIG's direct YAML handling uses `go.yaml.in/yaml/v4`. Command implementations now share PostgreSQL version and platform rules, database-user and path handling, archive extraction and structured error reporting. The result and plan writers propagate output-write failures. Rendering a plan leaves the original value available for reuse. Saving a license preserves unrelated YAML documents and supplementary settings.
+
+Tests now isolate environment and flags between invocations and exercise package and command boundaries under shuffled execution. Both CI and the release workflow check the bundled signing certificates with `python3 bin/repo-keys.py`. The `repo-copy` and `repo-upload` Make targets use the single `ext/data/repo.yml` catalog. The bundled `kube` certificate expires on December 29, 2026. Its renewal requires a binary carrying the publisher's renewed certificate. [Signing key maintenance](/pig/cmd/repo/#repo-key)
+
+### All 98 catalog version changes {#v1120-extension-versions}
+
+This table matches existing records by `id` and compares their `version` fields. The inputs are available with `git show v1.11.0:cli/ext/assets/extension.csv` and `git show v1.12.0:cli/ext/assets/extension.csv`. Native package revisions and availability vary by platform. The source comparison also includes changes to dependencies, package names, sources and availability. [Compare v1.11.0 with the 1.12.0 source](https://github.com/pgsty/pig/compare/v1.11.0...v1.12.0)
+
+| Extension | v1.11.0 catalog | v1.12.0 catalog |
+|:---|:---|:---|
+| `aux_mysql` | `1.5` | `2.0` |
+| `biscuit` | `3.1.0` | `3.1.1` |
+| `btree_gin` | `1.3` | `1.4` |
+| `btree_gist` | `1.8` | `1.9` |
+| `ddlx` | `0.31` | `0.32` |
+| `decoderbufs` | `3.7.0` | `3.7.1` |
+| `documentdb` | `1.0` | `1.2` |
+| `documentdb_core` | `1.0` | `1.2` |
+| `documentdb_extended_rum` | `1.0` | `1.2` |
+| `edtf_postgres` | `1.3.2` | `2.0.0` |
+| `fsm_core` | `1.1.0` | `1.2.0` |
+| `kafgres` | `0.3.2` | `0.3.3` |
+| `logerrors` | `2.1.5` | `2.1.6` |
+| `macavity` | `0.2.0` | `0.2.1` |
+| `mobilitydb` | `1.3.1` | `1.3.2` |
+| `mobilitydb_datagen` | `1.3.1` | `1.3.2` |
+| `mongo_fdw` | `5.5.3` | `5.6.0` |
+| `mysql_fdw` | `2.9.3` | `2.10.0` |
+| `orafce` | `4.17.1` | `4.17.3` |
+| `pg_agent_gate` | `0.4.1` | `0.4.4` |
+| `pg_background` | `2.0.4` | `2.0.5` |
+| `pg_buffercache` | `1.6` | `1.7` |
+| `pg_cardano` | `1.2.0` | `1.2.1` |
+| `pg_dbms_metadata` | `1.0.0` | `1.1.0` |
+| `pg_duckdb` | `1.2.0` | `1.2.2` |
+| `pg_eviltransform` | `0.0.7` | `0.0.9` |
+| `pg_extension_base` | `3.6` | `3.7` |
+| `pg_extension_updater` | `3.6` | `3.7` |
+| `pg_fts` | `1.16.0` | `1.18.1` |
+| `pg_grammar_guard` | `0.4.9` | `0.4.10` |
+| `pg_hint_plan` | `1.8.1` | `1.9.0` |
+| `pg_improv` | `0.14.0` | `0.15.0` |
+| `pg_integrity_checksums` | `2.2.0` | `2.9.2` |
+| `pg_lake` | `3.6` | `3.7` |
+| `pg_lake_copy` | `3.6` | `3.7` |
+| `pg_lake_engine` | `3.6` | `3.7` |
+| `pg_lake_iceberg` | `3.6` | `3.7` |
+| `pg_lake_table` | `3.6` | `3.7` |
+| `pg_later` | `0.4.0` | `0.5.0` |
+| `pg_living_assertions` | `0.5.10` | `0.5.11` |
+| `pg_map` | `3.6` | `3.7` |
+| `pg_mentat` | `1.20.0` | `1.22.0` |
+| `pg_mooncake` | `0.3.0` | `0.3.4` |
+| `pg_nanotime` | `0.3.0` | `0.4.0` |
+| `pg_orca` | `1.0.0` | `1.1.0` |
+| `pg_parquet` | `0.5.1` | `0.6.2` |
+| `pg_partman` | `5.5.0` | `5.5.1` |
+| `pg_permissions` | `1.4.1` | `1.6` |
+| `pg_pinyin` | `0.0.8` | `0.0.9` |
+| `pg_regresql` | `2.1.0` | `2.2.1` |
+| `pg_render` | `0.1.3` | `0.1.4` |
+| `pg_search` | `0.26.6` | `0.27.1` |
+| `pg_squeeze` | `1.9.4` | `1.9.6` |
+| `pg_stat_ch` | `0.4.0` | `0.4.2` |
+| `pg_stat_monitor` | `2.4.0` | `2.4.1` |
+| `pg_stat_statements` | `1.12` | `1.13` |
+| `pg_statecharts` | `0.1.0` | `0.2.0` |
+| `pg_statecharts_dev` | `0.1.0` | `0.2.0` |
+| `pg_strict` | `1.0.5` | `1.1.0` |
+| `pg_tde` | `2.2.2` | `2.3.0` |
+| `pg_textsearch` | `1.5.1` | `1.6.0` |
+| `pg_tokenizer` | `1.1.0` | `1.3.0` |
+| `pg_tre` | `4.6.2` | `4.6.6` |
+| `pg_turbovec` | `2.15.0` | `2.16.4` |
+| `pg_uuidv7` | `1.7.0` | `1.8.0` |
+| `pg_vectorsearch` | `0.1.0` | `0.2.0` |
+| `pg_when` | `0.1.10` | `0.1.11` |
+| `pgactive` | `2.1.9` | `2.1.10` |
+| `pgaudit` | `18.0` | `19.0` |
+| `pgclone` | `4.4.2` | `4.10.0` |
+| `pglite_fusion` | `0.0.7` | `0.0.8` |
+| `pgmq` | `1.13.1` | `1.13.2` |
+| `pgrdf` | `0.6.40` | `0.6.41` |
+| `pgrouting` | `4.0.2` | `4.0.3` |
+| `pgs3` | `0.1.1` | `0.1.2` |
+| `pgx_ulid` | `0.2.3` | `0.3.0` |
+| `pldbgapi` | `1.10` | `1.11` |
+| `plpgsql_check` | `2.10` | `2.11` |
+| `plr` | `8.4.8.10` | `8.4.8.12` |
+| `plx` | `2.0.1` | `3.1.0` |
+| `postgres_fdw` | `1.2` | `1.3` |
+| `pre_prepare` | `0.9` | `0.10` |
+| `provsql` | `1.13.1` | `1.14.0` |
+| `rdkit` | `202609.2` | `202609.3` |
+| `repmgr` | `5.5.1` | `5.5.2` |
+| `semver` | `0.42.0` | `0.43.0` |
+| `snowflake` | `2.6.0` | `2.6.1` |
+| `spock` | `5.0.13` | `5.0.15` |
+| `sslutils` | `1.4.1` | `1.4.2` |
+| `supautils` | `4.0.0` | `4.0.1` |
+| `timescaledb` | `2.31.0` | `2.32.1` |
+| `timescaledb_toolkit` | `1.27.0` | `1.29.0` |
+| `tzf` | `0.3.1` | `0.4.0` |
+| `uint128` | `1.2.0` | `1.4.0` |
+| `ulak` | `0.2.0` | `0.3.0` |
+| `unit` | `7.10` | `7.11` |
+| `vchord` | `1.3.0` | `1.5.0` |
+| `vchord_bm25` | `1.1.0` | `1.3.0` |
+
+### SHA-256 checksums {#v1120-checksums}
+
+[Release artifacts](https://github.com/pgsty/pig/releases/tag/v1.12.0) · [SHA-256 manifest](https://github.com/pgsty/pig/releases/download/v1.12.0/checksums.txt)
+
+```text
+41378d3c83c537362ce7967301e6c3e5b70f805a5f1aa7791a08520cf2b9a5f0  pig-1.12.0-1.aarch64.rpm
+bf39278880b38d2dd662b83b1eef2d0091f763e4cbdadf1a881c0f2c1303e505  pig-1.12.0-1.x86_64.rpm
+ce209070d2ec482b2a05c4db3d927f34d0b34ccad2e29066bc9bf1b6a25dcdb3  pig-v1.12.0.darwin-amd64.tar.gz
+c48c2b81dac73875a85f7ed1ff35ad59a687df0f98a5b067da8dc9361d8590f3  pig-v1.12.0.darwin-arm64.tar.gz
+d835d426b8fcc050ad3309488433018f04c1c91fa604b4492ab7d4568de3b2f8  pig-v1.12.0.linux-amd64.tar.gz
+636d8f3743896f16e483131d5563c46e610aeebe710a4e9e1867704bab1fe463  pig-v1.12.0.linux-arm64.tar.gz
+ed0c2e45bc1781dae49616752c95b1da1e93799688069e6e9a4f93eee464e685  pig_1.12.0-1_amd64.deb
+a89b8cadc63c341a83e3f701b5152ce9a9a90a7554e576d50070d36a26812840  pig_1.12.0-1_arm64.deb
+```
+
+--------
+
+## v1.11.0
+
+PIG `v1.11.0` aligns embedded Pigsty support with `v4.6.0`, adds ordered template shorthand lookup in `pig sty conf`, hardens package and operational command safety across `ext`, `repo`, `do`, `pg`, `pb`, `pitr`, `sty`, and `inventory`, and updates the embedded PostgreSQL extension catalog to **625 entries**.
+
+### Command and package safety {#v1110-command-and-package-safety}
+
+- **Protected package removal**: [`pig ext rm`](https://pig.pgsty.com/v1.11/ext/#ext-rm) now blocks accidental removal of PostgreSQL server packages, shared contrib bundles, and supported replacement kernels when invoked through an extension name or category alias (`100102`, exit `2`). Independent procedural-language packages remain removable by extension name, while intentional server or kernel removal requires an explicit package-group alias such as `pg18-server`, `pg18-contrib` (EL), or `orioledb-server`. See the [protected package removal design](https://pig.pgsty.com/design/protected-package-removal/).
+- **APT release-level trust reconciliation**: [`pig repo add`](https://pig.pgsty.com/v1.11/repo/#trust-and-configuration-ownership) and `repo set` reconcile `trusted` and `signed-by` options across matching APT URIs and suites before writing repository files, preserving `sty boot` signing policies across additive operations while rejecting conflicting explicit definitions.
+- **Explicit playbook removal boundaries**: [`pig do pgsql-rm`](https://pig.pgsty.com/v1.11/do/#postgresql-operations) passes `pg_rm_pkg=false` by default unless `--uninstall` sets `pg_rm_pkg=true`, and `pig do pgmon-rm` removes `/infra/targets/pgrds/<cluster>.yml` on `infra` hosts to match `pgmon-add`. See the [operations CLI safety contract](https://pig.pgsty.com/design/ops-cli-safety/).
+- **PostgreSQL and recovery execution guards**: text `pig pg status` now shares structured exit status and avoids external `test` dependency when already running as the target DBSU; `pig pg psql -f` enables `ON_ERROR_STOP=1` and resolves caller-relative paths before user switching; internal database enumeration passes `psql -X`; `pig pg fork` pins isolated `data_directory`, `hba_file`, `ident_file`, `port`, and recovery/archive overrides across both `postgresql.conf` and `postgresql.auto.conf`, while propagating `--force` into confirmation retry hints; `pig pg vacuum` and `pig pg freeze` enforce `--table` when `--schema` is specified; `pig pg kill` and `pig pg tune` reject invalid PID, watch, and floating-point boundaries; and `pig pb restore` / `pig pitr` preserve incremental/differential backup labels, reject `--reset-*` / `--no-*` overrides and empty `-D` flags, and omit raw option values from validation errors.
+- **Structured output and inventory fidelity**: early argument-error rendering honors attached `-ojson` spellings without crossing `--`; atomic file writes preserve existing permissions instead of falling back to `0644`; legacy wrapper downloads keep progress off stdout; bounded diagnostic capture retains both head and tail context while preserving full data capture for configuration and SQL queries; `pig inventory cmdb dump` preserves signed/unsigned 64-bit integer and floating-point scalar types and flags multi-host PostgreSQL URI and `sslpassword` credentials; `pig pt status` emits structured JSON errors when Patroni configuration resolution fails; and `pig sty grafana` rejects unsafe dashboard path segments while redacting malformed endpoint URLs.
+- **Catalog loading and installation paths**: `pig ext` honors configured catalog sources and validates PostgreSQL installation paths before installation operations.
+
+### Pigsty 4.6.0 bootstrap and configuration {#v1110-pigsty-bootstrap-and-configuration}
+
+- [`pig sty conf`](https://pig.pgsty.com/v1.11/sty/#sty-conf) resolves bare template names in Pigsty's fixed order (`conf/`, `conf/ha/`, `conf/fork/`, `conf/app/`, `conf/demo/`, `conf/build/`), so shorthand names such as `full`, `trio`, or `oss` apply the selected template's version-pinning and preflight rules.
+- `pig sty conf` writes explicitly selected or detected `default` region values into templates that start with `china`, keeping the output file and structured result aligned.
+- [`pig sty boot`](https://pig.pgsty.com/v1.11/sty/#sty-boot) and `pig repo boot` check `/var/tmp/pkg.tgz` first and fall back to `/tmp/pkg.tgz` only when the primary path does not exist, rejecting untrusted or unreadable automatic bundles before creating target directories.
+
+### Catalog and package aliases {#v1110-catalog-and-package-aliases}
+
+- Added `kes` and `openbao` to the `infra` package-group alias on both EL and Debian/Ubuntu.
+- Refreshed nine extension versions in the bundled catalog:
+  - `login_hook`: `1.8` -> `1.9`
+  - `pg_curl`: `2.4.6` -> `2.5.0`
+  - `pg_improv`: `0.12.2` -> `0.14.0`
+  - `pg_integrity_checksums`: `2.1.0` -> `2.2.0`
+  - `pg_mentat`: `1.19.1` -> `1.20.0`
+  - `pg_search`: `0.26.5` -> `0.26.6`
+  - `pg_tokenizer`: `1.0.0` -> `1.1.0`
+  - `vchord`: `1.2.0` -> `1.3.0`
+  - `vchord_bm25`: `1.0.0` -> `1.1.0`
+- Removed the retired `documentdb_distributed` catalog entry, cleaned its residual `require_by` references on `citus`, `documentdb`, and `documentdb_core`, and restored `columnar` to `available` status.
+
+### Catalog count and build versions {#v1110-catalog-count-and-build-versions}
+
+The embedded catalog contains **625 records** (**625 available** entries and **0 retained removed** records). They map to **518 distinct package names**, including PostgreSQL contrib modules, or **457 non-contrib package families**. See the [catalog-entry counting rule](https://pig.pgsty.com/v1.11/ext/#catalog-count).
+
+PIG `v1.11.0` is built with Go `1.27.4`, embeds Pigsty `4.6.0`, and defaults `cargo-pgrx` to `0.19.3`. Follow the [installation guide](https://pig.pgsty.com/v1.11/install/) to upgrade PIG.
+
+### Upgrade {#v1110-upgrade}
+
+Upgrade an existing PIG installation to this release:
+
+```bash
+pig update -v 1.11.0
+pig version
+```
+
+See the [installation guide](https://pig.pgsty.com/v1.11/install/) for first-time installation and platform details.
+
+### SHA-256 checksums {#v1110-checksums}
+
+[Release artifacts](https://github.com/pgsty/pig/releases/tag/v1.11.0) · [SHA-256 manifest](https://github.com/pgsty/pig/releases/download/v1.11.0/checksums.txt)
+
+```text
+c3c24b64dce312a13fe1b3bcb15d38101095dfd2569ed88186838a33291abcac  pig-1.11.0-1.aarch64.rpm
+2c0d05aba718957f4654cb135771610f042b6f71b7902a792b598744632736b9  pig-1.11.0-1.x86_64.rpm
+d9c0b9b3bde4e5e53d64a0df177dcda48575eed0310178adaff11f6d33a76cd9  pig-v1.11.0.darwin-amd64.tar.gz
+474788f79563e99e7443e619bb7e594f598284c9a81f22d53f33bacf03c5da27  pig-v1.11.0.darwin-arm64.tar.gz
+8f21efdd33d5a063eb7e12d2908912682af4dd94e336d82124ab9eb57808974c  pig-v1.11.0.linux-amd64.tar.gz
+4c2699618fb50d6bb5d2c0807e407442c69c9873a4d33dc3193bbab9c039bdcd  pig-v1.11.0.linux-arm64.tar.gz
+4bf90bbd4bc179391b5d88f2d51cb2d08b165212305434f59d12dcab0dc7ea5a  pig_1.11.0-1_amd64.deb
+ba4fb6cd9927712fe6ac7af237a7f96076febd972cb99c121ebf620a08664979  pig_1.11.0-1_arm64.deb
+```
 
 --------
 
@@ -467,7 +1073,7 @@ sudo pig build proxy server --host proxy.example.com --target www.sraoss.co.jp:4
 sudo pig build proxy client --from ./client.uri
 ```
 
-See [`pig build`](https://pig.pgsty.com/build/#build-proxy) for prerequisites, macOS setup,
+See [`pig build`](/pig/cmd/build/#build-proxy) for prerequisites, macOS setup,
 credential handling, and the separate public-ingress boundary.
 
 ### Repository keys
@@ -481,7 +1087,7 @@ credential handling, and the separate public-ingress boundary.
   repository replacement or cache refresh. EL imports explicit references with `rpm --import`.
   Selecting unrelated repositories does not prepare the Pigsty key.
 
-See [`pig repo`](https://pig.pgsty.com/repo/#repository-definitions) for signature-enforcement
+See [`pig repo`](/pig/cmd/repo/#repository-definitions) for signature-enforcement
 defaults and the distinction between key preparation and metadata refresh.
 
 ### Catalog and build defaults

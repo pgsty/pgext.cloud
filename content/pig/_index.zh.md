@@ -1,20 +1,30 @@
 ---
-title: "PIG 1.11.0 文档"
-description: PostgreSQL 扩展生态包管理器与管理命令行工具
+title: "PIG v1.14.1 文档"
+description: 按名称安装 PostgreSQL 扩展，管理本地实例、备份与 Pigsty 集群
 icon: fa-solid fa-piggy-bank
 page_width: full
 cascade:
   type: docs
+  annotation: true
+  upstream_link: https://pig.pgsty.com/zh/docs/
+  upstream_name: "PIG 手册"
+  upstream_copyright: "冯若航 (Vonng) @ PGSTY"
+  upstream_license: CC-BY-4.0
+  upstream_notice: https://github.com/pgsty/pig.pgsty.com/blob/83f41aca0b09a46a8f41f6c22763770d5165700d/LICENSE
+  upstream_ref: 83f41ac
+  upstream_modified: true
 breadcrumb: false
 comments: false
 weight: 100
 ---
 
-本页对应 PIG v{{< param pig_version >}}，该版本内嵌 **{{< param pig_catalog_count >}} 个扩展目录条目**。参阅 [版本说明](https://pig.pgsty.com/zh/release/pig-1.11.0/) 和 [当前 PIG 手册](https://pig.pgsty.com/zh/docs/)。
+PIG 按操作系统、CPU 架构和 PostgreSQL 大版本，将 `vector`、`postgis` 等扩展名转换为软件包名，再交给 `apt`、`dnf` 或 `yum` 安装。也可以用 PIG 在本机管理 PostgreSQL、备份与恢复数据，或在控制端运维 Pigsty 集群。
 
-PIG 用统一的命令查找、安装和构建 PostgreSQL 扩展包，也提供 PostgreSQL、Patroni、pgBackRest 和 Pigsty 管理命令。软件包安装由系统的 `apt`、`dnf` 或 `yum` 完成。
+本手册对应 [PIG v{{< param pig_version >}}](/zh/release/pig/#v1141)，支持 PostgreSQL 15–19。没有指定大版本、也未检测到活动安装时，常规包操作默认选择 PostgreSQL 18。[内嵌目录](/zh/pig/cmd/ext/#catalog-count)共 {{< param pig_catalog_count >}} 条记录。用 `pig version` 查看本机版本，旧版用法见[历史手册](https://pig.pgsty.com/zh/docs/#historical-manuals)。
 
-## 从这里开始
+<div id="从这里开始"></div>
+
+## 从这里开始 {#start-here}
 
 | 你要做什么 | 阅读页面 |
 |:---|:---|
@@ -23,19 +33,23 @@ PIG 用统一的命令查找、安装和构建 PostgreSQL 扩展包，也提供 
 | 下载、安装、升级或卸载 PIG | [安装](/zh/pig/install/) |
 | 查询命令、选项与自动化用法 | [命令参考](/zh/pig/cmd/) |
 
-## 安装 PostgreSQL 与扩展
+<div id="安装-postgresql-与扩展"></div>
+
+## 安装 PostgreSQL 与扩展 {#install-postgresql-and-extensions}
 
 在有 root 或 `sudo` 权限的 Linux 主机上执行：
 
 ```bash
 curl -fsSL https://repo.pigsty.cc/pig | bash
-sudo pig repo add pgsql --update
+sudo pig repo add pgsql --update --mirror
 sudo pig install -v 18 pg18 vector
 ```
 
-中国大陆以外可将安装地址换为 `https://repo.pigsty.io/pig`。上述命令安装 PostgreSQL 18 与 pgvector 软件包。接下来按[快速上手](/zh/pig/start/)启动测试实例，并用 `CREATE EXTENSION vector` 在数据库中启用扩展。
+中国大陆以外请从 `https://repo.pigsty.io/pig` 安装，并去掉 `--mirror`。上述命令安装 PostgreSQL 18 与 pgvector 软件包。接下来按[快速上手](/zh/pig/start/)启动测试实例，并用 `CREATE EXTENSION vector` 在数据库中启用扩展。
 
-## 命令参考
+<div id="命令参考"></div>
+
+## 命令参考 {#command-reference}
 
 | 任务 | 命令 |
 |:---|:---|
@@ -47,21 +61,24 @@ sudo pig install -v 18 pg18 vector
 | 检查或重载 pg_exporter | [`pig pe`](/zh/pig/cmd/pe/) |
 | 使用 pgBackRest 备份与恢复 | [`pig pb`](/zh/pig/cmd/pb/) |
 | 执行时间点恢复 | [`pig pitr`](/zh/pig/cmd/pitr/) |
-| 安装和配置 Pigsty，管理 Grafana | [`pig sty`](/zh/pig/cmd/sty/) |
+| 准备 Pigsty 项目、检查部署条件、部署与核验服务 | [`pig sty`](/zh/pig/cmd/sty/)、[`pig sty setup`](/zh/pig/cmd/sty/#sty-setup) |
 | 读取、编辑和校验 Pigsty 配置清单 | [`pig inventory`](/zh/pig/cmd/inventory/) |
+| 按清单管理 PostgreSQL 集群、主机、基础设施、etcd 与 Redis | [`pig pgsql`、`node`、`infra`、`etcd`、`redis`](/zh/pig/cmd/ops/) |
 | 运行 Pigsty 管理剧本 | [`pig do`](/zh/pig/cmd/do/) |
 | 采集主机、数据库与备份状态 | [`pig context`](/zh/pig/cmd/#pig-context) |
 {.wide .expand}
 
-执行 `pig help <command>` 查看命令帮助。编写自动化脚本时，用 `pig -o json --help` 查看命令能力，再选择对应的输出与计划选项。
+用 `pig help <命令>` 查用法，或执行 `pig -o json <命令> --help` 查看选项与权限。编写脚本前，先核对[预览和确认方式](/zh/pig/cmd/#plan-and-confirm)及[输出格式和退出码](/zh/pig/cmd/#automation)。
 
-## 查找更多信息
+<div id="查找更多信息"></div>
 
-按 {{< kbd "Ctrl" "K" >}}（macOS 为 {{< kbd "⌘" "K" >}}）打开站内搜索。按 {{< kbd "/" >}} 打开页面操作；选择 AI 助手操作后，会将当前页面的公开 URL 与阅读提示传给所选服务。
+## 查找更多信息 {#find-more-information}
+
+按 {{< kbd "Ctrl" "K" >}}（macOS 为 {{< kbd "⌘" "K" >}}）打开站内搜索。
 
 - [设计归档](https://pig.pgsty.com/zh/design/)：实现决策、取舍与提案。
 - [发布注记](/zh/release/pig/)：各版本的变更和下载文件。
-- [扩展目录](https://pigsty.cc/ext/list/)：扩展说明与软件包信息。
+- [扩展目录](/zh/list/)：扩展说明与软件包信息。
 - [GitHub Issues](https://github.com/pgsty/pig/issues)：报告问题或提出功能建议。
 
 PIG 由 [Vonng](https://vonng.com/) 开发，以 [Apache 2.0](https://github.com/pgsty/pig/blob/main/LICENSE) 许可证开源。[Pigsty](https://pigsty.cc/) 提供 PostgreSQL 部署、监控、备份与高可用管理。

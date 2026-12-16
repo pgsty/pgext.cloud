@@ -20,10 +20,21 @@ weight: 800
 
 ## PIG 版本
 
-最新稳定版本是 [v1.10.0](https://github.com/pgsty/pig/releases/tag/v1.10.0)。
+最新稳定版本是 [v{{< param pig_version >}}](/zh/release/pig/#v1141)。
 
 |       版本        |     日期     | 摘要                                              |                                                     GitHub |
 |:---------------:|:----------:|-------------------------------------------------|-----------------------------------------------------------:|
+| [v1.14.1](/zh/release/pig/#v1141) | 2026-12-16 | 恢复目标校验、清单键类型比较、部署预览，新增 `pg_pinecone`，共 637 条目录记录。 | [v1.14.1](https://github.com/pgsty/pig/releases/tag/v1.14.1) |
+| [v1.14.0](/zh/release/pig/#v1140) | 2026-12-14 | 新增五个 Pigsty 模块的 59 条命令，支持查看部署进度和核验服务，目录增至 636 条。 | [v1.14.0](https://github.com/pgsty/pig/releases/tag/v1.14.0) |
+| [v1.13.0](/zh/release/pig/#v1130) | 2026-12-11 | 支持 Mimus 19 软件包和实例，修复清单继承校验，本机 SSH 改用 P-384 密钥。 | [v1.13.0](https://github.com/pgsty/pig/releases/tag/v1.13.0) |
+| [v1.12.2](/zh/release/pig/#v1122) | 2026-12-09 | 支持 PG 19 的 Citus 配置和 EL 8 上的 IvorySQL 19，更新七个扩展的版本。 | [v1.12.2](https://github.com/pgsty/pig/releases/tag/v1.12.2) |
+| [v1.12.1](/zh/release/pig/#v1121) | 2026-12-08 | 更新 30 个扩展的版本，补齐 PG 19 的 26 个缺包组合。 | [v1.12.1](https://github.com/pgsty/pig/releases/tag/v1.12.1) |
+| [v1.12.0](/zh/release/pig/#v1120) | 2026-12-06 | PG 19 进入常规支持，在线仓库按发布方验签，具名删源须确认，提供 CMDB 迁移步骤，目录增至 632 条。 | [v1.12.0](https://github.com/pgsty/pig/releases/tag/v1.12.0) |
+| [v1.11.0](/zh/release/pig/#v1110) | 2026-11-12 | 对齐 Pigsty 4.6.0，支持按名称查找配置模板，保护核心软件包免遭误删，目录共 625 条。 | [v1.11.0](https://github.com/pgsty/pig/releases/tag/v1.11.0) |
+| [v1.10.4](/zh/release/pig/#v1104) | 2026-11-06 | 新增七个目录条目，刷新包元数据，修复目标版本别名解析，目录增至 626 个条目。 | [v1.10.4](https://github.com/pgsty/pig/releases/tag/v1.10.4) |
+| [v1.10.3](/zh/release/pig/#v1103) | 2026-10-29 | 新增四个扩展，刷新目录元数据，620 个目录条目 | [v1.10.3](https://github.com/pgsty/pig/releases/tag/v1.10.3) |
+| [v1.10.2](/zh/release/pig/#v1102) | 2026-10-24 | 新增 pg_nanotime，更新扩展版本与包信息，616 个目录条目 | [v1.10.2](https://github.com/pgsty/pig/releases/tag/v1.10.2) |
+| [v1.10.1](/zh/release/pig/#v1101) | 2026-10-24 | Go 1.27.3 安全修复、依赖更新、615 个目录条目 | [v1.10.1](https://github.com/pgsty/pig/releases/tag/v1.10.1) |
 | [v1.10.0](/zh/release/pig/#v1100) | 2026-10-17 | 603 条目录记录，PostgreSQL 目标与恢复安全、Inventory 保真、自动化修复 | [v1.10.0](https://github.com/pgsty/pig/releases/tag/v1.10.0) |
 | [v1.9.0](/zh/release/pig/#v190) | 2026-10-06 | 600 条扩展记录、Xray 角色、公钥准备、pgrx 0.19.3 | [v1.9.0](https://github.com/pgsty/pig/releases/tag/v1.9.0) |
 | [v1.8.1](/zh/release/pig/#v181) | 2026-09-03 | CLI 与仓库安全、默认调试包、pgrx 0.19.2 | [v1.8.1](https://github.com/pgsty/pig/releases/tag/v1.8.1) |
@@ -49,19 +60,19 @@ weight: 800
 | [v0.9.0](/zh/release/pig/#v090) | 2025-12-28 | 重命名 sty deploy 并扩展 sty conf 参数 | [v0.9.0](https://github.com/pgsty/pig/releases/tag/v0.9.0) |
 | [v0.8.1](https://pig.pgsty.com/zh/release/pig-0.8.1/) | 2025-12-27 | 将 llvmjit 恢复到 pgsql-full 别名 | [v0.8.1](https://github.com/pgsty/pig/releases/tag/v0.8.1) |
 | [v0.8.0](/zh/release/pig/#v080) | 2025-12-26 | 440 extensions，移除 sysupdate 仓库                  | [v0.8.0](https://github.com/pgsty/pig/releases/tag/v0.8.0) |
-| [v0.7.5](/zh/release/pig/#v075) | 2025-12-12 | 常规扩展更新，使用修复后的阿里云镜像                              | [v0.7.5](https://github.com/pgsty/pig/releases/tag/v0.7.5) |
+| [v0.7.5](/zh/release/pig/#v075) | 2025-12-15 | 常规扩展更新，使用修复后的阿里云镜像                              | [v0.7.5](https://github.com/pgsty/pig/releases/tag/v0.7.5) |
 | [v0.7.4](/zh/release/pig/#v074) | 2025-12-01 | 更新 ivory/pgtde 内核与 pgdg extras 仓库               | [v0.7.4](https://github.com/pgsty/pig/releases/tag/v0.7.4) |
-| [v0.7.3](/zh/release/pig/#v073) | 2025-11-24 | 修复 el10 & debian13 仓库配置                         | [v0.7.3](https://github.com/pgsty/pig/releases/tag/v0.7.3) |
+| [v0.7.3](/zh/release/pig/#v073) | 2025-11-25 | 修复 el10 & debian13 仓库配置                         | [v0.7.3](https://github.com/pgsty/pig/releases/tag/v0.7.3) |
 | [v0.7.2](/zh/release/pig/#v072) | 2025-11-20 | 437 个扩展，修复 pig build 的一些问题                      | [v0.7.2](https://github.com/pgsty/pig/releases/tag/v0.7.2) |
 | [v0.7.1](/zh/release/pig/#v071) | 2025-11-10 | 新网站，改进容器内的使用体验                                  | [v0.7.1](https://github.com/pgsty/pig/releases/tag/v0.7.1) |
-| [v0.7.0](/zh/release/pig/#v070) | 2025-11-05 | 强化 build 能力，大批量包更新                              | [v0.7.0](https://github.com/pgsty/pig/releases/tag/v0.7.0) |
+| [v0.7.0](/zh/release/pig/#v070) | 2025-11-07 | 强化 build 能力，大批量包更新                              | [v0.7.0](https://github.com/pgsty/pig/releases/tag/v0.7.0) |
 | [v0.6.2](/zh/release/pig/#v062) | 2025-10-03 | 正式提供 PG 18 支持                                   | [v0.6.2](https://github.com/pgsty/pig/releases/tag/v0.6.2) |
 | [v0.6.1](/zh/release/pig/#v061) | 2025-08-14 | CI/CD, el10 存根，PGDG 中国镜像                        | [v0.6.1](https://github.com/pgsty/pig/releases/tag/v0.6.1) |
 | [v0.6.0](/zh/release/pig/#v060) | 2025-07-17 | 423 个扩展，percona pg_tde，mcp 工具箱                  | [v0.6.0](https://github.com/pgsty/pig/releases/tag/v0.6.0) |
 | [v0.5.0](/zh/release/pig/#v050) | 2025-06-30 | 422 个扩展，新的扩展目录                                  | [v0.5.0](https://github.com/pgsty/pig/releases/tag/v0.5.0) |
 | [v0.4.2](/zh/release/pig/#v042) | 2025-05-27 | 421 个扩展，halo 和 oriole deb                       | [v0.4.2](https://github.com/pgsty/pig/releases/tag/v0.4.2) |
 | [v0.4.1](/zh/release/pig/#v041) | 2025-05-07 | 414 个扩展，pg18 别名支持                               | [v0.4.1](https://github.com/pgsty/pig/releases/tag/v0.4.1) |
-| [v0.4.0](/zh/release/pig/#v040) | 2025-05-01 | do 和 pt 子命令，halo 和 orioledb                     | [v0.4.0](https://github.com/pgsty/pig/releases/tag/v0.4.0) |
+| [v0.4.0](/zh/release/pig/#v040) | 2025-04-27 | do 和 pt 子命令，halo 和 orioledb                     | [v0.4.0](https://github.com/pgsty/pig/releases/tag/v0.4.0) |
 | [v0.3.4](/zh/release/pig/#v034) | 2025-04-05 | 常规更新                                            | [v0.3.4](https://github.com/pgsty/pig/releases/tag/v0.3.4) |
 | [v0.3.3](/zh/release/pig/#v033) | 2025-03-25 | 别名、仓库、依赖                                        | [v0.3.3](https://github.com/pgsty/pig/releases/tag/v0.3.3) |
 | [v0.3.2](/zh/release/pig/#v032) | 2025-03-21 | 新扩展                                             | [v0.3.2](https://github.com/pgsty/pig/releases/tag/v0.3.2) |

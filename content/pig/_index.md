@@ -1,20 +1,28 @@
 ---
-title: "PIG 1.11.0 Documentation"
-description: The Missing Package Manager for PostgreSQL Extensions
+title: "PIG v1.14.1 Documentation"
+description: Install PostgreSQL extensions by name and manage local instances, backups and Pigsty clusters
 icon: fa-solid fa-piggy-bank
 page_width: full
 cascade:
   type: docs
+  annotation: true
+  upstream_link: https://pig.pgsty.com/docs/
+  upstream_name: "PIG manual"
+  upstream_copyright: "Ruohang Feng (Vonng) @ PGSTY"
+  upstream_license: CC-BY-4.0
+  upstream_notice: https://github.com/pgsty/pig.pgsty.com/blob/83f41aca0b09a46a8f41f6c22763770d5165700d/LICENSE
+  upstream_ref: 83f41ac
+  upstream_modified: true
 breadcrumb: false
 comments: false
 weight: 100
 ---
 
-This guide covers PIG v{{< param pig_version >}}, which bundles **{{< param pig_catalog_count >}} catalog entries**. See the [release notes](https://pig.pgsty.com/release/pig-1.11.0/) and the [current PIG manual](https://pig.pgsty.com/docs/).
+PIG resolves extension names such as `vector` and `postgis` to packages for your operating system, CPU architecture and PostgreSQL major. It uses `apt`, `dnf` or `yum` to install them. The same CLI manages local instances, backups, recovery and Pigsty deployments.
 
-PIG provides commands to find, install, and build PostgreSQL extension packages. It also manages PostgreSQL, Patroni, pgBackRest, and Pigsty workflows. Package installation uses the system's `apt`, `dnf`, or `yum`.
+This manual covers [PIG v{{< param pig_version >}}](/release/pig/#v1141) and PostgreSQL 15–19. Most package commands default to PostgreSQL 18 if you omit the version and there is no active installation. The [bundled catalog](/pig/cmd/ext/#catalog-count) has {{< param pig_catalog_count >}} entries. Check `pig version` and use the [archived manuals](https://pig.pgsty.com/docs/#historical-manuals) for older releases.
 
-## Start here
+## Start here {#start-here}
 
 | Your task | Page |
 |:---|:---|
@@ -23,7 +31,7 @@ PIG provides commands to find, install, and build PostgreSQL extension packages.
 | Download, install, update, or remove PIG | [Installation](/pig/install/) |
 | Look up commands, options, and automation features | [Command reference](/pig/cmd/) |
 
-## Install PostgreSQL and extensions
+## Install PostgreSQL and extensions {#install-postgresql-and-extensions}
 
 On a Linux host with root or `sudo` access, run:
 
@@ -35,7 +43,7 @@ sudo pig install -v 18 pg18 vector
 
 In mainland China, use `https://repo.pigsty.cc/pig` for the installer. These commands install PostgreSQL 18 and pgvector packages. Continue with [Getting started](/pig/start/) to start a test instance and enable the extension with `CREATE EXTENSION vector`.
 
-## Command reference
+## Command reference {#command-reference}
 
 | Task | Command |
 |:---|:---|
@@ -47,21 +55,22 @@ In mainland China, use `https://repo.pigsty.cc/pig` for the installer. These com
 | Inspect or reload pg_exporter | [`pig pe`](/pig/cmd/pe/) |
 | Back up and restore with pgBackRest | [`pig pb`](/pig/cmd/pb/) |
 | Run point-in-time recovery | [`pig pitr`](/pig/cmd/pitr/) |
-| Install and configure Pigsty, manage Grafana | [`pig sty`](/pig/cmd/sty/) |
+| Prepare a Pigsty project, check readiness, deploy and verify services | [`pig sty`](/pig/cmd/sty/), [`pig sty setup`](/pig/cmd/sty/#sty-setup) |
 | Read, edit, and validate Pigsty inventory | [`pig inventory`](/pig/cmd/inventory/) |
+| Manage PostgreSQL clusters, nodes, infrastructure, etcd and Redis from an inventory | [`pig pgsql`, `node`, `infra`, `etcd`, `redis`](/pig/cmd/ops/) |
 | Run Pigsty administration playbooks | [`pig do`](/pig/cmd/do/) |
 | Collect host, database, and backup status | [`pig context`](/pig/cmd/#pig-context) |
 {.wide .expand}
 
-Run `pig help <command>` for command help. For automation, use `pig -o json --help` to inspect command capabilities, then select the relevant output and plan options.
+Use `pig help <command>` for usage or `pig -o json <command> --help` for flags and privileges. Before scripting a change, check [plans and confirmation](/pig/cmd/#plan-and-confirm) and [output formats and exit codes](/pig/cmd/#automation).
 
-## Find more information
+## Find more information {#find-more-information}
 
-Press {{< kbd "Ctrl" "K" >}} ({{< kbd "⌘" "K" >}} on macOS) to search the site. Press {{< kbd "/" >}} for page actions. An AI assistant action sends the public page URL and a reading prompt to the selected service.
+Press {{< kbd "Ctrl" "K" >}} ({{< kbd "⌘" "K" >}} on macOS) to search the site.
 
 - [Design Records](https://pig.pgsty.com/design/): implementation decisions, trade-offs, and proposals.
 - [Release notes](/release/pig/): changes and download files for each version.
-- [Extension catalog](https://pigsty.io/ext/list/): extension descriptions and package information.
+- [Extension catalog](/list/): extension descriptions and package information.
 - [GitHub Issues](https://github.com/pgsty/pig/issues): report a problem or request a feature.
 
 PIG is developed by [Vonng](https://vonng.com/en/) and released under [Apache 2.0](https://github.com/pgsty/pig/blob/main/LICENSE). [Pigsty](https://pigsty.io/) provides PostgreSQL deployment, monitoring, backups, and high availability.

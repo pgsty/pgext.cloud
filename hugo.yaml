@@ -806,9 +806,10 @@ params:
     - logo.png
 
   version: v1.7.3
-  pig_version: 1.11.0
-  pigsty_version: 4.6.0
-  pig_catalog_count: 625     # cli/ext/assets/extension.csv at pgsty/pig v1.11.0
+  pig_version: 1.14.1
+  pigsty_version: 4.7.0
+  pigsty_key_sha256: "17b9c7727c3a4d3b77463299ade471b28a8ba97da263e6bbb02986a578de0882"
+  pig_catalog_count: 637     # cli/ext/assets/extension.csv at pgsty/pig v1.14.1
   productionURL: &productionURL https://doc.pgext.cloud
   github_repo: https://github.com/pgsty/pgext.cloud
   github_project_repo: https://github.com/pgsty/pgext
