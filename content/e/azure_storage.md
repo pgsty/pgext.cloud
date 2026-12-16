@@ -17,10 +17,10 @@ page_width: full
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **100962** | {{< badge content="azure_storage" link="https://learn.microsoft.com/en-us/azure/postgresql/extensions/concepts-storage-extension" >}} | {{< ext "azure_storage" >}} | `1.9` | {{< category "ETL" >}} | {{< license "Unknown" >}} | {{< language "C" >}} |
+| **100962** | {{< badge content="azure_storage" link="https://learn.microsoft.com/en-us/azure/postgresql/extensions/concepts-storage-extension" >}} | {{< ext "azure_storage" >}} | `1.11` | {{< category "ETL" >}} | {{< license "Unknown" >}} | {{< language "C" >}} |
 {.wide .expand}
 
-PostgreSQL · 12, 13, 14, 15, 16, 17, 18
+PostgreSQL · 12, 13, 14, 15, 16, 17, 18, 19
 
 
 ## Usage
@@ -30,6 +30,7 @@ Sources:
 - [Azure Storage extension overview](https://learn.microsoft.com/en-us/azure/postgresql/extensions/concepts-storage-extension)
 - [Azure Storage extension configuration](https://learn.microsoft.com/en-us/azure/postgresql/extensions/how-to-configure-azure-storage-extension)
 - [Azure Storage function reference](https://learn.microsoft.com/en-us/azure/postgresql/extensions/reference-azure-storage-extension)
+- [Azure PostgreSQL 19 extension list](https://learn.microsoft.com/en-us/azure/postgresql/extensions/concepts-extensions-by-engine?pivots=postgresql-19)
 
 `azure_storage` is a Microsoft-managed extension for moving data between Azure Database for PostgreSQL Flexible Server and Azure Blob Storage with SQL. It supports listing, importing, and exporting blobs; it is not a portable extension for self-managed PostgreSQL.
 
@@ -72,3 +73,7 @@ The role that registers accounts must be a member of `azure_storage_admin`. Othe
 ### Caveats
 
 Format and compression can be inferred from a blob suffix or supplied explicitly. Supported formats include CSV, TSV, text-like files, PostgreSQL binary, and Parquet; supported compression depends on the encoder. Account keys are sensitive credentials, so prefer managed identity and rotate any Shared Keys. Network access, container existence, role allowlists, and Azure IAM are all separate prerequisites. Loading the library and changing server-level settings can require a restart.
+
+### PostgreSQL 19 Availability
+
+Azure's PostgreSQL 19 extension list identifies `azure_storage` version `1.11`. This is provider-specific availability; inspect the actual server version and regional rollout before upgrading. Earlier supported PostgreSQL majors remain a separate compatibility history.

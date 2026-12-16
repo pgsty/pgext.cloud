@@ -17,10 +17,10 @@ page_width: full
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101049** | {{< badge content="pg_diskann" link="https://learn.microsoft.com/en-us/azure/postgresql/extensions/how-to-use-pgdiskann" >}} | {{< ext "pg_diskann" >}} | `0.6.5` | {{< category "RAG" >}} | {{< license "Unknown" >}} | {{< language "C" >}} |
+| **101049** | {{< badge content="pg_diskann" link="https://learn.microsoft.com/en-us/azure/postgresql/extensions/how-to-use-pgdiskann" >}} | {{< ext "pg_diskann" >}} | `0.6.6` | {{< category "RAG" >}} | {{< license "Unknown" >}} | {{< language "C" >}} |
 {.wide .expand}
 
-PostgreSQL · 14, 15, 16, 17, 18
+PostgreSQL · 14, 15, 16, 17, 18, 19
 
 
 | **Relationships** |   |
@@ -34,6 +34,7 @@ Sources:
 
 - [Official Azure Database for PostgreSQL guide](https://learn.microsoft.com/en-us/azure/postgresql/extensions/how-to-use-pgdiskann)
 - [Official Microsoft Research DiskANN project](https://www.microsoft.com/en-us/research/project/project-akupara-approximate-nearest-neighbor-search-for-large-scale-semantic-search/)
+- [Azure PostgreSQL 19 extension list](https://learn.microsoft.com/en-us/azure/postgresql/extensions/concepts-extensions-by-engine?pivots=postgresql-19)
 
 `pg_diskann` is the Azure Database for PostgreSQL Flexible Server extension for DiskANN approximate nearest-neighbor indexes over `vector` columns. It is provider-managed rather than a cataloged open-source PostgreSQL extension; availability, supported versions, and operational limits are controlled by Azure.
 
@@ -78,4 +79,8 @@ WITH (
 
 ### Operational Boundaries
 
-Index construction can require substantial memory, storage, and time; Azure documents `maintenance_work_mem`, table `parallel_workers`, and server worker limits as build controls. Changing `max_worker_processes` requires a restart. Do not disable `enable_seqscan` globally to force an index: a local setting affects every table in that transaction and can hide planning or recall problems. The catalog version `0.6.5` should be confirmed against the extension version actually offered in the target Azure region before using version-specific options, and index rebuild, backup/restore, replica, failover, and upgrade behavior should be tested through Azure's supported procedures.
+Index construction can require substantial memory, storage, and time; Azure documents `maintenance_work_mem`, table `parallel_workers`, and server worker limits as build controls. Changing `max_worker_processes` requires a restart. Do not disable `enable_seqscan` globally to force an index: a local setting affects every table in that transaction and can hide planning or recall problems. The catalog version `0.6.6` should be confirmed against the extension version actually offered in the target Azure region before using version-specific options, and index rebuild, backup/restore, replica, failover, and upgrade behavior should be tested through Azure's supported procedures.
+
+### PostgreSQL 19 Availability
+
+Azure's PostgreSQL 19 extension list identifies `pg_diskann` version `0.6.6`. This is provider-specific availability; inspect the actual server version and regional rollout before upgrading. Earlier supported PostgreSQL majors remain a separate compatibility history.
