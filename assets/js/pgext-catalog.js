@@ -197,10 +197,8 @@
     var cat = r[CAT] >= 0 ? DB.cats[r[CAT]] : '';
     var lic = r[LIC] >= 0 ? DB.lics[r[LIC]] : '';
     var lg = r[LANG] >= 0 ? DB.langs[r[LANG]] : '';
-    var packaged = !!(r[FLAGS] & F_PACKAGED);
     var href = extBase + encodeURIComponent(r[NAME].toLowerCase()) + '/';
-    // An unpackaged extension has no verified major-version support recorded,
-    // which is a different statement from "supported nowhere".
+    // A zero mask means no listed major is recorded for this extension.
     var pgs = pgList(r[PGMASK]);
     var strip = r[PGMASK] === 0
       ? '<span class="pgx-v pgx-v--gray">&mdash;</span>'
@@ -255,11 +253,12 @@
   function paintSQL() {
     var where = [];
     var lit = function (v) { return "'" + String(v).replace(/'/g, "''") + "'"; };
+    var desc = zh ? "COALESCE(NULLIF(zh_desc, ''), en_desc)" : 'en_desc';
     state.q.split(/\s+/).filter(Boolean).forEach(function (w) {
-      where.push("concat_ws(' ', name, pkg, tags, description) ILIKE " + lit('%' + w + '%'));
+      where.push("strpos(lower(concat_ws(' ', name, pkg, array_to_string(tags, ','), " + desc + ")), " + lit(w.toLowerCase()) + ") > 0");
     });
     if (state.cat) where.push('category = ' + lit(state.cat));
-    if (state.repo) where.push('repo = ' + lit(state.repo));
+    if (state.repo) where.push('id IN (SELECT id FROM pgext.extension WHERE repo = ' + lit(state.repo) + ')');
     if (state.lang) where.push('lang = ' + lit(state.lang));
     if (state.lic) where.push('license = ' + lit(state.lic));
     if (state.pg) where.push("pg_ver @> '{" + state.pg + "}'");

@@ -1,0 +1,9 @@
+{{- if in (slice "/list" "/list/ext" "/list/pkg") .Path -}}
+  {{- if eq .Language.Lang "zh" -}}
+    <p><strong>ALL</strong> 行按条目去重。若 RPM 和 DEB 分别由 PGDG 和 PIGSTY 提供，两列都会计入该条目。
+    PG 版本列在 ALL 行表示目录标注的兼容范围，在 EL 和 Debian（含 Ubuntu）行分别表示 RPM 和 DEB 的覆盖范围。MISS 表示缺少该格式软件包的条目数。</p>
+  {{- else -}}
+    <p>The <strong>ALL</strong> row counts each entry once in the total. If PGDG supplies one package format and PIGSTY the other, both supplier columns count the entry.
+    The PG columns show catalog compatibility in ALL and package coverage in EL (RPM) and Debian (DEB, including Ubuntu). MISS counts entries without that package format.</p>
+  {{- end -}}
+{{- end -}}

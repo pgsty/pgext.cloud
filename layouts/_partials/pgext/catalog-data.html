@@ -33,9 +33,6 @@ Row layout — assets/js/pgext-catalog.js must agree with it:
 {{- $iCat := index $col "category" -}}
 {{- $iLic := index $col "license" -}}
 {{- $iLang := index $col "lang" -}}
-{{- $iRpm := index $col "rpm_repo" -}}
-{{- $iDeb := index $col "deb_repo" -}}
-{{- $iExtra := index $col "extra" -}}
 {{- $iVer := index $col "version" -}}
 {{- $iPgVer := index $col "pg_ver" -}}
 {{- $iStars := index $col "stars" -}}
@@ -76,19 +73,14 @@ Row layout — assets/js/pgext-catalog.js must agree with it:
   {{- $lic := strings.TrimSpace (index $r $iLic) -}}
   {{- $lg := strings.TrimSpace (index $r $iLang) -}}
 
-  {{- /* The delivering repository, resolved the way the dynamic catalog
-       resolves it: an explicit `extra.repo` first, then whichever of the RPM
-       and DEB repositories names one. */ -}}
+  {{- /* Packaged guides carry the curated extension.repo used by /repos/.
+       The per-format suppliers alone cannot determine the principal one. */ -}}
   {{- $repo := "" -}}
-  {{- $extra := index $r $iExtra -}}
-  {{- if and $extra (ne $extra "{}") -}}
-    {{- $parsed := try (transform.Unmarshal $extra) -}}
-    {{- with $parsed.Value -}}
-      {{- if reflect.IsMap . }}{{ with index . "repo" }}{{ $repo = upper (printf "%v" .) }}{{ end }}{{ end -}}
+  {{- if eq (index $r $iPackaged) "t" -}}
+    {{- with $.Site.GetPage (printf "/e/%s" $name) -}}
+      {{- with .Params.repos }}{{ $repo = upper (index . 0) }}{{ end -}}
     {{- end -}}
   {{- end -}}
-  {{- if not $repo }}{{ $repo = upper (strings.TrimSpace (index $r $iRpm)) }}{{ end -}}
-  {{- if not $repo }}{{ $repo = upper (strings.TrimSpace (index $r $iDeb)) }}{{ end -}}
 
   {{- $li := -1 -}}
   {{- if $lic -}}
@@ -132,7 +124,7 @@ Row layout — assets/js/pgext-catalog.js must agree with it:
 
   {{- /* Rows accumulate as JSON text rather than as nested slices: Hugo's
        `append` flattens a slice argument, and a slice of maps would repeat
-       every key 2,733 times in the payload. */ -}}
+       every key for each extension in the payload. */ -}}
   {{- $out = $out | append (jsonify (dict "noHTMLEscape" true) (slice
     $name
     (cond (eq $pkg $name) "" $pkg)
