@@ -23,7 +23,7 @@ page_width: full
 {.wide .expand}
 
 
-| 属性 | 可执行文件 | 动态库 | 需要预加载 | 需要建扩展 | 可迁移 | 可信 |
+| 属性 | 可执行文件 | 动态库 | 需显式加载 | 需要建扩展 | 可迁移 | 可信 |
 |:----------:|:----------:|:-----------:|:---------:|:-------:|:-----------:|:-------:|
 | {{< badge content="--sL---" color="blue" >}} | {{< badge content="否" color="blue" >}} | {{< badge content="是" color="green" >}} | {{< badge content="是" color="orange" >}} | {{< badge content="否" color="orange" >}} | {{< badge content="否" color="orange" >}} | {{< badge content="否" color="orange" >}} |
 {.wide .expand}
@@ -47,11 +47,7 @@ page_width: full
 ## 安装
 
 
-将扩展加入 [`shared_preload_libraries`](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES)，详见[配置说明](https://pigsty.cc/docs/pgsql/ext/config/)。
-
-```ini
-shared_preload_libraries = 'auth_delay'
-```
+请按用法说明显式加载或启用此扩展。具体配置和重启要求见扩展文档。
 
 
 此扩展无需执行 `CREATE EXTENSION`。

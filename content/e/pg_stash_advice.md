@@ -48,11 +48,7 @@ page_width: full
 ## Install
 
 
-[**Config**](https://pigsty.io/docs/pgsql/ext/config/) this extension to [**`shared_preload_libraries`**](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SHARED-PRELOAD-LIBRARIES):
-
-```ini
-shared_preload_libraries = 'pg_plan_advice, pg_stash_advice'
-```
+Follow the usage guide to load or enable this extension and check whether a restart is required.
 
 
 [**Create**](https://pigsty.io/docs/pgsql/ext/create/) this extension with:
