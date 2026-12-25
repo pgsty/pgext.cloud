@@ -8,6 +8,57 @@ See the [INFRA repository guide](/repo/infra/) for setup and usage.
 
 Public mirrors can receive these builds at different times. Check the version in your configured APT or YUM repository before upgrading.
 
+## 2026-12-25 {.update date="2026-12-25"}
+
+The local APT and YUM repositories now include the 45 packages from this batch and three December 16 builds (`etcd` 3.7.5, `pgext` 1.11.2 and `pig` 1.14.1). All 48 packages await publication for x86_64 and ARM64. The `grafana-plugins` package is architecture-independent.
+
+| Name | Old | New | Comment |
+| :--- | :---: | :---: | :--- |
+| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.53.0) | 0.52.0 | 0.53.0 | Recent read and edit queries over HTTP require daemon API 77 or later. Response fields have changed. |
+| [bifrost-http](https://github.com/maximhq/bifrost/releases/tag/transports/v2.9.2) | 2.9.1 | 2.9.2 | The first start updates the database schema. |
+| [claude-code](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) | 2.1.348 | 2.1.358 |  |
+| [cli-proxy-api](https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.37) | 8.1.27 | 8.1.37 |  |
+| [cloudflared](https://github.com/cloudflare/cloudflared/releases/tag/2026.12.2) | 2026.12.0 | 2026.12.2 |  |
+| [code](https://code.visualstudio.com/updates/v1_151) | 1.151.0 | 1.151.1 |  |
+| [code-server](https://github.com/coder/code-server/releases/tag/v4.151.0) | 4.150.0 | 4.151.0 |  |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.180.0) | 0.178.0 | 0.180.0 |  |
+| [crush](https://github.com/charmbracelet/crush/releases/tag/v1.2.1) | 1.0.0 | 1.2.1 |  |
+| [gh](https://github.com/cli/cli/releases/tag/v2.108.0) | 2.107.0 | 2.108.0 |  |
+| [grafana](https://grafana.com/grafana/download/13.4.1) | 13.4.0 | 13.4.1 |  |
+| [grafana-gcx](https://github.com/grafana/gcx/releases/tag/v1.12.0) | 1.11.0 | 1.12.0 |  |
+| [grafana-plugins](https://grafana.com/grafana/plugins/marcusolsson-static-datasource/) | 13.3.2 | 13.4.1 | Updates `marcusolsson-static-datasource` to 6.1.2 and retains the other 13 plugins. |
+| [headscale](https://github.com/juanfont/headscale/releases/tag/v0.29.9) | 0.29.8 | 0.29.9 | Requires Tailscale client 1.80.0 or later. |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.173.1) | 0.172.3 | 0.173.1 |  |
+| [k3s](https://github.com/k3s-io/k3s/releases/tag/v1.37.4%2Bk3s1) | 1.37.3 | 1.37.4 |  |
+| [k3s-images](https://github.com/k3s-io/k3s/releases/tag/v1.37.4%2Bk3s1) | 1.37.3 | 1.37.4 | Upgrade with the matching `k3s` package. |
+| [magpie-cli](https://github.com/yetone/magpie-releases/releases/tag/v0.1.6651) | 0.1.6157 | 0.1.6651 |  |
+| [mcp-grafana](https://github.com/grafana/mcp-grafana/releases/tag/v2.10.0) | 2.7.0 | 2.10.0 |  |
+| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.21.0) | 1.20.0 | 1.21.0 |  |
+| [mongodb-exporter](https://github.com/percona/mongodb_exporter/releases/tag/v0.56.0) | 0.55.0 | 0.56.0 |  |
+| [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.5.2) | 3.5.1 | 3.5.2 |  |
+| [nginx-exporter](https://github.com/nginx/nginx-prometheus-exporter/releases/tag/v1.5.5) | 1.5.4 | 1.5.5 |  |
+| [nodejs](https://nodejs.org/en/blog/release/v26.15.1) | 26.15.0 | 26.15.1 |  |
+| [openbao](https://github.com/openbao/openbao/releases/tag/v2.7.4) | 2.7.3 | 2.7.4 |  |
+| [opencode](https://github.com/anomalyco/opencode/releases/tag/v2.6.7) | 2.5.1 | 2.6.7 |  |
+| [opentofu](https://github.com/opentofu/opentofu/releases/tag/v1.13.13) | 1.13.11 | 1.13.13 |  |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.322) | 1.4.311 | 1.4.322 |  |
+| [packslip](https://github.com/jdx/packslip/releases/tag/v1.12.2) | 1.12.1 | 1.12.2 |  |
+| [pgschema](https://github.com/pgplex/pgschema/releases/tag/v2.0.2) | 2.0.1 | 2.0.2 |  |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.11.0) | 1.10.0 | 1.11.0 |  |
+| [rust-toolchain](https://github.com/rust-lang/rust/releases/tag/1.101.0) | 1.100.1 | 1.101.0 |  |
+| [rustfs](https://github.com/rustfs/rustfs/releases/tag/1.1.0) | 1.0.7 | 1.1.0 | Stay on the previous version if erasure sets have different drive counts across pools. Version 1.1.0 will fail to start. |
+| [sccache](https://github.com/mozilla/sccache/releases/tag/v0.23.0) | 0.21.0 | 0.23.0 |  |
+| [seaweedfs](https://github.com/seaweedfs/seaweedfs/releases/tag/4.59) | 4.58 | 4.59 |  |
+| [squawk](https://github.com/sbdchd/squawk/releases/tag/v2.77.0) | 2.75.0 | 2.77.0 |  |
+| [sub2api](https://github.com/Wei-Shaw/sub2api/releases/tag/v0.2.32) | 0.2.29 | 0.2.32 |  |
+| [syft](https://github.com/anchore/syft/releases/tag/v1.58.0) | 1.57.2 | 1.58.0 |  |
+| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17) | 0.1.16 | 0.1.17 |  |
+| [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle/releases/tag/0.18.2) | 0.18.1 | 0.18.2 | Requires replicas on 0.17.8 or later and clients on 0.16.4 or later. |
+| [uv](https://github.com/astral-sh/uv/releases/tag/0.14.0) | 0.13.15 | 0.14.0 | Replace the removed `--native-tls` option with `--tls-ca-store system`. |
+| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.159.0) | 1.158.0 | 1.159.0 | Includes `victoria-metrics-cluster` and `vmutils`. |
+| [xray](https://github.com/XTLS/Xray-core/releases/tag/v26.12.22) | 26.11.9 | 26.12.22 |  |
+{.wide .expand}
+
 ## 2026-12-16 {.update date="2026-12-16"}
 
 | Name | Old | New | Comment |

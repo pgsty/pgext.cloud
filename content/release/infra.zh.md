@@ -8,6 +8,57 @@ weight: 400
 
 各公共镜像的同步时间可能不同。升级前，请在已配置的 APT 或 YUM 仓库中确认可用版本。
 
+## 2026-12-25 {.update date="2026-12-25"}
+
+本地 APT 和 YUM 仓库已收录本批 43 份配方生成的 45 个软件包，以及 12 月 16 日构建的 `etcd` 3.7.5、`pgext` 1.11.2 和 `pig` 1.14.1。共 48 个软件包，覆盖 x86_64 和 ARM64，均待公开发布。`grafana-plugins` 为架构无关包。
+
+| 名称 | 旧版本 | 新版本 | 备注 |
+| :--- | :---: | :---: | :--- |
+| [agentsview](https://github.com/kenn-io/agentsview/releases/tag/v0.53.0) | 0.52.0 | 0.53.0 | HTTP 查询最近读写记录需守护进程 API 77 或更高版本，返回字段已更名 |
+| [bifrost-http](https://github.com/maximhq/bifrost/releases/tag/transports/v2.9.2) | 2.9.1 | 2.9.2 | 首次启动会更新数据库表结构 |
+| [claude-code](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) | 2.1.348 | 2.1.358 |  |
+| [cli-proxy-api](https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.37) | 8.1.27 | 8.1.37 |  |
+| [cloudflared](https://github.com/cloudflare/cloudflared/releases/tag/2026.12.2) | 2026.12.0 | 2026.12.2 |  |
+| [code](https://code.visualstudio.com/updates/v1_151) | 1.151.0 | 1.151.1 |  |
+| [code-server](https://github.com/coder/code-server/releases/tag/v4.151.0) | 4.150.0 | 4.151.0 |  |
+| [codex](https://github.com/openai/codex/releases/tag/rust-v0.180.0) | 0.178.0 | 0.180.0 |  |
+| [crush](https://github.com/charmbracelet/crush/releases/tag/v1.2.1) | 1.0.0 | 1.2.1 |  |
+| [gh](https://github.com/cli/cli/releases/tag/v2.108.0) | 2.107.0 | 2.108.0 |  |
+| [grafana](https://grafana.com/grafana/download/13.4.1) | 13.4.0 | 13.4.1 |  |
+| [grafana-gcx](https://github.com/grafana/gcx/releases/tag/v1.12.0) | 1.11.0 | 1.12.0 |  |
+| [grafana-plugins](https://grafana.com/grafana/plugins/marcusolsson-static-datasource/) | 13.3.2 | 13.4.1 | `marcusolsson-static-datasource` 更新至 6.1.2，其余 13 个插件不变 |
+| [headscale](https://github.com/juanfont/headscale/releases/tag/v0.29.9) | 0.29.8 | 0.29.9 | 要求 Tailscale 客户端至少为 1.80.0 |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.173.1) | 0.172.3 | 0.173.1 |  |
+| [k3s](https://github.com/k3s-io/k3s/releases/tag/v1.37.4%2Bk3s1) | 1.37.3 | 1.37.4 |  |
+| [k3s-images](https://github.com/k3s-io/k3s/releases/tag/v1.37.4%2Bk3s1) | 1.37.3 | 1.37.4 | 须与相同版本的 `k3s` 一起升级 |
+| [magpie-cli](https://github.com/yetone/magpie-releases/releases/tag/v0.1.6651) | 0.1.6157 | 0.1.6651 |  |
+| [mcp-grafana](https://github.com/grafana/mcp-grafana/releases/tag/v2.10.0) | 2.7.0 | 2.10.0 |  |
+| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox/releases/tag/v1.21.0) | 1.20.0 | 1.21.0 |  |
+| [mongodb-exporter](https://github.com/percona/mongodb_exporter/releases/tag/v0.56.0) | 0.55.0 | 0.56.0 |  |
+| [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.5.2) | 3.5.1 | 3.5.2 |  |
+| [nginx-exporter](https://github.com/nginx/nginx-prometheus-exporter/releases/tag/v1.5.5) | 1.5.4 | 1.5.5 |  |
+| [nodejs](https://nodejs.org/en/blog/release/v26.15.1) | 26.15.0 | 26.15.1 |  |
+| [openbao](https://github.com/openbao/openbao/releases/tag/v2.7.4) | 2.7.3 | 2.7.4 |  |
+| [opencode](https://github.com/anomalyco/opencode/releases/tag/v2.6.7) | 2.5.1 | 2.6.7 |  |
+| [opentofu](https://github.com/opentofu/opentofu/releases/tag/v1.13.13) | 1.13.11 | 1.13.13 |  |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.322) | 1.4.311 | 1.4.322 |  |
+| [packslip](https://github.com/jdx/packslip/releases/tag/v1.12.2) | 1.12.1 | 1.12.2 |  |
+| [pgschema](https://github.com/pgplex/pgschema/releases/tag/v2.0.2) | 2.0.1 | 2.0.2 |  |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.11.0) | 1.10.0 | 1.11.0 |  |
+| [rust-toolchain](https://github.com/rust-lang/rust/releases/tag/1.101.0) | 1.100.1 | 1.101.0 |  |
+| [rustfs](https://github.com/rustfs/rustfs/releases/tag/1.1.0) | 1.0.7 | 1.1.0 | 各存储池的纠删集盘数不一致时请保留旧版，1.1.0 无法启动 |
+| [sccache](https://github.com/mozilla/sccache/releases/tag/v0.23.0) | 0.21.0 | 0.23.0 |  |
+| [seaweedfs](https://github.com/seaweedfs/seaweedfs/releases/tag/4.59) | 4.58 | 4.59 |  |
+| [squawk](https://github.com/sbdchd/squawk/releases/tag/v2.77.0) | 2.75.0 | 2.77.0 |  |
+| [sub2api](https://github.com/Wei-Shaw/sub2api/releases/tag/v0.2.32) | 0.2.29 | 0.2.32 |  |
+| [syft](https://github.com/anchore/syft/releases/tag/v1.58.0) | 1.57.2 | 1.58.0 |  |
+| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.17) | 0.1.16 | 0.1.17 |  |
+| [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle/releases/tag/0.18.2) | 0.18.1 | 0.18.2 | 副本须从 0.17.8 或更高版本升级，客户端最低版本为 0.16.4 |
+| [uv](https://github.com/astral-sh/uv/releases/tag/0.14.0) | 0.13.15 | 0.14.0 | 已移除 `--native-tls`，请改用 `--tls-ca-store system` |
+| [victoria-metrics](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.159.0) | 1.158.0 | 1.159.0 | 含 `victoria-metrics-cluster` 和 `vmutils` |
+| [xray](https://github.com/XTLS/Xray-core/releases/tag/v26.12.22) | 26.11.9 | 26.12.22 |  |
+{.wide .expand}
+
 ## 2026-12-16 {.update date="2026-12-16"}
 
 | 名称 | 旧版本 | 新版本 | 备注 |
