@@ -6,120 +6,131 @@ weight: 300
 
 参阅 [PGSQL 仓库](/zh/repo/pgsql)，了解如何使用 PGSQL APT 仓库。
 
-## 2026-12-16
+## 2026-12-25
 
-PGSTY 为 Debian 12、13 和 Ubuntu 22.04、24.04、26.04 的 x86_64 和 ARM64 平台提供了 30 个 `pg_pinecone` DEB 包。
-
-| 名称 | 旧版本 | 新版本 | 备注 |
-| :--- | :---: | :---: | :--- |
-| pg_pinecone | - | 0.15.0 | 新增 PG17–19 包，依赖 pgvector，须先启用 vector。PGSTY 使用 pgrx 0.20.1 适配 PG19 |
+| 名称                   |  旧版本  |  新版本  | 备注                                                         |
+| :--------------------- | :------: | :------: | :----------------------------------------------------------- |
+| documentdb             |   1.2    |   1.3    | PG16–19，修复同名集合重建后的游标误读                        |
+| fsm_core               |  1.7.0   |  1.8.0   | 停止事件取消待调度任务，实例状态改为 stopped                 |
+| kyber                  |  0.2.0   |  0.3.0   | 共享内存变更，更新扩展前须重启 PostgreSQL                    |
+| pg_cardano             |  1.3.0   |  1.3.1   | 修复上游 Linux 预编译包加载问题                              |
+| pg_dbms_job            |   2.1    |   2.2    | 安全修复，须重启 PostgreSQL 并复核任务权限                   |
+| pg_integrity_checksums |  2.10.0  |  2.11.0  | 修复损坏元组引发的崩溃，重采受影响的校验基线                 |
+| pg_kv                  |  0.1.0   |  1.0.0   | 须重启，缓存将清空。先检查依赖 kv.stats() 的对象             |
+| pg_search              |  0.28.2  |  0.28.4  | 新增 pdb.json_dynamic，修复聚合扫描的连接键校验              |
+| pg_statviz             |  1.2.1   |   1.3    | 仅 Ubuntu 22.04，快照新增 WAL 和复制槽配置                   |
+| pg_textsearch          |  1.6.1   |  1.7.0   | 多字段 BM25，恢复写入前须升级所有副本                        |
+| pg_trickle             | 0.108.3  | 0.110.0  | PG18–19，减少增量刷新写入                                    |
+| pgsodium               | 3.1.11-1 | 3.1.11-2 | 静态链接 libsodium 1.0.23 重建                               |
+| pgsodium-libsodium-dev |  1.0.22  |  1.0.23  | pgsodium 专用静态库                                          |
+| pgx-bm25               |  1.0.1   |  1.1.0   | 中日韩双字分词，全节点升级后须 REINDEX 所有 bm25_native 索引 |
 {.wide .expand}
 
-## 2026-12-15
+## 2026-12-19
 
-| 名称 | 旧版本 | 新版本 | 备注 |
-| :--- | :---: | :---: | :--- |
-| fsm_core | 1.4.1 | 1.4.2 | 支持 PG15–19，包含从 1.4.1 升级的 SQL 脚本 |
-| multicorn | 3.2-1 | 3.2-2 | 修复 PG19 上的 Python 初始化问题，PG15–19 需配套安装同版 python3-multicorn |
-| pg_ducklake | 1.0.3 | 1.1.0 | 新增 PG19 支持，PG19 上建议与 pg_duckdb 分实例运行 |
-| pg_lake | 3.7.4 | 3.7.5 | 支持 PG16–19，同步更新 pgduck_server 和已安装的 pg_lake_spatial 子包。SQL 仍为 3.7，pg_lake_benchmark 仅提供源码 |
+| 名称                   |  旧版本  |  新版本  | 备注                                                       |
+| :--------------------- | :------: | :------: | :--------------------------------------------------------- |
+| fsm_core               |  1.4.1   |  1.7.0   | 含 1.4.1 起的升级脚本，活动状态由 NULL 改为 active         |
+| groonga                | 16.1.8-1 | 16.2.0-1 | 使用 Arrow 26，Debian 12 保留 Groonga 16.0.5 和 Arrow 24   |
+| ivorysql-18            |  5.6-2   |  5.7-1   | 基于 PostgreSQL 18.7                                       |
+| ivorysql-18-contrib    |  5.6-4   |  5.7-1   | 重建 38 个扩展，x86_64 上的 vectorscale 需 AVX2 和 FMA     |
+| ivorysql-19-contrib    |    -     |  6.0-1   | 为 6.0-2 补齐 32 个扩展，双架构均含 postgis_sfcgal         |
+| kyber                  |    -     |  0.2.0   | PG15–19 查询订阅测试版，PG15–18 需 wal_level=logical       |
+| multicorn              |  3.2-1   |  3.2-2   | 修复 PG19 的 Python 初始化，需同版 python3-multicorn       |
+| pg_ducklake            |  1.0.3   |  1.1.0   | 新增 PG19 支持，建议与 pg_duckdb 分实例运行                |
+| pg_integrity_checksums |  2.9.2   |  2.10.0  | 新增扫描进度，含 NULL 的数据需重采 fnv64 和 xxh3 基线      |
+| pg_lake                |  3.7.4   |  3.7.5   | PG16–19，同步升级 pgduck_server 和已安装的 pg_lake_spatial |
+| pg_lock_tree           |  1.5.2   |  1.5.3   | 修正预备事务后的间接等待链                                 |
+| pg_pinecone            |    -     |  0.15.0  | PG17–19，需先启用 vector                                   |
+| pg_pinyin              |  0.0.10  |  0.0.11  | 内置词典加速查询                                           |
+| pg_search              |  0.28.0  |  0.28.2  | 修复连接评分和分组排序，补齐 0.27.2 升级脚本               |
+| pg_stat_backtrace      |  1.0.0   |  1.0.1   | 构建时检查 libunwind，SQL 仍为 1.0                         |
+| pg_vectorsearch        |  0.2.0   |  0.3.0   | PG18–19 预览版，自适应探测，0.2.0 的 PRISM 索引无需重建    |
+| pgdog                  |  0.1.68  |  0.1.69  | 修复跨分片子查询及 LIMIT 或 OFFSET 为 NULL 时的崩溃        |
+| pgroonga               | 4.1.1-1  | 4.1.1-2  | 使用 Groonga 16.2.0 重建，Debian 12 保留 4.1.1-1           |
 {.wide .expand}
 
 ## 2026-12-14
 
-本地仓库已收录 Mimus 19.0.2 正式版，覆盖 Debian 12、13 和 Ubuntu 22.04、24.04、26.04 的 x86_64 和 ARM64。17 个外部扩展均使用本次 SDK 重建。升级时，请在同一笔事务中更新内核和已安装的 Mimus 组件。
+Mimus 19.0.2 覆盖 Debian 12、13 和 Ubuntu 22.04、24.04、26.04 的 x86_64 和 ARM64，17 个外部扩展已用同版 SDK 重建。请在同一事务中升级内核和所有已安装的 Mimus 组件。
 
-| 名称 | 旧版本 | 新版本 | 备注 |
-| :--- | :---: | :---: | :--- |
-| mimus-19 | 19.0.1-7 | 19.0.2-10 | 修复 Babelfish 独立建索引和选择性 pg_dump 的导出范围 |
-| mimus-19-anon | 3.4.0-7 | 3.4.0-10 | 使用 Mimus 19.0.2 SDK 重建 |
-| mimus-19-babelfish | 7.0.0-7 | 7.0.0-10 | 修复映射登录时的 guest 成员清理 |
-| mimus-19-contrib | 19.0.1-7 | 19.0.2-10 | Mimus 19.0.2 配套的 PostgreSQL contrib 模块 |
-| mimus-19-credcheck | 6.0-7 | 6.0-10 | 使用 Mimus 19.0.2 SDK 重建 |
-| mimus-19-cron | 1.6.8-7 | 1.6.8-10 | 使用 Mimus 19.0.2 SDK 重建 |
-| mimus-19-dev | 19.0.1-7 | 19.0.2-10 | 新内核的头文件和 PGXS |
-| mimus-19-documentdb | 1.2-7 | 1.2-10 | 使用 Mimus 19.0.2 SDK 重建 |
-| mimus-19-lolor | 1.2.3-7 | 1.2.3-10 | 使用 Mimus 19.0.2 SDK 重建 |
-| mimus-19-mysql | 1.0-7 | 1.0-10 | 使用 Mimus 19.0.2 SDK 重建 |
-| mimus-19-pg-stat-monitor | 2.4.1-7 | 2.4.1-10 | 使用 Mimus 19.0.2 SDK 重建 |
-| mimus-19-pgaudit | 19.0-7 | 19.0-10 | 使用 Mimus 19.0.2 SDK 重建 |
-| mimus-19-pgtde | 2.3.0-7 | 2.3.0-10 | 使用 Mimus 19.0.2 SDK 重建 |
-| mimus-19-postgis | 3.7.0-7 | 3.7.0-10 | 使用 Mimus 19.0.2 SDK 重建 |
-| mimus-19-set-user | 4.3.0-7 | 4.3.0-10 | 使用 Mimus 19.0.2 SDK 重建 |
-| mimus-19-snowflake | 2.6.1-7 | 2.6.1-10 | 使用 Mimus 19.0.2 SDK 重建 |
-| mimus-19-spock | 5.0.15-7 | 5.0.15-10 | 使用 Mimus 19.0.2 SDK 重建 |
-| mimus-19-vchord | 1.5.0-7 | 1.5.0-10 | 使用 Mimus 19.0.2 SDK 重建 |
-| mimus-19-vector | 1.0.0-7 | 1.0.0-10 | 使用 Mimus 19.0.2 SDK 重建 |
-| mimus-19-wal2json | 2.7-7 | 2.7-10 | 使用 Mimus 19.0.2 SDK 重建 |
-| pg_duckdb | 1.2.2 | 1.2.3 | 支持 PG15–19，内嵌 DuckDB 2.0.1。新增外部服务器 duckdb，将 duckdb.json 更名为 duckdb.any_json |
-| pg_fts | 1.18.6 | 1.18.7 | 支持 PG17–19，从 1.18.6 升级无需重建索引 |
-| pg_mooncake | 0.3.4 | 0.3.5 | PGSTY 包支持 PG15–19，依赖 pg_duckdb 1.2.3 及以上版本和扫描器 0.0.6。镜像支持 COPY TO |
-| pgpool | 4.7.3 | 4.7.4 | PGDG 提供 PG15–19 包，修复 pgpool_regclass 在 PG19 上的编译问题。SQL 版本保持不变，pgpool_adm 1.6、pgpool_recovery 1.4、pgpool_regclass 1.0 |
-| pgq | 3.5.2 | 3.5.3 | PGDG 提供 PG15–19 包，为定义者权限函数设置 search_path。逐库更新 pgq，pgq_node 需单独升级 |
-| pljs | 1.0.6 | 1.0.7 | 支持 PG15–19，DEB 由 PGDG 提供。软件包仅含安装 SQL，未提供从 1.0.6 升级的脚本 |
+| 名称                     |  旧版本  |  新版本   | 备注                                                                         |
+| :----------------------- | :------: | :-------: | :--------------------------------------------------------------------------- |
+| mimus-19                 | 19.0.1-7 | 19.0.2-10 | 修复 Babelfish 建索引和 pg_dump 选择性导出                                   |
+| mimus-19-anon            | 3.4.0-7  | 3.4.0-10  | SDK 重建                                                                     |
+| mimus-19-babelfish       | 7.0.0-7  | 7.0.0-10  | 修复登录映射时的 guest 成员清理                                              |
+| mimus-19-contrib         | 19.0.1-7 | 19.0.2-10 | PostgreSQL contrib 模块                                                      |
+| mimus-19-credcheck       |  6.0-7   |  6.0-10   | SDK 重建                                                                     |
+| mimus-19-cron            | 1.6.8-7  | 1.6.8-10  | SDK 重建                                                                     |
+| mimus-19-dev             | 19.0.1-7 | 19.0.2-10 | 头文件与 PGXS                                                                |
+| mimus-19-documentdb      |  1.2-7   |  1.2-10   | SDK 重建                                                                     |
+| mimus-19-lolor           | 1.2.3-7  | 1.2.3-10  | SDK 重建                                                                     |
+| mimus-19-mysql           |  1.0-7   |  1.0-10   | SDK 重建                                                                     |
+| mimus-19-pg-stat-monitor | 2.4.1-7  | 2.4.1-10  | SDK 重建                                                                     |
+| mimus-19-pgaudit         |  19.0-7  |  19.0-10  | SDK 重建                                                                     |
+| mimus-19-pgtde           | 2.3.0-7  | 2.3.0-10  | SDK 重建                                                                     |
+| mimus-19-postgis         | 3.7.0-7  | 3.7.0-10  | SDK 重建                                                                     |
+| mimus-19-set-user        | 4.3.0-7  | 4.3.0-10  | SDK 重建                                                                     |
+| mimus-19-snowflake       | 2.6.1-7  | 2.6.1-10  | SDK 重建                                                                     |
+| mimus-19-spock           | 5.0.15-7 | 5.0.15-10 | SDK 重建                                                                     |
+| mimus-19-vchord          | 1.5.0-7  | 1.5.0-10  | SDK 重建                                                                     |
+| mimus-19-vector          | 1.0.0-7  | 1.0.0-10  | SDK 重建                                                                     |
+| mimus-19-wal2json        |  2.7-7   |  2.7-10   | SDK 重建                                                                     |
+| pg_duckdb                |  1.2.2   |   1.2.3   | PG15–19，DuckDB 2.0.1，新增 duckdb 外部服务器，duckdb.json → duckdb.any_json |
+| pg_fts                   |  1.18.6  |  1.18.7   | PG17–19，从 1.18.6 升级无需重建索引                                          |
+| pg_mooncake              |  0.3.4   |   0.3.5   | PG15–19，依赖 pg_duckdb ≥ 1.2.3 和扫描器 0.0.6，镜像支持 COPY TO             |
+| pgpool                   |  4.7.3   |   4.7.4   | PGDG PG15–19，修复 PG19 上的 pgpool_regclass 构建，SQL 版本不变              |
+| pgq                      |  3.5.2   |   3.5.3   | PGDG PG15–19，固定函数 search_path，逐库单独升级 pgq 和 pgq_node             |
+| pljs                     |  1.0.6   |   1.0.7   | PGDG PG15–19，缺少从 1.0.6 升级的脚本                                        |
 {.wide .expand}
 
 ## 2026-12-13
 
-| 名称                      |     旧版本     |     新版本     | 备注                                                  |
-| :------------------------ | :------------: | :------------: | :---------------------------------------------------- |
-| babelfish-17              |    5.7.0-2     |    5.7.0-3     | PG17.11，依赖同版 -core                               |
-| babelfish-18              |    6.2.0-3     |    6.2.0-4     | PG18.6，依赖同版 -core                                |
-| babelfish-19              | 7.0.0~alpha1-1 | 7.0.0~alpha1-2 | PG19.0，依赖同版 -core                                |
-| edtf_postgres             |     2.0.1      |     2.0.4      | 缺少从 2.0.1 升级的 SQL 脚本                          |
-| fsm_core                  |     1.4.0      |     1.4.1      | PG15–19，附升级脚本                                   |
-| groonga-bin               |       -        |    16.0.5-1    | Debian 12 命令行工具                                  |
-| groonga-token-filter-stem |       -        |    16.0.5-1    | Debian 12 词干过滤器                                  |
-| ivorysql-18-contrib       |     5.6-3      |     5.6-4      | PGroonga 4.1.1，修复 PostGIS 栅格漏洞                 |
-| mimus-19                  |    19.0.1-1    |    19.0.1-7    | PG19.0 + Mimus 正式补丁，启用 io_uring                |
-| mimus-19-anon             |    3.4.0-1     |    3.4.0-7     | 数据脱敏                                              |
-| mimus-19-babelfish        |    7.0.0-1     |    7.0.0-7     | T-SQL 与 TDS 协议                                     |
-| mimus-19-contrib          |    19.0.1-1    |    19.0.1-7    | PG contrib 模块                                       |
-| mimus-19-credcheck        |     6.0-1      |     6.0-7      | 凭据策略                                              |
-| mimus-19-cron             |    1.6.8-1     |    1.6.8-7     | 定时任务                                              |
-| mimus-19-dev              |    19.0.1-1    |    19.0.1-7    | 头文件与 PGXS                                         |
-| mimus-19-documentdb       |     1.2-1      |     1.2-7      | 修复逻辑备份                                          |
-| mimus-19-lolor            |    1.2.3-1     |    1.2.3-7     | 大对象逻辑复制                                        |
-| mimus-19-mysql            |     1.0-1      |     1.0-7      | pg_mysql 1.0，修复 UPDATE 赋值顺序与影响行数          |
-| mimus-19-pg-stat-monitor  |    2.4.1-1     |    2.4.1-7     | SQL 统计                                              |
-| mimus-19-pgaudit          |     19.0-1     |     19.0-7     | 审计日志                                              |
-| mimus-19-pgtde            |    2.3.0-1     |    2.3.0-7     | TDE 备份、回退与升级工具                              |
-| mimus-19-postgis          |    3.7.0-1     |    3.7.0-7     | 几何与拓扑                                            |
-| mimus-19-set-user         |    4.3.0-1     |    4.3.0-7     | 角色切换审计                                          |
-| mimus-19-snowflake        |    2.6.1-1     |    2.6.1-7     | 雪花 ID                                               |
-| mimus-19-spock            |    5.0.15-1    |    5.0.15-7    | 扩容可能失败，节点清理可能阻塞                        |
-| mimus-19-vchord           |    1.5.0-1     |    1.5.0-7     | VectorChord 向量索引                                  |
-| mimus-19-vector           |    1.0.0-1     |    1.0.0-7     | pgvector 向量检索                                     |
-| mimus-19-wal2json         |     2.7-1      |     2.7-7      | 逻辑解码输出 JSON                                     |
-| mobilitydb                |    1.3.3-1     |    1.3.3-2     | 补充手册与内嵌代码许可                                |
-| orioledb-16               |    1.10.3-2    |    1.10.3-3    | PG16.15，使用同版 SDK 重建                            |
-| orioledb-17               |    1.10.3-2    |    1.10.3-3    | PG17.11，使用同版 SDK 重建                            |
-| orioledb-18               |    1.10.3-2    |    1.10.3-3    | PG18.6，使用同版 SDK 重建                             |
-| pg_cardano                |     1.2.3      |     1.3.0      | Cardano 交易解码                                      |
-| pgclone                   |    4.10.0-1    |    4.10.0-2    | 补充 JIT 包版本约束                                   |
-| pgdog                     |     0.1.66     |     0.1.68     | 新增 SHOW CONNECTED_CLIENTS，修复非 ASCII 参数        |
-| pgroonga                  |     4.1.0      |     4.1.1      | Groonga 16.1.8 / Arrow 26（Debian 12 用 16.0.5 / 24） |
-| pgtde-18                  |     18.7-3     |     18.7-5     | pg_tde 2.2.2，拆分 -core 和 -core-contrib             |
-| pgtde-18-contrib          |     18.7-3     |     18.7-5     | 修复 PostGIS CVE-2026-144604、CVE-2026-144605         |
-| pgtde-19                  |     19.0-3     |     19.0-5     | pg_tde 2.3.0，拆分 -core 和 -core-contrib             |
-| pgtde-19-contrib          |     19.0-3     |     19.0-5     | 修复 PostGIS CVE-2026-144604、CVE-2026-144605         |
-| timescaledb               |     2.28.3     |     2.28.5     | 仅 PG15 TSL，修复 PG15.20 任务调度                    |
-{.wide .expand}
-
-## 2026-12-11
-
-旧版本 3.7.1 指 PGSTY 为 PG19 提供的 `decoderbufs` 包。
-
-| 名称 | 旧版本 | 新版本 | 备注 |
-| :--- | :---: | :---: | :--- |
-| decoderbufs | 3.7.1 | 3.8.0.Beta1 | PGDG 的 PG15–19 DEB 更新至 3.8.0~beta1，控制文件版本仍为 0.1.0 |
-{.wide .expand}
-
-## 2026-12-10
-
-| 名称 | 旧版本 | 新版本 | 备注 |
-| :--- | :---: | :---: | :--- |
-| pgvector | 0.8.7 | 1.0.0 | PGDG 提供 PG15–19 包。须更新 vector 扩展。HNSW 默认启用迭代扫描，IVFFlat 默认探测 sqrt(lists) 个列表 |
+| 名称                      |     旧版本     |     新版本     | 备注                                                                                |
+| :------------------------ | :------------: | :------------: | :---------------------------------------------------------------------------------- |
+| babelfish-17              |    5.7.0-2     |    5.7.0-3     | PG17.11，依赖同版 -core                                                             |
+| babelfish-18              |    6.2.0-3     |    6.2.0-4     | PG18.6，依赖同版 -core                                                              |
+| babelfish-19              | 7.0.0~alpha1-1 | 7.0.0~alpha1-2 | PG19.0，依赖同版 -core                                                              |
+| decoderbufs               |     3.7.1      |  3.8.0.Beta1   | PGDG PG15–19 为 3.8.0~beta1，control 仍为 0.1.0。3.7.1 指 PGSTY 的 PG19 包          |
+| edtf_postgres             |     2.0.1      |     2.0.4      | 缺少从 2.0.1 升级的 SQL 脚本                                                        |
+| fsm_core                  |     1.4.0      |     1.4.1      | PG15–19，附升级脚本                                                                 |
+| groonga-bin               |       -        |    16.0.5-1    | Debian 12 命令行工具                                                                |
+| groonga-token-filter-stem |       -        |    16.0.5-1    | Debian 12 词干过滤器                                                                |
+| ivorysql-18-contrib       |     5.6-3      |     5.6-4      | PGroonga 4.1.1，修复 PostGIS 栅格漏洞                                               |
+| mimus-19                  |    19.0.1-1    |    19.0.1-7    | PG19.0 + Mimus 正式补丁，启用 io_uring                                              |
+| mimus-19-anon             |    3.4.0-1     |    3.4.0-7     | 数据脱敏                                                                            |
+| mimus-19-babelfish        |    7.0.0-1     |    7.0.0-7     | T-SQL 与 TDS 协议                                                                   |
+| mimus-19-contrib          |    19.0.1-1    |    19.0.1-7    | PG contrib 模块                                                                     |
+| mimus-19-credcheck        |     6.0-1      |     6.0-7      | 凭据策略                                                                            |
+| mimus-19-cron             |    1.6.8-1     |    1.6.8-7     | 定时任务                                                                            |
+| mimus-19-dev              |    19.0.1-1    |    19.0.1-7    | 头文件与 PGXS                                                                       |
+| mimus-19-documentdb       |     1.2-1      |     1.2-7      | 修复逻辑备份                                                                        |
+| mimus-19-lolor            |    1.2.3-1     |    1.2.3-7     | 大对象逻辑复制                                                                      |
+| mimus-19-mysql            |     1.0-1      |     1.0-7      | pg_mysql 1.0，修复 UPDATE 赋值顺序与影响行数                                        |
+| mimus-19-pg-stat-monitor  |    2.4.1-1     |    2.4.1-7     | SQL 统计                                                                            |
+| mimus-19-pgaudit          |     19.0-1     |     19.0-7     | 审计日志                                                                            |
+| mimus-19-pgtde            |    2.3.0-1     |    2.3.0-7     | TDE 备份、回退与升级工具                                                            |
+| mimus-19-postgis          |    3.7.0-1     |    3.7.0-7     | 几何与拓扑                                                                          |
+| mimus-19-set-user         |    4.3.0-1     |    4.3.0-7     | 角色切换审计                                                                        |
+| mimus-19-snowflake        |    2.6.1-1     |    2.6.1-7     | 雪花 ID                                                                             |
+| mimus-19-spock            |    5.0.15-1    |    5.0.15-7    | 扩容可能失败，节点清理可能阻塞                                                      |
+| mimus-19-vchord           |    1.5.0-1     |    1.5.0-7     | VectorChord 向量索引                                                                |
+| mimus-19-vector           |    1.0.0-1     |    1.0.0-7     | pgvector 向量检索                                                                   |
+| mimus-19-wal2json         |     2.7-1      |     2.7-7      | 逻辑解码输出 JSON                                                                   |
+| mobilitydb                |    1.3.3-1     |    1.3.3-2     | 补充手册与内嵌代码许可                                                              |
+| orioledb-16               |    1.10.3-2    |    1.10.3-3    | PG16.15，使用同版 SDK 重建                                                          |
+| orioledb-17               |    1.10.3-2    |    1.10.3-3    | PG17.11，使用同版 SDK 重建                                                          |
+| orioledb-18               |    1.10.3-2    |    1.10.3-3    | PG18.6，使用同版 SDK 重建                                                           |
+| pg_cardano                |     1.2.3      |     1.3.0      | Cardano 交易解码                                                                    |
+| pgclone                   |    4.10.0-1    |    4.10.0-2    | 补充 JIT 包版本约束                                                                 |
+| pgdog                     |     0.1.66     |     0.1.68     | 新增 SHOW CONNECTED_CLIENTS，修复非 ASCII 参数                                      |
+| pgroonga                  |     4.1.0      |     4.1.1      | Groonga 16.1.8 / Arrow 26（Debian 12 用 16.0.5 / 24）                               |
+| pgtde-18                  |     18.7-3     |     18.7-5     | pg_tde 2.2.2，拆分 -core 和 -core-contrib                                           |
+| pgtde-18-contrib          |     18.7-3     |     18.7-5     | 修复 PostGIS CVE-2026-144604、CVE-2026-144605                                       |
+| pgtde-19                  |     19.0-3     |     19.0-5     | pg_tde 2.3.0，拆分 -core 和 -core-contrib                                           |
+| pgtde-19-contrib          |     19.0-3     |     19.0-5     | 修复 PostGIS CVE-2026-144604、CVE-2026-144605                                       |
+| pgvector                  |     0.8.7      |     1.0.0      | PGDG PG15–19，须更新 vector。HNSW 默认迭代扫描，IVFFlat 默认探测 sqrt(lists) 个列表 |
+| timescaledb               |     2.28.3     |     2.28.5     | 仅 PG15 TSL，修复 PG15.20 任务调度                                                  |
 {.wide .expand}
 
 ## 2026-12-09
@@ -651,7 +662,7 @@ PGSTY 为 Debian 12、13 和 Ubuntu 22.04、24.04、26.04 的 x86_64 和 ARM64 �
 | wal2mongo                 |        1.0.7        |      1.0.7       | PG19 兼容补丁                        |
 | wrappers                  |       0.6.4-1       |     0.6.4-2      | pgrx 0.20.1                          |
 | zhparser                  |         2.3         |       2.3        | PG19 系统缓存头文件                  |
-{.package-changelog}
+{.package-changelog .wide .expand}
 
 
 ## 2026-11-10 {.update date="2026-11-10"}

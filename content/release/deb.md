@@ -6,120 +6,131 @@ weight: 300
 
 Check [PGSQL Repo](/repo/pgsql) to learn how to use the PGSQL APT repo.
 
-## 2026-12-16
+## 2026-12-25
 
-PGSTY provides 30 `pg_pinecone` DEBs for Debian 12 and 13 and Ubuntu 22.04, 24.04 and 26.04 on x86_64 and ARM64.
-
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| pg_pinecone | - | 0.15.0 | New for PG17–19. Requires pgvector. Enable vector first. PGSTY uses pgrx 0.20.1 for PG19 support |
+| Name                   |   Old    |   New    | Comment                                                              |
+| :--------------------- | :------: | :------: | :------------------------------------------------------------------- |
+| documentdb             |   1.2    |   1.3    | PG16–19, fixed stale cursors after recreating a collection           |
+| fsm_core               |  1.7.0   |  1.8.0   | Stop events cancel pending tasks and set status to stopped           |
+| kyber                  |  0.2.0   |  0.3.0   | Shared memory layout changed. Restart before ALTER EXTENSION         |
+| pg_cardano             |  1.3.0   |  1.3.1   | Fixed loading of upstream Linux binaries                             |
+| pg_dbms_job            |   2.1    |   2.2    | Security fix. Restart PostgreSQL and review job privileges           |
+| pg_integrity_checksums |  2.10.0  |  2.11.0  | Fixed crashes on corrupt tuples. Recompute affected baselines        |
+| pg_kv                  |  0.1.0   |  1.0.0   | Check kv.stats() dependencies. The required restart clears the cache |
+| pg_search              |  0.28.2  |  0.28.4  | Added pdb.json_dynamic, fixed aggregate join key checks              |
+| pg_statviz             |  1.2.1   |   1.3    | Ubuntu 22.04 only. Snapshots now include WAL and slot settings       |
+| pg_textsearch          |  1.6.1   |  1.7.0   | Multi-field BM25. Upgrade all replicas before writes resume          |
+| pg_trickle             | 0.108.3  | 0.110.0  | PG18–19, fewer writes during incremental refreshes                   |
+| pgsodium               | 3.1.11-1 | 3.1.11-2 | Rebuilt with static libsodium 1.0.23                                 |
+| pgsodium-libsodium-dev |  1.0.22  |  1.0.23  | Private static library for pgsodium                                  |
+| pgx-bm25               |  1.0.1   |  1.1.0   | CJK bigrams. Upgrade all nodes, then REINDEX every bm25_native index |
 {.wide .expand}
 
-## 2026-12-15
+## 2026-12-19
 
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| fsm_core | 1.4.1 | 1.4.2 | PG15–19. Includes the SQL upgrade from 1.4.1 |
-| multicorn | 3.2-1 | 3.2-2 | Fix Python initialization on PG19. Install the matching python3-multicorn package on PG15–19 |
-| pg_ducklake | 1.0.3 | 1.1.0 | Adds PG19. Use a separate instance from pg_duckdb on PG19 |
-| pg_lake | 3.7.4 | 3.7.5 | PG16–19. Update pgduck_server and any installed pg_lake_spatial package together. SQL stays at 3.7. pg_lake_benchmark is source-only |
+| Name                   |   Old    |   New    | Comment                                                                 |
+| :--------------------- | :------: | :------: | :---------------------------------------------------------------------- |
+| fsm_core               |  1.4.1   |  1.7.0   | Upgrade scripts from 1.4.1, active status replaces NULL                 |
+| groonga                | 16.1.8-1 | 16.2.0-1 | Arrow 26. Debian 12 keeps Groonga 16.0.5 and Arrow 24                   |
+| ivorysql-18            |  5.6-2   |  5.7-1   | Based on PostgreSQL 18.7                                                |
+| ivorysql-18-contrib    |  5.6-4   |  5.7-1   | 38 rebuilds. On x86_64, vectorscale requires AVX2 and FMA               |
+| ivorysql-19-contrib    |    -     |  6.0-1   | 32 extensions for 6.0-2, including postgis_sfcgal on both architectures |
+| kyber                  |    -     |  0.2.0   | PG15–19 live queries (testing). PG15–18 require wal_level=logical       |
+| multicorn              |  3.2-1   |  3.2-2   | Fixed PG19 Python startup. Install matching python3-multicorn           |
+| pg_ducklake            |  1.0.3   |  1.1.0   | Added PG19 support. Run separately from pg_duckdb                       |
+| pg_integrity_checksums |  2.9.2   |  2.10.0  | Scan progress. Recompute fnv64 and xxh3 baselines for data with NULLs   |
+| pg_lake                |  3.7.4   |  3.7.5   | PG16–19, also upgrade pgduck_server and pg_lake_spatial if installed    |
+| pg_lock_tree           |  1.5.2   |  1.5.3   | Fixed indirect waits behind prepared transactions                       |
+| pg_pinecone            |    -     |  0.15.0  | PG17–19, enable vector first                                            |
+| pg_pinyin              |  0.0.10  |  0.0.11  | Faster lookups with an embedded dictionary                              |
+| pg_search              |  0.28.0  |  0.28.2  | Fixed join scoring and group ordering. Restored 0.27.2 upgrade path     |
+| pg_stat_backtrace      |  1.0.0   |  1.0.1   | Build-time libunwind check. SQL stays at 1.0                            |
+| pg_vectorsearch        |  0.2.0   |  0.3.0   | PG18–19 alpha, adaptive probing. No PRISM rebuild from 0.2.0            |
+| pgdog                  |  0.1.68  |  0.1.69  | Fixed cross-shard subqueries and crashes on NULL LIMIT or OFFSET        |
+| pgroonga               | 4.1.1-1  | 4.1.1-2  | Rebuilt with Groonga 16.2.0. Debian 12 keeps 4.1.1-1                    |
 {.wide .expand}
 
 ## 2026-12-14
 
-The local repository now includes Mimus 19.0.2 for Debian 12, Debian 13, and Ubuntu 22.04, 24.04, and 26.04 on x86_64 and ARM64. All 17 external extensions were rebuilt with the matching SDK. Upgrade the kernel and all installed Mimus components in one transaction.
+Mimus 19.0.2 packages cover Debian 12 and 13 and Ubuntu 22.04, 24.04 and 26.04 on x86_64 and ARM64. All 17 external extensions were rebuilt with its SDK. Upgrade the kernel and installed Mimus components in one transaction.
 
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| mimus-19 | 19.0.1-7 | 19.0.2-10 | Fix Babelfish index creation and selective pg_dump scope |
-| mimus-19-anon | 3.4.0-7 | 3.4.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
-| mimus-19-babelfish | 7.0.0-7 | 7.0.0-10 | Fix guest membership handling when mapping a login |
-| mimus-19-contrib | 19.0.1-7 | 19.0.2-10 | PostgreSQL contrib modules for Mimus 19.0.2 |
-| mimus-19-credcheck | 6.0-7 | 6.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
-| mimus-19-cron | 1.6.8-7 | 1.6.8-10 | Rebuilt with the Mimus 19.0.2 SDK |
-| mimus-19-dev | 19.0.1-7 | 19.0.2-10 | Headers and PGXS for the new SDK |
-| mimus-19-documentdb | 1.2-7 | 1.2-10 | Rebuilt with the Mimus 19.0.2 SDK |
-| mimus-19-lolor | 1.2.3-7 | 1.2.3-10 | Rebuilt with the Mimus 19.0.2 SDK |
-| mimus-19-mysql | 1.0-7 | 1.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
-| mimus-19-pg-stat-monitor | 2.4.1-7 | 2.4.1-10 | Rebuilt with the Mimus 19.0.2 SDK |
-| mimus-19-pgaudit | 19.0-7 | 19.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
-| mimus-19-pgtde | 2.3.0-7 | 2.3.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
-| mimus-19-postgis | 3.7.0-7 | 3.7.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
-| mimus-19-set-user | 4.3.0-7 | 4.3.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
-| mimus-19-snowflake | 2.6.1-7 | 2.6.1-10 | Rebuilt with the Mimus 19.0.2 SDK |
-| mimus-19-spock | 5.0.15-7 | 5.0.15-10 | Rebuilt with the Mimus 19.0.2 SDK |
-| mimus-19-vchord | 1.5.0-7 | 1.5.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
-| mimus-19-vector | 1.0.0-7 | 1.0.0-10 | Rebuilt with the Mimus 19.0.2 SDK |
-| mimus-19-wal2json | 2.7-7 | 2.7-10 | Rebuilt with the Mimus 19.0.2 SDK |
-| pg_duckdb | 1.2.2 | 1.2.3 | PG15–19 with DuckDB 2.0.1. Adds the duckdb foreign server and renames duckdb.json to duckdb.any_json |
-| pg_fts | 1.18.6 | 1.18.7 | PG17–19. No reindex needed when upgrading from 1.18.6 |
-| pg_mooncake | 0.3.4 | 0.3.5 | PGSTY packages for PG15–19 require pg_duckdb 1.2.3 or later and scanner 0.0.6. Mirrors support COPY TO |
-| pgpool | 4.7.3 | 4.7.4 | PGDG, PG15–19. Fixes the pgpool_regclass build on PG19. SQL versions remain pgpool_adm 1.6, pgpool_recovery 1.4 and pgpool_regclass 1.0 |
-| pgq | 3.5.2 | 3.5.3 | PGDG, PG15–19. Sets search_path for security definer functions. Upgrade pgq in each database separately from pgq_node |
-| pljs | 1.0.6 | 1.0.7 | PG15–19. PGDG supplies the DEBs. Packages include installation SQL only, with no update script from 1.0.6 |
+| Name                     |   Old    |    New    | Comment                                                                         |
+| :----------------------- | :------: | :-------: | :------------------------------------------------------------------------------ |
+| mimus-19                 | 19.0.1-7 | 19.0.2-10 | Fixed Babelfish index creation and selective pg_dump exports                    |
+| mimus-19-anon            | 3.4.0-7  | 3.4.0-10  | SDK rebuild                                                                     |
+| mimus-19-babelfish       | 7.0.0-7  | 7.0.0-10  | Fixed guest membership cleanup during login mapping                             |
+| mimus-19-contrib         | 19.0.1-7 | 19.0.2-10 | PostgreSQL contrib modules                                                      |
+| mimus-19-credcheck       |  6.0-7   |  6.0-10   | SDK rebuild                                                                     |
+| mimus-19-cron            | 1.6.8-7  | 1.6.8-10  | SDK rebuild                                                                     |
+| mimus-19-dev             | 19.0.1-7 | 19.0.2-10 | Headers and PGXS                                                                |
+| mimus-19-documentdb      |  1.2-7   |  1.2-10   | SDK rebuild                                                                     |
+| mimus-19-lolor           | 1.2.3-7  | 1.2.3-10  | SDK rebuild                                                                     |
+| mimus-19-mysql           |  1.0-7   |  1.0-10   | SDK rebuild                                                                     |
+| mimus-19-pg-stat-monitor | 2.4.1-7  | 2.4.1-10  | SDK rebuild                                                                     |
+| mimus-19-pgaudit         |  19.0-7  |  19.0-10  | SDK rebuild                                                                     |
+| mimus-19-pgtde           | 2.3.0-7  | 2.3.0-10  | SDK rebuild                                                                     |
+| mimus-19-postgis         | 3.7.0-7  | 3.7.0-10  | SDK rebuild                                                                     |
+| mimus-19-set-user        | 4.3.0-7  | 4.3.0-10  | SDK rebuild                                                                     |
+| mimus-19-snowflake       | 2.6.1-7  | 2.6.1-10  | SDK rebuild                                                                     |
+| mimus-19-spock           | 5.0.15-7 | 5.0.15-10 | SDK rebuild                                                                     |
+| mimus-19-vchord          | 1.5.0-7  | 1.5.0-10  | SDK rebuild                                                                     |
+| mimus-19-vector          | 1.0.0-7  | 1.0.0-10  | SDK rebuild                                                                     |
+| mimus-19-wal2json        |  2.7-7   |  2.7-10   | SDK rebuild                                                                     |
+| pg_duckdb                |  1.2.2   |   1.2.3   | PG15–19, DuckDB 2.0.1, new duckdb server. duckdb.json → duckdb.any_json         |
+| pg_fts                   |  1.18.6  |  1.18.7   | PG17–19, no reindex from 1.18.6                                                 |
+| pg_mooncake              |  0.3.4   |   0.3.5   | PG15–19, pg_duckdb ≥ 1.2.3 and scanner 0.0.6. Mirrors support COPY TO           |
+| pgpool                   |  4.7.3   |   4.7.4   | PGDG PG15–19, fixed PG19 pgpool_regclass build. SQL unchanged                   |
+| pgq                      |  3.5.2   |   3.5.3   | PGDG PG15–19, set search_path. Upgrade pgq and pgq_node separately per database |
+| pljs                     |  1.0.6   |   1.0.7   | PGDG PG15–19, no upgrade script from 1.0.6                                      |
 {.wide .expand}
 
 ## 2026-12-13
 
-| Name                      |      Old       |      New       | Comment                                                |
-| :------------------------ | :------------: | :------------: | :----------------------------------------------------- |
-| babelfish-17              |    5.7.0-2     |    5.7.0-3     | PG17.11, requires matching -core                       |
-| babelfish-18              |    6.2.0-3     |    6.2.0-4     | PG18.6, requires matching -core                        |
-| babelfish-19              | 7.0.0~alpha1-1 | 7.0.0~alpha1-2 | PG19.0, requires matching -core                        |
-| edtf_postgres             |     2.0.1      |     2.0.4      | No SQL upgrade script from 2.0.1                       |
-| fsm_core                  |     1.4.0      |     1.4.1      | PG15–19, includes upgrade SQL                          |
-| groonga-bin               |       -        |    16.0.5-1    | Groonga CLI for Debian 12                              |
-| groonga-token-filter-stem |       -        |    16.0.5-1    | Stemmer for Debian 12                                  |
-| ivorysql-18-contrib       |     5.6-3      |     5.6-4      | PGroonga 4.1.1, PostGIS raster fixes                   |
-| mimus-19                  |    19.0.1-1    |    19.0.1-7    | PG19.0 with the official Mimus patch and io_uring      |
-| mimus-19-anon             |    3.4.0-1     |    3.4.0-7     | Data masking                                           |
-| mimus-19-babelfish        |    7.0.0-1     |    7.0.0-7     | T-SQL and TDS                                          |
-| mimus-19-contrib          |    19.0.1-1    |    19.0.1-7    | PostgreSQL contrib modules                             |
-| mimus-19-credcheck        |     6.0-1      |     6.0-7      | Credential policies                                    |
-| mimus-19-cron             |    1.6.8-1     |    1.6.8-7     | Job scheduling                                         |
-| mimus-19-dev              |    19.0.1-1    |    19.0.1-7    | Headers and PGXS                                       |
-| mimus-19-documentdb       |     1.2-1      |     1.2-7      | Fixed logical backups                                  |
-| mimus-19-lolor            |    1.2.3-1     |    1.2.3-7     | Logical replication of large objects                   |
-| mimus-19-mysql            |     1.0-1      |     1.0-7      | pg_mysql 1.0, fixed UPDATE order and row counts        |
-| mimus-19-pg-stat-monitor  |    2.4.1-1     |    2.4.1-7     | SQL statistics                                         |
-| mimus-19-pgaudit          |     19.0-1     |     19.0-7     | Audit logging                                          |
-| mimus-19-pgtde            |    2.3.0-1     |    2.3.0-7     | TDE backup, rewind and upgrade tools                   |
-| mimus-19-postgis          |    3.7.0-1     |    3.7.0-7     | Geometry and topology                                  |
-| mimus-19-set-user         |    4.3.0-1     |    4.3.0-7     | Audited role switching                                 |
-| mimus-19-snowflake        |    2.6.1-1     |    2.6.1-7     | Snowflake IDs                                          |
-| mimus-19-spock            |    5.0.15-1    |    5.0.15-7    | Node addition can fail and cleanup can stall           |
-| mimus-19-vchord           |    1.5.0-1     |    1.5.0-7     | VectorChord indexes                                    |
-| mimus-19-vector           |    1.0.0-1     |    1.0.0-7     | pgvector search                                        |
-| mimus-19-wal2json         |     2.7-1      |     2.7-7      | Logical decoding to JSON                               |
-| mobilitydb                |    1.3.3-1     |    1.3.3-2     | Updated manual and bundled code licenses               |
-| orioledb-16               |    1.10.3-2    |    1.10.3-3    | PG16.15, rebuilt with matching SDK                     |
-| orioledb-17               |    1.10.3-2    |    1.10.3-3    | PG17.11, rebuilt with matching SDK                     |
-| orioledb-18               |    1.10.3-2    |    1.10.3-3    | PG18.6, rebuilt with matching SDK                      |
-| pg_cardano                |     1.2.3      |     1.3.0      | Cardano transaction decoder                            |
-| pgclone                   |    4.10.0-1    |    4.10.0-2    | JIT version constraint                                 |
-| pgdog                     |     0.1.66     |     0.1.68     | SHOW CONNECTED_CLIENTS, non-ASCII parameter fix        |
-| pgroonga                  |     4.1.0      |     4.1.1      | Groonga 16.1.8 / Arrow 26 (Debian 12 uses 16.0.5 / 24) |
-| pgtde-18                  |     18.7-3     |     18.7-5     | pg_tde 2.2.2, separate -core and -core-contrib         |
-| pgtde-18-contrib          |     18.7-3     |     18.7-5     | Fixed PostGIS CVE-2026-144604 and CVE-2026-144605      |
-| pgtde-19                  |     19.0-3     |     19.0-5     | pg_tde 2.3.0, separate -core and -core-contrib         |
-| pgtde-19-contrib          |     19.0-3     |     19.0-5     | Fixed PostGIS CVE-2026-144604 and CVE-2026-144605      |
-| timescaledb               |     2.28.3     |     2.28.5     | PG15 TSL only, fixed job scheduling on PG15.20         |
-{.wide .expand}
-
-## 2026-12-11
-
-The old version, 3.7.1, refers to the PGSTY `decoderbufs` package for PG19.
-
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| decoderbufs | 3.7.1 | 3.8.0.Beta1 | PGDG DEBs for PG15–19 move to 3.8.0~beta1. The control version remains 0.1.0 |
-{.wide .expand}
-
-## 2026-12-10
-
-| Name | Old | New | Comment |
-| :--- | :---: | :---: | :--- |
-| pgvector | 0.8.7 | 1.0.0 | PGDG, PG15–19. Update the vector extension. HNSW iterative scans are on by default. IVFFlat defaults to sqrt(lists) probes |
+| Name                      |      Old       |      New       | Comment                                                                            |
+| :------------------------ | :------------: | :------------: | :--------------------------------------------------------------------------------- |
+| babelfish-17              |    5.7.0-2     |    5.7.0-3     | PG17.11, requires matching -core                                                   |
+| babelfish-18              |    6.2.0-3     |    6.2.0-4     | PG18.6, requires matching -core                                                    |
+| babelfish-19              | 7.0.0~alpha1-1 | 7.0.0~alpha1-2 | PG19.0, requires matching -core                                                    |
+| decoderbufs               |     3.7.1      |  3.8.0.Beta1   | PGDG PG15–19 (3.8.0~beta1), control 0.1.0. 3.7.1 was the PGSTY PG19 build          |
+| edtf_postgres             |     2.0.1      |     2.0.4      | No SQL upgrade script from 2.0.1                                                   |
+| fsm_core                  |     1.4.0      |     1.4.1      | PG15–19, includes upgrade SQL                                                      |
+| groonga-bin               |       -        |    16.0.5-1    | Groonga CLI for Debian 12                                                          |
+| groonga-token-filter-stem |       -        |    16.0.5-1    | Stemmer for Debian 12                                                              |
+| ivorysql-18-contrib       |     5.6-3      |     5.6-4      | PGroonga 4.1.1, PostGIS raster fixes                                               |
+| mimus-19                  |    19.0.1-1    |    19.0.1-7    | PG19.0 with the official Mimus patch and io_uring                                  |
+| mimus-19-anon             |    3.4.0-1     |    3.4.0-7     | Data masking                                                                       |
+| mimus-19-babelfish        |    7.0.0-1     |    7.0.0-7     | T-SQL and TDS                                                                      |
+| mimus-19-contrib          |    19.0.1-1    |    19.0.1-7    | PostgreSQL contrib modules                                                         |
+| mimus-19-credcheck        |     6.0-1      |     6.0-7      | Credential policies                                                                |
+| mimus-19-cron             |    1.6.8-1     |    1.6.8-7     | Job scheduling                                                                     |
+| mimus-19-dev              |    19.0.1-1    |    19.0.1-7    | Headers and PGXS                                                                   |
+| mimus-19-documentdb       |     1.2-1      |     1.2-7      | Fixed logical backups                                                              |
+| mimus-19-lolor            |    1.2.3-1     |    1.2.3-7     | Logical replication of large objects                                               |
+| mimus-19-mysql            |     1.0-1      |     1.0-7      | pg_mysql 1.0, fixed UPDATE order and row counts                                    |
+| mimus-19-pg-stat-monitor  |    2.4.1-1     |    2.4.1-7     | SQL statistics                                                                     |
+| mimus-19-pgaudit          |     19.0-1     |     19.0-7     | Audit logging                                                                      |
+| mimus-19-pgtde            |    2.3.0-1     |    2.3.0-7     | TDE backup, rewind and upgrade tools                                               |
+| mimus-19-postgis          |    3.7.0-1     |    3.7.0-7     | Geometry and topology                                                              |
+| mimus-19-set-user         |    4.3.0-1     |    4.3.0-7     | Audited role switching                                                             |
+| mimus-19-snowflake        |    2.6.1-1     |    2.6.1-7     | Snowflake IDs                                                                      |
+| mimus-19-spock            |    5.0.15-1    |    5.0.15-7    | Node addition can fail and cleanup can stall                                       |
+| mimus-19-vchord           |    1.5.0-1     |    1.5.0-7     | VectorChord indexes                                                                |
+| mimus-19-vector           |    1.0.0-1     |    1.0.0-7     | pgvector search                                                                    |
+| mimus-19-wal2json         |     2.7-1      |     2.7-7      | Logical decoding to JSON                                                           |
+| mobilitydb                |    1.3.3-1     |    1.3.3-2     | Updated manual and bundled code licenses                                           |
+| orioledb-16               |    1.10.3-2    |    1.10.3-3    | PG16.15, rebuilt with matching SDK                                                 |
+| orioledb-17               |    1.10.3-2    |    1.10.3-3    | PG17.11, rebuilt with matching SDK                                                 |
+| orioledb-18               |    1.10.3-2    |    1.10.3-3    | PG18.6, rebuilt with matching SDK                                                  |
+| pg_cardano                |     1.2.3      |     1.3.0      | Cardano transaction decoder                                                        |
+| pgclone                   |    4.10.0-1    |    4.10.0-2    | JIT version constraint                                                             |
+| pgdog                     |     0.1.66     |     0.1.68     | SHOW CONNECTED_CLIENTS, non-ASCII parameter fix                                    |
+| pgroonga                  |     4.1.0      |     4.1.1      | Groonga 16.1.8 / Arrow 26 (Debian 12 uses 16.0.5 / 24)                             |
+| pgtde-18                  |     18.7-3     |     18.7-5     | pg_tde 2.2.2, separate -core and -core-contrib                                     |
+| pgtde-18-contrib          |     18.7-3     |     18.7-5     | Fixed PostGIS CVE-2026-144604 and CVE-2026-144605                                  |
+| pgtde-19                  |     19.0-3     |     19.0-5     | pg_tde 2.3.0, separate -core and -core-contrib                                     |
+| pgtde-19-contrib          |     19.0-3     |     19.0-5     | Fixed PostGIS CVE-2026-144604 and CVE-2026-144605                                  |
+| pgvector                  |     0.8.7      |     1.0.0      | PGDG PG15–19. Update vector. HNSW iterative scans on, IVFFlat probes = sqrt(lists) |
+| timescaledb               |     2.28.3     |     2.28.5     | PG15 TSL only, fixed job scheduling on PG15.20                                     |
 {.wide .expand}
 
 ## 2026-12-09
@@ -651,7 +662,7 @@ The old version, 3.7.1, refers to the PGSTY `decoderbufs` package for PG19.
 | wal2mongo                 |        1.0.7        |      1.0.7       | PG19 compat patch                    |
 | wrappers                  |       0.6.4-1       |     0.6.4-2      | pgrx 0.20.1                          |
 | zhparser                  |         2.3         |       2.3        | PG19 catcache headers                |
-{.package-changelog}
+{.package-changelog .wide .expand}
 
 
 ## 2026-11-10 {.update date="2026-11-10"}
