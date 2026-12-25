@@ -51,19 +51,19 @@
     }
   ],
   "stats": {
-    "Rows": 466,
+    "Rows": 467,
     "OS": 16,
     "PG": 5,
-    "Cells": 37280,
+    "Cells": 37360,
     "Counts": {
-      ".": 3315,
-      "B": 9228,
-      "G": 24737
+      ".": 3323,
+      "B": 9245,
+      "G": 24792
     },
     "pgdg_counts": {
-      ".": 3315,
-      "B": 9700,
-      "R": 24265
+      ".": 3323,
+      "B": 9706,
+      "R": 24331
     }
   },
   "rows": [
@@ -79,7 +79,7 @@
         "el10.aarch64": "GGGGG",
         "el10.x86_64": "GGGGG",
         "el8.aarch64": "GGGG.",
-        "el8.x86_64": "GGGG.",
+        "el8.x86_64": "GBBB.",
         "el9.aarch64": "GGGGG",
         "el9.x86_64": "GGGGG",
         "u22.aarch64": "GGGGG",
@@ -3685,11 +3685,11 @@
         "d13.aarch64": ".....",
         "d13.x86_64": ".....",
         "el10.aarch64": ".....",
-        "el10.x86_64": "GGGG.",
+        "el10.x86_64": "GGBBB",
         "el8.aarch64": ".....",
         "el8.x86_64": "BBBB.",
         "el9.aarch64": ".....",
-        "el9.x86_64": "GGGG.",
+        "el9.x86_64": "GGBBB",
         "u22.aarch64": ".....",
         "u22.x86_64": ".....",
         "u24.aarch64": ".....",
@@ -3703,11 +3703,11 @@
         "d13.aarch64": ".....",
         "d13.x86_64": ".....",
         "el10.aarch64": ".....",
-        "el10.x86_64": "RRRR.",
+        "el10.x86_64": "RRBBB",
         "el8.aarch64": ".....",
         "el8.x86_64": "BBBB.",
         "el9.aarch64": ".....",
-        "el9.x86_64": "RRRR.",
+        "el9.x86_64": "RRBBB",
         "u22.aarch64": ".....",
         "u22.x86_64": ".....",
         "u24.aarch64": ".....",
@@ -5149,6 +5149,47 @@
         "u24.x86_64": "BBBBB",
         "u26.aarch64": "BBBBB",
         "u26.x86_64": "BBBBB"
+      }
+    },
+    {
+      "pkg": "kyber",
+      "ext": "kyber",
+      "url": "https://doc.pgext.cloud/e/kyber",
+      "groups": {
+        "d12.aarch64": "GGGGG",
+        "d12.x86_64": "GGGGG",
+        "d13.aarch64": "GGGGG",
+        "d13.x86_64": "GGGGG",
+        "el10.aarch64": "GGGGG",
+        "el10.x86_64": "GGGGG",
+        "el8.aarch64": ".....",
+        "el8.x86_64": ".....",
+        "el9.aarch64": "GGGGG",
+        "el9.x86_64": "GGGGG",
+        "u22.aarch64": "GGGGG",
+        "u22.x86_64": "GGGGG",
+        "u24.aarch64": "GGGGG",
+        "u24.x86_64": "GGGGG",
+        "u26.aarch64": "GGGGG",
+        "u26.x86_64": "GGGGG"
+      },
+      "pgdg_groups": {
+        "d12.aarch64": "RRRRR",
+        "d12.x86_64": "RRRRR",
+        "d13.aarch64": "RRRRR",
+        "d13.x86_64": "RRRRR",
+        "el10.aarch64": "RRRRR",
+        "el10.x86_64": "RRRRR",
+        "el8.aarch64": ".....",
+        "el8.x86_64": ".....",
+        "el9.aarch64": "RRRRR",
+        "el9.x86_64": "RRRRR",
+        "u22.aarch64": "RRRRR",
+        "u22.x86_64": "RRRRR",
+        "u24.aarch64": "RRRRR",
+        "u24.x86_64": "RRRRR",
+        "u26.aarch64": "RRRRR",
+        "u26.x86_64": "RRRRR"
       }
     },
     {
@@ -13893,12 +13934,12 @@
         "d12.x86_64": "BBBBB",
         "d13.aarch64": "BBBBB",
         "d13.x86_64": "BBBBB",
-        "el10.aarch64": "GGGGG",
-        "el10.x86_64": "GGGGG",
+        "el10.aarch64": "BBBBB",
+        "el10.x86_64": "BBBBB",
         "el8.aarch64": "GGGG.",
         "el8.x86_64": "GGGG.",
-        "el9.aarch64": "GGGGG",
-        "el9.x86_64": "GGGGG",
+        "el9.aarch64": "BBBBB",
+        "el9.x86_64": "BBBBB",
         "u22.aarch64": "GGGGG",
         "u22.x86_64": "GGGGG",
         "u24.aarch64": "BBBBB",
@@ -17581,8 +17622,8 @@
       "groups": {
         "d12.aarch64": "GGGGG",
         "d12.x86_64": "GGGGG",
-        "d13.aarch64": "BBBBG",
-        "d13.x86_64": "BBBBG",
+        "d13.aarch64": "BGGGG",
+        "d13.x86_64": "BGGGG",
         "el10.aarch64": "GGGGG",
         "el10.x86_64": "GGGGG",
         "el8.aarch64": "GGGG.",
@@ -17593,8 +17634,8 @@
         "u22.x86_64": "GGGGG",
         "u24.aarch64": "GGGGG",
         "u24.x86_64": "GGGGG",
-        "u26.aarch64": "BBBBG",
-        "u26.x86_64": "BBBBG"
+        "u26.aarch64": "BGGGG",
+        "u26.x86_64": "BGGGG"
       },
       "pgdg_groups": {
         "d12.aarch64": "RRRRR",
