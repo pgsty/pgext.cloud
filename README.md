@@ -23,7 +23,7 @@ GitHub Actions also checks the Hugo build on pull requests.
 
 ## Update the site
 
-Edit Hugo layouts, styles, navigation and editorial pages here. With `PGURL` set to the catalog database, run the sibling CLI's generator from the site root.
+Edit Hugo layouts, styles, navigation and editorial pages here. Run the sibling CLI's generator from the site root. It defaults to the local `pgext` database (`psql pgext`). Use `PGURL` to select another catalog or to set the connection explicitly with older CLI releases.
 
 ```sh
 PGEXT_SITE_DIR="$PWD" make -C ../pgext gen
