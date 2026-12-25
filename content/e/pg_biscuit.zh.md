@@ -10,14 +10,14 @@ licenses: ["MIT"]
 page_width: full
 ---
 
-[**pg_biscuit**](https://github.com/CrystallineCore/Biscuit) · 基于位图的PostgreSQL索引
+[**pg_biscuit_legacy**](https://github.com/CrystallineCore/Biscuit) · 基于位图的PostgreSQL索引
 
 
 ## 概览
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101519** | {{< badge content="pg_biscuit" link="https://github.com/CrystallineCore/Biscuit" >}} | {{< ext "pg_biscuit" >}} | `1.0` | {{< category "FTS" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
+| **101519** | {{< badge content="pg_biscuit" link="https://github.com/CrystallineCore/Biscuit" >}} | {{< ext "pg_biscuit" "pg_biscuit_legacy" >}} | `1.0` | {{< category "FTS" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 

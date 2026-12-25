@@ -9,14 +9,14 @@ languages: ["C"]
 page_width: full
 ---
 
-[**pg_snowid**](https://github.com/hillac/pg_snowid) · 64-bit identifiers with UUID text I/O and per-table sequences
+[**snowid**](https://github.com/hillac/pg_snowid) · 64-bit identifiers with UUID text I/O and per-table sequences
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **102131** | {{< badge content="snowid" link="https://github.com/hillac/pg_snowid" >}} | {{< ext "snowid" "pg_snowid" >}} | `1.1` | {{< category "TYPE" >}} |  | {{< language "C" >}} |
+| **102131** | {{< badge content="snowid" link="https://github.com/hillac/pg_snowid" >}} | {{< ext "snowid" >}} | `1.1` | {{< category "TYPE" >}} |  | {{< language "C" >}} |
 {.wide .expand}
 
 

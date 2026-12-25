@@ -10,14 +10,14 @@ licenses: ["GPL-2.0"]
 page_width: full
 ---
 
-[**pg_audit**](https://github.com/ttfkam/pg_audit) · 为 PostgreSQL 表的 INSERT、UPDATE、DELETE 操作记录审计数据。
+[**pg_audit_ttfkam**](https://github.com/ttfkam/pg_audit) · 为 PostgreSQL 表的 INSERT、UPDATE、DELETE 操作记录审计数据。
 
 
 ## 概览
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **100173** | {{< badge content="audit" link="https://github.com/ttfkam/pg_audit" >}} | {{< ext "audit" "pg_audit" >}} | `1.0.0` | {{< category "SEC" >}} | {{< license "GPL-2.0" >}} | {{< language "SQL" >}} |
+| **100173** | {{< badge content="audit" link="https://github.com/ttfkam/pg_audit" >}} | {{< ext "audit" "pg_audit_ttfkam" >}} | `1.0.0` | {{< category "SEC" >}} | {{< license "GPL-2.0" >}} | {{< language "SQL" >}} |
 {.wide .expand}
 
 

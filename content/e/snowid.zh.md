@@ -9,14 +9,14 @@ languages: ["C"]
 page_width: full
 ---
 
-[**pg_snowid**](https://github.com/hillac/pg_snowid) · 使用 UUID 文本表示和按表序列的 64 位标识符
+[**snowid**](https://github.com/hillac/pg_snowid) · 使用 UUID 文本表示和按表序列的 64 位标识符
 
 
 ## 概览
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **102131** | {{< badge content="snowid" link="https://github.com/hillac/pg_snowid" >}} | {{< ext "snowid" "pg_snowid" >}} | `1.1` | {{< category "TYPE" >}} |  | {{< language "C" >}} |
+| **102131** | {{< badge content="snowid" link="https://github.com/hillac/pg_snowid" >}} | {{< ext "snowid" >}} | `1.1` | {{< category "TYPE" >}} |  | {{< language "C" >}} |
 {.wide .expand}
 
 

@@ -4,7 +4,7 @@ weight: 100
 page_width: full
 ---
 
-The 637 packaged PostgreSQL extensions span 16 categories. There are 466 independent package families, excluding contrib.
+The 638 packaged PostgreSQL extensions span 16 categories. There are 467 independent package families, excluding contrib.
 
 
 
@@ -44,14 +44,14 @@ GeoSpatial Data Types, Operators, and Indexes, Hexagonal Indexing, OGR Data FDW,
 
 | ID | Extension / Package | Version | Description |
 |:---:|:---|:---|:---|
-| 1500 | {{< alias "postgis" >}} | 3.7.0 | PostGIS geometry and geography spatial types and functions |
-| 1501 | {{< alias "postgis_topology" "postgis" >}} | 3.7.0 | PostGIS topology spatial types and functions |
-| 1502 | {{< alias "postgis_raster" "postgis" >}} | 3.7.0 | PostGIS raster types and functions |
-| 1503 | {{< alias "postgis_sfcgal" "postgis" >}} | 3.7.0 | PostGIS SFCGAL functions |
+| 1500 | {{< alias "postgis" >}} | 3.7.1 | PostGIS geometry and geography spatial types and functions |
+| 1501 | {{< alias "postgis_topology" "postgis" >}} | 3.7.1 | PostGIS topology spatial types and functions |
+| 1502 | {{< alias "postgis_raster" "postgis" >}} | 3.7.1 | PostGIS raster types and functions |
+| 1503 | {{< alias "postgis_sfcgal" "postgis" >}} | 3.7.1 | PostGIS SFCGAL functions |
 | 1504 | {{< alias "postgis_tiger_geocoder" >}} | 2025.2 | PostGIS tiger geocoder and reverse geocoder |
 | 1505 | {{< alias "address_standardizer" >}} | 3.7 | Used to parse an address into constituent elements. Generally used to support geocoding address normalization step. |
 | 1506 | {{< alias "address_standardizer_data_us" "address_standardizer" >}} | 3.7 | Address Standardizer US dataset example |
-| 1510 | {{< alias "pgrouting" >}} | 4.0.3 | pgRouting Extension |
+| 1510 | {{< alias "pgrouting" >}} | 4.1.0 | pgRouting Extension |
 | 1520 | {{< alias "pointcloud" >}} | 1.2.5 | data type for lidar point clouds |
 | 1521 | {{< alias "pointcloud_postgis" "pointcloud" >}} | 1.2.5 | integration for pointcloud LIDAR data and PostGIS geometry data |
 | 1530 | {{< alias "h3" "pg_h3" >}} | 4.5.0 | H3 bindings for PostgreSQL |
@@ -101,7 +101,7 @@ Vector Database with Ivfflat, HNSW, DiskANN Indexes, AI & ML in SQL interface, S
 | 1950 | {{< alias "pgmnemo" >}} | 0.21.0 | Single-plan multimodal agent memory for PostgreSQL |
 | 1960 | {{< alias "pgcontext" >}} | 0.3.0 | Vector, filter-aware HNSW, and hybrid retrieval over authoritative PostgreSQL tables. |
 | 1980 | {{< alias "pg_turbovec" >}} | 2.17.1 | TurboQuant-compressed vector type and ANN index access method for PostgreSQL. |
-| 1990 | {{< alias "pg_vectorsearch" >}} | 0.2.0 | Approximate vector search with PRISM indexes and RaBitQ quantization |
+| 1990 | {{< alias "pg_vectorsearch" >}} | 0.3.0 | Approximate vector search with PRISM indexes and RaBitQ quantization |
 | 1995 | {{< alias "pg_pinecone" >}} | 0.15.0 | Pinecone-compatible vector, full-text and remote search engines inside PostgreSQL |
 {.wide .expand}
 
@@ -111,7 +111,7 @@ ElasticSearch Alternative with BM25, 2-gram/3-gram Fuzzy Search, Zhparser & Huns
 
 | ID | Extension / Package | Version | Description |
 |:---:|:---|:---|:---|
-| 2100 | {{< alias "pg_search" >}} | 0.28.0 | Full text search for PostgreSQL using BM25 |
+| 2100 | {{< alias "pg_search" >}} | 0.28.4 | Full text search for PostgreSQL using BM25 |
 | 2110 | {{< alias "pgroonga" >}} | 4.1.1 | Use Groonga as index, fast full text search platform for all languages! |
 | 2111 | {{< alias "pgroonga_database" "pgroonga" >}} | 4.1.1 | Recovery helper for removing a damaged PGroonga internal database |
 | 2120 | {{< alias "pg_bigm" >}} | 1.2 | create 2-gram (bigram) index for faster full text search. |
@@ -121,9 +121,9 @@ ElasticSearch Alternative with BM25, 2-gram/3-gram Fuzzy Search, Zhparser & Huns
 | 2160 | {{< alias "vchord_bm25" >}} | 1.3.0 | A postgresql extension for bm25 ranking algorithm |
 | 2170 | {{< alias "pg_tokenizer" >}} | 1.3.0 | Tokenizers for full-text search |
 | 2180 | {{< alias "biscuit" "pg_biscuit" >}} | 3.1.1 | IAM-LIKE pattern matching with bitmap indexing |
-| 2190 | {{< alias "pg_textsearch" >}} | 1.6.1 | Full-text search with BM25 ranking |
+| 2190 | {{< alias "pg_textsearch" >}} | 1.7.0 | Full-text search with BM25 ranking |
 | 2195 | {{< alias "bm25_native" "pgx-bm25" >}} | 1.0 | Native PostgreSQL BM25/BM25F ranked full-text index access method. |
-| 2200 | {{< alias "pg_pinyin" >}} | 0.0.10 | Pinyin romanization and search helpers for PostgreSQL |
+| 2200 | {{< alias "pg_pinyin" >}} | 0.0.11 | Pinyin romanization and search helpers for PostgreSQL |
 | 2210 | {{< alias "pg_kazsearch" >}} | 2.3.0 | Kazakh full-text search extension for PostgreSQL |
 | 2220 | {{< alias "psql_bm25s" >}} | 0.4.14 | PostgreSQL extension for BM25-family lexical retrieval |
 | 2230 | {{< alias "pg_fts" >}} | 1.18.7 | Full-text search with BM25 and BM25F ranking |
@@ -169,7 +169,7 @@ DuckDB Integration with FDW & PG Lakehouse, Access Parquet from File/S3, Shardin
 | 2500 | {{< alias "pg_fkpart" >}} | 1.7.0 | Table partitioning by foreign key utility |
 | 2510 | {{< alias "pg_partman" >}} | 5.5.1 | Extension to manage partitioned tables by time or ID |
 | 2520 | {{< alias "plproxy" >}} | 2.12.0 | Database partitioning implemented as procedural language |
-| 2530 | {{< alias "pg_strom" >}} | 6.1 | PG-Strom - big-data processing acceleration using GPU and NVME |
+| 2530 | {{< alias "pg_strom" >}} | 6.2 | PG-Strom - big-data processing acceleration using GPU and NVME |
 | 2540 | {{< alias "pg_orca" >}} | 1.1.0 | ORCA query optimizer as a PostgreSQL extension |
 | 2550 | {{< alias "pg_sorted_heap" >}} | 0.14.0 | Sorted heap table AM with zone map scan pruning and built-in vector search |
 | 2560 | {{< alias "pg_lake" >}} | 3.7 | Data lake extension by Snowflake |
@@ -202,7 +202,7 @@ OpenCypher with AGE, GraphQL, JsonSchema, Hints & Hypo Index, HLL, Rum, IVM, Che
 | 2660 | {{< alias "pgmq" >}} | 1.13.2 | A lightweight message queue. Like AWS SQS and RSMQ but on Postgres. |
 | 2670 | {{< alias "pgmb" >}} | 1.0.0 | A simple PostgreSQL Message Broker system |
 | 2680 | {{< alias "ulak" >}} | 0.3.0 | Transactional Outbox extension for PostgreSQL with reliable asynchronous delivery |
-| 2690 | {{< alias "fsm_core" >}} | 1.5.0 | Finite state machine toolkit for PostgreSQL |
+| 2690 | {{< alias "fsm_core" >}} | 1.8.0 | Finite state machine toolkit for PostgreSQL |
 | 2695 | {{< alias "pg_statecharts" >}} | 0.2.0 | Hierarchical state machines and transactional event handling |
 | 2696 | {{< alias "pg_statecharts_dev" "pg_statecharts" >}} | 0.2.0 | SCXML import and migration tooling for pg_statecharts |
 | 2700 | {{< alias "hll" >}} | 2.21 | type for storing hyperloglog data |
@@ -224,15 +224,16 @@ OpenCypher with AGE, GraphQL, JsonSchema, Hints & Hypo Index, HLL, Rum, IVM, Che
 | 2820 | {{< alias "pg_variables" >}} | 1.2.5 | Session-scoped variables with scalar, array, and record types |
 | 2830 | {{< alias "imgsmlr" >}} | 1.0 | Image similarity with haar |
 | 2840 | {{< alias "pg_ivm" >}} | 1.17 | incremental view maintenance on PostgreSQL |
+| 2845 | {{< alias "kyber" >}} | 0.3.0 | Live queries that stream changes to SELECT results |
 | 2850 | {{< alias "pg_incremental" >}} | 1.6 | Incremental Processing by Crunchy Data |
-| 2860 | {{< alias "pg_trickle" >}} | 0.108.3 | Streaming tables and differential view maintenance for PostgreSQL |
+| 2860 | {{< alias "pg_trickle" >}} | 0.110.0 | Streaming tables and differential view maintenance for PostgreSQL |
 | 2870 | {{< alias "pg_durable" >}} | 0.2.9 | SQL-native durable orchestrations for PostgreSQL |
 | 2880 | {{< alias "pg_disorder" >}} | 0.1.0 | Perturb unordered SELECT row order to expose order-dependent tests |
 | 2890 | {{< alias "pg_local_cache" >}} | 3.1.1 | Transaction-aware shared-memory cache serving PostgreSQL primary-key rows over RESP2 MGET |
-| 2895 | {{< alias "pg_kv" >}} | 0.1.0 | Shared-memory key/value cache, token-bucket rate limits and sorted sets. |
+| 2895 | {{< alias "pg_kv" >}} | 1.0.0 | Shared-memory cache with counters, hashes, sets, sorted sets and token-bucket rate limits. |
 | 2900 | {{< alias "provsql" >}} | 1.14.1 | Semiring provenance and probability management for PostgreSQL |
 | 2910 | {{< alias "orioledb" >}} | 1.10 | OrioleDB, the next generation transactional engine |
-| 2920 | {{< alias "pg_cardano" >}} | 1.3.0 | A suite of Cardano-related tools |
+| 2920 | {{< alias "pg_cardano" >}} | 1.3.1 | A suite of Cardano-related tools |
 | 2930 | {{< alias "rdkit" >}} | 202609.3 | Cheminformatics functionality for PostgreSQL. |
 | 2940 | {{< alias "omni" "omnigres" >}} | 0.2.14 | Advanced adapter for Postgres extensions |
 | 2941 | {{< alias "omni_auth" "omnigres" >}} | 0.1.3 | Basic session management |
@@ -342,7 +343,7 @@ Dedicate New Data Types Like: prefix, semver, uint, SIUnit, RoaringBitmap, Ratio
 | 3520 | {{< alias "pg_text_semver" >}} | 1.2.1 | Semantic version domain and comparison operators for PostgreSQL |
 | 3530 | {{< alias "pg_lexo" >}} | 0.6.0 | Lexicographic position type for inserting and reordering list items |
 | 3540 | {{< alias "codesystem" >}} | 0.2.0 | Hierarchical classification code types with validation and revision tracking |
-| 3550 | {{< alias "unit" "pgunit" >}} | 7.11 | SI units extension |
+| 3550 | {{< alias "unit" "pgunit" >}} | 8.0 | SI units extension |
 | 3570 | {{< alias "pgpdf" >}} | 0.1.0 | PDF type with meta admin & Full-Text Search |
 | 3590 | {{< alias "pglite_fusion" >}} | 0.0.8 | Embed an SQLite database in your PostgreSQL table |
 | 3610 | {{< alias "md5hash" >}} | 1.0.1 | type for storing 128-bit binary data inline |
@@ -523,7 +524,7 @@ Utilities for Bloat Control, DirtyRead, BufferInspect, DDL Generate, ChecksumVer
 | 5090 | {{< alias "pglinter" >}} | 2.0.0 | PostgreSQL Linting and Analysis Extension |
 | 5100 | {{< alias "prioritize" "pg_prioritize" >}} | 1.0.4 | get and set the priority of PostgreSQL backends |
 | 5110 | {{< alias "pg_checksums" >}} | 1.4 | Enable/disable checksums offline and verify them online or offline |
-| 5115 | {{< alias "pg_integrity_checksums" >}} | 2.9.2 | Physical and logical checksums for PostgreSQL pages, rows, tables, indexes and databases. |
+| 5115 | {{< alias "pg_integrity_checksums" >}} | 2.11.0 | Physical and logical checksums for PostgreSQL pages, rows, tables, indexes and databases. |
 | 5120 | {{< alias "pg_readonly" >}} | 1.0.6 | cluster database read only |
 | 5130 | {{< alias "pgdd" >}} | 0.6.1 | Introspect pg data dictionary via standard SQL |
 | 5140 | {{< alias "pg_permissions" >}} | 1.6 | view object permissions and compare them with the desired state |
@@ -545,7 +546,7 @@ Utilities for Bloat Control, DirtyRead, BufferInspect, DDL Generate, ChecksumVer
 | 5290 | {{< alias "cat_tools" >}} | 0.4.0 | Tools for interfacing with the PostgreSQL catalog |
 | 5300 | {{< alias "pg_living_assertions" >}} | 0.5.12 | Executable SQL checks with verdict dates and assertion history |
 | 5310 | {{< alias "pg_promise_guard" >}} | 0.2.12 | Detect unenforced constraints, invalid indexes and disabled triggers in the PostgreSQL catalogs |
-| 5320 | {{< alias "pg_lock_tree" >}} | 1.5.2 | Readable lock-wait trees with root blockers, sampled history and alerts |
+| 5320 | {{< alias "pg_lock_tree" >}} | 1.5.3 | Readable lock-wait trees with root blockers, sampled history and alerts |
 | 5810 | {{< alias "pg_savior" >}} | 0.1.0 | Prevent accidental data loss and risky schema changes |
 | 5815 | {{< alias "pg_circuit" >}} | 0.1.0 | Runtime observation, warnings and blocking for dangerous SQL statements |
 | 5820 | {{< alias "safeupdate" >}} | 1.7 | Require criteria for UPDATE and DELETE |
@@ -555,9 +556,9 @@ Utilities for Bloat Control, DirtyRead, BufferInspect, DDL Generate, ChecksumVer
 | 5870 | {{< alias "pgelog" >}} | 1.0.2 | Extended logging via pseudo-autonomous transactions |
 | 5880 | {{< alias "pgagent" >}} | 4.2.3 | A PostgreSQL job scheduler |
 | 5890 | {{< alias "pg_prewarm" >}} | 1.2 | prewarm relation data |
-| 5900 | {{< alias "pgpool_adm" "pgpool" >}} | 4.7.4 | Administrative functions for pgPool |
-| 5910 | {{< alias "pgpool_recovery" "pgpool" >}} | 4.7.4 | recovery functions for pgpool-II for V4.3 |
-| 5920 | {{< alias "pgpool_regclass" "pgpool" >}} | 4.7.4 | replacement for regclass |
+| 5900 | {{< alias "pgpool_adm" "pgpool" >}} | 4.8.0 | Administrative functions for pgPool |
+| 5910 | {{< alias "pgpool_recovery" "pgpool" >}} | 4.8.0 | recovery functions for pgpool-II for V4.3 |
+| 5920 | {{< alias "pgpool_regclass" "pgpool" >}} | 4.8.0 | replacement for regclass |
 | 5930 | {{< alias "lo" >}} | 1.2 | Large Object maintenance |
 | 5940 | {{< alias "basic_archive" >}} | - | an example of an archive module |
 | 5950 | {{< alias "basebackup_to_shell" >}} | - | adds a custom basebackup target called shell |
@@ -576,14 +577,14 @@ Observability Catalogs, Monitoring Metrics & Views, Statistics, Query Plans, Wai
 | 6000 | {{< alias "pg_profile" >}} | 4.16 | PostgreSQL load profile repository and report builder |
 | 6010 | {{< alias "pg_tracing" >}} | 0.1.3 | Distributed Tracing for PostgreSQL |
 | 6020 | {{< alias "pg_stat_ch" >}} | 0.4.3 | Export PostgreSQL query telemetry to ClickHouse |
-| 6030 | {{< alias "pg_stat_backtrace" >}} | 1.0.0 | Capture or log C-level stack backtraces of PostgreSQL processes |
+| 6030 | {{< alias "pg_stat_backtrace" >}} | 1.0.1 | Capture or log C-level stack backtraces of PostgreSQL processes |
 | 6040 | {{< alias "pg_stat_log" >}} | 0.3 | Track cumulative PostgreSQL log message statistics by backend, database, user, level, and SQLSTATE. |
 | 6050 | {{< alias "pg_stat_plans" >}} | 2.1.1 | Track per-plan call counts, execution times, and example EXPLAIN texts. |
 | 6060 | {{< alias "pgfr_record" "pg_flight_recorder" >}} | 2.32.1 | Server-side PostgreSQL performance flight recorder |
 | 6061 | {{< alias "pgfr_analyze" "pg_flight_recorder" >}} | 2.32.1 | Reporting and analysis functions for pgfr_record |
 | 6070 | {{< alias "pgmonitor" >}} | 2.2.0 | Collector-friendly metric views and background refresh worker |
 | 6080 | {{< alias "pgtelemetry" >}} | 1.7 | SQL monitoring views for database activity, WAL, replication, and storage |
-| 6090 | {{< alias "pg_statviz" >}} | 1.2 | Capture PostgreSQL statistics snapshots for time-series analysis and visualization |
+| 6090 | {{< alias "pg_statviz" >}} | 1.3 | Capture PostgreSQL statistics snapshots for time-series analysis and visualization |
 | 6100 | {{< alias "pg_plan_guard" >}} | 1.2.0 | Detect drift from captured PostgreSQL query plan baselines |
 | 6210 | {{< alias "pg_show_plans" >}} | 2.1.8 | show query plans of all currently running SQL statements |
 | 6220 | {{< alias "pg_stat_kcache" >}} | 2.3.2 | Kernel statistics gathering |
@@ -717,9 +718,9 @@ Protocol Simulation & heterogeneous DBMS Compatibility: Oracle, MSSQL, DB2, MySQ
 
 | ID | Extension / Package | Version | Description |
 |:---:|:---|:---|:---|
-| 9000 | {{< alias "documentdb" >}} | 1.2 | API surface for DocumentDB for PostgreSQL |
-| 9010 | {{< alias "documentdb_core" "documentdb" >}} | 1.2 | Core API surface for DocumentDB on PostgreSQL |
-| 9030 | {{< alias "documentdb_extended_rum" "documentdb" >}} | 1.2 | DocumentDB Extended RUM index access method |
+| 9000 | {{< alias "documentdb" >}} | 1.3 | API surface for DocumentDB for PostgreSQL |
+| 9010 | {{< alias "documentdb_core" "documentdb" >}} | 1.3 | Core API surface for DocumentDB on PostgreSQL |
+| 9030 | {{< alias "documentdb_extended_rum" "documentdb" >}} | 1.3 | DocumentDB Extended RUM index access method |
 | 9090 | {{< alias "pg_projection" >}} | 1.0.0 | MongoDB-like read projections for JSONB in PostgreSQL |
 | 9100 | {{< alias "orafce" >}} | 4.17.3 | Functions and operators that emulate a subset of functions and packages from the Oracle RDBMS |
 | 9110 | {{< alias "pgtt" >}} | 4.6 | Extension to add Global Temporary Tables feature to PostgreSQL |
@@ -736,7 +737,7 @@ Protocol Simulation & heterogeneous DBMS Compatibility: Oracle, MSSQL, DB2, MySQ
 | 9220 | {{< alias "pg_synonym" >}} | 1.0 | Table and view aliases synchronized with target DDL. |
 | 9240 | {{< alias "pg_dbms_metadata" >}} | 1.1.0 | Extension to add Oracle DBMS_METADATA compatibility to PostgreSQL |
 | 9250 | {{< alias "pg_dbms_lock" >}} | 2.0 | Extension to add Oracle DBMS_LOCK full compatibility to PostgreSQL |
-| 9260 | {{< alias "pg_dbms_job" >}} | 2.1.0 | Extension to add Oracle DBMS_JOB full compatibility to PostgreSQL |
+| 9260 | {{< alias "pg_dbms_job" >}} | 2.2.0 | Extension to add Oracle DBMS_JOB full compatibility to PostgreSQL |
 | 9270 | {{< alias "pg_dbms_errlog" >}} | 2.4 | Emulate DBMS_ERRLOG Oracle module to log DML errors in a dedicated table. |
 | 9290 | {{< alias "pg_utl_smtp" >}} | 2.0.0 | Oracle UTL_SMTP compatibility extension for PostgreSQL |
 | 9300 | {{< alias "babelfishpg_common" "babelfish" >}} | 7.0.0 | SQL Server Transact SQL Datatype Support |
@@ -769,7 +770,7 @@ Logical Replication, Decoding, CDC in protobuf/JSON/Mongo format, Copy & Load & 
 | 9620 | {{< alias "pgmqtt" >}} | 0.5.1 | CDC-to-MQTT broker for PostgreSQL |
 | 9630 | {{< alias "wal2json" >}} | 2.7 | Changing data capture in JSON format |
 | 9640 | {{< alias "wal2mongo" >}} | 1.0.7 | PostgreSQL logical decoding output plugin for MongoDB |
-| 9650 | {{< alias "decoderbufs" >}} | 3.7.1 | Logical decoding plugin that delivers WAL stream changes using a Protocol Buffer format |
+| 9650 | {{< alias "decoderbufs" >}} | 3.8.0 | Logical decoding plugin that delivers WAL stream changes using a Protocol Buffer format |
 | 9660 | {{< alias "decoder_raw" >}} | 1.0 | Output plugin for logical replication in Raw SQL format |
 | 9700 | {{< alias "mimeo" >}} | 1.5.1 | Extension for specialized, per-table replication between PostgreSQL instances |
 | 9710 | {{< alias "repmgr" >}} | 5.5.2 | Replication manager for PostgreSQL |

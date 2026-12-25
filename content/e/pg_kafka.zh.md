@@ -10,14 +10,14 @@ licenses: ["Apache-2.0"]
 page_width: full
 ---
 
-[**pg_kafka**](https://github.com/ivanyu/pg_kafka) · 面向 Kafka 的 PostgreSQL 外部数据包装器。
+[**pg_kafka_ivanyu**](https://github.com/ivanyu/pg_kafka) · 面向 Kafka 的 PostgreSQL 外部数据包装器。
 
 
 ## 概览
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101567** | {{< badge content="pg_kafka" link="https://github.com/ivanyu/pg_kafka" >}} | {{< ext "pg_kafka" >}} | `0.0.0` | {{< category "FDW" >}} | {{< license "Apache-2.0" >}} | {{< language "Rust" >}} |
+| **101567** | {{< badge content="pg_kafka" link="https://github.com/ivanyu/pg_kafka" >}} | {{< ext "pg_kafka" "pg_kafka_ivanyu" >}} | `0.0.0` | {{< category "FDW" >}} | {{< license "Apache-2.0" >}} | {{< language "Rust" >}} |
 {.wide .expand}
 
 

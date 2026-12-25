@@ -10,14 +10,14 @@ licenses: ["MIT"]
 page_width: full
 ---
 
-[**pg_semver**](https://github.com/eendroroy/pg_semver) · 支持SEMVER版本的数据类型
+[**pg_semver_eendroroy**](https://github.com/eendroroy/pg_semver) · 支持SEMVER版本的数据类型
 
 
 ## 概览
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101618** | {{< badge content="pg_semver" link="https://github.com/eendroroy/pg_semver" >}} | {{< ext "pg_semver" >}} | `0.0.1` | {{< category "TYPE" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
+| **101618** | {{< badge content="pg_semver" link="https://github.com/eendroroy/pg_semver" >}} | {{< ext "pg_semver" "pg_semver_eendroroy" >}} | `0.0.1` | {{< category "TYPE" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 

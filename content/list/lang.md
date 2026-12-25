@@ -16,7 +16,7 @@ weight: 200
 
 | Language | Count | Description |
 |:-------:|:-----:|:--------------|
-| {{< language "C" >}} | 443 | The traditional PostgreSQL extension language |
+| {{< language "C" >}} | 444 | The traditional PostgreSQL extension language |
 | {{< language "SQL" >}} | 87 | Pure SQL extensions and functions |
 | {{< language "Rust" >}} | 71 | Extensions written in Rust with the pgrx framework |
 | {{< language "C++" >}} | 18 | Extensions leveraging C++ features and libraries |
@@ -28,7 +28,7 @@ weight: 200
 
 ## C
 
-{{< language "C" >}} {{< badge content="443 Extensions" color="gray" icon="cube" >}}
+{{< language "C" >}} {{< badge content="444 Extensions" color="gray" icon="cube" >}}
 
 The traditional PostgreSQL extension language
 
@@ -115,6 +115,7 @@ The traditional PostgreSQL extension language
 | 2820 | {{< alias "pg_variables" >}} | Session-scoped variables with scalar, array, and record types |
 | 2830 | {{< alias "imgsmlr" >}} | Image similarity with haar |
 | 2840 | {{< alias "pg_ivm" >}} | incremental view maintenance on PostgreSQL |
+| 2845 | {{< alias "kyber" >}} | Live queries that stream changes to SELECT results |
 | 2850 | {{< alias "pg_incremental" >}} | Incremental Processing by Crunchy Data |
 | 2880 | {{< alias "pg_disorder" >}} | Perturb unordered SELECT row order to expose order-dependent tests |
 | 2890 | {{< alias "pg_local_cache" >}} | Transaction-aware shared-memory cache serving PostgreSQL primary-key rows over RESP2 MGET |
@@ -621,7 +622,7 @@ Extensions written in Rust with the pgrx framework
 | 2760 | {{< alias "jsonschema" >}} | JSON Schema validation functions for PostgreSQL |
 | 2860 | {{< alias "pg_trickle" >}} | Streaming tables and differential view maintenance for PostgreSQL |
 | 2870 | {{< alias "pg_durable" >}} | SQL-native durable orchestrations for PostgreSQL |
-| 2895 | {{< alias "pg_kv" >}} | Shared-memory key/value cache, token-bucket rate limits and sorted sets. |
+| 2895 | {{< alias "pg_kv" >}} | Shared-memory cache with counters, hashes, sets, sorted sets and token-bucket rate limits. |
 | 2920 | {{< alias "pg_cardano" >}} | A suite of Cardano-related tools |
 | 2980 | {{< alias "pg_mentat" >}} | Datomic-compatible data model and Datalog query engine inside PostgreSQL |
 | 3040 | {{< alias "plprql" >}} | Use PRQL in PostgreSQL - Pipelined Relational Query Language |

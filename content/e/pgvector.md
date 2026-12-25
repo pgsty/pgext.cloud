@@ -10,14 +10,14 @@ licenses: ["Unknown"]
 page_width: full
 ---
 
-[**pgvector**](https://github.com/sahilchug/rxpgvector) · Custom vector type with Euclidean distance, cosine similarity, and prototype IVFFlat helpers.
+[**rxpgvector**](https://github.com/sahilchug/rxpgvector) · Custom vector type with Euclidean distance, cosine similarity, and prototype IVFFlat helpers.
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101699** | {{< badge content="pgvector" link="https://github.com/sahilchug/rxpgvector" >}} | {{< ext "pgvector" >}} | `0.0.0` | {{< category "RAG" >}} | {{< license "Unknown" >}} | {{< language "Rust" >}} |
+| **101699** | {{< badge content="pgvector" link="https://github.com/sahilchug/rxpgvector" >}} | {{< ext "pgvector" "rxpgvector" >}} | `0.0.0` | {{< category "RAG" >}} | {{< license "Unknown" >}} | {{< language "Rust" >}} |
 {.wide .expand}
 
 

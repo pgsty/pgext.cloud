@@ -10,14 +10,14 @@ licenses: ["GPL-2.0"]
 page_width: full
 ---
 
-[**pg_audit**](https://github.com/ttfkam/pg_audit) · Audits insert, update, and delete operations on PostgreSQL tables.
+[**pg_audit_ttfkam**](https://github.com/ttfkam/pg_audit) · Audits insert, update, and delete operations on PostgreSQL tables.
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **100173** | {{< badge content="audit" link="https://github.com/ttfkam/pg_audit" >}} | {{< ext "audit" "pg_audit" >}} | `1.0.0` | {{< category "SEC" >}} | {{< license "GPL-2.0" >}} | {{< language "SQL" >}} |
+| **100173** | {{< badge content="audit" link="https://github.com/ttfkam/pg_audit" >}} | {{< ext "audit" "pg_audit_ttfkam" >}} | `1.0.0` | {{< category "SEC" >}} | {{< license "GPL-2.0" >}} | {{< language "SQL" >}} |
 {.wide .expand}
 
 

@@ -10,14 +10,14 @@ licenses: ["BSD-2-Clause"]
 page_width: full
 ---
 
-[**pg_acl**](https://github.com/decibel/pg_acl) · aclitems处理工具
+[**pg_acl_decibel**](https://github.com/decibel/pg_acl) · aclitems处理工具
 
 
 ## 概览
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101512** | {{< badge content="pg_acl" link="https://github.com/decibel/pg_acl" >}} | {{< ext "pg_acl" >}} | `0.1.3` | {{< category "TYPE" >}} | {{< license "BSD-2-Clause" >}} | {{< language "SQL" >}} |
+| **101512** | {{< badge content="pg_acl" link="https://github.com/decibel/pg_acl" >}} | {{< ext "pg_acl" "pg_acl_decibel" >}} | `0.1.3` | {{< category "TYPE" >}} | {{< license "BSD-2-Clause" >}} | {{< language "SQL" >}} |
 {.wide .expand}
 
 

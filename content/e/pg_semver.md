@@ -10,14 +10,14 @@ licenses: ["MIT"]
 page_width: full
 ---
 
-[**pg_semver**](https://github.com/eendroroy/pg_semver) · Version(SEMVER) data type for postgresql
+[**pg_semver_eendroroy**](https://github.com/eendroroy/pg_semver) · Version(SEMVER) data type for postgresql
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101618** | {{< badge content="pg_semver" link="https://github.com/eendroroy/pg_semver" >}} | {{< ext "pg_semver" >}} | `0.0.1` | {{< category "TYPE" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
+| **101618** | {{< badge content="pg_semver" link="https://github.com/eendroroy/pg_semver" >}} | {{< ext "pg_semver" "pg_semver_eendroroy" >}} | `0.0.1` | {{< category "TYPE" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 

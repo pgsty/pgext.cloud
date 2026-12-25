@@ -19,7 +19,7 @@ page_width: full
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **1990** | {{< badge content="pg_vectorsearch" link="https://github.com/timescale/pg_vectorsearch" >}} | {{< ext "pg_vectorsearch" >}} | `0.2.0` | {{< category "RAG" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
+| **1990** | {{< badge content="pg_vectorsearch" link="https://github.com/timescale/pg_vectorsearch" >}} | {{< ext "pg_vectorsearch" >}} | `0.3.0` | {{< category "RAG" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 
@@ -33,16 +33,16 @@ page_width: full
 |:-----------------:|:----|
 |   **See Also**    | {{< ext "vector" >}} {{< ext "vectorscale" >}} |
 
-> [!Note] Alpha; PG18 packages; OpenBLAS required; no pgvector dependency; no in-place RC upgrade.
+> [!Note] Alpha for PG18–19. Requires OpenBLAS. No pgvector dependency or in-place RC upgrade.
 
 
 ## Packages
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.2.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "red" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} | `pg_vectorsearch` | - |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.2.0` | {{< bg "19" "pg_vectorsearch_19" "green" >}} {{< bg "18" "pg_vectorsearch_18" "green" >}} {{< bg "17" "pg_vectorsearch_17" "red" >}} {{< bg "16" "pg_vectorsearch_16" "red" >}} {{< bg "15" "pg_vectorsearch_15" "red" >}} | `pg_vectorsearch_$v` | - |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.2.0` | {{< bg "19" "postgresql-19-vectorsearch" "green" >}} {{< bg "18" "postgresql-18-vectorsearch" "green" >}} {{< bg "17" "postgresql-17-vectorsearch" "red" >}} {{< bg "16" "postgresql-16-vectorsearch" "red" >}} {{< bg "15" "postgresql-15-vectorsearch" "red" >}} | `postgresql-$v-vectorsearch` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.3.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "red" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} | `pg_vectorsearch` | - |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.3.0` | {{< bg "19" "pg_vectorsearch_19" "green" >}} {{< bg "18" "pg_vectorsearch_18" "green" >}} {{< bg "17" "pg_vectorsearch_17" "red" >}} {{< bg "16" "pg_vectorsearch_16" "red" >}} {{< bg "15" "pg_vectorsearch_15" "red" >}} | `pg_vectorsearch_$v` | `openblas-serial` |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.3.0` | {{< bg "19" "postgresql-19-vectorsearch" "green" >}} {{< bg "18" "postgresql-18-vectorsearch" "green" >}} {{< bg "17" "postgresql-17-vectorsearch" "red" >}} {{< bg "16" "postgresql-16-vectorsearch" "red" >}} {{< bg "15" "postgresql-15-vectorsearch" "red" >}} | `postgresql-$v-vectorsearch` | `libopenblas0` |
 {.packages .wide .expand}
 
 
@@ -50,20 +50,20 @@ page_width: full
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
 | {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_vectorsearch_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.2.0" "pg_vectorsearch_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
 | {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_vectorsearch_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.2.0" "pg_vectorsearch_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.2.0" "pg_vectorsearch_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "pg_vectorsearch_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.2.0" "pg_vectorsearch_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "pg_vectorsearch_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.2.0" "pg_vectorsearch_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "pg_vectorsearch_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.2.0" "pg_vectorsearch_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "pg_vectorsearch_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.2.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.3.0" "pg_vectorsearch_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.0" "pg_vectorsearch_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.3.0" "pg_vectorsearch_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.0" "pg_vectorsearch_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.3.0" "pg_vectorsearch_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.0" "pg_vectorsearch_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.3.0" "pg_vectorsearch_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.0" "pg_vectorsearch_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-19-vectorsearch : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.3.0" "postgresql-18-vectorsearch : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} | {{< bg "N/A" "pg_vectorsearch : N/A 0" "gray" >}} |
 {.matrix .wide .expand}
 
 
@@ -72,20 +72,20 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_vectorsearch_19` | `0.2.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 579.4 KiB | [pg_vectorsearch_19-0.2.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_vectorsearch_19-0.2.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_vectorsearch_19` | `0.2.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 510.5 KiB | [pg_vectorsearch_19-0.2.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_vectorsearch_19-0.2.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_vectorsearch_19` | `0.2.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 585.7 KiB | [pg_vectorsearch_19-0.2.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_vectorsearch_19-0.2.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_vectorsearch_19` | `0.2.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 518.5 KiB | [pg_vectorsearch_19-0.2.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_vectorsearch_19-0.2.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-19-vectorsearch` | `0.2.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 549.2 KiB | [postgresql-19-vectorsearch_0.2.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.2.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-19-vectorsearch` | `0.2.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 477.5 KiB | [postgresql-19-vectorsearch_0.2.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.2.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-19-vectorsearch` | `0.2.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 548.9 KiB | [postgresql-19-vectorsearch_0.2.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.2.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-19-vectorsearch` | `0.2.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 479.9 KiB | [postgresql-19-vectorsearch_0.2.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.2.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-19-vectorsearch` | `0.2.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 583.4 KiB | [postgresql-19-vectorsearch_0.2.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.2.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-19-vectorsearch` | `0.2.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 522.8 KiB | [postgresql-19-vectorsearch_0.2.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.2.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-19-vectorsearch` | `0.2.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 574.7 KiB | [postgresql-19-vectorsearch_0.2.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.2.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-19-vectorsearch` | `0.2.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 509.5 KiB | [postgresql-19-vectorsearch_0.2.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.2.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-19-vectorsearch` | `0.2.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 575.0 KiB | [postgresql-19-vectorsearch_0.2.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.2.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-19-vectorsearch` | `0.2.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 509.6 KiB | [postgresql-19-vectorsearch_0.2.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.2.0-1PGSTY~resolute_arm64.deb) |
+| `pg_vectorsearch_19` | `0.3.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 593.7 KiB | [pg_vectorsearch_19-0.3.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_vectorsearch_19-0.3.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_vectorsearch_19` | `0.3.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 523.4 KiB | [pg_vectorsearch_19-0.3.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_vectorsearch_19-0.3.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_vectorsearch_19` | `0.3.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 599.2 KiB | [pg_vectorsearch_19-0.3.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_vectorsearch_19-0.3.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_vectorsearch_19` | `0.3.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 529.6 KiB | [pg_vectorsearch_19-0.3.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_vectorsearch_19-0.3.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-vectorsearch` | `0.3.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 562.7 KiB | [postgresql-19-vectorsearch_0.3.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.3.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-vectorsearch` | `0.3.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 489.8 KiB | [postgresql-19-vectorsearch_0.3.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.3.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-vectorsearch` | `0.3.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 562.1 KiB | [postgresql-19-vectorsearch_0.3.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.3.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-vectorsearch` | `0.3.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 491.7 KiB | [postgresql-19-vectorsearch_0.3.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.3.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-vectorsearch` | `0.3.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 597.7 KiB | [postgresql-19-vectorsearch_0.3.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.3.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-vectorsearch` | `0.3.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 535.2 KiB | [postgresql-19-vectorsearch_0.3.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.3.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-vectorsearch` | `0.3.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 588.3 KiB | [postgresql-19-vectorsearch_0.3.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.3.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-vectorsearch` | `0.3.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 521.5 KiB | [postgresql-19-vectorsearch_0.3.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.3.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-vectorsearch` | `0.3.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 588.2 KiB | [postgresql-19-vectorsearch_0.3.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.3.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-vectorsearch` | `0.3.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 523.0 KiB | [postgresql-19-vectorsearch_0.3.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-vectorsearch/postgresql-19-vectorsearch_0.3.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -95,20 +95,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_vectorsearch_18` | `0.2.0` | [el8.x86_64](/os/el8.x86_64) | pigsty | 584.9 KiB | [pg_vectorsearch_18-0.2.0-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_vectorsearch_18-0.2.0-1PGSTY.el8.x86_64.rpm) |
 | `pg_vectorsearch_18` | `0.2.0` | [el8.aarch64](/os/el8.aarch64) | pigsty | 505.4 KiB | [pg_vectorsearch_18-0.2.0-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_vectorsearch_18-0.2.0-1PGSTY.el8.aarch64.rpm) |
-| `pg_vectorsearch_18` | `0.2.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 578.0 KiB | [pg_vectorsearch_18-0.2.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_vectorsearch_18-0.2.0-1PGSTY.el9.x86_64.rpm) |
-| `pg_vectorsearch_18` | `0.2.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 510.5 KiB | [pg_vectorsearch_18-0.2.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_vectorsearch_18-0.2.0-1PGSTY.el9.aarch64.rpm) |
-| `pg_vectorsearch_18` | `0.2.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 583.8 KiB | [pg_vectorsearch_18-0.2.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_vectorsearch_18-0.2.0-1PGSTY.el10.x86_64.rpm) |
-| `pg_vectorsearch_18` | `0.2.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 518.1 KiB | [pg_vectorsearch_18-0.2.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_vectorsearch_18-0.2.0-1PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-vectorsearch` | `0.2.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 547.6 KiB | [postgresql-18-vectorsearch_0.2.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.2.0-1PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-vectorsearch` | `0.2.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 477.2 KiB | [postgresql-18-vectorsearch_0.2.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.2.0-1PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-vectorsearch` | `0.2.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 547.1 KiB | [postgresql-18-vectorsearch_0.2.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.2.0-1PGSTY~trixie_amd64.deb) |
-| `postgresql-18-vectorsearch` | `0.2.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 480.5 KiB | [postgresql-18-vectorsearch_0.2.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.2.0-1PGSTY~trixie_arm64.deb) |
-| `postgresql-18-vectorsearch` | `0.2.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 581.7 KiB | [postgresql-18-vectorsearch_0.2.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.2.0-1PGSTY~jammy_amd64.deb) |
-| `postgresql-18-vectorsearch` | `0.2.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 522.6 KiB | [postgresql-18-vectorsearch_0.2.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.2.0-1PGSTY~jammy_arm64.deb) |
-| `postgresql-18-vectorsearch` | `0.2.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 572.7 KiB | [postgresql-18-vectorsearch_0.2.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.2.0-1PGSTY~noble_amd64.deb) |
-| `postgresql-18-vectorsearch` | `0.2.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 509.5 KiB | [postgresql-18-vectorsearch_0.2.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.2.0-1PGSTY~noble_arm64.deb) |
-| `postgresql-18-vectorsearch` | `0.2.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 572.5 KiB | [postgresql-18-vectorsearch_0.2.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.2.0-1PGSTY~resolute_amd64.deb) |
-| `postgresql-18-vectorsearch` | `0.2.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 509.6 KiB | [postgresql-18-vectorsearch_0.2.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.2.0-1PGSTY~resolute_arm64.deb) |
+| `pg_vectorsearch_18` | `0.3.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 591.6 KiB | [pg_vectorsearch_18-0.3.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_vectorsearch_18-0.3.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_vectorsearch_18` | `0.3.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 523.1 KiB | [pg_vectorsearch_18-0.3.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_vectorsearch_18-0.3.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_vectorsearch_18` | `0.3.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 597.2 KiB | [pg_vectorsearch_18-0.3.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_vectorsearch_18-0.3.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_vectorsearch_18` | `0.3.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 529.4 KiB | [pg_vectorsearch_18-0.3.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_vectorsearch_18-0.3.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-vectorsearch` | `0.3.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 561.3 KiB | [postgresql-18-vectorsearch_0.3.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.3.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-vectorsearch` | `0.3.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 489.3 KiB | [postgresql-18-vectorsearch_0.3.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.3.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-vectorsearch` | `0.3.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 561.1 KiB | [postgresql-18-vectorsearch_0.3.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.3.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-vectorsearch` | `0.3.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 491.8 KiB | [postgresql-18-vectorsearch_0.3.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.3.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-vectorsearch` | `0.3.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 595.5 KiB | [postgresql-18-vectorsearch_0.3.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.3.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-vectorsearch` | `0.3.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 535.1 KiB | [postgresql-18-vectorsearch_0.3.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.3.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-vectorsearch` | `0.3.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 586.7 KiB | [postgresql-18-vectorsearch_0.3.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.3.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-vectorsearch` | `0.3.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 521.5 KiB | [postgresql-18-vectorsearch_0.3.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.3.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-vectorsearch` | `0.3.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 586.7 KiB | [postgresql-18-vectorsearch_0.3.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.3.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-vectorsearch` | `0.3.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 523.0 KiB | [postgresql-18-vectorsearch_0.3.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-vectorsearch/postgresql-18-vectorsearch_0.3.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -117,7 +117,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/timescale/pg_vectorsearch" title="Repository" icon="github" subtitle="github.com/timescale/pg_vectorsearch" />}}
-{{< card link="https://repo.pigsty.io/ext/src/pg_vectorsearch-0.2.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_vectorsearch-0.2.0.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_vectorsearch-0.3.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_vectorsearch-0.3.0.tar.gz" />}}
 {{< card link="https://repo.pigsty.io/ext/src/meson-0.63.3.tar.gz" title="Source file" icon="clipboard-list" subtitle="meson-0.63.3.tar.gz" />}}
 {{< /cards >}}
 
@@ -156,16 +156,16 @@ CREATE EXTENSION "pg_vectorsearch";
 
 Sources:
 
-- [README.md](https://github.com/timescale/pg_vectorsearch/blob/v0.2.0/README.md)
-- [sql/pg_vectorsearch.sql](https://github.com/timescale/pg_vectorsearch/blob/v0.2.0/sql/pg_vectorsearch.sql)
-- [docs/maintenance.md](https://github.com/timescale/pg_vectorsearch/blob/v0.2.0/docs/maintenance.md)
-- [docs/tuning.md](https://github.com/timescale/pg_vectorsearch/blob/v0.2.0/docs/tuning.md)
-- [CHANGELOG.md](https://github.com/timescale/pg_vectorsearch/blob/v0.2.0/CHANGELOG.md)
-- [VERSION](https://github.com/timescale/pg_vectorsearch/blob/v0.2.0/VERSION)
-- [meson.build](https://github.com/timescale/pg_vectorsearch/blob/v0.2.0/meson.build)
-- [pg_vectorsearch.control.in](https://github.com/timescale/pg_vectorsearch/blob/v0.2.0/pg_vectorsearch.control.in)
+- [README.md](https://github.com/timescale/pg_vectorsearch/blob/v0.3.0/README.md)
+- [sql/pg_vectorsearch.sql](https://github.com/timescale/pg_vectorsearch/blob/v0.3.0/sql/pg_vectorsearch.sql)
+- [docs/maintenance.md](https://github.com/timescale/pg_vectorsearch/blob/v0.3.0/docs/maintenance.md)
+- [docs/tuning.md](https://github.com/timescale/pg_vectorsearch/blob/v0.3.0/docs/tuning.md)
+- [CHANGELOG.md](https://github.com/timescale/pg_vectorsearch/blob/v0.3.0/CHANGELOG.md)
+- [VERSION](https://github.com/timescale/pg_vectorsearch/blob/v0.3.0/VERSION)
+- [meson.build](https://github.com/timescale/pg_vectorsearch/blob/v0.3.0/meson.build)
+- [pg_vectorsearch.control.in](https://github.com/timescale/pg_vectorsearch/blob/v0.3.0/pg_vectorsearch.control.in)
 
-`pg_vectorsearch` 0.2.0 is an alpha extension for approximate nearest-neighbor search with the PRISM index. It supports PostgreSQL 18 and 19, native `vec32` / `vec16` types and optional pgvector interoperability. It is intended for testing, with evolving behavior and maintenance requirements.
+`pg_vectorsearch` 0.3.0 is an alpha extension for approximate nearest-neighbor search with the PRISM index. It supports PostgreSQL 18 and 19, native `vec32` / `vec16` types and optional pgvector interoperability. It is intended for testing, with evolving behavior and maintenance requirements.
 
 ### Core Workflow
 
@@ -193,7 +193,11 @@ Load representative data before building the index. L2 and cosine indexes suppor
 
 Inspect `prism_index_settings` and follow the maintenance guide for churn. `prism_rebalance` supports only flat RaBitQ centroid-page indexes with `centroid_fastscan` off, not the default multilevel format. DELETE leaves tombstones, and retired pages are reclaimed only by REINDEX. There is no in-place upgrade from the earlier release candidates.
 
-### Upgrade to 0.2.0
+### Upgrade from 0.2.0 to 0.3.0
+
+The PGSTY packages require OpenBLAS. After installing the new package, reconnect and run `ALTER EXTENSION pg_vectorsearch UPDATE TO '0.3.0'`. Existing 0.2.0 PRISM indexes can be used without a rebuild. The release fixes cosine distances for extreme values and ordering when distances tie. If you enable `prism.adaptive_probing`, `prism.nprobe` sets the maximum number of clusters to scan. Adaptive probing is off by default.
+
+### Upgrading older indexes to 0.2.0
 
 Install matching files, start a fresh session that has not loaded the old library, update the SQL extension and rebuild every PRISM index:
 

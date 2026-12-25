@@ -10,14 +10,14 @@ licenses: ["MIT"]
 page_width: full
 ---
 
-[**pg_biscuit**](https://github.com/CrystallineCore/Biscuit) · A fast bitmap-based index for PostgreSQL
+[**pg_biscuit_legacy**](https://github.com/CrystallineCore/Biscuit) · A fast bitmap-based index for PostgreSQL
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101519** | {{< badge content="pg_biscuit" link="https://github.com/CrystallineCore/Biscuit" >}} | {{< ext "pg_biscuit" >}} | `1.0` | {{< category "FTS" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
+| **101519** | {{< badge content="pg_biscuit" link="https://github.com/CrystallineCore/Biscuit" >}} | {{< ext "pg_biscuit" "pg_biscuit_legacy" >}} | `1.0` | {{< category "FTS" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 

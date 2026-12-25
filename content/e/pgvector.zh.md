@@ -10,14 +10,14 @@ licenses: ["Unknown"]
 page_width: full
 ---
 
-[**pgvector**](https://github.com/sahilchug/rxpgvector) · 提供自定义向量类型、欧氏距离、余弦相似度及实验性 IVFFlat 辅助函数。
+[**rxpgvector**](https://github.com/sahilchug/rxpgvector) · 提供自定义向量类型、欧氏距离、余弦相似度及实验性 IVFFlat 辅助函数。
 
 
 ## 概览
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101699** | {{< badge content="pgvector" link="https://github.com/sahilchug/rxpgvector" >}} | {{< ext "pgvector" >}} | `0.0.0` | {{< category "RAG" >}} | {{< license "Unknown" >}} | {{< language "Rust" >}} |
+| **101699** | {{< badge content="pgvector" link="https://github.com/sahilchug/rxpgvector" >}} | {{< ext "pgvector" "rxpgvector" >}} | `0.0.0` | {{< category "RAG" >}} | {{< license "Unknown" >}} | {{< language "Rust" >}} |
 {.wide .expand}
 
 

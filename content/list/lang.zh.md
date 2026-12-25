@@ -16,7 +16,7 @@ weight: 200
 
 | 语言 | 数量 | 描述 |
 |:-------:|:-----:|:--------------|
-| {{< language "C" >}} | 443 | 传统的 PostgreSQL 扩展开发语言 |
+| {{< language "C" >}} | 444 | 传统的 PostgreSQL 扩展开发语言 |
 | {{< language "SQL" >}} | 87 | 纯 SQL 扩展和函数 |
 | {{< language "Rust" >}} | 71 | 使用 pgrx 框架用 Rust 编写的扩展 |
 | {{< language "C++" >}} | 18 | 使用 C++ 特性和库的扩展 |
@@ -28,7 +28,7 @@ weight: 200
 
 ## C
 
-{{< language "C" >}} {{< badge content="443 个扩展" color="gray" icon="cube" >}}
+{{< language "C" >}} {{< badge content="444 个扩展" color="gray" icon="cube" >}}
 
 传统的 PostgreSQL 扩展开发语言
 
@@ -115,6 +115,7 @@ weight: 200
 | 2820 | {{< alias "pg_variables" >}} | 提供标量、数组和记录类型的会话变量 |
 | 2830 | {{< alias "imgsmlr" >}} | 使用Haar小波分析计算图片相似度 |
 | 2840 | {{< alias "pg_ivm" >}} | 增量维护的物化视图 |
+| 2845 | {{< alias "kyber" >}} | 实时订阅 SELECT 查询结果的变化 |
 | 2850 | {{< alias "pg_incremental" >}} | 增量处理流式事件 |
 | 2880 | {{< alias "pg_disorder" >}} | 扰动无 ORDER BY 查询的行序以暴露依赖隐式顺序的测试 |
 | 2890 | {{< alias "pg_local_cache" >}} | 通过 RESP2 MGET 提供 PostgreSQL 主键整行读取的事务感知共享内存缓存 |
@@ -621,7 +622,7 @@ weight: 200
 | 2760 | {{< alias "jsonschema" >}} | PostgreSQL JSON Schema 校验函数 |
 | 2860 | {{< alias "pg_trickle" >}} | 为 PostgreSQL 提供流式表与差分视图维护 |
 | 2870 | {{< alias "pg_durable" >}} | PostgreSQL 内的 SQL 原生持久化工作流编排扩展 |
-| 2895 | {{< alias "pg_kv" >}} | 共享内存键值缓存、令牌桶限流与有序集合。 |
+| 2895 | {{< alias "pg_kv" >}} | 共享内存缓存，支持计数器、哈希表、集合、有序集合和令牌桶限流。 |
 | 2920 | {{< alias "pg_cardano" >}} | Cardano相关工具包：加密函数，地址编解码，区块链处理 |
 | 2980 | {{< alias "pg_mentat" >}} | 在 PostgreSQL 内提供兼容 Datomic 的数据模型与 Datalog 查询引擎 |
 | 3040 | {{< alias "plprql" >}} | 在PostgreSQL使用PRQL——管线式关系查询语言 |

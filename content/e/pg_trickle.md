@@ -19,7 +19,7 @@ page_width: full
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **2860** | {{< badge content="pg_trickle" link="https://github.com/trickle-labs/pg-trickle" >}} | {{< ext "pg_trickle" >}} | `0.108.3` | {{< category "FEAT" >}} | {{< license "Apache-2.0" >}} | {{< language "Rust" >}} |
+| **2860** | {{< badge content="pg_trickle" link="https://github.com/trickle-labs/pg-trickle" >}} | {{< ext "pg_trickle" >}} | `0.110.0` | {{< category "FEAT" >}} | {{< license "Apache-2.0" >}} | {{< language "Rust" >}} |
 {.wide .expand}
 
 
@@ -41,7 +41,7 @@ page_width: full
 
 | Type | Repo | Version | PG Major Compatibility | Package Pattern | Dependencies |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.108.3` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "red" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} | `pg_trickle` | - |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.110.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "red" >}} {{< bg "16" "" "red" >}} {{< bg "15" "" "red" >}} | `pg_trickle` | - |
 | **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.108.3` | {{< bg "19" "pg_trickle_19" "green" >}} {{< bg "18" "pg_trickle_18" "green" >}} {{< bg "17" "pg_trickle_17" "red" >}} {{< bg "16" "pg_trickle_16" "red" >}} {{< bg "15" "pg_trickle_15" "red" >}} | `pg_trickle_$v` | - |
 | **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `0.108.3` | {{< bg "19" "postgresql-19-pg-trickle" "green" >}} {{< bg "18" "postgresql-18-pg-trickle" "green" >}} {{< bg "17" "postgresql-17-pg-trickle" "red" >}} {{< bg "16" "postgresql-16-pg-trickle" "red" >}} {{< bg "15" "postgresql-15-pg-trickle" "red" >}} | `postgresql-$v-pg-trickle` | - |
 {.packages .wide .expand}
@@ -51,20 +51,20 @@ page_width: full
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
 | {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_trickle_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.108.3" "pg_trickle_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
 | {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_trickle_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 0.108.3" "pg_trickle_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.108.3" "pg_trickle_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.108.3" "pg_trickle_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.108.3" "pg_trickle_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.108.3" "pg_trickle_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.108.3" "pg_trickle_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.108.3" "pg_trickle_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.108.3" "pg_trickle_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.108.3" "pg_trickle_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.108.3" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 0.110.0" "pg_trickle_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.110.0" "pg_trickle_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 0.110.0" "pg_trickle_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.110.0" "pg_trickle_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 0.110.0" "pg_trickle_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.110.0" "pg_trickle_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 0.110.0" "pg_trickle_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.110.0" "pg_trickle_18 : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-19-pg-trickle : AVAIL 1" "green" >}} | {{< bg "PIGSTY 0.110.0" "postgresql-18-pg-trickle : AVAIL 1" "green" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} | {{< bg "N/A" "pg_trickle : N/A 0" "gray" >}} |
 {.matrix .wide .expand}
 
 
@@ -73,20 +73,20 @@ page_width: full
 
 | **Package** | **Version** | **OS** | **ORG** | **SIZE** | **File URL** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `pg_trickle_19` | `0.108.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 6.2 MiB | [pg_trickle_19-0.108.3-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_trickle_19-0.108.3-2PGSTY.el9.x86_64.rpm) |
-| `pg_trickle_19` | `0.108.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 5.8 MiB | [pg_trickle_19-0.108.3-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_trickle_19-0.108.3-2PGSTY.el9.aarch64.rpm) |
-| `pg_trickle_19` | `0.108.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 6.2 MiB | [pg_trickle_19-0.108.3-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_trickle_19-0.108.3-2PGSTY.el10.x86_64.rpm) |
-| `pg_trickle_19` | `0.108.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 5.8 MiB | [pg_trickle_19-0.108.3-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_trickle_19-0.108.3-2PGSTY.el10.aarch64.rpm) |
-| `postgresql-19-pg-trickle` | `0.108.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.5 MiB | [postgresql-19-pg-trickle_0.108.3-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.108.3-2PGSTY~bookworm_amd64.deb) |
-| `postgresql-19-pg-trickle` | `0.108.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 3.8 MiB | [postgresql-19-pg-trickle_0.108.3-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.108.3-2PGSTY~bookworm_arm64.deb) |
-| `postgresql-19-pg-trickle` | `0.108.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.5 MiB | [postgresql-19-pg-trickle_0.108.3-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.108.3-2PGSTY~trixie_amd64.deb) |
-| `postgresql-19-pg-trickle` | `0.108.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 3.8 MiB | [postgresql-19-pg-trickle_0.108.3-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.108.3-2PGSTY~trixie_arm64.deb) |
-| `postgresql-19-pg-trickle` | `0.108.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 4.8 MiB | [postgresql-19-pg-trickle_0.108.3-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.108.3-2PGSTY~jammy_amd64.deb) |
-| `postgresql-19-pg-trickle` | `0.108.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.4 MiB | [postgresql-19-pg-trickle_0.108.3-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.108.3-2PGSTY~jammy_arm64.deb) |
-| `postgresql-19-pg-trickle` | `0.108.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 4.8 MiB | [postgresql-19-pg-trickle_0.108.3-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.108.3-2PGSTY~noble_amd64.deb) |
-| `postgresql-19-pg-trickle` | `0.108.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.4 MiB | [postgresql-19-pg-trickle_0.108.3-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.108.3-2PGSTY~noble_arm64.deb) |
-| `postgresql-19-pg-trickle` | `0.108.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 4.8 MiB | [postgresql-19-pg-trickle_0.108.3-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.108.3-2PGSTY~resolute_amd64.deb) |
-| `postgresql-19-pg-trickle` | `0.108.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.4 MiB | [postgresql-19-pg-trickle_0.108.3-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.108.3-2PGSTY~resolute_arm64.deb) |
+| `pg_trickle_19` | `0.110.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 6.0 MiB | [pg_trickle_19-0.110.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_trickle_19-0.110.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_trickle_19` | `0.110.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 5.6 MiB | [pg_trickle_19-0.110.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_trickle_19-0.110.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_trickle_19` | `0.110.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 6.0 MiB | [pg_trickle_19-0.110.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_trickle_19-0.110.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_trickle_19` | `0.110.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 5.6 MiB | [pg_trickle_19-0.110.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_trickle_19-0.110.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-19-pg-trickle` | `0.110.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 5.3 MiB | [postgresql-19-pg-trickle_0.110.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.110.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-19-pg-trickle` | `0.110.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.6 MiB | [postgresql-19-pg-trickle_0.110.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.110.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-19-pg-trickle` | `0.110.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 5.3 MiB | [postgresql-19-pg-trickle_0.110.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.110.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-19-pg-trickle` | `0.110.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.6 MiB | [postgresql-19-pg-trickle_0.110.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.110.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-19-pg-trickle` | `0.110.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.8 MiB | [postgresql-19-pg-trickle_0.110.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.110.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-19-pg-trickle` | `0.110.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 5.3 MiB | [postgresql-19-pg-trickle_0.110.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.110.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-19-pg-trickle` | `0.110.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.7 MiB | [postgresql-19-pg-trickle_0.110.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.110.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-19-pg-trickle` | `0.110.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 5.3 MiB | [postgresql-19-pg-trickle_0.110.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.110.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-19-pg-trickle` | `0.110.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.7 MiB | [postgresql-19-pg-trickle_0.110.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.110.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-19-pg-trickle` | `0.110.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 5.3 MiB | [postgresql-19-pg-trickle_0.110.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-trickle/postgresql-19-pg-trickle_0.110.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -96,20 +96,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_trickle_18` | `0.108.3` | [el8.x86_64](/os/el8.x86_64) | pigsty | 6.6 MiB | [pg_trickle_18-0.108.3-1PGSTY.el8.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el8.x86_64/pg_trickle_18-0.108.3-1PGSTY.el8.x86_64.rpm) |
 | `pg_trickle_18` | `0.108.3` | [el8.aarch64](/os/el8.aarch64) | pigsty | 5.4 MiB | [pg_trickle_18-0.108.3-1PGSTY.el8.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el8.aarch64/pg_trickle_18-0.108.3-1PGSTY.el8.aarch64.rpm) |
-| `pg_trickle_18` | `0.108.3` | [el9.x86_64](/os/el9.x86_64) | pigsty | 6.2 MiB | [pg_trickle_18-0.108.3-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_trickle_18-0.108.3-2PGSTY.el9.x86_64.rpm) |
-| `pg_trickle_18` | `0.108.3` | [el9.aarch64](/os/el9.aarch64) | pigsty | 5.8 MiB | [pg_trickle_18-0.108.3-2PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_trickle_18-0.108.3-2PGSTY.el9.aarch64.rpm) |
-| `pg_trickle_18` | `0.108.3` | [el10.x86_64](/os/el10.x86_64) | pigsty | 6.2 MiB | [pg_trickle_18-0.108.3-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_trickle_18-0.108.3-2PGSTY.el10.x86_64.rpm) |
-| `pg_trickle_18` | `0.108.3` | [el10.aarch64](/os/el10.aarch64) | pigsty | 5.8 MiB | [pg_trickle_18-0.108.3-2PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_trickle_18-0.108.3-2PGSTY.el10.aarch64.rpm) |
-| `postgresql-18-pg-trickle` | `0.108.3` | [d12.x86_64](/os/d12.x86_64) | pigsty | 4.5 MiB | [postgresql-18-pg-trickle_0.108.3-2PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.108.3-2PGSTY~bookworm_amd64.deb) |
-| `postgresql-18-pg-trickle` | `0.108.3` | [d12.aarch64](/os/d12.aarch64) | pigsty | 3.8 MiB | [postgresql-18-pg-trickle_0.108.3-2PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.108.3-2PGSTY~bookworm_arm64.deb) |
-| `postgresql-18-pg-trickle` | `0.108.3` | [d13.x86_64](/os/d13.x86_64) | pigsty | 4.5 MiB | [postgresql-18-pg-trickle_0.108.3-2PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.108.3-2PGSTY~trixie_amd64.deb) |
-| `postgresql-18-pg-trickle` | `0.108.3` | [d13.aarch64](/os/d13.aarch64) | pigsty | 3.8 MiB | [postgresql-18-pg-trickle_0.108.3-2PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.108.3-2PGSTY~trixie_arm64.deb) |
-| `postgresql-18-pg-trickle` | `0.108.3` | [u22.x86_64](/os/u22.x86_64) | pigsty | 4.8 MiB | [postgresql-18-pg-trickle_0.108.3-2PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.108.3-2PGSTY~jammy_amd64.deb) |
-| `postgresql-18-pg-trickle` | `0.108.3` | [u22.aarch64](/os/u22.aarch64) | pigsty | 4.4 MiB | [postgresql-18-pg-trickle_0.108.3-2PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.108.3-2PGSTY~jammy_arm64.deb) |
-| `postgresql-18-pg-trickle` | `0.108.3` | [u24.x86_64](/os/u24.x86_64) | pigsty | 4.8 MiB | [postgresql-18-pg-trickle_0.108.3-2PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.108.3-2PGSTY~noble_amd64.deb) |
-| `postgresql-18-pg-trickle` | `0.108.3` | [u24.aarch64](/os/u24.aarch64) | pigsty | 4.4 MiB | [postgresql-18-pg-trickle_0.108.3-2PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.108.3-2PGSTY~noble_arm64.deb) |
-| `postgresql-18-pg-trickle` | `0.108.3` | [u26.x86_64](/os/u26.x86_64) | pigsty | 4.8 MiB | [postgresql-18-pg-trickle_0.108.3-2PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.108.3-2PGSTY~resolute_amd64.deb) |
-| `postgresql-18-pg-trickle` | `0.108.3` | [u26.aarch64](/os/u26.aarch64) | pigsty | 4.4 MiB | [postgresql-18-pg-trickle_0.108.3-2PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.108.3-2PGSTY~resolute_arm64.deb) |
+| `pg_trickle_18` | `0.110.0` | [el9.x86_64](/os/el9.x86_64) | pigsty | 6.0 MiB | [pg_trickle_18-0.110.0-1PGSTY.el9.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el9.x86_64/pg_trickle_18-0.110.0-1PGSTY.el9.x86_64.rpm) |
+| `pg_trickle_18` | `0.110.0` | [el9.aarch64](/os/el9.aarch64) | pigsty | 5.6 MiB | [pg_trickle_18-0.110.0-1PGSTY.el9.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el9.aarch64/pg_trickle_18-0.110.0-1PGSTY.el9.aarch64.rpm) |
+| `pg_trickle_18` | `0.110.0` | [el10.x86_64](/os/el10.x86_64) | pigsty | 6.0 MiB | [pg_trickle_18-0.110.0-1PGSTY.el10.x86_64.rpm](https://repo.pigsty.io/yum/pgsql/el10.x86_64/pg_trickle_18-0.110.0-1PGSTY.el10.x86_64.rpm) |
+| `pg_trickle_18` | `0.110.0` | [el10.aarch64](/os/el10.aarch64) | pigsty | 5.6 MiB | [pg_trickle_18-0.110.0-1PGSTY.el10.aarch64.rpm](https://repo.pigsty.io/yum/pgsql/el10.aarch64/pg_trickle_18-0.110.0-1PGSTY.el10.aarch64.rpm) |
+| `postgresql-18-pg-trickle` | `0.110.0` | [d12.x86_64](/os/d12.x86_64) | pigsty | 5.3 MiB | [postgresql-18-pg-trickle_0.110.0-1PGSTY~bookworm_amd64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.110.0-1PGSTY~bookworm_amd64.deb) |
+| `postgresql-18-pg-trickle` | `0.110.0` | [d12.aarch64](/os/d12.aarch64) | pigsty | 4.5 MiB | [postgresql-18-pg-trickle_0.110.0-1PGSTY~bookworm_arm64.deb](https://repo.pigsty.io/apt/pgsql/bookworm/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.110.0-1PGSTY~bookworm_arm64.deb) |
+| `postgresql-18-pg-trickle` | `0.110.0` | [d13.x86_64](/os/d13.x86_64) | pigsty | 5.3 MiB | [postgresql-18-pg-trickle_0.110.0-1PGSTY~trixie_amd64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.110.0-1PGSTY~trixie_amd64.deb) |
+| `postgresql-18-pg-trickle` | `0.110.0` | [d13.aarch64](/os/d13.aarch64) | pigsty | 4.5 MiB | [postgresql-18-pg-trickle_0.110.0-1PGSTY~trixie_arm64.deb](https://repo.pigsty.io/apt/pgsql/trixie/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.110.0-1PGSTY~trixie_arm64.deb) |
+| `postgresql-18-pg-trickle` | `0.110.0` | [u22.x86_64](/os/u22.x86_64) | pigsty | 5.6 MiB | [postgresql-18-pg-trickle_0.110.0-1PGSTY~jammy_amd64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.110.0-1PGSTY~jammy_amd64.deb) |
+| `postgresql-18-pg-trickle` | `0.110.0` | [u22.aarch64](/os/u22.aarch64) | pigsty | 5.1 MiB | [postgresql-18-pg-trickle_0.110.0-1PGSTY~jammy_arm64.deb](https://repo.pigsty.io/apt/pgsql/jammy/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.110.0-1PGSTY~jammy_arm64.deb) |
+| `postgresql-18-pg-trickle` | `0.110.0` | [u24.x86_64](/os/u24.x86_64) | pigsty | 5.6 MiB | [postgresql-18-pg-trickle_0.110.0-1PGSTY~noble_amd64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.110.0-1PGSTY~noble_amd64.deb) |
+| `postgresql-18-pg-trickle` | `0.110.0` | [u24.aarch64](/os/u24.aarch64) | pigsty | 5.1 MiB | [postgresql-18-pg-trickle_0.110.0-1PGSTY~noble_arm64.deb](https://repo.pigsty.io/apt/pgsql/noble/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.110.0-1PGSTY~noble_arm64.deb) |
+| `postgresql-18-pg-trickle` | `0.110.0` | [u26.x86_64](/os/u26.x86_64) | pigsty | 5.5 MiB | [postgresql-18-pg-trickle_0.110.0-1PGSTY~resolute_amd64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.110.0-1PGSTY~resolute_amd64.deb) |
+| `postgresql-18-pg-trickle` | `0.110.0` | [u26.aarch64](/os/u26.aarch64) | pigsty | 5.1 MiB | [postgresql-18-pg-trickle_0.110.0-1PGSTY~resolute_arm64.deb](https://repo.pigsty.io/apt/pgsql/resolute/pool/main/p/pg-trickle/postgresql-18-pg-trickle_0.110.0-1PGSTY~resolute_arm64.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -118,7 +118,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/trickle-labs/pg-trickle" title="Repository" icon="github" subtitle="github.com/trickle-labs/pg-trickle" />}}
-{{< card link="https://repo.pigsty.io/ext/src/pg_trickle-0.108.3.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_trickle-0.108.3.tar.gz" />}}
+{{< card link="https://repo.pigsty.io/ext/src/pg_trickle-0.110.0.tar.gz" title="Source file" icon="clipboard-list" subtitle="pg_trickle-0.110.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -163,6 +163,13 @@ CREATE EXTENSION "pg_trickle";
 
 Sources:
 
+- [README.md](https://github.com/trickle-labs/pg-trickle/blob/9262c298980e30fe3abf99a56c7276223cf11062/README.md)
+- [pg_trickle.control](https://github.com/trickle-labs/pg-trickle/blob/9262c298980e30fe3abf99a56c7276223cf11062/pg_trickle.control)
+- [CHANGELOG.md](https://github.com/trickle-labs/pg-trickle/blob/9262c298980e30fe3abf99a56c7276223cf11062/CHANGELOG.md)
+- [UPGRADING.md](https://github.com/trickle-labs/pg-trickle/blob/9262c298980e30fe3abf99a56c7276223cf11062/docs/UPGRADING.md)
+- [pg_trickle--0.108.3--0.109.0.sql](https://github.com/trickle-labs/pg-trickle/blob/9262c298980e30fe3abf99a56c7276223cf11062/sql/pg_trickle--0.108.3--0.109.0.sql)
+- [pg_trickle--0.109.0--0.110.0.sql](https://github.com/trickle-labs/pg-trickle/blob/9262c298980e30fe3abf99a56c7276223cf11062/sql/pg_trickle--0.109.0--0.110.0.sql)
+- [Cargo.toml](https://github.com/trickle-labs/pg-trickle/blob/9262c298980e30fe3abf99a56c7276223cf11062/Cargo.toml)
 - [0.108.3 migration](https://github.com/trickle-labs/pg-trickle/blob/ce709f06327b4801f79fc48934bc96107b450907/sql/pg_trickle--0.108.2--0.108.3.sql)
 - [0.108.2 migration](https://github.com/trickle-labs/pg-trickle/blob/ce709f06327b4801f79fc48934bc96107b450907/sql/pg_trickle--0.108.1--0.108.2.sql)
 - [sql/pg_trickle--0.108.0--0.108.1.sql](https://github.com/trickle-labs/pg-trickle/blob/ce709f06327b4801f79fc48934bc96107b450907/sql/pg_trickle--0.108.0--0.108.1.sql)
@@ -174,7 +181,7 @@ Sources:
 - [Control file](https://github.com/trickle-labs/pg-trickle/blob/ce709f06327b4801f79fc48934bc96107b450907/pg_trickle.control)
 - [0.107.0 to 0.108.0 migration](https://github.com/trickle-labs/pg-trickle/blob/ce709f06327b4801f79fc48934bc96107b450907/sql/pg_trickle--0.107.0--0.108.0.sql)
 
-`pg_trickle` 0.108.2 maintains stream tables on PostgreSQL 18: ordinary queryable tables derived from a SQL query, refreshed incrementally when supported or recomputed in full. Tables may depend on other stream tables, forming a dependency graph. Same-transaction maintenance is also available.
+`pg_trickle` 0.110.0 maintains stream tables on PostgreSQL 18: ordinary queryable tables derived from a SQL query, refreshed incrementally when supported or recomputed in full. Tables may depend on other stream tables, forming a dependency graph. Same-transaction maintenance is also available.
 
 ### Enable the Extension
 
@@ -251,3 +258,9 @@ The 0.108.2 migration fixes blank-padded character identity encoding through `pg
 ### Version 0.108.3
 
 0.108.3 aligns FULL and DIFFERENTIAL row identity when a projection omits its source primary key, including duplicate visible rows. The UNION ALL fast path is restricted to a complete UNION ALL query. After `ALTER EXTENSION pg_trickle UPDATE TO '0.108.3'`, run a protected FULL refresh for every stream table marked for reinitialization, using `pgtrickle.refresh_stream_table`. Differential maintenance waits for that rebuild; queued CDC changes are retained. Verify output-delta consumer status and any required baseline before resuming delivery.
+
+### Upgrade to 0.110.0
+
+The 0.110.0 refresh path avoids unnecessary writes when a source is unchanged. Upgrading a database originally installed on 0.108.3 or earlier can replace oversized covering indexes on `__pgt_row_id`, even after an intermediate upgrade to 0.109.0. Allow time for an exclusive lock on each affected stream table.
+
+Use a maintenance window. Install the matching library and SQL files, including the migration through 0.109.0, and restart PostgreSQL to reload the preloaded library. Pause competing writes. On a preloaded installation run `SELECT pgtrickle.quiesce(60)` and verify that refreshes have stopped. Run `ALTER EXTENSION pg_trickle UPDATE TO '0.110.0'`. The migration calls `pgtrickle.rebuild_row_id_indexes()` automatically. After commit, run `SELECT pgtrickle.resume_all()` and verify refreshes.

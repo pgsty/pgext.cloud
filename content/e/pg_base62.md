@@ -10,14 +10,14 @@ licenses: ["MIT"]
 page_width: full
 ---
 
-[**pg_base62**](https://github.com/bkircher/pg_base62) · Encode UUID values to URL-safe Base62 strings and decode them back.
+[**pg_base62_bkircher**](https://github.com/bkircher/pg_base62) · Encode UUID values to URL-safe Base62 strings and decode them back.
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101517** | {{< badge content="pg_base62" link="https://github.com/bkircher/pg_base62" >}} | {{< ext "pg_base62" >}} | `0.1.0` | {{< category "UTIL" >}} | {{< license "MIT" >}} | {{< language "Rust" >}} |
+| **101517** | {{< badge content="pg_base62" link="https://github.com/bkircher/pg_base62" >}} | {{< ext "pg_base62" "pg_base62_bkircher" >}} | `0.1.0` | {{< category "UTIL" >}} | {{< license "MIT" >}} | {{< language "Rust" >}} |
 {.wide .expand}
 
 

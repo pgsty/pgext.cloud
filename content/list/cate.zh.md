@@ -4,7 +4,7 @@ weight: 100
 page_width: full
 ---
 
-637 个已打包 PostgreSQL 扩展分为 16 个分类，独立扩展包族共 466 个（不含 contrib）。
+638 个已打包 PostgreSQL 扩展分为 16 个分类，独立扩展包族共 467 个（不含 contrib）。
 
 
 
@@ -44,14 +44,14 @@ page_width: full
 
 | ID | 扩展/包 | 版本 | 描述 |
 |:---:|:---|:---|:---|
-| 1500 | {{< alias "postgis" >}} | 3.7.0 | PostGIS 几何和地理空间扩展 |
-| 1501 | {{< alias "postgis_topology" "postgis" >}} | 3.7.0 | PostGIS 拓扑空间类型和函数 |
-| 1502 | {{< alias "postgis_raster" "postgis" >}} | 3.7.0 | PostGIS 光栅类型和函数 |
-| 1503 | {{< alias "postgis_sfcgal" "postgis" >}} | 3.7.0 | PostGIS SFCGAL 函数 |
+| 1500 | {{< alias "postgis" >}} | 3.7.1 | PostGIS 几何和地理空间扩展 |
+| 1501 | {{< alias "postgis_topology" "postgis" >}} | 3.7.1 | PostGIS 拓扑空间类型和函数 |
+| 1502 | {{< alias "postgis_raster" "postgis" >}} | 3.7.1 | PostGIS 光栅类型和函数 |
+| 1503 | {{< alias "postgis_sfcgal" "postgis" >}} | 3.7.1 | PostGIS SFCGAL 函数 |
 | 1504 | {{< alias "postgis_tiger_geocoder" >}} | 2025.2 | PostGIS tiger 地理编码器和反向地理编码器 |
 | 1505 | {{< alias "address_standardizer" >}} | 3.7 | 地址标准化函数。 |
 | 1506 | {{< alias "address_standardizer_data_us" "address_standardizer" >}} | 3.7 | 地址标准化函数：美国数据集示例 |
-| 1510 | {{< alias "pgrouting" >}} | 4.0.3 | 提供寻路能力 |
+| 1510 | {{< alias "pgrouting" >}} | 4.1.0 | 提供寻路能力 |
 | 1520 | {{< alias "pointcloud" >}} | 1.2.5 | 提供激光雷达点云数据类型支持 |
 | 1521 | {{< alias "pointcloud_postgis" "pointcloud" >}} | 1.2.5 | 将激光雷达点云与PostGIS几何类型相集成 |
 | 1530 | {{< alias "h3" "pg_h3" >}} | 4.5.0 | H3六边形层级索引支持 |
@@ -101,7 +101,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 1950 | {{< alias "pgmnemo" >}} | 0.21.0 | PostgreSQL 单计划多模态智能体记忆扩展 |
 | 1960 | {{< alias "pgcontext" >}} | 0.3.0 | 在 PostgreSQL 权威数据表上提供向量检索、过滤感知 HNSW 与混合检索。 |
 | 1980 | {{< alias "pg_turbovec" >}} | 2.17.1 | 基于 TurboQuant 压缩量化的 PostgreSQL 向量类型与 ANN 索引访问方法。 |
-| 1990 | {{< alias "pg_vectorsearch" >}} | 0.2.0 | 使用 PRISM 索引与 RaBitQ 量化的近似向量检索 |
+| 1990 | {{< alias "pg_vectorsearch" >}} | 0.3.0 | 使用 PRISM 索引与 RaBitQ 量化的近似向量检索 |
 | 1995 | {{< alias "pg_pinecone" >}} | 0.15.0 | 在 PostgreSQL 内提供 Pinecone 兼容的向量、全文与远程搜索引擎 |
 {.wide .expand}
 
@@ -111,7 +111,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 
 | ID | 扩展/包 | 版本 | 描述 |
 |:---:|:---|:---|:---|
-| 2100 | {{< alias "pg_search" >}} | 0.28.0 | 使用 BM25 的 PostgreSQL 全文、分面与混合检索扩展 |
+| 2100 | {{< alias "pg_search" >}} | 0.28.4 | 使用 BM25 的 PostgreSQL 全文、分面与混合检索扩展 |
 | 2110 | {{< alias "pgroonga" >}} | 4.1.1 | 使用Groonga，面向所有语言的高速全文检索平台 |
 | 2111 | {{< alias "pgroonga_database" "pgroonga" >}} | 4.1.1 | 清理损坏的 PGroonga 内部数据库文件的恢复辅助扩展 |
 | 2120 | {{< alias "pg_bigm" >}} | 1.2 | 基于二字组的多语言全文检索扩展 |
@@ -121,9 +121,9 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 2160 | {{< alias "vchord_bm25" >}} | 1.3.0 | BM25排序算法 |
 | 2170 | {{< alias "pg_tokenizer" >}} | 1.3.0 | 用于全文检索的分词器 |
 | 2180 | {{< alias "biscuit" "pg_biscuit" >}} | 3.1.1 | 使用IAM的高性能文本模式匹配 |
-| 2190 | {{< alias "pg_textsearch" >}} | 1.6.1 | 带有BM25排序的全文搜索扩展 |
+| 2190 | {{< alias "pg_textsearch" >}} | 1.7.0 | 带有BM25排序的全文搜索扩展 |
 | 2195 | {{< alias "bm25_native" "pgx-bm25" >}} | 1.0 | 原生 PostgreSQL BM25/BM25F 排序全文检索索引访问方法。 |
-| 2200 | {{< alias "pg_pinyin" >}} | 0.0.10 | PostgreSQL 拼音转写与检索辅助扩展 |
+| 2200 | {{< alias "pg_pinyin" >}} | 0.0.11 | PostgreSQL 拼音转写与检索辅助扩展 |
 | 2210 | {{< alias "pg_kazsearch" >}} | 2.3.0 | PostgreSQL 哈萨克语全文检索扩展 |
 | 2220 | {{< alias "psql_bm25s" >}} | 0.4.14 | PostgreSQL BM25 系列全文检索扩展，提供原生索引访问方法和 BM25 排序 |
 | 2230 | {{< alias "pg_fts" >}} | 1.18.7 | 提供 BM25、BM25F 排序与专用倒排索引的全文检索扩展 |
@@ -169,7 +169,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 2500 | {{< alias "pg_fkpart" >}} | 1.7.0 | 按外键实用程序进行表分区的扩展 |
 | 2510 | {{< alias "pg_partman" >}} | 5.5.1 | 用于按时间或 ID 管理分区表的扩展 |
 | 2520 | {{< alias "plproxy" >}} | 2.12.0 | 作为过程语言实现的数据库分区 |
-| 2530 | {{< alias "pg_strom" >}} | 6.1 | 使用GPU与NVMe加速大数据处理 |
+| 2530 | {{< alias "pg_strom" >}} | 6.2 | 使用GPU与NVMe加速大数据处理 |
 | 2540 | {{< alias "pg_orca" >}} | 1.1.0 | PostgreSQL ORCA 查询优化器扩展 |
 | 2550 | {{< alias "pg_sorted_heap" >}} | 0.14.0 | 带 zone map 剪枝和内置向量搜索的有序堆表访问方法 |
 | 2560 | {{< alias "pg_lake" >}} | 3.7 | Snowflake 开源的 PostgreSQL 数据湖与 Iceberg 集成扩展 |
@@ -202,7 +202,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 2660 | {{< alias "pgmq" >}} | 1.13.2 | 基于Postgres实现类似AWS SQS/RSMQ的消息队列 |
 | 2670 | {{< alias "pgmb" >}} | 1.0.0 | 一个简单的PostgreSQL消息代理系统 |
 | 2680 | {{< alias "ulak" >}} | 0.3.0 | 支持可靠异步投递的 PostgreSQL 事务型 Outbox 扩展 |
-| 2690 | {{< alias "fsm_core" >}} | 1.5.0 | PostgreSQL 有限状态机工具包 |
+| 2690 | {{< alias "fsm_core" >}} | 1.8.0 | PostgreSQL 有限状态机工具包 |
 | 2695 | {{< alias "pg_statecharts" >}} | 0.2.0 | 层次状态机与事务性事件处理 |
 | 2696 | {{< alias "pg_statecharts_dev" "pg_statecharts" >}} | 0.2.0 | pg_statecharts 的 SCXML 导入与迁移开发工具 |
 | 2700 | {{< alias "hll" >}} | 2.21 | hyperloglog 数据类型 |
@@ -224,15 +224,16 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 2820 | {{< alias "pg_variables" >}} | 1.2.5 | 提供标量、数组和记录类型的会话变量 |
 | 2830 | {{< alias "imgsmlr" >}} | 1.0 | 使用Haar小波分析计算图片相似度 |
 | 2840 | {{< alias "pg_ivm" >}} | 1.17 | 增量维护的物化视图 |
+| 2845 | {{< alias "kyber" >}} | 0.3.0 | 实时订阅 SELECT 查询结果的变化 |
 | 2850 | {{< alias "pg_incremental" >}} | 1.6 | 增量处理流式事件 |
-| 2860 | {{< alias "pg_trickle" >}} | 0.108.3 | 为 PostgreSQL 提供流式表与差分视图维护 |
+| 2860 | {{< alias "pg_trickle" >}} | 0.110.0 | 为 PostgreSQL 提供流式表与差分视图维护 |
 | 2870 | {{< alias "pg_durable" >}} | 0.2.9 | PostgreSQL 内的 SQL 原生持久化工作流编排扩展 |
 | 2880 | {{< alias "pg_disorder" >}} | 0.1.0 | 扰动无 ORDER BY 查询的行序以暴露依赖隐式顺序的测试 |
 | 2890 | {{< alias "pg_local_cache" >}} | 3.1.1 | 通过 RESP2 MGET 提供 PostgreSQL 主键整行读取的事务感知共享内存缓存 |
-| 2895 | {{< alias "pg_kv" >}} | 0.1.0 | 共享内存键值缓存、令牌桶限流与有序集合。 |
+| 2895 | {{< alias "pg_kv" >}} | 1.0.0 | 共享内存缓存，支持计数器、哈希表、集合、有序集合和令牌桶限流。 |
 | 2900 | {{< alias "provsql" >}} | 1.14.1 | PostgreSQL 半环溯源、概率与不确定性管理扩展 |
 | 2910 | {{< alias "orioledb" >}} | 1.10 | OrioleDB，下一代事务处理引擎 |
-| 2920 | {{< alias "pg_cardano" >}} | 1.3.0 | Cardano相关工具包：加密函数，地址编解码，区块链处理 |
+| 2920 | {{< alias "pg_cardano" >}} | 1.3.1 | Cardano相关工具包：加密函数，地址编解码，区块链处理 |
 | 2930 | {{< alias "rdkit" >}} | 202609.3 | 在PostgreSQL化学领域数据管理功能 |
 | 2940 | {{< alias "omni" "omnigres" >}} | 0.2.14 | PostgreSQL即平台，Omnigres主扩展与加载器 |
 | 2941 | {{< alias "omni_auth" "omnigres" >}} | 0.1.3 | Omnigres 基础会话认证管理模块 |
@@ -342,7 +343,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 3520 | {{< alias "pg_text_semver" >}} | 1.2.1 | PostgreSQL 语义版本域类型与比较运算符 |
 | 3530 | {{< alias "pg_lexo" >}} | 0.6.0 | 用于列表插入与重排的字典序位置类型 |
 | 3540 | {{< alias "codesystem" >}} | 0.2.0 | 支持校验、层级导航与修订追踪的分类编码类型 |
-| 3550 | {{< alias "unit" "pgunit" >}} | 7.11 | SI 国标单位扩展 |
+| 3550 | {{< alias "unit" "pgunit" >}} | 8.0 | SI 国标单位扩展 |
 | 3570 | {{< alias "pgpdf" >}} | 0.1.0 | PDF数据类型，管理函数与全文检索 |
 | 3590 | {{< alias "pglite_fusion" >}} | 0.0.8 | 在PG表中嵌入SQLite数据库作为数据类型 |
 | 3610 | {{< alias "md5hash" >}} | 1.0.1 | 提供128位MD5的原生数据类型 |
@@ -523,7 +524,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 5090 | {{< alias "pglinter" >}} | 2.0.0 | PG数据库规则检查插件 |
 | 5100 | {{< alias "prioritize" "pg_prioritize" >}} | 1.0.4 | 获取和设置 PostgreSQL 后端的优先级 |
 | 5110 | {{< alias "pg_checksums" >}} | 1.4 | 离线启用或禁用校验和，支持在线或离线校验 |
-| 5115 | {{< alias "pg_integrity_checksums" >}} | 2.9.2 | 为 PostgreSQL 页面、行、表、索引与数据库提供物理和逻辑校验和。 |
+| 5115 | {{< alias "pg_integrity_checksums" >}} | 2.11.0 | 为 PostgreSQL 页面、行、表、索引与数据库提供物理和逻辑校验和。 |
 | 5120 | {{< alias "pg_readonly" >}} | 1.0.6 | 将集群设置为只读 |
 | 5130 | {{< alias "pgdd" >}} | 0.6.1 | 库内数据字典，通过标准 SQL 进行数据库内省 |
 | 5140 | {{< alias "pg_permissions" >}} | 1.6 | 查看对象权限并将其与期望状态进行比较 |
@@ -545,7 +546,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 5290 | {{< alias "cat_tools" >}} | 0.4.0 | 用于操作 PostgreSQL 系统目录的工具集 |
 | 5300 | {{< alias "pg_living_assertions" >}} | 0.5.12 | 保存可执行 SQL 检查、核验日期和断言变更历史 |
 | 5310 | {{< alias "pg_promise_guard" >}} | 0.2.12 | 从系统目录检查未生效的约束、无效索引和已禁用的触发器 |
-| 5320 | {{< alias "pg_lock_tree" >}} | 1.5.2 | 展示根阻塞者、采样历史与告警的可读锁等待树 |
+| 5320 | {{< alias "pg_lock_tree" >}} | 1.5.3 | 展示根阻塞者、采样历史与告警的可读锁等待树 |
 | 5810 | {{< alias "pg_savior" >}} | 0.1.0 | 拦截无 WHERE 的 UPDATE/DELETE 与高风险 DDL，防止误操作导致数据丢失 |
 | 5815 | {{< alias "pg_circuit" >}} | 0.1.0 | 针对危险 SQL 语句提供运行时观察、告警和拦截 |
 | 5820 | {{< alias "safeupdate" >}} | 1.7 | 强制在 UPDATE 和 DELETE 时提供 Where 条件 |
@@ -555,9 +556,9 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 5870 | {{< alias "pgelog" >}} | 1.0.2 | 通过伪自治事务实现扩展日志记录 |
 | 5880 | {{< alias "pgagent" >}} | 4.2.3 | PostgreSQL任务调度工具，与PGADMIN配合使用 |
 | 5890 | {{< alias "pg_prewarm" >}} | 1.2 | 预热关系数据 |
-| 5900 | {{< alias "pgpool_adm" "pgpool" >}} | 4.7.4 | PGPool 管理函数 |
-| 5910 | {{< alias "pgpool_recovery" "pgpool" >}} | 4.7.4 | PGPool辅助扩展，从v4.3提供的恢复函数 |
-| 5920 | {{< alias "pgpool_regclass" "pgpool" >}} | 4.7.4 | PGPool辅助扩展，RegClass替代 |
+| 5900 | {{< alias "pgpool_adm" "pgpool" >}} | 4.8.0 | PGPool 管理函数 |
+| 5910 | {{< alias "pgpool_recovery" "pgpool" >}} | 4.8.0 | PGPool辅助扩展，从v4.3提供的恢复函数 |
+| 5920 | {{< alias "pgpool_regclass" "pgpool" >}} | 4.8.0 | PGPool辅助扩展，RegClass替代 |
 | 5930 | {{< alias "lo" >}} | 1.2 | 大对象维护 |
 | 5940 | {{< alias "basic_archive" >}} | - | 归档模块样例 |
 | 5950 | {{< alias "basebackup_to_shell" >}} | - | 添加一种备份到Shell终端到基础备份方式 |
@@ -576,14 +577,14 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 6000 | {{< alias "pg_profile" >}} | 4.16 | PostgreSQL 数据库负载记录与AWR报表工具 |
 | 6010 | {{< alias "pg_tracing" >}} | 0.1.3 | PostgreSQL分布式Tracing |
 | 6020 | {{< alias "pg_stat_ch" >}} | 0.4.3 | 将 PostgreSQL 查询遥测实时导出到 ClickHouse |
-| 6030 | {{< alias "pg_stat_backtrace" >}} | 1.0.0 | 捕获或记录 PostgreSQL 进程的 C 层调用栈 |
+| 6030 | {{< alias "pg_stat_backtrace" >}} | 1.0.1 | 捕获或记录 PostgreSQL 进程的 C 层调用栈 |
 | 6040 | {{< alias "pg_stat_log" >}} | 0.3 | 按后端类型、数据库、用户、日志级别与 SQLSTATE 统计 PostgreSQL 日志消息。 |
 | 6050 | {{< alias "pg_stat_plans" >}} | 2.1.1 | 跟踪查询计划级别的调用次数、执行时间与示例 EXPLAIN 文本。 |
 | 6060 | {{< alias "pgfr_record" "pg_flight_recorder" >}} | 2.32.1 | 基于 pg_cron 的服务端 PostgreSQL 性能飞行记录器 |
 | 6061 | {{< alias "pgfr_analyze" "pg_flight_recorder" >}} | 2.32.1 | pgfr_record 采集数据的报告与性能分析函数 |
 | 6070 | {{< alias "pgmonitor" >}} | 2.2.0 | 面向外部采集器的指标视图与后台刷新工作进程 |
 | 6080 | {{< alias "pgtelemetry" >}} | 1.7 | 监控数据库活动、WAL、复制与存储的 SQL 视图 |
-| 6090 | {{< alias "pg_statviz" >}} | 1.2 | 采集 PostgreSQL 统计快照，用于时序分析与可视化 |
+| 6090 | {{< alias "pg_statviz" >}} | 1.3 | 采集 PostgreSQL 统计快照，用于时序分析与可视化 |
 | 6100 | {{< alias "pg_plan_guard" >}} | 1.2.0 | 捕获 PostgreSQL 查询计划基线并检测计划变化 |
 | 6210 | {{< alias "pg_show_plans" >}} | 2.1.8 | 打印所有当前正在运行查询的执行计划 |
 | 6220 | {{< alias "pg_stat_kcache" >}} | 2.3.2 | 内核统计信息收集 |
@@ -717,9 +718,9 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 
 | ID | 扩展/包 | 版本 | 描述 |
 |:---:|:---|:---|:---|
-| 9000 | {{< alias "documentdb" >}} | 1.2 | 微软DocumentDB的API层 |
-| 9010 | {{< alias "documentdb_core" "documentdb" >}} | 1.2 | 微软DocumentDB的核心API层实现 |
-| 9030 | {{< alias "documentdb_extended_rum" "documentdb" >}} | 1.2 | DocumentDB扩展RUM索引访问方法 |
+| 9000 | {{< alias "documentdb" >}} | 1.3 | 微软DocumentDB的API层 |
+| 9010 | {{< alias "documentdb_core" "documentdb" >}} | 1.3 | 微软DocumentDB的核心API层实现 |
+| 9030 | {{< alias "documentdb_extended_rum" "documentdb" >}} | 1.3 | DocumentDB扩展RUM索引访问方法 |
 | 9090 | {{< alias "pg_projection" >}} | 1.0.0 | PostgreSQL JSONB 的 MongoDB 风格投影读取函数 |
 | 9100 | {{< alias "orafce" >}} | 4.17.3 | 模拟 Oracle RDBMS 的一部分函数和包的函数和运算符 |
 | 9110 | {{< alias "pgtt" >}} | 4.6 | 类似Oracle的全局临时表功能 |
@@ -736,7 +737,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 9220 | {{< alias "pg_synonym" >}} | 1.0 | 随目标 DDL 同步的表与视图别名。 |
 | 9240 | {{< alias "pg_dbms_metadata" >}} | 1.1.0 | 添加 Oracle DBMS_METADATA 兼容性支持的扩展 |
 | 9250 | {{< alias "pg_dbms_lock" >}} | 2.0 | 为PG添加对 Oracle DBMS_LOCK 的完整兼容性支持 |
-| 9260 | {{< alias "pg_dbms_job" >}} | 2.1.0 | 添加 Oracle DBMS_JOB 兼容性支持的扩展 |
+| 9260 | {{< alias "pg_dbms_job" >}} | 2.2.0 | 添加 Oracle DBMS_JOB 兼容性支持的扩展 |
 | 9270 | {{< alias "pg_dbms_errlog" >}} | 2.4 | 模仿 Oracle DBMS_ERRLOG 模块来记录特定表的DML错误 |
 | 9290 | {{< alias "pg_utl_smtp" >}} | 2.0.0 | Oracle UTL_SMTP 兼容扩展（基于 plperlu） |
 | 9300 | {{< alias "babelfishpg_common" "babelfish" >}} | 7.0.0 | SQL Server 数据类型兼容扩展 |
@@ -769,7 +770,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 9620 | {{< alias "pgmqtt" >}} | 0.5.1 | PostgreSQL 的 CDC 到 MQTT 代理扩展 |
 | 9630 | {{< alias "wal2json" >}} | 2.7 | 用逻辑解码捕获 JSON 格式的 CDC 变更 |
 | 9640 | {{< alias "wal2mongo" >}} | 1.0.7 | 使用逻辑解码捕获MongoDB JSON格式的CDC变更 |
-| 9650 | {{< alias "decoderbufs" >}} | 3.7.1 | 将WAL逻辑解码为ProtocolBuffer协议的消息 |
+| 9650 | {{< alias "decoderbufs" >}} | 3.8.0 | 将WAL逻辑解码为ProtocolBuffer协议的消息 |
 | 9660 | {{< alias "decoder_raw" >}} | 1.0 | 逻辑复制解码输出插件：RAW SQL格式 |
 | 9700 | {{< alias "mimeo" >}} | 1.5.1 | 在PostgreSQL实例间进行表级复制 |
 | 9710 | {{< alias "repmgr" >}} | 5.5.2 | PostgreSQL复制管理组件 |

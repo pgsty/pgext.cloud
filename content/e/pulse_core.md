@@ -9,14 +9,14 @@ languages: ["C"]
 page_width: full
 ---
 
-[**pg_pulse**](https://github.com/AndrewJesse/pg_pulse) · Shared-memory query execution statistics for PostgreSQL 18
+[**pulse_core**](https://github.com/AndrewJesse/pg_pulse) · Shared-memory query execution statistics for PostgreSQL 18
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **102216** | {{< badge content="pulse_core" link="https://github.com/AndrewJesse/pg_pulse" >}} | {{< ext "pulse_core" "pg_pulse" >}} | `0.1.0` | {{< category "STAT" >}} |  | {{< language "C" >}} |
+| **102216** | {{< badge content="pulse_core" link="https://github.com/AndrewJesse/pg_pulse" >}} | {{< ext "pulse_core" >}} | `0.1.0` | {{< category "STAT" >}} |  | {{< language "C" >}} |
 {.wide .expand}
 
 PostgreSQL · 18

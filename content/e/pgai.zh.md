@@ -10,14 +10,14 @@ licenses: ["Unknown"]
 page_width: full
 ---
 
-[**pgai**](https://github.com/Postgres-artificialintelligence/PGAI) · 基于数据库的预测分析，使用LSTM、Prophet、ARIMA和SARIMA模型
+[**pgai_forecast**](https://github.com/Postgres-artificialintelligence/PGAI) · 基于数据库的预测分析，使用LSTM、Prophet、ARIMA和SARIMA模型
 
 
 ## 概览
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101655** | {{< badge content="pgai" link="https://github.com/Postgres-artificialintelligence/PGAI" >}} | {{< ext "pgai" >}} | `1.0` | {{< category "RAG" >}} | {{< license "Unknown" >}} | {{< language "Python" >}} |
+| **101655** | {{< badge content="pgai" link="https://github.com/Postgres-artificialintelligence/PGAI" >}} | {{< ext "pgai" "pgai_forecast" >}} | `1.0` | {{< category "RAG" >}} | {{< license "Unknown" >}} | {{< language "Python" >}} |
 {.wide .expand}
 
 

@@ -10,14 +10,14 @@ licenses: ["Apache-2.0"]
 page_width: full
 ---
 
-[**pg_kafka**](https://github.com/ivanyu/pg_kafka) · Kafka foreign data wrapper for PostgreSQL.
+[**pg_kafka_ivanyu**](https://github.com/ivanyu/pg_kafka) · Kafka foreign data wrapper for PostgreSQL.
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101567** | {{< badge content="pg_kafka" link="https://github.com/ivanyu/pg_kafka" >}} | {{< ext "pg_kafka" >}} | `0.0.0` | {{< category "FDW" >}} | {{< license "Apache-2.0" >}} | {{< language "Rust" >}} |
+| **101567** | {{< badge content="pg_kafka" link="https://github.com/ivanyu/pg_kafka" >}} | {{< ext "pg_kafka" "pg_kafka_ivanyu" >}} | `0.0.0` | {{< category "FDW" >}} | {{< license "Apache-2.0" >}} | {{< language "Rust" >}} |
 {.wide .expand}
 
 

@@ -19,7 +19,7 @@ page_width: full
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **2530** | {{< badge content="pg_strom" link="https://github.com/heterodb/pg-strom" >}} | {{< ext "pg_strom" >}} | `6.1` | {{< category "OLAP" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
+| **2530** | {{< badge content="pg_strom" link="https://github.com/heterodb/pg-strom" >}} | {{< ext "pg_strom" >}} | `6.2` | {{< category "OLAP" >}} | {{< license "PostgreSQL" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 
@@ -31,28 +31,29 @@ page_width: full
 
 | **关联** |   |
 |:-----------------:|:----|
+| **模式** | `pgstrom` |
 | **相关扩展** | {{< ext "pg_duckdb" >}} {{< ext "pg_mooncake" >}} {{< ext "pg_orca" >}} {{< ext "columnar" >}} {{< ext "citus" >}} {{< ext "pg_clickhouse" >}} {{< ext "storage_engine" >}} {{< ext "pg_hint_plan" >}} {{< ext "hypopg" >}} {{< ext "index_advisor" >}} |
 
-> [!Note] RPM x86_64 only.
+> [!Note] EL9/10 x86_64 only. PG15–16 use 6.1 (SQL 6.0), PG17–19 use 6.2.
 
 
 ## 软件包
 
 | 类型 | 仓库 | 版本 | 兼容的 PostgreSQL 大版本 | 包名模式 | 依赖 |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `6.1` | {{< bg "19" "" "red" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_strom` | - |
-| **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `6.1` | {{< bg "19" "pg_strom_19" "red" >}} {{< bg "18" "pg_strom_18" "green" >}} {{< bg "17" "pg_strom_17" "green" >}} {{< bg "16" "pg_strom_16" "green" >}} {{< bg "15" "pg_strom_15" "green" >}} | `pg_strom_$v` | - |
+| **EXT** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `6.2` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `pg_strom` | - |
+| **RPM** | {{< badge content="PGDG" link="/repo/pgdg" >}} | `6.2` | {{< bg "19" "pg_strom_19" "green" >}} {{< bg "18" "pg_strom_18" "green" >}} {{< bg "17" "pg_strom_17" "green" >}} {{< bg "16" "pg_strom_16" "green" >}} {{< bg "15" "pg_strom_15" "green" >}} | `pg_strom_$v` | - |
 {.packages .wide .expand}
 
 
 | **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "PGDG 6.1" "pg_strom_18 : AVAIL 1" "blue" >}} | {{< bg "PGDG 6.1" "pg_strom_17 : AVAIL 3" "blue" >}} | {{< bg "PGDG 6.1" "pg_strom_16 : AVAIL 9" "blue" >}} | {{< bg "PGDG 6.1" "pg_strom_15 : AVAIL 11" "blue" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_15 : N/A 0" "gray" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "PIGSTY 6.1" "pg_strom_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_15 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_15 : N/A 0" "gray" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "PIGSTY 6.1" "pg_strom_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_15 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_15 : N/A 0" "gray" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "pg_strom_19 : N/A 0" "gray" >}} | {{< bg "PGDG 6.1" "pg_strom_18 : AVAIL 1" "blue" >}} | {{< bg "PGDG 6.1" "pg_strom_17 : AVAIL 3" "blue" >}} | {{< bg "PGDG 6.1" "pg_strom_16 : AVAIL 9" "blue" >}} | {{< bg "PGDG 6.1" "pg_strom_15 : AVAIL 11" "blue" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "pg_strom_19 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_15 : N/A 0" "gray" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PGDG 6.2" "pg_strom_19 : AVAIL 1" "blue" >}} | {{< bg "PGDG 6.2" "pg_strom_18 : AVAIL 2" "blue" >}} | {{< bg "PGDG 6.2" "pg_strom_17 : AVAIL 2" "blue" >}} | {{< bg "PIGSTY 6.1" "pg_strom_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "N/A" "pg_strom_19 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_15 : N/A 0" "gray" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PGDG 6.2" "pg_strom_19 : AVAIL 1" "blue" >}} | {{< bg "PGDG 6.2" "pg_strom_18 : AVAIL 2" "blue" >}} | {{< bg "PGDG 6.2" "pg_strom_17 : AVAIL 2" "blue" >}} | {{< bg "PIGSTY 6.1" "pg_strom_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 6.1" "pg_strom_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "N/A" "pg_strom_19 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_18 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_17 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_16 : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom_15 : N/A 0" "gray" >}} |
 | {{< os "d12.x86_64" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} |
 | {{< os "d12.aarch64" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} |
 | {{< os "d13.x86_64" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} | {{< bg "N/A" "pg_strom : N/A 0" "gray" >}} |
@@ -67,12 +68,23 @@ page_width: full
 
 
 {{< tabs group="pgmajor" >}}
+{{< tab label="PG19" value="pg19" >}}
+
+| **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
+|:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `pg_strom_19` | `6.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 683.1 KiB | [pg_strom_19-6.2-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/19/redhat/rhel-9.9-x86_64/pg_strom_19-6.2-1PGDG.rhel9.9.x86_64.rpm) |
+| `pg_strom_19` | `6.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 708.3 KiB | [pg_strom_19-6.2-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/19/redhat/rhel-10.3-x86_64/pg_strom_19-6.2-1PGDG.rhel10.3.x86_64.rpm) |
+{.downloads .wide .expand}
+
+{{< /tab >}}
 {{< tab label="PG18" value="pg18" >}}
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `pg_strom_18` | `6.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 725.8 KiB | [pg_strom_18-6.1-2PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/18/redhat/rhel-8-x86_64/pg_strom_18-6.1-2PGDG.rhel8.10.x86_64.rpm) |
+| `pg_strom_18` | `6.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 682.4 KiB | [pg_strom_18-6.2-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/18/redhat/rhel-9-x86_64/pg_strom_18-6.2-1PGDG.rhel9.9.x86_64.rpm) |
 | `pg_strom_18` | `6.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 1.5 MiB | [pg_strom_18-6.1-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_strom_18-6.1-2PGSTY.el9.x86_64.rpm) |
+| `pg_strom_18` | `6.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 707.8 KiB | [pg_strom_18-6.2-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/18/redhat/rhel-10-x86_64/pg_strom_18-6.2-1PGDG.rhel10.3.x86_64.rpm) |
 | `pg_strom_18` | `6.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 1.5 MiB | [pg_strom_18-6.1-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_strom_18-6.1-2PGSTY.el10.x86_64.rpm) |
 {.downloads .wide .expand}
 
@@ -84,7 +96,9 @@ page_width: full
 | `pg_strom_17` | `6.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 725.4 KiB | [pg_strom_17-6.1-2PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/17/redhat/rhel-8-x86_64/pg_strom_17-6.1-2PGDG.rhel8.10.x86_64.rpm) |
 | `pg_strom_17` | `6.0` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 565.1 KiB | [pg_strom_17-6.0-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/17/redhat/rhel-8-x86_64/pg_strom_17-6.0-1PGDG.rhel8.x86_64.rpm) |
 | `pg_strom_17` | `5.2.2` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 472.4 KiB | [pg_strom_17-5.2.2-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/17/redhat/rhel-8-x86_64/pg_strom_17-5.2.2-1PGDG.rhel8.x86_64.rpm) |
+| `pg_strom_17` | `6.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 682.2 KiB | [pg_strom_17-6.2-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/17/redhat/rhel-9-x86_64/pg_strom_17-6.2-1PGDG.rhel9.9.x86_64.rpm) |
 | `pg_strom_17` | `6.1` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 1.5 MiB | [pg_strom_17-6.1-2PGSTY.el9.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/pg_strom_17-6.1-2PGSTY.el9.x86_64.rpm) |
+| `pg_strom_17` | `6.2` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 707.8 KiB | [pg_strom_17-6.2-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/non-free/17/redhat/rhel-10-x86_64/pg_strom_17-6.2-1PGDG.rhel10.3.x86_64.rpm) |
 | `pg_strom_17` | `6.1` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 1.5 MiB | [pg_strom_17-6.1-2PGSTY.el10.x86_64.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/pg_strom_17-6.1-2PGSTY.el10.x86_64.rpm) |
 {.downloads .wide .expand}
 
@@ -132,6 +146,7 @@ page_width: full
 
 {{< cards cols=3 >}}
 {{< card link="https://github.com/heterodb/pg-strom" title="上游仓库" icon="github" subtitle="github.com/heterodb/pg-strom" />}}
+{{< card link="https://repo.pigsty.cc/ext/src/pg_strom-6.2.0.tar.gz" title="源文件" icon="clipboard-list" subtitle="pg_strom-6.2.0.tar.gz" />}}
 {{< card link="https://repo.pigsty.cc/ext/src/pg_strom-6.1.0.tar.gz" title="源文件" icon="clipboard-list" subtitle="pg_strom-6.1.0.tar.gz" />}}
 {{< /cards >}}
 
@@ -154,6 +169,7 @@ pig repo add pgdg -u    # add pgdg repo and update cache
 ```bash
 pig install pg_strom;		# install by package name
 
+pig install pg_strom -v 19;   # install for PG 19
 pig install pg_strom -v 18;   # install for PG 18
 pig install pg_strom -v 17;   # install for PG 17
 pig install pg_strom -v 16;   # install for PG 16
@@ -175,12 +191,13 @@ shared_preload_libraries = 'pg_strom'
 CREATE EXTENSION "pg_strom";
 ```
 
-
-
-
 ## 用法
 
-> [pg_strom: 使用 GPU 和 NVMe 加速大数据处理](https://github.com/heterodb/pg-strom)
+来源：
+
+- [PG-Strom 6.2](https://github.com/heterodb/pg-strom/tree/v6.2)
+- [pg_strom.control](https://github.com/heterodb/pg-strom/blob/v6.2/src/pg_strom.control)
+- [pg_strom--6.0--6.2.sql](https://github.com/heterodb/pg-strom/blob/v6.2/src/sql/pg_strom--6.0--6.2.sql)
 
 PG-Strom 是一个 PostgreSQL 扩展，可将分析型 SQL 工作负载卸载到 GPU 处理器上执行。
 它能自动从 SQL 生成 GPU 代码，加速扫描、连接、聚合和排序操作。
@@ -210,7 +227,7 @@ PG-Strom 是一个 PostgreSQL 扩展，可将分析型 SQL 工作负载卸载到
 
 ### 前置条件
 
-PG-Strom 需要 NVIDIA GPU（计算能力 7.5+ / Turing 及以上）、CUDA Toolkit 12.2+ 和 PostgreSQL 15+。
+PG-Strom RPM 面向 EL9/10 的 x86_64 平台。PostgreSQL 17–19 使用 6.2，PostgreSQL 15–16 使用 6.1（SQL 版本 6.0）。请核对所选 RPM 的 NVIDIA 驱动和 CUDA 依赖。
 必须通过 `shared_preload_libraries` 预加载。
 
 ```ini
@@ -223,7 +240,7 @@ work_mem = 1GB
 
 ```sql
 CREATE EXTENSION pg_strom;
-SELECT pgstrom.device_info;  -- 验证 GPU 检测
+SELECT * FROM pgstrom.gpu_device_info;
 ```
 
 
@@ -233,7 +250,7 @@ PG-Strom 用 GPU 并行扫描替代顺序扫描。WHERE 子句过滤条件被编
 在 EXPLAIN 输出中显示为 `GpuScan`。
 
 ```sql
--- GPU 会自动加速此过滤扫描
+-- GPU will accelerate this filtered scan automatically
 EXPLAIN (ANALYZE, COSTS OFF)
 SELECT * FROM lineorder WHERE lo_quantity > 40 AND lo_discount BETWEEN 1 AND 3;
 ```
@@ -318,7 +335,7 @@ Arrow_Fdw 将 Apache Arrow 文件映射为外部表，支持对列式数据的 G
 结合 GPUDirect SQL，数据可直接从 NVMe 存储传输到 GPU。
 
 ```sql
--- 从 Arrow 文件创建外部表
+-- Create a foreign table from an Arrow file
 CREATE FOREIGN TABLE arrow_logs (
     ts         timestamp,
     sensor_id  int,
@@ -326,13 +343,13 @@ CREATE FOREIGN TABLE arrow_logs (
 ) SERVER arrow_fdw
   OPTIONS (file '/data/logs/sensor_2024.arrow');
 
--- GPU 加速查询
+-- Query with GPU acceleration
 SELECT sensor_id, avg(signal)
   FROM arrow_logs
  WHERE ts BETWEEN '2024-01-01' AND '2024-06-30'
  GROUP BY sensor_id;
 
--- 映射整个 Arrow 文件目录
+-- Map an entire directory of Arrow files
 CREATE FOREIGN TABLE arrow_archive (
     ts         timestamp,
     device_id  int,
@@ -354,23 +371,23 @@ GPU 缓存在 GPU 设备内存中保留 PostgreSQL 表的副本，用于对频�
 （适合约 10GB 以内的表）。同步基于日志，通过行级触发器实现。
 
 ```sql
--- 在表上启用 GPU 缓存
+-- Enable GPU Cache on a table
 CREATE TRIGGER row_sync
   AFTER INSERT OR UPDATE OR DELETE ON realtime_metrics
   FOR ROW EXECUTE FUNCTION pgstrom.gpucache_sync_trigger();
 ALTER TABLE realtime_metrics ENABLE ALWAYS TRIGGER row_sync;
 
--- 使用自定义参数
+-- With custom parameters
 CREATE TRIGGER row_sync
   AFTER INSERT OR UPDATE OR DELETE ON dpoints
   FOR ROW EXECUTE FUNCTION pgstrom.gpucache_sync_trigger(
     'gpu_device_id=0,max_num_rows=5000000,redo_buffer_size=200m,gpu_sync_interval=4'
   );
 
--- 监控 GPU 缓存状态
+-- Monitor GPU Cache status
 SELECT * FROM pgstrom.gpucache_info;
 
--- 启动时预加载表（postgresql.conf）
+-- Preload tables at startup (postgresql.conf)
 -- pg_strom.gpucache_auto_preload = 'mydb.public.realtime_metrics'
 ```
 
@@ -383,12 +400,12 @@ GPUDirect SQL 支持从 NVMe-SSD 存储到 GPU 内存的点对点 DMA 传输，
 要求：NVMe-SSD 存储、NVIDIA GPUDirect Storage 支持、`nvidia-fs` 内核模块。
 
 ```sql
--- GPUDirect SQL 对 NVMe 上的大表自动激活
--- 阈值由以下参数控制：
+-- GPUDirect SQL activates automatically for large tables on NVMe
+-- The threshold is controlled by:
 SET pg_strom.gpudirect_threshold = '2GB';
 SET pg_strom.gpudirect_enabled = on;
 
--- 检查 GPUDirect 驱动状态
+-- Check GPUDirect driver status
 SHOW pg_strom.gpudirect_driver;
 ```
 
@@ -402,7 +419,7 @@ PG-Strom 可在 GPU 上加速多个 PostGIS 函数，包括
 GpuJoin 可利用 GiST（R-Tree）索引加速空间连接。
 
 ```sql
--- GPU 加速的空间过滤
+-- GPU-accelerated spatial filter
 EXPLAIN (ANALYZE, COSTS OFF)
 SELECT * FROM gps_points
  WHERE st_contains(
@@ -410,7 +427,7 @@ SELECT * FROM gps_points
     st_makepoint(longitude, latitude)
  );
 
--- GPU 加速的空间连接（带 GiST 索引）
+-- GPU-accelerated spatial join with GiST index
 EXPLAIN (ANALYZE, COSTS OFF)
 SELECT a.id, b.name
   FROM gps_points a, city_boundaries b
@@ -440,19 +457,19 @@ PG-Strom 提供为 GPU 处理优化的额外数据类型：
 ### 系统视图与函数
 
 ```sql
--- GPU 设备属性
-SELECT * FROM pgstrom.device_info;
+-- GPU device properties
+SELECT * FROM pgstrom.gpu_device_info;
 
--- GPU 缓存状态
+-- GPU Cache status
 SELECT * FROM pgstrom.gpucache_info;
 
--- 模块版本信息
+-- Module version info
 SELECT pgstrom.githash();
 
--- 将 Arrow 文件导入为外部表
+-- Import Arrow file as foreign table
 SELECT pgstrom.arrow_fdw_import_file('arrow_table', '/data/file.arrow');
 
--- GPU 缓存管理
+-- GPU Cache management
 SELECT pgstrom.gpucache_apply_redo('realtime_metrics'::regclass);
 SELECT pgstrom.gpucache_compaction('realtime_metrics'::regclass);
 SELECT pgstrom.gpucache_recovery('realtime_metrics'::regclass);

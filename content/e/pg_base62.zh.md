@@ -10,14 +10,14 @@ licenses: ["MIT"]
 page_width: full
 ---
 
-[**pg_base62**](https://github.com/bkircher/pg_base62) · 将 UUID 编码为 URL 安全的 Base62 字符串，并支持反向解码。
+[**pg_base62_bkircher**](https://github.com/bkircher/pg_base62) · 将 UUID 编码为 URL 安全的 Base62 字符串，并支持反向解码。
 
 
 ## 概览
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101517** | {{< badge content="pg_base62" link="https://github.com/bkircher/pg_base62" >}} | {{< ext "pg_base62" >}} | `0.1.0` | {{< category "UTIL" >}} | {{< license "MIT" >}} | {{< language "Rust" >}} |
+| **101517** | {{< badge content="pg_base62" link="https://github.com/bkircher/pg_base62" >}} | {{< ext "pg_base62" "pg_base62_bkircher" >}} | `0.1.0` | {{< category "UTIL" >}} | {{< license "MIT" >}} | {{< language "Rust" >}} |
 {.wide .expand}
 
 

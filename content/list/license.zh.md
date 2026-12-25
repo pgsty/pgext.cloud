@@ -21,7 +21,7 @@ page_width: full
 |:--------|:-----:|:-------:|:-----------|
 | {{< license "PostgreSQL" >}} | 285 | [许可证文本](https://opensource.org/licenses/postgresql) | Very liberal license based on the BSD license, allowing almost unlimited freedom. |
 | {{< license "Apache-2.0" >}} | 117 | [许可证文本](https://opensource.org/licenses/Apache-2.0) | Permissive license with patent protection and attribution requirements. |
-| {{< license "MIT" >}} | 115 | [许可证文本](https://opensource.org/licenses/MIT) | A permissive license that allows commercial use, modification, and private use. |
+| {{< license "MIT" >}} | 116 | [许可证文本](https://opensource.org/licenses/MIT) | A permissive license that allows commercial use, modification, and private use. |
 | {{< license "BSD-3-Clause" >}} | 28 | [许可证文本](https://opensource.org/license/bsd-3-clause) | Permissive license with attribution and endorsement restriction clauses. |
 | {{< license "GPL-2.0" >}} | 15 | [许可证文本](https://opensource.org/licenses/GPL-2.0) | Strong copyleft license requiring derivative works to be open source. |
 | {{< license "BSD-2-Clause" >}} | 13 | [许可证文本](https://opensource.org/license/bsd-2-clause) | Permissive license requiring attribution but allowing commercial use. |
@@ -115,7 +115,7 @@ page_width: full
 | 2850 | {{< alias "pg_incremental" >}} | 增量处理流式事件 |
 | 2870 | {{< alias "pg_durable" >}} | PostgreSQL 内的 SQL 原生持久化工作流编排扩展 |
 | 2880 | {{< alias "pg_disorder" >}} | 扰动无 ORDER BY 查询的行序以暴露依赖隐式顺序的测试 |
-| 2895 | {{< alias "pg_kv" >}} | 共享内存键值缓存、令牌桶限流与有序集合。 |
+| 2895 | {{< alias "pg_kv" >}} | 共享内存缓存，支持计数器、哈希表、集合、有序集合和令牌桶限流。 |
 | 2910 | {{< alias "orioledb" >}} | OrioleDB，下一代事务处理引擎 |
 | 2988 | {{< alias "pg_plan_advice" >}} | 使用计划建议描述、复现并约束查询执行计划 |
 | 2989 | {{< alias "pg_stash_advice" >}} | 按查询 ID 存储并自动应用执行计划建议 |
@@ -476,7 +476,7 @@ page_width: full
 
 
 
-| {{< license "MIT" >}} | {{< badge content="115 个扩展" color="gray" icon="cube" >}}  |
+| {{< license "MIT" >}} | {{< badge content="116 个扩展" color="gray" icon="cube" >}}  |
 |:----|:---|
 | {{< badge content="许可证文本" color="gray" link="https://opensource.org/licenses/MIT" icon="scale" >}} | A permissive license that allows commercial use, modification, and private use. |
 
@@ -511,6 +511,7 @@ page_width: full
 | 2696 | {{< alias "pg_statecharts_dev" "pg_statecharts" >}} | pg_statecharts 的 SCXML 导入与迁移开发工具 |
 | 2760 | {{< alias "jsonschema" >}} | PostgreSQL JSON Schema 校验函数 |
 | 2765 | {{< alias "is_jsonb_valid" >}} | 原生 JSONB 校验，支持 JSON Schema 草案 4 与 7 |
+| 2845 | {{< alias "kyber" >}} | 实时订阅 SELECT 查询结果的变化 |
 | 2890 | {{< alias "pg_local_cache" >}} | 通过 RESP2 MGET 提供 PostgreSQL 主键整行读取的事务感知共享内存缓存 |
 | 2900 | {{< alias "provsql" >}} | PostgreSQL 半环溯源、概率与不确定性管理扩展 |
 | 2920 | {{< alias "pg_cardano" >}} | Cardano相关工具包：加密函数，地址编解码，区块链处理 |

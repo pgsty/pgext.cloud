@@ -9,14 +9,14 @@ languages: ["C"]
 page_width: full
 ---
 
-[**pg_pulse**](https://github.com/AndrewJesse/pg_pulse) · 面向 PostgreSQL 18 的共享内存查询执行统计
+[**pulse_core**](https://github.com/AndrewJesse/pg_pulse) · 面向 PostgreSQL 18 的共享内存查询执行统计
 
 
 ## 概览
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **102216** | {{< badge content="pulse_core" link="https://github.com/AndrewJesse/pg_pulse" >}} | {{< ext "pulse_core" "pg_pulse" >}} | `0.1.0` | {{< category "STAT" >}} |  | {{< language "C" >}} |
+| **102216** | {{< badge content="pulse_core" link="https://github.com/AndrewJesse/pg_pulse" >}} | {{< ext "pulse_core" >}} | `0.1.0` | {{< category "STAT" >}} |  | {{< language "C" >}} |
 {.wide .expand}
 
 PostgreSQL · 18

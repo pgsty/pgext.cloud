@@ -20,7 +20,7 @@ page_width: full
 | **101536** | {{< badge content="pg_documentdb_gw_host" link="https://github.com/documentdb/documentdb" >}} | {{< ext "pg_documentdb_gw_host" >}} | `0.1.0` | {{< category "SIM" >}} | {{< license "MIT" >}} | {{< language "Rust" >}} |
 {.wide .expand}
 
-PostgreSQL · 16, 17, 18
+PostgreSQL · 15, 16, 17, 18
 
 
 | **Relationships** |   |
@@ -32,13 +32,13 @@ PostgreSQL · 16, 17, 18
 
 Sources:
 
-- [Extension control](https://github.com/documentdb/documentdb/blob/v1.0-0/pg_documentdb_gw_host/pg_documentdb_gw_host.control)
-- [Cargo version and supported majors](https://github.com/documentdb/documentdb/blob/v1.0-0/pg_documentdb_gw_host/Cargo.toml)
-- [Worker initialization](https://github.com/documentdb/documentdb/blob/v1.0-0/pg_documentdb_gw_host/src/bgworker.rs)
-- [Required settings](https://github.com/documentdb/documentdb/blob/v1.0-0/pg_documentdb_gw_host/src/gucs.rs)
-- [Official README](https://github.com/documentdb/documentdb/blob/v1.0-0/README.md)
+- [Extension control](https://github.com/documentdb/documentdb/blob/v1.3-0/pg_documentdb_gw_host/pg_documentdb_gw_host.control)
+- [Cargo version and supported majors](https://github.com/documentdb/documentdb/blob/v1.3-0/pg_documentdb_gw_host/Cargo.toml)
+- [Worker initialization](https://github.com/documentdb/documentdb/blob/v1.3-0/pg_documentdb_gw_host/src/bgworker.rs)
+- [Required settings](https://github.com/documentdb/documentdb/blob/v1.3-0/pg_documentdb_gw_host/src/gucs.rs)
+- [Official README](https://github.com/documentdb/documentdb/blob/v1.3-0/README.md)
 
-`pg_documentdb_gw_host` hosts the DocumentDB wire-protocol gateway in a PostgreSQL background worker. Its extension version remains 0.1.0 in DocumentDB 1.0-0. The source declares PostgreSQL 15–18 support and uses pgrx 0.16.0; confirm that the chosen distribution actually includes this optional module.
+`pg_documentdb_gw_host` hosts the DocumentDB wire-protocol gateway in a PostgreSQL background worker. Its extension version remains 0.1.0 in DocumentDB 1.3-0. The source declares PostgreSQL 15–18 support and uses pgrx 0.16.0; confirm that the chosen distribution actually includes this optional module.
 
 ### Enable the Worker
 

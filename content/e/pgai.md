@@ -10,14 +10,14 @@ licenses: ["Unknown"]
 page_width: full
 ---
 
-[**pgai**](https://github.com/Postgres-artificialintelligence/PGAI) · In-database predictive analytics using LSTM, Prophet, ARIMA, and SARIMA models.
+[**pgai_forecast**](https://github.com/Postgres-artificialintelligence/PGAI) · In-database predictive analytics using LSTM, Prophet, ARIMA, and SARIMA models.
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101655** | {{< badge content="pgai" link="https://github.com/Postgres-artificialintelligence/PGAI" >}} | {{< ext "pgai" >}} | `1.0` | {{< category "RAG" >}} | {{< license "Unknown" >}} | {{< language "Python" >}} |
+| **101655** | {{< badge content="pgai" link="https://github.com/Postgres-artificialintelligence/PGAI" >}} | {{< ext "pgai" "pgai_forecast" >}} | `1.0` | {{< category "RAG" >}} | {{< license "Unknown" >}} | {{< language "Python" >}} |
 {.wide .expand}
 
 

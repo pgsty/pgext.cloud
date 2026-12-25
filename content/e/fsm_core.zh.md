@@ -12,14 +12,14 @@ repos: ["PIGSTY"]
 page_width: full
 ---
 
-[**fsm_core**](https://github.com/pgfsm/fsm/tree/fsm_core-v1.5.0/packages/database-src) · PostgreSQL 有限状态机工具包
+[**fsm_core**](https://github.com/pgfsm/fsm/tree/fsm_core-v1.8.0/packages/database-src) · PostgreSQL 有限状态机工具包
 
 
 ## 概览
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **2690** | {{< badge content="fsm_core" link="https://github.com/pgfsm/fsm/tree/fsm_core-v1.5.0/packages/database-src" >}} | {{< ext "fsm_core" >}} | `1.5.0` | {{< category "FEAT" >}} | {{< license "AGPL-3.0-only" >}} | {{< language "SQL" >}} |
+| **2690** | {{< badge content="fsm_core" link="https://github.com/pgfsm/fsm/tree/fsm_core-v1.8.0/packages/database-src" >}} | {{< ext "fsm_core" >}} | `1.8.0` | {{< category "FEAT" >}} | {{< license "AGPL-3.0-only" >}} | {{< language "SQL" >}} |
 {.wide .expand}
 
 
@@ -40,9 +40,9 @@ page_width: full
 
 | 类型 | 仓库 | 版本 | 兼容的 PostgreSQL 大版本 | 包名模式 | 依赖 |
 |:----:|:----:|:-------:|:---------------------:|:----------------|:------------:|
-| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.5.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `fsm_core` | `ltree`, `pgmq`, `pg_cron` |
-| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.4.2` | {{< bg "19" "fsm_core_19" "green" >}} {{< bg "18" "fsm_core_18" "green" >}} {{< bg "17" "fsm_core_17" "green" >}} {{< bg "16" "fsm_core_16" "green" >}} {{< bg "15" "fsm_core_15" "green" >}} | `fsm_core_$v` | `postgresql$v-contrib`, `pgmq_$v`, `pg_cron_$v` |
-| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.4.2` | {{< bg "19" "postgresql-19-fsm-core" "green" >}} {{< bg "18" "postgresql-18-fsm-core" "green" >}} {{< bg "17" "postgresql-17-fsm-core" "green" >}} {{< bg "16" "postgresql-16-fsm-core" "green" >}} {{< bg "15" "postgresql-15-fsm-core" "green" >}} | `postgresql-$v-fsm-core` | `postgresql-$v-pgmq`, `postgresql-$v-cron` |
+| **EXT** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.8.0` | {{< bg "19" "" "green" >}} {{< bg "18" "" "green" >}} {{< bg "17" "" "green" >}} {{< bg "16" "" "green" >}} {{< bg "15" "" "green" >}} | `fsm_core` | `ltree`, `pgmq`, `pg_cron` |
+| **RPM** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.7.0` | {{< bg "19" "fsm_core_19" "green" >}} {{< bg "18" "fsm_core_18" "green" >}} {{< bg "17" "fsm_core_17" "green" >}} {{< bg "16" "fsm_core_16" "green" >}} {{< bg "15" "fsm_core_15" "green" >}} | `fsm_core_$v` | `postgresql$v-contrib`, `pgmq_$v`, `pg_cron_$v` |
+| **DEB** | {{< badge content="PIGSTY" link="/repo/pgsql" >}} | `1.7.0` | {{< bg "19" "postgresql-19-fsm-core" "green" >}} {{< bg "18" "postgresql-18-fsm-core" "green" >}} {{< bg "17" "postgresql-17-fsm-core" "green" >}} {{< bg "16" "postgresql-16-fsm-core" "green" >}} {{< bg "15" "postgresql-15-fsm-core" "green" >}} | `postgresql-$v-fsm-core` | `postgresql-$v-pgmq`, `postgresql-$v-cron` |
 {.packages .wide .expand}
 
 
@@ -50,20 +50,20 @@ page_width: full
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
 | {{< os "el8.x86_64" >}} | {{< bg "N/A" "fsm_core_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.4.0" "fsm_core_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.0" "fsm_core_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.0" "fsm_core_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.0" "fsm_core_15 : AVAIL 1" "green" >}} |
 | {{< os "el8.aarch64" >}} | {{< bg "N/A" "fsm_core_19 : N/A 0" "gray" >}} | {{< bg "PIGSTY 1.4.0" "fsm_core_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.0" "fsm_core_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.0" "fsm_core_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.0" "fsm_core_15 : AVAIL 1" "green" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_15 : AVAIL 1" "green" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_15 : AVAIL 1" "green" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_15 : AVAIL 1" "green" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "fsm_core_15 : AVAIL 1" "green" >}} |
-| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
-| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
-| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
-| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
-| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
-| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
-| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
-| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
-| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
-| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.4.2" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_15 : AVAIL 1" "green" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_15 : AVAIL 1" "green" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_19 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_18 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_17 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_16 : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "fsm_core_15 : AVAIL 1" "green" >}} |
+| {{< os "d12.x86_64" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
+| {{< os "d12.aarch64" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
+| {{< os "d13.x86_64" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
+| {{< os "d13.aarch64" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
+| {{< os "u22.x86_64" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
+| {{< os "u22.aarch64" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
+| {{< os "u24.x86_64" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
+| {{< os "u24.aarch64" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
+| {{< os "u26.x86_64" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
+| {{< os "u26.aarch64" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-19-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-18-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-17-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-16-fsm-core : AVAIL 1" "green" >}} | {{< bg "PIGSTY 1.8.0" "postgresql-15-fsm-core : AVAIL 1" "green" >}} |
 {.matrix .wide .expand}
 
 
@@ -72,20 +72,20 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
-| `fsm_core_19` | `1.4.2` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 62.5 KiB | [fsm_core_19-1.4.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_19-1.4.2-1PGSTY.el9.noarch.rpm) |
-| `fsm_core_19` | `1.4.2` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 62.5 KiB | [fsm_core_19-1.4.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_19-1.4.2-1PGSTY.el9.noarch.rpm) |
-| `fsm_core_19` | `1.4.2` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 62.7 KiB | [fsm_core_19-1.4.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_19-1.4.2-1PGSTY.el10.noarch.rpm) |
-| `fsm_core_19` | `1.4.2` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 62.7 KiB | [fsm_core_19-1.4.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_19-1.4.2-1PGSTY.el10.noarch.rpm) |
-| `postgresql-19-fsm-core` | `1.4.2` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 55.1 KiB | [postgresql-19-fsm-core_1.4.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.2-1PGSTY~bookworm_all.deb) |
-| `postgresql-19-fsm-core` | `1.4.2` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 55.1 KiB | [postgresql-19-fsm-core_1.4.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.2-1PGSTY~bookworm_all.deb) |
-| `postgresql-19-fsm-core` | `1.4.2` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 55.1 KiB | [postgresql-19-fsm-core_1.4.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.2-1PGSTY~trixie_all.deb) |
-| `postgresql-19-fsm-core` | `1.4.2` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 55.1 KiB | [postgresql-19-fsm-core_1.4.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.2-1PGSTY~trixie_all.deb) |
-| `postgresql-19-fsm-core` | `1.4.2` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 56.4 KiB | [postgresql-19-fsm-core_1.4.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.2-1PGSTY~jammy_all.deb) |
-| `postgresql-19-fsm-core` | `1.4.2` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 56.4 KiB | [postgresql-19-fsm-core_1.4.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.2-1PGSTY~jammy_all.deb) |
-| `postgresql-19-fsm-core` | `1.4.2` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 56.3 KiB | [postgresql-19-fsm-core_1.4.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.2-1PGSTY~noble_all.deb) |
-| `postgresql-19-fsm-core` | `1.4.2` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 56.3 KiB | [postgresql-19-fsm-core_1.4.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.2-1PGSTY~noble_all.deb) |
-| `postgresql-19-fsm-core` | `1.4.2` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 56.3 KiB | [postgresql-19-fsm-core_1.4.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.2-1PGSTY~resolute_all.deb) |
-| `postgresql-19-fsm-core` | `1.4.2` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 56.3 KiB | [postgresql-19-fsm-core_1.4.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-19-fsm-core_1.4.2-1PGSTY~resolute_all.deb) |
+| `fsm_core_19` | `1.8.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 76.0 KiB | [fsm_core_19-1.8.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_19-1.8.0-1PGSTY.el9.noarch.rpm) |
+| `fsm_core_19` | `1.8.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 76.0 KiB | [fsm_core_19-1.8.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_19-1.8.0-1PGSTY.el9.noarch.rpm) |
+| `fsm_core_19` | `1.8.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 76.4 KiB | [fsm_core_19-1.8.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_19-1.8.0-1PGSTY.el10.noarch.rpm) |
+| `fsm_core_19` | `1.8.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 76.4 KiB | [fsm_core_19-1.8.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_19-1.8.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-19-fsm-core` | `1.8.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 68.9 KiB | [postgresql-19-fsm-core_1.8.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-19-fsm-core_1.8.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-fsm-core` | `1.8.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 68.9 KiB | [postgresql-19-fsm-core_1.8.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-19-fsm-core_1.8.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-19-fsm-core` | `1.8.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 68.9 KiB | [postgresql-19-fsm-core_1.8.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-19-fsm-core_1.8.0-1PGSTY~trixie_all.deb) |
+| `postgresql-19-fsm-core` | `1.8.0` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 68.9 KiB | [postgresql-19-fsm-core_1.8.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-19-fsm-core_1.8.0-1PGSTY~trixie_all.deb) |
+| `postgresql-19-fsm-core` | `1.8.0` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 70.5 KiB | [postgresql-19-fsm-core_1.8.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-19-fsm-core_1.8.0-1PGSTY~jammy_all.deb) |
+| `postgresql-19-fsm-core` | `1.8.0` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 70.5 KiB | [postgresql-19-fsm-core_1.8.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-19-fsm-core_1.8.0-1PGSTY~jammy_all.deb) |
+| `postgresql-19-fsm-core` | `1.8.0` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 70.3 KiB | [postgresql-19-fsm-core_1.8.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-19-fsm-core_1.8.0-1PGSTY~noble_all.deb) |
+| `postgresql-19-fsm-core` | `1.8.0` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 70.3 KiB | [postgresql-19-fsm-core_1.8.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-19-fsm-core_1.8.0-1PGSTY~noble_all.deb) |
+| `postgresql-19-fsm-core` | `1.8.0` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 70.3 KiB | [postgresql-19-fsm-core_1.8.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-19-fsm-core_1.8.0-1PGSTY~resolute_all.deb) |
+| `postgresql-19-fsm-core` | `1.8.0` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 70.3 KiB | [postgresql-19-fsm-core_1.8.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-19-fsm-core_1.8.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -95,20 +95,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `fsm_core_18` | `1.4.0` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 76.5 KiB | [fsm_core_18-1.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/fsm_core_18-1.4.0-1PGSTY.el8.noarch.rpm) |
 | `fsm_core_18` | `1.4.0` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 76.5 KiB | [fsm_core_18-1.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/fsm_core_18-1.4.0-1PGSTY.el8.noarch.rpm) |
-| `fsm_core_18` | `1.4.2` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 62.5 KiB | [fsm_core_18-1.4.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_18-1.4.2-1PGSTY.el9.noarch.rpm) |
-| `fsm_core_18` | `1.4.2` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 62.5 KiB | [fsm_core_18-1.4.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_18-1.4.2-1PGSTY.el9.noarch.rpm) |
-| `fsm_core_18` | `1.4.2` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 62.7 KiB | [fsm_core_18-1.4.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_18-1.4.2-1PGSTY.el10.noarch.rpm) |
-| `fsm_core_18` | `1.4.2` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 62.7 KiB | [fsm_core_18-1.4.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_18-1.4.2-1PGSTY.el10.noarch.rpm) |
-| `postgresql-18-fsm-core` | `1.4.2` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 55.1 KiB | [postgresql-18-fsm-core_1.4.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.2-1PGSTY~bookworm_all.deb) |
-| `postgresql-18-fsm-core` | `1.4.2` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 55.1 KiB | [postgresql-18-fsm-core_1.4.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.2-1PGSTY~bookworm_all.deb) |
-| `postgresql-18-fsm-core` | `1.4.2` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 55.1 KiB | [postgresql-18-fsm-core_1.4.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.2-1PGSTY~trixie_all.deb) |
-| `postgresql-18-fsm-core` | `1.4.2` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 55.1 KiB | [postgresql-18-fsm-core_1.4.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.2-1PGSTY~trixie_all.deb) |
-| `postgresql-18-fsm-core` | `1.4.2` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 56.4 KiB | [postgresql-18-fsm-core_1.4.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.2-1PGSTY~jammy_all.deb) |
-| `postgresql-18-fsm-core` | `1.4.2` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 56.4 KiB | [postgresql-18-fsm-core_1.4.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.2-1PGSTY~jammy_all.deb) |
-| `postgresql-18-fsm-core` | `1.4.2` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 56.3 KiB | [postgresql-18-fsm-core_1.4.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.2-1PGSTY~noble_all.deb) |
-| `postgresql-18-fsm-core` | `1.4.2` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 56.3 KiB | [postgresql-18-fsm-core_1.4.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.2-1PGSTY~noble_all.deb) |
-| `postgresql-18-fsm-core` | `1.4.2` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 56.3 KiB | [postgresql-18-fsm-core_1.4.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.2-1PGSTY~resolute_all.deb) |
-| `postgresql-18-fsm-core` | `1.4.2` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 56.3 KiB | [postgresql-18-fsm-core_1.4.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-18-fsm-core_1.4.2-1PGSTY~resolute_all.deb) |
+| `fsm_core_18` | `1.8.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 76.0 KiB | [fsm_core_18-1.8.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_18-1.8.0-1PGSTY.el9.noarch.rpm) |
+| `fsm_core_18` | `1.8.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 76.0 KiB | [fsm_core_18-1.8.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_18-1.8.0-1PGSTY.el9.noarch.rpm) |
+| `fsm_core_18` | `1.8.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 76.4 KiB | [fsm_core_18-1.8.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_18-1.8.0-1PGSTY.el10.noarch.rpm) |
+| `fsm_core_18` | `1.8.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 76.4 KiB | [fsm_core_18-1.8.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_18-1.8.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-18-fsm-core` | `1.8.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 68.9 KiB | [postgresql-18-fsm-core_1.8.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-18-fsm-core_1.8.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-fsm-core` | `1.8.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 68.9 KiB | [postgresql-18-fsm-core_1.8.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-18-fsm-core_1.8.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-18-fsm-core` | `1.8.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 68.9 KiB | [postgresql-18-fsm-core_1.8.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-18-fsm-core_1.8.0-1PGSTY~trixie_all.deb) |
+| `postgresql-18-fsm-core` | `1.8.0` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 68.9 KiB | [postgresql-18-fsm-core_1.8.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-18-fsm-core_1.8.0-1PGSTY~trixie_all.deb) |
+| `postgresql-18-fsm-core` | `1.8.0` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 70.5 KiB | [postgresql-18-fsm-core_1.8.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-18-fsm-core_1.8.0-1PGSTY~jammy_all.deb) |
+| `postgresql-18-fsm-core` | `1.8.0` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 70.5 KiB | [postgresql-18-fsm-core_1.8.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-18-fsm-core_1.8.0-1PGSTY~jammy_all.deb) |
+| `postgresql-18-fsm-core` | `1.8.0` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 70.3 KiB | [postgresql-18-fsm-core_1.8.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-18-fsm-core_1.8.0-1PGSTY~noble_all.deb) |
+| `postgresql-18-fsm-core` | `1.8.0` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 70.3 KiB | [postgresql-18-fsm-core_1.8.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-18-fsm-core_1.8.0-1PGSTY~noble_all.deb) |
+| `postgresql-18-fsm-core` | `1.8.0` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 70.3 KiB | [postgresql-18-fsm-core_1.8.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-18-fsm-core_1.8.0-1PGSTY~resolute_all.deb) |
+| `postgresql-18-fsm-core` | `1.8.0` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 70.3 KiB | [postgresql-18-fsm-core_1.8.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-18-fsm-core_1.8.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -118,20 +118,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `fsm_core_17` | `1.4.0` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 76.5 KiB | [fsm_core_17-1.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/fsm_core_17-1.4.0-1PGSTY.el8.noarch.rpm) |
 | `fsm_core_17` | `1.4.0` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 76.5 KiB | [fsm_core_17-1.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/fsm_core_17-1.4.0-1PGSTY.el8.noarch.rpm) |
-| `fsm_core_17` | `1.4.2` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 62.5 KiB | [fsm_core_17-1.4.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_17-1.4.2-1PGSTY.el9.noarch.rpm) |
-| `fsm_core_17` | `1.4.2` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 62.5 KiB | [fsm_core_17-1.4.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_17-1.4.2-1PGSTY.el9.noarch.rpm) |
-| `fsm_core_17` | `1.4.2` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 62.7 KiB | [fsm_core_17-1.4.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_17-1.4.2-1PGSTY.el10.noarch.rpm) |
-| `fsm_core_17` | `1.4.2` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 62.7 KiB | [fsm_core_17-1.4.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_17-1.4.2-1PGSTY.el10.noarch.rpm) |
-| `postgresql-17-fsm-core` | `1.4.2` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 55.1 KiB | [postgresql-17-fsm-core_1.4.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.2-1PGSTY~bookworm_all.deb) |
-| `postgresql-17-fsm-core` | `1.4.2` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 55.1 KiB | [postgresql-17-fsm-core_1.4.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.2-1PGSTY~bookworm_all.deb) |
-| `postgresql-17-fsm-core` | `1.4.2` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 55.1 KiB | [postgresql-17-fsm-core_1.4.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.2-1PGSTY~trixie_all.deb) |
-| `postgresql-17-fsm-core` | `1.4.2` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 55.1 KiB | [postgresql-17-fsm-core_1.4.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.2-1PGSTY~trixie_all.deb) |
-| `postgresql-17-fsm-core` | `1.4.2` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 56.4 KiB | [postgresql-17-fsm-core_1.4.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.2-1PGSTY~jammy_all.deb) |
-| `postgresql-17-fsm-core` | `1.4.2` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 56.4 KiB | [postgresql-17-fsm-core_1.4.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.2-1PGSTY~jammy_all.deb) |
-| `postgresql-17-fsm-core` | `1.4.2` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 56.3 KiB | [postgresql-17-fsm-core_1.4.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.2-1PGSTY~noble_all.deb) |
-| `postgresql-17-fsm-core` | `1.4.2` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 56.3 KiB | [postgresql-17-fsm-core_1.4.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.2-1PGSTY~noble_all.deb) |
-| `postgresql-17-fsm-core` | `1.4.2` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 56.4 KiB | [postgresql-17-fsm-core_1.4.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.2-1PGSTY~resolute_all.deb) |
-| `postgresql-17-fsm-core` | `1.4.2` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 56.4 KiB | [postgresql-17-fsm-core_1.4.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-17-fsm-core_1.4.2-1PGSTY~resolute_all.deb) |
+| `fsm_core_17` | `1.8.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 76.0 KiB | [fsm_core_17-1.8.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_17-1.8.0-1PGSTY.el9.noarch.rpm) |
+| `fsm_core_17` | `1.8.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 76.0 KiB | [fsm_core_17-1.8.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_17-1.8.0-1PGSTY.el9.noarch.rpm) |
+| `fsm_core_17` | `1.8.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 76.4 KiB | [fsm_core_17-1.8.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_17-1.8.0-1PGSTY.el10.noarch.rpm) |
+| `fsm_core_17` | `1.8.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 76.4 KiB | [fsm_core_17-1.8.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_17-1.8.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-17-fsm-core` | `1.8.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 68.9 KiB | [postgresql-17-fsm-core_1.8.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-17-fsm-core_1.8.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-fsm-core` | `1.8.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 68.9 KiB | [postgresql-17-fsm-core_1.8.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-17-fsm-core_1.8.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-17-fsm-core` | `1.8.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 68.9 KiB | [postgresql-17-fsm-core_1.8.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-17-fsm-core_1.8.0-1PGSTY~trixie_all.deb) |
+| `postgresql-17-fsm-core` | `1.8.0` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 68.9 KiB | [postgresql-17-fsm-core_1.8.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-17-fsm-core_1.8.0-1PGSTY~trixie_all.deb) |
+| `postgresql-17-fsm-core` | `1.8.0` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 70.5 KiB | [postgresql-17-fsm-core_1.8.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-17-fsm-core_1.8.0-1PGSTY~jammy_all.deb) |
+| `postgresql-17-fsm-core` | `1.8.0` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 70.5 KiB | [postgresql-17-fsm-core_1.8.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-17-fsm-core_1.8.0-1PGSTY~jammy_all.deb) |
+| `postgresql-17-fsm-core` | `1.8.0` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 70.3 KiB | [postgresql-17-fsm-core_1.8.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-17-fsm-core_1.8.0-1PGSTY~noble_all.deb) |
+| `postgresql-17-fsm-core` | `1.8.0` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 70.3 KiB | [postgresql-17-fsm-core_1.8.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-17-fsm-core_1.8.0-1PGSTY~noble_all.deb) |
+| `postgresql-17-fsm-core` | `1.8.0` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 70.3 KiB | [postgresql-17-fsm-core_1.8.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-17-fsm-core_1.8.0-1PGSTY~resolute_all.deb) |
+| `postgresql-17-fsm-core` | `1.8.0` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 70.3 KiB | [postgresql-17-fsm-core_1.8.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-17-fsm-core_1.8.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -141,20 +141,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `fsm_core_16` | `1.4.0` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 76.5 KiB | [fsm_core_16-1.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/fsm_core_16-1.4.0-1PGSTY.el8.noarch.rpm) |
 | `fsm_core_16` | `1.4.0` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 76.5 KiB | [fsm_core_16-1.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/fsm_core_16-1.4.0-1PGSTY.el8.noarch.rpm) |
-| `fsm_core_16` | `1.4.2` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 62.5 KiB | [fsm_core_16-1.4.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_16-1.4.2-1PGSTY.el9.noarch.rpm) |
-| `fsm_core_16` | `1.4.2` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 62.5 KiB | [fsm_core_16-1.4.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_16-1.4.2-1PGSTY.el9.noarch.rpm) |
-| `fsm_core_16` | `1.4.2` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 62.7 KiB | [fsm_core_16-1.4.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_16-1.4.2-1PGSTY.el10.noarch.rpm) |
-| `fsm_core_16` | `1.4.2` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 62.7 KiB | [fsm_core_16-1.4.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_16-1.4.2-1PGSTY.el10.noarch.rpm) |
-| `postgresql-16-fsm-core` | `1.4.2` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 55.1 KiB | [postgresql-16-fsm-core_1.4.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.2-1PGSTY~bookworm_all.deb) |
-| `postgresql-16-fsm-core` | `1.4.2` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 55.1 KiB | [postgresql-16-fsm-core_1.4.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.2-1PGSTY~bookworm_all.deb) |
-| `postgresql-16-fsm-core` | `1.4.2` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 55.1 KiB | [postgresql-16-fsm-core_1.4.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.2-1PGSTY~trixie_all.deb) |
-| `postgresql-16-fsm-core` | `1.4.2` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 55.1 KiB | [postgresql-16-fsm-core_1.4.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.2-1PGSTY~trixie_all.deb) |
-| `postgresql-16-fsm-core` | `1.4.2` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 56.4 KiB | [postgresql-16-fsm-core_1.4.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.2-1PGSTY~jammy_all.deb) |
-| `postgresql-16-fsm-core` | `1.4.2` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 56.4 KiB | [postgresql-16-fsm-core_1.4.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.2-1PGSTY~jammy_all.deb) |
-| `postgresql-16-fsm-core` | `1.4.2` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 56.4 KiB | [postgresql-16-fsm-core_1.4.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.2-1PGSTY~noble_all.deb) |
-| `postgresql-16-fsm-core` | `1.4.2` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 56.4 KiB | [postgresql-16-fsm-core_1.4.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.2-1PGSTY~noble_all.deb) |
-| `postgresql-16-fsm-core` | `1.4.2` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 56.3 KiB | [postgresql-16-fsm-core_1.4.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.2-1PGSTY~resolute_all.deb) |
-| `postgresql-16-fsm-core` | `1.4.2` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 56.3 KiB | [postgresql-16-fsm-core_1.4.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-16-fsm-core_1.4.2-1PGSTY~resolute_all.deb) |
+| `fsm_core_16` | `1.8.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 76.0 KiB | [fsm_core_16-1.8.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_16-1.8.0-1PGSTY.el9.noarch.rpm) |
+| `fsm_core_16` | `1.8.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 76.0 KiB | [fsm_core_16-1.8.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_16-1.8.0-1PGSTY.el9.noarch.rpm) |
+| `fsm_core_16` | `1.8.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 76.4 KiB | [fsm_core_16-1.8.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_16-1.8.0-1PGSTY.el10.noarch.rpm) |
+| `fsm_core_16` | `1.8.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 76.4 KiB | [fsm_core_16-1.8.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_16-1.8.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-16-fsm-core` | `1.8.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 68.9 KiB | [postgresql-16-fsm-core_1.8.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-16-fsm-core_1.8.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-fsm-core` | `1.8.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 68.9 KiB | [postgresql-16-fsm-core_1.8.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-16-fsm-core_1.8.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-16-fsm-core` | `1.8.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 68.9 KiB | [postgresql-16-fsm-core_1.8.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-16-fsm-core_1.8.0-1PGSTY~trixie_all.deb) |
+| `postgresql-16-fsm-core` | `1.8.0` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 68.9 KiB | [postgresql-16-fsm-core_1.8.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-16-fsm-core_1.8.0-1PGSTY~trixie_all.deb) |
+| `postgresql-16-fsm-core` | `1.8.0` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 70.5 KiB | [postgresql-16-fsm-core_1.8.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-16-fsm-core_1.8.0-1PGSTY~jammy_all.deb) |
+| `postgresql-16-fsm-core` | `1.8.0` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 70.5 KiB | [postgresql-16-fsm-core_1.8.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-16-fsm-core_1.8.0-1PGSTY~jammy_all.deb) |
+| `postgresql-16-fsm-core` | `1.8.0` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 70.3 KiB | [postgresql-16-fsm-core_1.8.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-16-fsm-core_1.8.0-1PGSTY~noble_all.deb) |
+| `postgresql-16-fsm-core` | `1.8.0` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 70.3 KiB | [postgresql-16-fsm-core_1.8.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-16-fsm-core_1.8.0-1PGSTY~noble_all.deb) |
+| `postgresql-16-fsm-core` | `1.8.0` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 70.3 KiB | [postgresql-16-fsm-core_1.8.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-16-fsm-core_1.8.0-1PGSTY~resolute_all.deb) |
+| `postgresql-16-fsm-core` | `1.8.0` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 70.3 KiB | [postgresql-16-fsm-core_1.8.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-16-fsm-core_1.8.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}
@@ -164,20 +164,20 @@ page_width: full
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
 | `fsm_core_15` | `1.4.0` | [el8.x86_64](/zh/os/el8.x86_64) | pigsty | 76.5 KiB | [fsm_core_15-1.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.x86_64/fsm_core_15-1.4.0-1PGSTY.el8.noarch.rpm) |
 | `fsm_core_15` | `1.4.0` | [el8.aarch64](/zh/os/el8.aarch64) | pigsty | 76.5 KiB | [fsm_core_15-1.4.0-1PGSTY.el8.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el8.aarch64/fsm_core_15-1.4.0-1PGSTY.el8.noarch.rpm) |
-| `fsm_core_15` | `1.4.2` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 62.5 KiB | [fsm_core_15-1.4.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_15-1.4.2-1PGSTY.el9.noarch.rpm) |
-| `fsm_core_15` | `1.4.2` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 62.5 KiB | [fsm_core_15-1.4.2-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_15-1.4.2-1PGSTY.el9.noarch.rpm) |
-| `fsm_core_15` | `1.4.2` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 62.7 KiB | [fsm_core_15-1.4.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_15-1.4.2-1PGSTY.el10.noarch.rpm) |
-| `fsm_core_15` | `1.4.2` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 62.7 KiB | [fsm_core_15-1.4.2-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_15-1.4.2-1PGSTY.el10.noarch.rpm) |
-| `postgresql-15-fsm-core` | `1.4.2` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 55.1 KiB | [postgresql-15-fsm-core_1.4.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.2-1PGSTY~bookworm_all.deb) |
-| `postgresql-15-fsm-core` | `1.4.2` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 55.1 KiB | [postgresql-15-fsm-core_1.4.2-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.2-1PGSTY~bookworm_all.deb) |
-| `postgresql-15-fsm-core` | `1.4.2` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 55.1 KiB | [postgresql-15-fsm-core_1.4.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.2-1PGSTY~trixie_all.deb) |
-| `postgresql-15-fsm-core` | `1.4.2` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 55.1 KiB | [postgresql-15-fsm-core_1.4.2-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.2-1PGSTY~trixie_all.deb) |
-| `postgresql-15-fsm-core` | `1.4.2` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 56.4 KiB | [postgresql-15-fsm-core_1.4.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.2-1PGSTY~jammy_all.deb) |
-| `postgresql-15-fsm-core` | `1.4.2` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 56.4 KiB | [postgresql-15-fsm-core_1.4.2-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.2-1PGSTY~jammy_all.deb) |
-| `postgresql-15-fsm-core` | `1.4.2` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 56.3 KiB | [postgresql-15-fsm-core_1.4.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.2-1PGSTY~noble_all.deb) |
-| `postgresql-15-fsm-core` | `1.4.2` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 56.3 KiB | [postgresql-15-fsm-core_1.4.2-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.2-1PGSTY~noble_all.deb) |
-| `postgresql-15-fsm-core` | `1.4.2` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 56.3 KiB | [postgresql-15-fsm-core_1.4.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.2-1PGSTY~resolute_all.deb) |
-| `postgresql-15-fsm-core` | `1.4.2` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 56.3 KiB | [postgresql-15-fsm-core_1.4.2-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-15-fsm-core_1.4.2-1PGSTY~resolute_all.deb) |
+| `fsm_core_15` | `1.8.0` | [el9.x86_64](/zh/os/el9.x86_64) | pigsty | 76.0 KiB | [fsm_core_15-1.8.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.x86_64/fsm_core_15-1.8.0-1PGSTY.el9.noarch.rpm) |
+| `fsm_core_15` | `1.8.0` | [el9.aarch64](/zh/os/el9.aarch64) | pigsty | 76.0 KiB | [fsm_core_15-1.8.0-1PGSTY.el9.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el9.aarch64/fsm_core_15-1.8.0-1PGSTY.el9.noarch.rpm) |
+| `fsm_core_15` | `1.8.0` | [el10.x86_64](/zh/os/el10.x86_64) | pigsty | 76.4 KiB | [fsm_core_15-1.8.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.x86_64/fsm_core_15-1.8.0-1PGSTY.el10.noarch.rpm) |
+| `fsm_core_15` | `1.8.0` | [el10.aarch64](/zh/os/el10.aarch64) | pigsty | 76.4 KiB | [fsm_core_15-1.8.0-1PGSTY.el10.noarch.rpm](https://repo.pigsty.cc/yum/pgsql/el10.aarch64/fsm_core_15-1.8.0-1PGSTY.el10.noarch.rpm) |
+| `postgresql-15-fsm-core` | `1.8.0` | [d12.x86_64](/zh/os/d12.x86_64) | pigsty | 68.9 KiB | [postgresql-15-fsm-core_1.8.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-15-fsm-core_1.8.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-15-fsm-core` | `1.8.0` | [d12.aarch64](/zh/os/d12.aarch64) | pigsty | 68.9 KiB | [postgresql-15-fsm-core_1.8.0-1PGSTY~bookworm_all.deb](https://repo.pigsty.cc/apt/pgsql/bookworm/pool/main/f/fsm-core/postgresql-15-fsm-core_1.8.0-1PGSTY~bookworm_all.deb) |
+| `postgresql-15-fsm-core` | `1.8.0` | [d13.x86_64](/zh/os/d13.x86_64) | pigsty | 68.9 KiB | [postgresql-15-fsm-core_1.8.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-15-fsm-core_1.8.0-1PGSTY~trixie_all.deb) |
+| `postgresql-15-fsm-core` | `1.8.0` | [d13.aarch64](/zh/os/d13.aarch64) | pigsty | 68.9 KiB | [postgresql-15-fsm-core_1.8.0-1PGSTY~trixie_all.deb](https://repo.pigsty.cc/apt/pgsql/trixie/pool/main/f/fsm-core/postgresql-15-fsm-core_1.8.0-1PGSTY~trixie_all.deb) |
+| `postgresql-15-fsm-core` | `1.8.0` | [u22.x86_64](/zh/os/u22.x86_64) | pigsty | 70.5 KiB | [postgresql-15-fsm-core_1.8.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-15-fsm-core_1.8.0-1PGSTY~jammy_all.deb) |
+| `postgresql-15-fsm-core` | `1.8.0` | [u22.aarch64](/zh/os/u22.aarch64) | pigsty | 70.5 KiB | [postgresql-15-fsm-core_1.8.0-1PGSTY~jammy_all.deb](https://repo.pigsty.cc/apt/pgsql/jammy/pool/main/f/fsm-core/postgresql-15-fsm-core_1.8.0-1PGSTY~jammy_all.deb) |
+| `postgresql-15-fsm-core` | `1.8.0` | [u24.x86_64](/zh/os/u24.x86_64) | pigsty | 70.3 KiB | [postgresql-15-fsm-core_1.8.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-15-fsm-core_1.8.0-1PGSTY~noble_all.deb) |
+| `postgresql-15-fsm-core` | `1.8.0` | [u24.aarch64](/zh/os/u24.aarch64) | pigsty | 70.3 KiB | [postgresql-15-fsm-core_1.8.0-1PGSTY~noble_all.deb](https://repo.pigsty.cc/apt/pgsql/noble/pool/main/f/fsm-core/postgresql-15-fsm-core_1.8.0-1PGSTY~noble_all.deb) |
+| `postgresql-15-fsm-core` | `1.8.0` | [u26.x86_64](/zh/os/u26.x86_64) | pigsty | 70.3 KiB | [postgresql-15-fsm-core_1.8.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-15-fsm-core_1.8.0-1PGSTY~resolute_all.deb) |
+| `postgresql-15-fsm-core` | `1.8.0` | [u26.aarch64](/zh/os/u26.aarch64) | pigsty | 70.3 KiB | [postgresql-15-fsm-core_1.8.0-1PGSTY~resolute_all.deb](https://repo.pigsty.cc/apt/pgsql/resolute/pool/main/f/fsm-core/postgresql-15-fsm-core_1.8.0-1PGSTY~resolute_all.deb) |
 {.downloads .wide .expand}
 
 {{< /tab >}}{{< /tabs >}}
@@ -185,8 +185,8 @@ page_width: full
 ## 源码
 
 {{< cards cols=3 >}}
-{{< card link="https://github.com/pgfsm/fsm/tree/fsm_core-v1.5.0/packages/database-src" title="上游仓库" icon="github" subtitle="github.com/pgfsm/fsm/tree/fsm_core-v1.5.0/packages/database-src" />}}
-{{< card link="https://repo.pigsty.cc/ext/src/fsm_core-1.4.2.tar.gz" title="源文件" icon="clipboard-list" subtitle="fsm_core-1.4.2.tar.gz" />}}
+{{< card link="https://github.com/pgfsm/fsm/tree/fsm_core-v1.8.0/packages/database-src" title="上游仓库" icon="github" subtitle="github.com/pgfsm/fsm/tree/fsm_core-v1.8.0/packages/database-src" />}}
+{{< card link="https://repo.pigsty.cc/ext/src/fsm_core-1.8.0.tar.gz" title="源文件" icon="clipboard-list" subtitle="fsm_core-1.8.0.tar.gz" />}}
 {{< /cards >}}
 
 
@@ -227,10 +227,9 @@ CREATE EXTENSION "fsm_core" CASCADE; -- requires ltree, pgmq, pg_cron
 
 来源：
 
-- [PGSTY 1.4.2 源码包](https://repo.pigsty.io/ext/src/fsm_core-1.4.2.tar.gz)
-- [fsm_core 1.5.0](https://github.com/pgfsm/fsm/releases/tag/fsm_core-v1.5.0)
-- [fsm_core-1.5.0.zip](https://github.com/pgfsm/fsm/releases/download/fsm_core-v1.5.0/fsm_core-1.5.0.zip)
-- [1.5.0 README](https://github.com/pgfsm/fsm/blob/fsm_core-v1.5.0/packages/database-src/README.md)
+- [fsm_core 1.8.0](https://github.com/pgfsm/fsm/releases/tag/fsm_core-v1.8.0)
+- [fsm_core-1.8.0.zip](https://github.com/pgfsm/fsm/releases/download/fsm_core-v1.8.0/fsm_core-1.8.0.zip)
+- [1.8.0 README](https://github.com/pgfsm/fsm/blob/fsm_core-v1.8.0/packages/database-src/README.md)
 - [fsm_core 1.4.2](https://github.com/pgfsm/fsm/releases/tag/fsm_core-v1.4.2)
 - [fsm_core-1.4.2.zip](https://github.com/pgfsm/fsm/releases/download/fsm_core-v1.4.2/fsm_core-1.4.2.zip)
 - [README.md](https://github.com/pgfsm/fsm/blob/fsm_core-v1.4.2/packages/database-src/README.md)
@@ -245,25 +244,26 @@ CREATE EXTENSION "fsm_core" CASCADE; -- requires ltree, pgmq, pg_cron
 - [README.md](https://github.com/pgfsm/fsm/blob/fsm_core-v1.4.0/packages/database-src/README.md)
 - [fsm_core-1.3.1.zip](https://github.com/pgfsm/fsm/releases/download/fsm_core-v1.3.1/fsm_core-1.3.1.zip)
 
-`fsm_core` 1.5.0 在 PostgreSQL 中保存有限状态机定义、实例、转换和事件历史。其 SQL 接口用于加载经过校验的 JSON、按名称和版本创建实例，并通过 `pgmq` 队列提交事件。
+`fsm_core` 1.8.0 在 PostgreSQL 中保存有限状态机定义、实例、转换和事件历史。其 SQL 接口用于加载经过校验的 JSON、按名称和版本创建实例，并通过 `pgmq` 队列提交事件。
 
-### 从 1.4.2 升级到 1.5.0
+在 1.8.0 中，停止事件会取消待调度任务，并将实例状态设为 `stopped`。
 
-2026 年 12 月 15 日，PGSTY 为 EL9/10、Debian 和 Ubuntu 上的 PostgreSQL 15–19 提供了 1.4.2 包。升级扩展前，请确认服务器能找到上游 1.5.0 的文件。
+### 从 1.4.2 升级到 1.8.0
+
+安装与 PostgreSQL 主版本匹配的软件包。先检查可用升级路径，升级后核对版本。
 
 ```sql
-SELECT version, installed
-FROM pg_available_extension_versions
-WHERE name = 'fsm_core' AND version = '1.5.0';
+SELECT path FROM pg_extension_update_paths('fsm_core')
+WHERE source = '1.4.2' AND target = '1.8.0';
+ALTER EXTENSION fsm_core UPDATE TO '1.8.0';
+SELECT fsm_core.version();
 ```
 
-1.5.0 会把已分配给注销或心跳超时工作进程的待执行任务退回 `pending` 状态。`fsm_core.schedule_next_pending` 会跳过当前无人处理或所有匹配进程都满载的任务，继续调度后续任务。
-
-先用 `SELECT fsm_core.version()` 确认当前版本为 1.4.2。由扩展管理的安装需先部署 1.5.0 文件，再执行 `ALTER EXTENSION fsm_core UPDATE TO '1.5.0'`。独立 SQL 安装请执行发行包中检查起始版本的 `fsm_core--1.4.2--1.5.0.sql`。升级后再次确认版本。
+软件包包含经过 1.5.0 和 1.6.0 的中间升级脚本。1.7.0 将活动实例的状态明确记为 `active`。请检查原先用 `NULL` 判断活动状态的客户端。
 
 ### 安装与配置
 
-本版本要求 PostgreSQL 15 及以上，发布测试覆盖 15–18。必需扩展为 `ltree` 1.2+、`pgmq` 1.4.4+ 和 `pg_cron` 1.5+。将 `pg_cron` 加入现有 `shared_preload_libraries`，修改预加载配置后重启 PostgreSQL，并安装到 `cron.database_name` 指定的数据库。
+扩展需要 PostgreSQL 15 或更高版本。PGSTY 在 PostgreSQL 15–19 上验证了软件包，依赖 `ltree` 1.2+、`pgmq` 1.4.4+ 和 `pg_cron` 1.5+。将 `pg_cron` 加入 `shared_preload_libraries`，配置有变更时重启 PostgreSQL，在 `cron.database_name` 指定的数据库中安装。
 
 安装匹配的扩展文件后，超级用户可以创建固定且不可迁移的 `fsm_core` 模式：
 
@@ -271,6 +271,8 @@ WHERE name = 'fsm_core' AND version = '1.5.0';
 CREATE EXTENSION fsm_core CASCADE;
 SELECT fsm_core.version();
 ```
+
+安装脚本会清空当前会话的 `search_path`。执行依赖未限定名称的应用查询前，请重新连接。
 
 安装会创建 `fsm_*` 角色及每五秒运行一次的 `fsm_schedule_all_pending` 调度任务。开放应用访问前，应检查角色成员关系、队列权限和调度器。`pg_jsonschema` 为可选依赖：如果它的校验函数存在于 `fsm_core` 中，加载器会报告模式问题，但不会仅凭该检查拒绝定义。
 
