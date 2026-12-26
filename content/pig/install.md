@@ -128,7 +128,7 @@ do not install Linux packages. PostgreSQL packages are installed on a
 
 ## Update {#update}
 
-On Linux, `pig update` downloads a standalone RPM or DEB from the mirror. APT and YUM indexes can lag behind. Read the [v{{< param pig_version >}} release notes](/release/pig/#v1141) before upgrading.
+On Linux, `pig update` downloads a standalone RPM or DEB from the mirror. APT and YUM indexes can lag behind. Read the [v{{< param pig_version >}} release notes](/release/pig/#v1150) before upgrading.
 
 On Linux hosts with an RPM or DEB installation, use the following command to match this manual. Add `-m` for the China mirror. Omit `-v {{< param pig_version >}}` to install the latest version on the selected mirror.
 

@@ -1,5 +1,5 @@
 ---
-title: "PIG v1.14.1 Documentation"
+title: "PIG v1.15.0 Documentation"
 description: Install PostgreSQL extensions by name and manage local instances, backups and Pigsty clusters
 icon: fa-solid fa-piggy-bank
 page_width: full
@@ -10,8 +10,8 @@ cascade:
   upstream_name: "PIG manual"
   upstream_copyright: "Ruohang Feng (Vonng) @ PGSTY"
   upstream_license: CC-BY-4.0
-  upstream_notice: https://github.com/pgsty/pig.pgsty.com/blob/83f41aca0b09a46a8f41f6c22763770d5165700d/LICENSE
-  upstream_ref: 83f41ac
+  upstream_notice: https://github.com/pgsty/pig.pgsty.com/blob/3a0292556a280ec523b47e0e3ab33a058ebcca4b/LICENSE
+  upstream_ref: 3a02925
   upstream_modified: true
 breadcrumb: false
 comments: false
@@ -20,7 +20,7 @@ weight: 100
 
 PIG resolves extension names such as `vector` and `postgis` to packages for your operating system, CPU architecture and PostgreSQL major. It uses `apt`, `dnf` or `yum` to install them. The same CLI manages local instances, backups, recovery and Pigsty deployments.
 
-This manual covers [PIG v{{< param pig_version >}}](/release/pig/#v1141) and PostgreSQL 15–19. Most package commands default to PostgreSQL 18 if you omit the version and there is no active installation. The [bundled catalog](/pig/cmd/ext/#catalog-count) has {{< param pig_catalog_count >}} entries. Check `pig version` and use the [archived manuals](https://pig.pgsty.com/docs/#historical-manuals) for older releases.
+This manual covers [PIG v{{< param pig_version >}}](/release/pig/#v1150) and PostgreSQL 15–19. On a fresh host, generic packages default to PG 19. EL 8 and Babelfish default to PG 18. See [version selection](/pig/cmd/ext/#select-a-postgresql-installation) for existing installations. The [bundled catalog](/pig/cmd/ext/#catalog-count) has {{< param pig_catalog_count >}} entries. Check `pig version` and use the [archived manuals](https://pig.pgsty.com/docs/#historical-manuals) for older releases.
 
 ## Start here {#start-here}
 

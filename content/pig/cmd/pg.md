@@ -519,6 +519,12 @@ pig pg tune -o json               # parameters under data.parameters
 | `--shmem-ratio` | `-R` | 0.25 | Share of memory for `shared_buffers`, from 0.1 to 0.4 |
 {.wide .expand}
 
+On Linux and macOS, PIG uses total host memory and the capacity of the filesystem containing the
+data directory. If memory detection fails, PIG warns and estimates 2 GiB per CPU, using `--cpu`
+when supplied. On shared hosts or in containers, set `--cpu`, `--mem`, and `--disk` to the resources
+available to PostgreSQL. Detected CPU and memory values can exceed container limits.
+Check the WAL sizes if PIG warns about disk capacity.
+
 | Profile | For | Character |
 |:---|:---|:---|
 | `oltp` | Transactional workloads | Balanced connections, cache, and parallelism |
@@ -527,8 +533,7 @@ pig pg tune -o json               # parameters under data.parameters
 | `crit` | Latency-sensitive systems | No parallel gather, steadier response times |
 {.wide .expand}
 
-PIG emits only the parameters that exist in the target PostgreSQL version, assuming PostgreSQL 18
-when it finds no installation. For example, `io_workers` appears only for PostgreSQL 18, because
+PIG emits only parameters available in the target version. When it finds no installation, it assumes PG 19 on most platforms and PG 18 on EL 8. For example, `io_workers` appears only for PostgreSQL 18, because
 PostgreSQL 19 sizes I/O workers dynamically.
 
 The text output includes a status line, so copy only the parameter lines into your configuration

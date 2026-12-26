@@ -77,7 +77,7 @@ pgBackRest、patronictl 等标准工具，并且熟悉 Pigsty 的约定：数据
 
 ## Linux 兼容性 {#linux-compatibility}
 
-PIG v{{< param pig_version >}} 支持 PostgreSQL 15 至 19。下表中的发行版均支持 x86_64 和 aarch64。PostgreSQL 14 至 18 的兼容性见 [v1.11 手册](https://pig.pgsty.com/v1.11/zh/intro/#linux-compatibility)。软件包操作通常选用当前活动的 PostgreSQL 安装，找不到时回退到 18。特定内核的默认值见[版本选择](/zh/pig/cmd/ext/#select-a-postgresql-installation)。
+PIG v{{< param pig_version >}} 支持 PostgreSQL 15 至 19。下表中的发行版均支持 x86_64 和 aarch64。PostgreSQL 14 至 18 的兼容性见 [v1.11 手册](https://pig.pgsty.com/v1.11/zh/intro/#linux-compatibility)。软件包操作通常选用当前活动的 PostgreSQL 安装，找不到时回退到 PG 19。EL 8 和 Babelfish 自动选择的大版本最高为 PG 18。特定内核的默认值见[版本选择](/zh/pig/cmd/ext/#select-a-postgresql-installation)。
 
 | OS 代码 | 发行版 | 版本 |
 |:---|:---|:---|

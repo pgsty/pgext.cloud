@@ -504,6 +504,11 @@ pig pg tune -o json               # 参数在 data.parameters 中
 | `--shmem-ratio` | `-R` | 0.25 | `shared_buffers` 占内存的比例，范围 0.1 到 0.4 |
 {.wide .expand}
 
+在 Linux 和 macOS 上，PIG 默认按整机内存和数据目录所在文件系统的总容量计算。探测不到内存时，
+PIG 会发出警告，按每核 2 GiB 估算。指定了 `--cpu` 时，估算采用该核数。在共享主机或容器中，
+用 `--cpu`、`--mem` 和 `--disk` 指定分给 PostgreSQL 的资源。自动探测到的核数和内存可能超过容器配额。
+看到磁盘容量警告时，请核对 WAL 大小。
+
 | 配置 | 适用场景 | 特点 |
 |:---|:---|:---|
 | `oltp` | 事务型负载 | 连接数、缓存与并行度均衡 |
@@ -512,7 +517,7 @@ pig pg tune -o json               # 参数在 data.parameters 中
 | `crit` | 延迟敏感的核心系统 | 不使用并行收集，响应时间更稳定 |
 {.wide .expand}
 
-PIG 只输出目标版本中存在的参数；找不到 PostgreSQL 安装时按 PostgreSQL 18 计算。例如
+PIG 只输出目标版本中存在的参数。找不到 PostgreSQL 安装时，EL 8 按 PG 18 计算，其他受支持平台按 PG 19 计算。例如
 `io_workers` 只在 PostgreSQL 18 下出现，因为 PostgreSQL 19 会动态调整 I/O 工作进程数量。
 
 文本输出里带有一行状态信息，请只把参数行复制到配置文件中，不要把整个输出重定向进去。脚本中

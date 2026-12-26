@@ -156,6 +156,9 @@ pig pgsql set-user alice -l pg-test -H . -i lab.yml
 两条拓扑删除命令均支持 `--keep-data`、`--keep-backup` 和 `--uninstall`。
 默认保留软件包，按清单策略处理数据和备份。`pg_reload=false` 时，分发完成后需自行加载。
 
+`del-cls` 或 `del-ins` 删除本地备份时，PIG 会检查 `<pg_fs_backup>/<pg_cluster>-<pg_version>` 是否已移除。
+优先使用清单中的 `pg_version`，省略时取所选项目 `pg_remove` 角色的默认值。若预检无法确定数字大版本，请在清单中指定 `pg_version` 后重试。`--keep-backup` 会保留备份并跳过这项检查。
+
 ### 业务声明 {#objects}
 
 只有 `add-user`、`add-db`、`del-user`、`del-db` 支持 `--no-apply`。
@@ -285,8 +288,10 @@ pig redis del-ins 10.10.10.12:6380 --keep-data -i lab.yml --plan
 
 ## 项目兼容性 {#compatibility}
 
-建议使用当前 [Pigsty v4.7.0 源码包](https://repo.pigsty.cc/src/pigsty-v4.7.0.tgz)或与之匹配的检出。
-本次验证的源码包 SHA-256 为 `a8440f3a1eef19d167fcd92d9717ecb7a234808d96dd121dbc365705391150ac`。
+新建项目时，用 [`pig sty init -v {{< param pigsty_version >}}`](/zh/pig/cmd/sty/#sty-init) 选择与 PIG 配套的 Pigsty 版本。
+
+如果仍使用 [Pigsty v4.7.0](https://repo.pigsty.cc/src/pigsty-v4.7.0.tgz)，请在执行模块命令前核对源码包。
+[v4.7.0 正式发布清单](https://github.com/pgsty/pigsty/releases/download/v4.7.0/SHA256SUMS) 中的源码包 SHA-256 为 `afee6726fc67b4e6bebce0af56e1f017b9868ca060468653ec1ce2b27fe00943`。
 可用 `shasum -a 256 pigsty-v4.7.0.tgz` 核对本地副本。
 
 较早的同名包缺少禁用 PgBouncer 时的判断和受保护的 Grafana 仪表盘任务。

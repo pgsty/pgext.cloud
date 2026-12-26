@@ -20,10 +20,11 @@ weight: 800
 
 ## PIG 版本
 
-最新稳定版本是 [v{{< param pig_version >}}](/zh/release/pig/#v1141)。
+最新稳定版本是 [v{{< param pig_version >}}](/zh/release/pig/#v1150)。
 
 |       版本        |     日期     | 摘要                                              |                                                     GitHub |
 |:---------------:|:----------:|-------------------------------------------------|-----------------------------------------------------------:|
+| [v1.15.0](/zh/release/pig/#v1150) | 2026-12-26 | 新装默认 PG 19，改进内核选版与硬件探测，适配 Pigsty 4.7.1，目录增至 638 条。 | [v1.15.0](https://github.com/pgsty/pig/releases/tag/v1.15.0) |
 | [v1.14.1](/zh/release/pig/#v1141) | 2026-12-16 | 恢复目标校验、清单键类型比较、部署预览，新增 `pg_pinecone`，共 637 条目录记录。 | [v1.14.1](https://github.com/pgsty/pig/releases/tag/v1.14.1) |
 | [v1.14.0](/zh/release/pig/#v1140) | 2026-12-14 | 新增五个 Pigsty 模块的 59 条命令，支持查看部署进度和核验服务，目录增至 636 条。 | [v1.14.0](https://github.com/pgsty/pig/releases/tag/v1.14.0) |
 | [v1.13.0](/zh/release/pig/#v1130) | 2026-12-11 | 支持 Mimus 19 软件包和实例，修复清单继承校验，本机 SSH 改用 P-384 密钥。 | [v1.13.0](https://github.com/pgsty/pig/releases/tag/v1.13.0) |

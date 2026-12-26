@@ -78,7 +78,7 @@ check its [output, preview, and confirmation options](/pig/cmd/#automation).
 
 ## Linux compatibility {#linux-compatibility}
 
-PIG v{{< param pig_version >}} supports PostgreSQL **15 to 19** on the platforms below, on **x86_64** and **aarch64**. For the PostgreSQL 14–18 matrix, see the [v1.11 manual](https://pig.pgsty.com/v1.11/intro/#linux-compatibility). Package operations normally use the active PostgreSQL installation and fall back to 18. See [version selection](/pig/cmd/ext/#select-a-postgresql-installation) for kernel-specific defaults.
+PIG v{{< param pig_version >}} supports PostgreSQL **15 to 19** on the platforms below, on **x86_64** and **aarch64**. For the PostgreSQL 14–18 matrix, see the [v1.11 manual](https://pig.pgsty.com/v1.11/intro/#linux-compatibility). Package operations normally use the active installation and fall back to PG 19. EL 8 and Babelfish cap implicit targets at PG 18. See [version selection](/pig/cmd/ext/#select-a-postgresql-installation) for kernel-specific defaults.
 
 | OS code | Distribution | Version |
 |:---|:---|:---|

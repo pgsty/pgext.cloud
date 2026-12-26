@@ -132,7 +132,7 @@ Linux 上用 `sha256sum`、macOS 上用 `shasum -a 256` 比对。
 
 ## 升级 {#update}
 
-在 Linux 上，`pig update` 从镜像下载独立的 RPM 或 DEB。APT 和 YUM 索引中的版本可能稍晚更新。升级前请查看 [v{{< param pig_version >}} 发布说明](/zh/release/pig/#v1141)。
+在 Linux 上，`pig update` 从镜像下载独立的 RPM 或 DEB。APT 和 YUM 索引中的版本可能稍晚更新。升级前请查看 [v{{< param pig_version >}} 发布说明](/zh/release/pig/#v1150)。
 
 通过 RPM 或 DEB 安装的 Linux 主机可用下面的命令升级到本手册对应的版本。加 `-m` 使用中国镜像，省略 `-v {{< param pig_version >}}` 则安装所选镜像上的最新版本。
 

@@ -1,5 +1,5 @@
 ---
-title: "PIG v1.14.1 文档"
+title: "PIG v1.15.0 文档"
 description: 按名称安装 PostgreSQL 扩展，管理本地实例、备份与 Pigsty 集群
 icon: fa-solid fa-piggy-bank
 page_width: full
@@ -10,8 +10,8 @@ cascade:
   upstream_name: "PIG 手册"
   upstream_copyright: "冯若航 (Vonng) @ PGSTY"
   upstream_license: CC-BY-4.0
-  upstream_notice: https://github.com/pgsty/pig.pgsty.com/blob/83f41aca0b09a46a8f41f6c22763770d5165700d/LICENSE
-  upstream_ref: 83f41ac
+  upstream_notice: https://github.com/pgsty/pig.pgsty.com/blob/3a0292556a280ec523b47e0e3ab33a058ebcca4b/LICENSE
+  upstream_ref: 3a02925
   upstream_modified: true
 breadcrumb: false
 comments: false
@@ -20,7 +20,7 @@ weight: 100
 
 PIG 按操作系统、CPU 架构和 PostgreSQL 大版本，将 `vector`、`postgis` 等扩展名转换为软件包名，再交给 `apt`、`dnf` 或 `yum` 安装。也可以用 PIG 在本机管理 PostgreSQL、备份与恢复数据，或在控制端运维 Pigsty 集群。
 
-本手册对应 [PIG v{{< param pig_version >}}](/zh/release/pig/#v1141)，支持 PostgreSQL 15–19。没有指定大版本、也未检测到活动安装时，常规包操作默认选择 PostgreSQL 18。[内嵌目录](/zh/pig/cmd/ext/#catalog-count)共 {{< param pig_catalog_count >}} 条记录。用 `pig version` 查看本机版本，旧版用法见[历史手册](https://pig.pgsty.com/zh/docs/#historical-manuals)。
+本手册对应 [PIG v{{< param pig_version >}}](/zh/release/pig/#v1150)，支持 PostgreSQL 15–19。新装主机上的通用软件包默认选择 PG 19。EL 8 和 Babelfish 默认选择 PG 18。已有安装时请参阅[版本选择](/zh/pig/cmd/ext/#select-a-postgresql-installation)。[内嵌目录](/zh/pig/cmd/ext/#catalog-count)共 {{< param pig_catalog_count >}} 条记录。用 `pig version` 查看本机版本，旧版用法见[历史手册](https://pig.pgsty.com/zh/docs/#historical-manuals)。
 
 <div id="从这里开始"></div>
 

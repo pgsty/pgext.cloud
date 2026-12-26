@@ -20,10 +20,11 @@ weight: 800
 
 ## PIG Releases
 
-The latest stable version is [v{{< param pig_version >}}](/release/pig/#v1141).
+The latest stable version is [v{{< param pig_version >}}](/release/pig/#v1150).
 
 |     Version     |    Date    | Summary                                                            |                           GitHub                           |
 |:---------------:|:----------:|--------------------------------------------------------------------|:----------------------------------------------------------:|
+| [v1.15.0](/release/pig/#v1150) | 2026-12-26 | PG 19 by default, kernel selection, hardware detection and Pigsty 4.7.1. 638 catalog entries. | [v1.15.0](https://github.com/pgsty/pig/releases/tag/v1.15.0) |
 | [v1.14.1](/release/pig/#v1141) | 2026-12-16 | Decimal transaction IDs, YAML key types, deployment previews and `pg_pinecone`. 637 catalog entries. | [v1.14.1](https://github.com/pgsty/pig/releases/tag/v1.14.1) |
 | [v1.14.0](/release/pig/#v1140) | 2026-12-14 | 59 commands for five Pigsty modules, deployment progress and service checks. 636 catalog entries. | [v1.14.0](https://github.com/pgsty/pig/releases/tag/v1.14.0) |
 | [v1.13.0](/release/pig/#v1130) | 2026-12-11 | Mimus 19 packages and instances, inherited host identities and P-384 keys for localhost SSH. | [v1.13.0](https://github.com/pgsty/pig/releases/tag/v1.13.0) |

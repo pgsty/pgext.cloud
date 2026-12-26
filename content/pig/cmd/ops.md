@@ -170,6 +170,9 @@ pig pgsql set-user alice -l pg-test -H . -i lab.yml
 Both topology removals accept `--keep-data`, `--keep-backup` and `--uninstall`.
 Packages stay by default. Inventory policies govern data and backup removal. With `pg_reload=false`, distribution leaves loading to the operator.
 
+When `del-cls` or `del-ins` removes local backups, PIG checks that `<pg_fs_backup>/<pg_cluster>-<pg_version>` is gone.
+It uses the inventory's `pg_version` or, if omitted, the selected project's `pg_remove` role default. If preflight cannot resolve a numeric major, set `pg_version` in the inventory before retrying. `--keep-backup` skips backup removal and this check.
+
 ### Business declarations {#objects}
 
 Only `add-user`, `add-db`, `del-user` and `del-db` accept `--no-apply`.
@@ -303,8 +306,10 @@ Retirement may leave per-instance configuration in `/etc/redis/`. Inspect it bef
 
 ## Project compatibility {#compatibility}
 
-Use the current [Pigsty v4.7.0 archive](https://repo.pigsty.io/src/pigsty-v4.7.0.tgz) or a matching checkout.
-The tested archive has SHA-256 `a8440f3a1eef19d167fcd92d9717ecb7a234808d96dd121dbc365705391150ac`.
+For a new project, use [`pig sty init -v {{< param pigsty_version >}}`](/pig/cmd/sty/#sty-init) to select the Pigsty version paired with PIG.
+
+If you use [Pigsty v4.7.0](https://repo.pigsty.io/src/pigsty-v4.7.0.tgz), verify the archive before running module commands.
+The [v4.7.0 release manifest](https://github.com/pgsty/pigsty/releases/download/v4.7.0/SHA256SUMS) lists the source archive SHA-256 as `afee6726fc67b4e6bebce0af56e1f017b9868ca060468653ec1ce2b27fe00943`.
 To check a local copy, run `shasum -a 256 pigsty-v4.7.0.tgz`.
 
 An earlier archive with the same name lacks the guard for disabled PgBouncer and the protected Grafana

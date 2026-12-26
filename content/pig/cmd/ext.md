@@ -83,7 +83,12 @@ Package operations use the PostgreSQL major to resolve package names. You can se
 | `-p, --path /usr/pgsql-18/bin/pg_config` | The installation that owns this `pg_config` |
 {.wide .expand}
 
-Use one or the other. `ext status` and `ext scan` need an installed PostgreSQL. `ext avail` can show the catalog matrix across majors. Package operations use the active `pg_config` when available and normally fall back to 18.
+Use one or the other. `ext status` and `ext scan` need an installed PostgreSQL. `ext avail` can show the catalog matrix across majors. Without an explicit target, PIG checks `pg_config` on `PATH`, the `/usr/pgsql` link and installed versions. On a fresh host, generic packages default to PG 19.
+
+- On EL 8, automatic selection stops at PG 18, even if PIG detects PG 19. An explicit `-v 19` stays at 19. PGDG packages for that major are unavailable on EL 8.
+- `babelfish`, `babelfishpg` and bundled extensions such as `babelfishpg_tsql` default to PG 18 on a fresh host. An existing PG 17 installation stays on 17. With PG 19 active, `pig install babelfish vector` selects 18 for both packages. Use `-v 19` or point `-p` at a PG 19 installation to select the alpha on a supported host.
+- If either limit would change the detected major, `ext update` and `ext rm` stop before calling the package manager. Specify the intended installation with `-v` or `-p`.
+
 After installing PG 19, use `pig ext add vector -v 19` until its `pg_config` is on `PATH`. To make PG 19 active for subsequent commands, follow [ext link](#ext-link).
 
 A request containing `pgtde` or `pg_tde` selects one major for all unversioned operands. An explicit `-v` or `-p` takes precedence over the active installation. With neither, PGTDE defaults to 19 on EL 9/10, Debian 12/13 and Ubuntu 22.04/24.04/26.04, and to 18 on EL 8. Both majors are available on the listed PG 19 platforms. Debian 11 has no PGTDE package in this catalog. Pass `-v` in scripts to fix the target.
@@ -119,7 +124,7 @@ other databases), and `etl` (replication and ETL).
 PIG reads the catalog on demand. Commands such as `pig inv desc` and `pig sty template` can start without parsing the bundled CSV.
 Extension commands still load the selected catalog after reading configuration and use the embedded copy when the local cache is missing or invalid.
 
-The [catalog bundled with PIG v{{< param pig_version >}}](https://github.com/pgsty/pig/blob/v{{< param pig_version >}}/cli/ext/assets/extension.csv) has {{< param pig_catalog_count >}} entries. Of these, 563 list PostgreSQL 19 support. They map to 529 distinct package names including PostgreSQL contrib modules. `pig ext avail` covers 466 non-contrib package families.
+The [catalog bundled with PIG v{{< param pig_version >}}](https://github.com/pgsty/pig/blob/v{{< param pig_version >}}/cli/ext/assets/extension.csv) has {{< param pig_catalog_count >}} entries. Of these, 565 list PostgreSQL 19 support. They map to 530 distinct package names including PostgreSQL contrib modules. `pig ext avail` covers 467 non-contrib package families.
 
 The [entry count](https://pig.pgsty.com/design/catalog-entry-count/) includes packaged SQL utilities such as `pg_relation_sql`. A package may provide several extensions, and some entries need no `CREATE EXTENSION`. Check the [availability matrix](/os/matrix/) for your target platform and PostgreSQL major. For example, [`pg_pinecone`](/e/pg_pinecone/) 0.15.0 depends on `vector` and supports PostgreSQL 17–19 where packages are available.
 
@@ -160,7 +165,7 @@ pig ext avail                    # all extensions for this OS and arch
 The matrix covers EL 8/9/10, Debian 12/13, and Ubuntu 22.04/24.04/26.04 on x86_64 and aarch64, for
 PostgreSQL 15–19. In a single-extension matrix, `n/a` marks an unsupported combination and an empty cell means that no package is available. On EL 8 the global table includes a PG 19 column when the catalog lists IvorySQL 19 for the selected architecture. IvorySQL 6.0 provides PG 19 on both EL 8 architectures. PGDG packages on EL 8 stop at PG 18.
 
-When upgrading from v1.11.0, PG 14 leaves the embedded matrix and PG 19 enters the stable window. The general default remains PG 18 when there is no explicit target or active installation. PG 20 is an opt-in testing target.
+When upgrading from v1.11.0, PG 14 leaves the embedded matrix and PG 19 enters the stable window. PG 20 is an opt-in testing target.
 
 `clickhouse` is a native package name. With `pig install clickhouse`, the host package manager looks it up in the enabled repositories.
 
@@ -213,14 +218,18 @@ need; `pgsql-…` with `-v 18` means the same as `pg18-…`.
 | `pgsql-common` | Patroni, pgBouncer, pgBackRest, pg_exporter, pgbackrest_exporter, vip-manager | The HA and backup stack |
 {.wide .expand}
 
-A numbered alias always uses its own major: `pg18-server -v 17` still selects PostgreSQL 18.
+A numbered PostgreSQL alias selects only its own major. For example, `pig install pg18 vector` selects PostgreSQL 18 for the server. On a fresh Debian 13 host, `vector` still targets PG 19. Use `pig install pg18 vector -v 18` to install both for PG 18.
+
+On a fresh host, `agensgraph` (`agens`) and `orioledb` (`orioledb-server`) select PG 18. `polardb` (`polar`) selects PG 17. If the detected or requested major exceeds the kernel’s limit, PIG stops before calling the package manager. Select a supported version with `-v` or `-p`.
 
 PostgreSQL forks have their own aliases, such as `orioledb-server`, `pgedge`, `ivorysql`,
 `babelfish`, `polardb`, and `percona-core`. `openhalo` installs OpenHalo, which is built on
 PostgreSQL 19 only: an explicit `-v` must be `19`, and packages exist for EL 9/10, Debian 12/13, and
 Ubuntu 22.04/24.04/26.04. Select the installed kernel with `-p /usr/halo-19/bin/pg_config`.
 
-Use `pig install ivorysql18` for the PG 18 kernel and its separate contrib package. Use `pig install ivorysql19` for IvorySQL 6.0, including on EL 8. The PG 19 kernel package includes contrib. The unnumbered alias `ivorysql` selects the same bundles with `-v 18` or `-v 19`.
+`pig install ivorysql -v 19` installs `ivorysql-19` and `ivorysql-19-contrib` except on EL 8, where it installs only `ivorysql-19`. On EL 8, `pig install ivorysql` defaults to PG 18 on a fresh host. Use `-v 18` for the PG 18 kernel and contrib on all supported platforms. PG 15–17 select only the kernel.
+
+Replace `ivorysql18`, `ivorysql5` or `ivorysql-5` with `ivorysql -v 18`, and `ivorysql19` with `ivorysql -v 19`. Replace `openhalo19` or `openhalo-19` with `openhalo`. PIG rejects these retired aliases before any package action. `pig install -n` passes native names through unchanged.
 
 `node` installs Pigsty's default node packages. To populate an offline repository, use groups such as `pig ext import pgsql-utility infra-package infra-addons extra-modules`. The node download groups are `node-package1`, `node-package2`, and `node-package3`. EL 7 uses the first two.
 
@@ -250,7 +259,7 @@ When every operand targets Mimus or OpenHalo on PG 19, `ext add`, `rm`, `update`
 A category alias selects packages in that category for the target PostgreSQL major, OS, and
 architecture. It skips unavailable packages, packages marked `hide`, and contrib modules provided
 by the server. To install an optional package such as `pgrouting`, request it by name.
-For an explicit contrib module name on PG 15–19, PIG checks the majors declared by its catalog entry. For example, `pg_plan_advice` requires PG 19.
+For a named extension on PG 15–19, PIG checks the majors its catalog entry declares for RPM or DEB, when present. Apache AGE supports PG 17 and 18 in this catalog. The contrib module `pg_plan_advice` requires PG 19.
 
 After a catalog refresh, run `--plan` again to see the packages in the updated category.
 
@@ -285,11 +294,13 @@ pig ext rm pg18-contrib --plan   # remove the whole contrib bundle (EL only)
 
 The `pgtde` group installs or imports `pgtde-N` and `pgtde-N-contrib`. The extension name `pg_tde` selects only the kernel package. To remove the group, preview `pig ext rm pgtde -v 19 --plan` (or use `-v 18`). A removal request containing `pg_tde` is blocked.
 
+PIG checks a bundled extension's owning package even if that extension has no build for the selected major. For example, `pig ext rm ivorysql_ora ivorysql -v 15 --plan` exits 2 with no actions. Reversing the order, substituting `vector` for `ivorysql` or adding `-y` leaves the entire request blocked.
+
 For a legacy `openhalodb-14` installation, preview removal of that exact package with the native package manager and check its dependent packages. The current OpenHalo aliases target PG 19.
 
 For Mimus, use `pig ext rm mimus -v 19 --plan` to preview removal of the kernel and contrib. Naming either physical package directly triggers removal protection. `pig ext rm mimus-extra --plan` selects the extension packages.
 
-OpenHalo accepts the physical name `openhalodb-19` for installation and import. Removing its kernel requires `openhalo`, `openhalodb`, `openhalo19` or `openhalo-19`. Including `openhalodb-19` or `aux_mysql` blocks the whole removal, even with `--yes`.
+OpenHalo accepts the physical name `openhalodb-19` for installation and import. Removing its kernel requires `openhalo` or `openhalodb`. Including `openhalodb-19` or `aux_mysql` blocks the whole removal, even with `--yes`.
 
 The plan records the selected PostgreSQL major as `-v N`, including when you selected the
 installation by its `pg_config` path. Requests containing OpenHalo record `-v 19` whenever PG 19
@@ -419,16 +430,15 @@ Load the profile in your current shell:
 
 ### ext reload {#ext-reload}
 
-Download the latest extension catalog from repo.pigsty.io, falling back to repo.pigsty.cc, into
-`~/.pig/extension.csv`.
+PIG requests the catalog from repo.pigsty.io and repo.pigsty.cc in parallel. The first response that passes validation replaces `~/.pig/extension.csv`. A response with only a CSV header fails validation. If neither mirror qualifies, the command fails and leaves the existing file intact.
 
 ```bash
 pig ext reload
 ```
 
-PIG uses its embedded catalog in place of an unmodified v1.11.0 default cache so PG 19 aliases resolve after an upgrade. A customized cache takes precedence. Back it up before running `pig ext reload` as the account that uses it. Delete the file to
-go back to the catalog shipped with your PIG version. Reloading changes metadata only; installed
-packages are untouched.
+PIG recognizes unmodified official snapshots from v1.11.0 through v1.14.1 by SHA-256. It skips those snapshots when reading the default cache or validating a mirror response. If the default cache is stale, PIG reads its embedded catalog without rewriting the file.
+
+A customized cache still takes precedence. Back it up before running `pig ext reload` as the account that uses it. A successful reload replaces local edits. Delete the file to return to the embedded catalog. Reloading leaves installed packages unchanged.
 
 When upgrading from an older PIG release, PIG recognizes cached `pg_tde` entries that point to Percona system packages or the old PG 18 source bundle. It uses the bundled PGTDE metadata when loading those entries.
 
