@@ -8,6 +8,15 @@ weight: 400
 
 各公共镜像的同步时间可能不同。升级前，请在已配置的 APT 或 YUM 仓库中确认可用版本。
 
+## 2026-12-26 {.update date="2026-12-26"}
+
+中国和全球镜像的 APT、YUM 仓库均已提供 PIG 1.15.0，覆盖 x86_64 和 ARM64。
+
+| 名称 | 旧版本 | 新版本 | 备注 |
+| :--- | :---: | :---: | :--- |
+| [pig](https://github.com/pgsty/pig/releases/tag/v1.15.0) | 1.14.1 | 1.15.0 | [PIG 1.15.0](https://pig.pgsty.com/zh/release/pig-1.15.0/) 新主机默认选 PG 19，EL 8 和 Babelfish 自动选择最高为 PG 18。指定 `-v 18` 可安装 PG 18。 |
+{.wide .expand}
+
 ## 2026-12-25 {.update date="2026-12-25"}
 
 本地 APT 和 YUM 仓库已收录本批 43 份配方生成的 45 个软件包，以及 12 月 16 日构建的 `etcd` 3.7.5、`pgext` 1.11.2 和 `pig` 1.14.1。共 48 个软件包，覆盖 x86_64 和 ARM64，均待公开发布。`grafana-plugins` 为架构无关包。

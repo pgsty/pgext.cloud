@@ -137,7 +137,7 @@ sudo pig update -v {{< param pig_version >}}
 pig version
 ```
 
-If you installed from an archive, or on macOS, download the new archive and replace the binary.
+On macOS or for an archive installation, download the [release archive](#download-release-artifacts) for your architecture, verify its SHA-256 checksum, replace `pig` and run `pig version`. On macOS, `pig update` in v1.15.0 suggests a `/get` script that downloads Pigsty source and does not upgrade PIG.
 
 Updating PIG leaves customized catalogs in place. When upgrading from v1.11.0, [update the binary first](/release/pig/#v1120-upgrade), then migrate repository definitions and cached catalogs.
 
