@@ -141,7 +141,7 @@ sudo pig update -v {{< param pig_version >}}
 pig version
 ```
 
-用压缩包安装的，或在 macOS 上，下载新版压缩包替换可执行文件即可。
+在 macOS 上或通过压缩包安装时，请下载对应架构的 [新版压缩包](#download-release-artifacts)，核对 SHA-256 后替换 `pig`，再运行 `pig version`。PIG v1.15.0 在 macOS 上执行 `pig update` 时提示的 `/get` 脚本用于下载 Pigsty 源码，不能用来升级 PIG。
 
 升级 PIG 不会替换定制的扩展目录。从 v1.11.0 升级时，先按[迁移说明](/zh/release/pig/#v1120-upgrade)更新程序，再处理仓库和目录缓存。
 

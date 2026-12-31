@@ -8,6 +8,15 @@ See the [INFRA repository guide](/repo/infra/) for setup and usage.
 
 Public mirrors can receive these builds at different times. Check the version in your configured APT or YUM repository before upgrading.
 
+## 2026-12-26 {.update date="2026-12-26"}
+
+Both the China and global APT and YUM mirrors carry PIG 1.15.0 for x86_64 and ARM64.
+
+| Name | Old | New | Comment |
+| :--- | :---: | :---: | :--- |
+| [pig](https://github.com/pgsty/pig/releases/tag/v1.15.0) | 1.14.1 | 1.15.0 | [PIG 1.15.0](https://pig.pgsty.com/release/pig-1.15.0/) defaults to PG 19 on fresh hosts. EL 8 and Babelfish cap automatic selection at PG 18. Use `-v 18` for PG 18. |
+{.wide .expand}
+
 ## 2026-12-25 {.update date="2026-12-25"}
 
 The local APT and YUM repositories now include the 45 packages from this batch and three December 16 builds (`etcd` 3.7.5, `pgext` 1.11.2 and `pig` 1.14.1). All 48 packages await publication for x86_64 and ARM64. The `grafana-plugins` package is architecture-independent.
