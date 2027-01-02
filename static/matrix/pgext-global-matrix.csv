@@ -466,3 +466,4 @@ mimeo,mimeo,https://doc.pgext.cloud/e/mimeo,G,G,G,G,.,G,G,G,G,.,G,G,G,G,G,G,G,G,
 repmgr,repmgr,https://doc.pgext.cloud/e/repmgr,B,B,B,B,.,B,B,B,B,.,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B,B
 pg_fact_loader,pg_fact_loader,https://doc.pgext.cloud/e/pg_fact_loader,B,B,B,B,.,B,B,B,B,.,B,B,B,B,G,B,B,B,B,G,B,B,B,B,G,B,B,B,B,G,B,B,B,G,G,B,B,B,G,G,B,B,B,G,G,B,B,B,G,G,B,B,B,G,G,B,B,B,G,G,B,B,B,G,G,B,B,B,G,G,G,G,G,G,G,G,G,G,G,G
 pg_bulkload,pg_bulkload,https://doc.pgext.cloud/e/pg_bulkload,B,B,B,B,.,B,B,B,B,.,B,B,B,B,.,B,B,B,B,.,B,B,B,B,.,B,B,B,B,.,G,G,G,G,.,G,G,G,G,.,G,G,G,G,.,G,G,G,G,.,G,G,G,G,.,G,G,G,G,.,G,G,G,G,.,G,G,G,G,.,G,G,G,G,.,G,G,G,G,.
+pg_ladybug,pg_ladybug,https://doc.pgext.cloud/e/pg_ladybug,.,.,.,.,.,.,.,.,.,.,.,.,G,G,.,.,.,G,G,.,.,.,G,G,.,.,.,G,G,.,.,.,G,G,.,.,.,G,G,.,.,.,G,G,.,.,.,G,G,.,.,.,G,G,.,.,.,G,G,.,.,.,G,G,.,.,.,G,G,.,.,.,G,G,.,.,.,G,G,.
