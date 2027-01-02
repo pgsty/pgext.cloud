@@ -8,18 +8,54 @@ See the [INFRA repository guide](/repo/infra/) for setup and usage.
 
 Public mirrors can receive these builds at different times. Check the version in your configured APT or YUM repository before upgrading.
 
-## 2026-12-26 {.update date="2026-12-26"}
+## 2026-12-31 {.update date="2026-12-31"}
 
-Both the China and global APT and YUM mirrors carry PIG 1.15.0 for x86_64 and ARM64.
+The local APT and YUM repositories now include all 13 packages for x86_64 and ARM64. These updates are pending publication on the public mirrors.
 
 | Name | Old | New | Comment |
 | :--- | :---: | :---: | :--- |
+| [bifrost-http](https://github.com/maximhq/bifrost/releases/tag/transports/v2.10.0) | 2.9.2 | 2.10.0 | Startup adds two columns to `config_client`. Upgrade all nodes before adjusting review thresholds. |
+| [cli-proxy-api](https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.41) | 8.1.38 | 8.1.41 |  |
+| [dblab](https://github.com/danvergara/dblab/releases/tag/v0.57.0) | 0.55.3 | 0.57.0 |  |
+| [doggo](https://github.com/mr-karan/doggo/releases/tag/v1.5.1) | 1.5.0 | 1.5.1 |  |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.173.2) | 0.173.1 | 0.173.2 |  |
+| [magpie-cli](https://github.com/yetone/magpie-releases/releases/tag/v0.1.8103) | 0.1.6651 | 0.1.8103 | Fixes memory exhaustion when reading web pages. |
+| [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.6.0) | 3.5.2 | 3.6.0 | Tracing now uses OpenTelemetry over OTLP gRPC. Review startup flags. |
+| [opencode](https://github.com/anomalyco/opencode/releases/tag/v2.7.0) | 2.6.7 | 2.7.0 |  |
+| [opentofu](https://github.com/opentofu/opentofu/releases/tag/v1.13.14) | 1.13.13 | 1.13.14 | Fixes [local file disclosure](https://github.com/opentofu/opentofu/security/advisories/GHSA-9jm2-7fph-28cr) during third-party module installation. |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.328) | 1.4.323 | 1.4.328 |  |
+| [pgschema](https://github.com/pgplex/pgschema/releases/tag/v2.1.0) | 2.0.2 | 2.1.0 | Adds PostgreSQL 19 support and drops PostgreSQL 14. |
+| [redis-exporter](https://github.com/oliver006/redis_exporter/releases/tag/v1.101.1) | 1.100.0 | 1.101.1 |  |
+| [sub2api](https://github.com/Wei-Shaw/sub2api/releases/tag/v0.2.33) | 0.2.32 | 0.2.33 | Review the updated account suspension rules and optional per-query billing for Gemini web searches. |
+{.wide .expand}
+
+## 2026-12-26 {.update date="2026-12-26"}
+
+Both the China and global APT and YUM mirrors now carry all 16 packages for x86_64 and ARM64.
+
+| Name | Old | New | Comment |
+| :--- | :---: | :---: | :--- |
+| [barn](https://github.com/pgsty/barn/releases/tag/v1.8.0) | 1.7.0 | 1.8.0 | Before downgrading, restore the original VM aliases, record excluded nodes and pause automatic clock sync. On 1.7.0, restore exclusions and the prior sync settings. |
+| [cli-proxy-api](https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.38) | 8.1.37 | 8.1.38 |  |
+| [kes](https://github.com/pgsty/kes/releases/tag/RELEASE.2026-12-26T00-00-00Z) | 20261216000000.0.0 | 20261226000000.0.0 |  |
+| [mcli](https://github.com/pgsty/mc/releases/tag/RELEASE.2026-12-26T00-00-00Z) | 20261216000000.0.0 | 20261226000000.0.0 | Use `mcli cp -a` to preserve object tags across aliases. |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.323) | 1.4.322 | 1.4.323 |  |
+| [packslip](https://github.com/jdx/packslip/releases/tag/v1.13.0) | 1.12.2 | 1.13.0 |  |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.12.0) | 1.11.2 | 1.12.0 | Back up standalone 1.11.2 catalogs. Follow the [1.11.3 migration](https://github.com/pgsty/pgext/releases/tag/v1.11.3#refresh-a-standalone-catalog), run `pgext schema` and rebuild the matrix after import. |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.12.0) | 1.11.0 | 1.12.0 |  |
 | [pig](https://github.com/pgsty/pig/releases/tag/v1.15.0) | 1.14.1 | 1.15.0 | [PIG 1.15.0](https://pig.pgsty.com/release/pig-1.15.0/) defaults to PG 19 on fresh hosts. EL 8 and Babelfish cap automatic selection at PG 18. Use `-v 18` for PG 18. |
+| [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v18.0) | 16.8 | 18.0 | Requires PG 15+. Enable `planned` and `estimated` in `db-count-allowed` if needed and migrate legacy JWT role selectors. |
+| [silo](https://github.com/pgsty/silo/releases/tag/RELEASE.2026-12-26T00-00-00Z) | 20261216000000.0.0 | 20261226000000.0.0 | Restart all nodes together. [Defer upgrades](https://github.com/pgsty/silo/issues/217) if you purge delete markers by version across replicas. |
+| [silo-console](https://github.com/pgsty/silo-console/releases/tag/v2.8.8) | 2.8.5 | 2.8.8 |  |
+| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18) | 0.1.17 | 0.1.18 |  |
+| [victoria-logs](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.57.0) | 1.56.0 | 1.57.0 | Upgrade every cluster component to 1.56.0 first and allow `/internal/rpc/*` through proxies. |
+| [vlagent](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.57.0) | 1.56.0 | 1.57.0 |  |
+| [vlogscli](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.57.0) | 1.56.0 | 1.57.0 |  |
 {.wide .expand}
 
 ## 2026-12-25 {.update date="2026-12-25"}
 
-The local APT and YUM repositories now include the 45 packages from this batch and three December 16 builds (`etcd` 3.7.5, `pgext` 1.11.2 and `pig` 1.14.1). All 48 packages await publication for x86_64 and ARM64. The `grafana-plugins` package is architecture-independent.
+Both the China and global APT and YUM mirrors now carry all 45 packages and the December 16 builds of `etcd` 3.7.5, `pgext` 1.11.2 and `pig` 1.14.1 for x86_64 and ARM64. The `grafana-plugins` package is architecture-independent.
 
 | Name | Old | New | Comment |
 | :--- | :---: | :---: | :--- |

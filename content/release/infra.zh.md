@@ -8,18 +8,54 @@ weight: 400
 
 各公共镜像的同步时间可能不同。升级前，请在已配置的 APT 或 YUM 仓库中确认可用版本。
 
-## 2026-12-26 {.update date="2026-12-26"}
+## 2026-12-31 {.update date="2026-12-31"}
 
-中国和全球镜像的 APT、YUM 仓库均已提供 PIG 1.15.0，覆盖 x86_64 和 ARM64。
+本地 APT 和 YUM 仓库已收录本批 13 个软件包，覆盖 x86_64 和 ARM64。公共镜像尚未发布这批更新。
 
 | 名称 | 旧版本 | 新版本 | 备注 |
 | :--- | :---: | :---: | :--- |
+| [bifrost-http](https://github.com/maximhq/bifrost/releases/tag/transports/v2.10.0) | 2.9.2 | 2.10.0 | 首次启动会在 `config_client` 表新增两列，全部节点升级后再调整审核阈值 |
+| [cli-proxy-api](https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.41) | 8.1.38 | 8.1.41 |  |
+| [dblab](https://github.com/danvergara/dblab/releases/tag/v0.57.0) | 0.55.3 | 0.57.0 |  |
+| [doggo](https://github.com/mr-karan/doggo/releases/tag/v1.5.1) | 1.5.0 | 1.5.1 |  |
+| [hugo](https://github.com/gohugoio/hugo/releases/tag/v0.173.2) | 0.173.1 | 0.173.2 |  |
+| [magpie-cli](https://github.com/yetone/magpie-releases/releases/tag/v0.1.8103) | 0.1.6651 | 0.1.8103 | 修复读取网页时可能耗尽内存的问题 |
+| [mtail](https://github.com/jaqx0r/mtail/releases/tag/v3.6.0) | 3.5.2 | 3.6.0 | 追踪改用 OpenTelemetry OTLP gRPC，请检查启动参数 |
+| [opencode](https://github.com/anomalyco/opencode/releases/tag/v2.7.0) | 2.6.7 | 2.7.0 |  |
+| [opentofu](https://github.com/opentofu/opentofu/releases/tag/v1.13.14) | 1.13.13 | 1.13.14 | 修复安装第三方模块时可能泄露本地文件的 [安全漏洞](https://github.com/opentofu/opentofu/security/advisories/GHSA-9jm2-7fph-28cr) |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.328) | 1.4.323 | 1.4.328 |  |
+| [pgschema](https://github.com/pgplex/pgschema/releases/tag/v2.1.0) | 2.0.2 | 2.1.0 | 新增 PostgreSQL 19 支持，停止支持 PostgreSQL 14 |
+| [redis-exporter](https://github.com/oliver006/redis_exporter/releases/tag/v1.101.1) | 1.100.0 | 1.101.1 |  |
+| [sub2api](https://github.com/Wei-Shaw/sub2api/releases/tag/v0.2.33) | 0.2.32 | 0.2.33 | 自动封号计次规则有变，Gemini 原生联网搜索可按次计费 |
+{.wide .expand}
+
+## 2026-12-26 {.update date="2026-12-26"}
+
+中国和全球 APT、YUM 镜像均已发布本批 16 个软件包，覆盖 x86_64 和 ARM64。
+
+| 名称 | 旧版本 | 新版本 | 备注 |
+| :--- | :---: | :---: | :--- |
+| [barn](https://github.com/pgsty/barn/releases/tag/v1.8.0) | 1.7.0 | 1.8.0 | 降级前恢复原 VM 别名，记下排除的节点并暂停自动校时。降至 1.7.0 后重新设置排除项，按原设置恢复校时 |
+| [cli-proxy-api](https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.38) | 8.1.37 | 8.1.38 |  |
+| [kes](https://github.com/pgsty/kes/releases/tag/RELEASE.2026-12-26T00-00-00Z) | 20261216000000.0.0 | 20261226000000.0.0 |  |
+| [mcli](https://github.com/pgsty/mc/releases/tag/RELEASE.2026-12-26T00-00-00Z) | 20261216000000.0.0 | 20261226000000.0.0 | 跨别名复制并保留对象标签时使用 `mcli cp -a` |
+| [orca-ide](https://github.com/stablyai/orca/releases/tag/v1.4.323) | 1.4.322 | 1.4.323 |  |
+| [packslip](https://github.com/jdx/packslip/releases/tag/v1.13.0) | 1.12.2 | 1.13.0 |  |
+| [pgext](https://github.com/pgsty/pgext/releases/tag/v1.12.0) | 1.11.2 | 1.12.0 | 独立目录从 1.11.2 升级前先备份，按 [1.11.3 说明](https://github.com/pgsty/pgext/releases/tag/v1.11.3#refresh-a-standalone-catalog) 执行 `pgext schema`，导入后重建矩阵 |
+| [pi-coding-agent](https://github.com/earendil-works/pi/releases/tag/v1.12.0) | 1.11.0 | 1.12.0 |  |
 | [pig](https://github.com/pgsty/pig/releases/tag/v1.15.0) | 1.14.1 | 1.15.0 | [PIG 1.15.0](https://pig.pgsty.com/zh/release/pig-1.15.0/) 新主机默认选 PG 19，EL 8 和 Babelfish 自动选择最高为 PG 18。指定 `-v 18` 可安装 PG 18。 |
+| [postgrest](https://github.com/PostgREST/postgrest/releases/tag/v18.0) | 16.8 | 18.0 | 要求 PG 15+。按需在 `db-count-allowed` 启用 `planned` 和 `estimated`，迁移旧版 JWT 角色选择语法 |
+| [silo](https://github.com/pgsty/silo/releases/tag/RELEASE.2026-12-26T00-00-00Z) | 20261216000000.0.0 | 20261226000000.0.0 | 集群须统一停启。跨站按版本清除删除标记的用户请 [暂缓升级](https://github.com/pgsty/silo/issues/217) |
+| [silo-console](https://github.com/pgsty/silo-console/releases/tag/v2.8.8) | 2.8.5 | 2.8.8 |  |
+| [t3code](https://github.com/pingdotgg/t3code/releases/tag/v0.1.18) | 0.1.17 | 0.1.18 |  |
+| [victoria-logs](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.57.0) | 1.56.0 | 1.57.0 | 集群升级先统一到 1.56.0，代理须放行 `/internal/rpc/*` |
+| [vlagent](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.57.0) | 1.56.0 | 1.57.0 |  |
+| [vlogscli](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.57.0) | 1.56.0 | 1.57.0 |  |
 {.wide .expand}
 
 ## 2026-12-25 {.update date="2026-12-25"}
 
-本地 APT 和 YUM 仓库已收录本批 43 份配方生成的 45 个软件包，以及 12 月 16 日构建的 `etcd` 3.7.5、`pgext` 1.11.2 和 `pig` 1.14.1。共 48 个软件包，覆盖 x86_64 和 ARM64，均待公开发布。`grafana-plugins` 为架构无关包。
+本批 45 个软件包与 12 月 16 日构建的 `etcd` 3.7.5、`pgext` 1.11.2 和 `pig` 1.14.1 均已在中国和全球 APT、YUM 镜像发布，覆盖 x86_64 和 ARM64。`grafana-plugins` 为架构无关包。
 
 | 名称 | 旧版本 | 新版本 | 备注 |
 | :--- | :---: | :---: | :--- |
