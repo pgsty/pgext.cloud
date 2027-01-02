@@ -16,7 +16,7 @@ weight: 200
 
 | Language | Count | Description |
 |:-------:|:-----:|:--------------|
-| {{< language "C" >}} | 444 | The traditional PostgreSQL extension language |
+| {{< language "C" >}} | 445 | The traditional PostgreSQL extension language |
 | {{< language "SQL" >}} | 87 | Pure SQL extensions and functions |
 | {{< language "Rust" >}} | 71 | Extensions written in Rust with the pgrx framework |
 | {{< language "C++" >}} | 18 | Extensions leveraging C++ features and libraries |
@@ -28,7 +28,7 @@ weight: 200
 
 ## C
 
-{{< language "C" >}} {{< badge content="444 Extensions" color="gray" icon="cube" >}}
+{{< language "C" >}} {{< badge content="445 Extensions" color="gray" icon="cube" >}}
 
 The traditional PostgreSQL extension language
 
@@ -478,6 +478,7 @@ The traditional PostgreSQL extension language
 | 9830 | {{< alias "pg_bulkload" >}} | pg_bulkload is a high speed data loading utility for PostgreSQL |
 | 9970 | {{< alias "test_decoding" >}} | SQL-based test/example module for WAL logical decoding |
 | 9980 | {{< alias "pgoutput" >}} | Logical Replication output plugin |
+| 101913 | {{< alias "pg_ladybug" >}} | Experimental Cypher queries on PostgreSQL tables using the embedded Ladybug graph engine |
 {.wide .expand}
 
 ## SQL

@@ -17,7 +17,7 @@ page_width: full
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **101862** | {{< badge content="chdb_hook" link="https://github.com/ClickHouse/pg_chdb" >}} | {{< ext "chdb_hook" "chdb" >}} | `0.1.4` | {{< category "ETL" >}} | {{< license "Apache-2.0" >}} | {{< language "C" >}} |
+| **101862** | {{< badge content="chdb_hook" link="https://github.com/ClickHouse/pg_chdb" >}} | {{< ext "chdb_hook" "chdb" >}} | `0.1.5` | {{< category "ETL" >}} | {{< license "Apache-2.0" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 PostgreSQL · 15, 16, 17, 18, 19
@@ -27,12 +27,13 @@ PostgreSQL · 15, 16, 17, 18, 19
 
 Sources:
 
-- [doc/chdb_hook.md](https://api.pgxn.org/src/chdb/chdb-0.1.4/doc/chdb_hook.md)
-- [chdb_hook.control](https://api.pgxn.org/src/chdb/chdb-0.1.4/chdb_hook.control)
-- [sql/chdb_hook.sql](https://api.pgxn.org/src/chdb/chdb-0.1.4/sql/chdb_hook.sql)
-- [Makefile](https://api.pgxn.org/src/chdb/chdb-0.1.4/Makefile)
-- [CHANGELOG.md](https://api.pgxn.org/src/chdb/chdb-0.1.4/CHANGELOG.md)
-- [LICENSE.md](https://api.pgxn.org/src/chdb/chdb-0.1.4/LICENSE.md)
+- [doc/chdb_hook.md](https://github.com/ClickHouse/pg_chdb/blob/69b2f9393c74470f783fc3eacb14656365df3a4f/doc/chdb_hook.md)
+- [chdb_hook.control](https://github.com/ClickHouse/pg_chdb/blob/69b2f9393c74470f783fc3eacb14656365df3a4f/chdb_hook.control)
+- [sql/chdb_hook.sql](https://github.com/ClickHouse/pg_chdb/blob/69b2f9393c74470f783fc3eacb14656365df3a4f/sql/chdb_hook.sql)
+- [README.md](https://github.com/ClickHouse/pg_chdb/blob/69b2f9393c74470f783fc3eacb14656365df3a4f/README.md)
+- [Makefile](https://github.com/ClickHouse/pg_chdb/blob/69b2f9393c74470f783fc3eacb14656365df3a4f/Makefile)
+- [CHANGELOG.md](https://github.com/ClickHouse/pg_chdb/blob/69b2f9393c74470f783fc3eacb14656365df3a4f/CHANGELOG.md)
+- [LICENSE.md](https://github.com/ClickHouse/pg_chdb/blob/69b2f9393c74470f783fc3eacb14656365df3a4f/LICENSE.md)
 
 `chdb_hook` intercepts URL-based `COPY` and extended `CREATE TABLE` commands to move data through chDB. Distribution 0.1.4 adds a control file and SQL version 0.1 with `chdb_hook_version()`. Direct loading remains supported, so creating the extension is optional for the hook workflow.
 
@@ -68,3 +69,7 @@ Supported URL schemes include `file`, `http`, `https`, `s3`, `gs`, `gcs`, `oss`,
 ### Maintenance Boundaries
 
 The module supports PostgreSQL 15 and later on Linux or macOS and needs the matching helper/libchdb setup. Declared timestamp precision and session `TimeZone` are preserved in supported conversions. Verify complex-type and encoding round trips; keep credentials out of SQL logs, especially debugging output. Existing direct-load installations can continue without SQL objects; the version function is available only after installing the new wrapper.
+
+### Library requirements in 0.1.5
+
+Distribution 0.1.5 requires `libchdb` 26.7.3 or later. The SQL extension version stays at `0.1`. Builds with `NO_FILE_ACCESS=1` use the local file restriction introduced in 26.12.0 and omit `file://` support from `chdb_hook`. Check the library version and build flags before relying on local file access.

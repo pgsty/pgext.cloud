@@ -49,12 +49,12 @@ page_width: full
 
 | **Linux** / **PG** |                  **PG19**                   |                  **PG18**                   |                  **PG17**                   |                  **PG16**                   |                  **PG15**                   |
 |:------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|:-------------------------------------------:|
-| {{< os "el8.x86_64" >}} | {{< bg "N/A" "orafce_19 : N/A 0" "gray" >}} | {{< bg "PGDG 4.17.3" "orafce_18 : AVAIL 14" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_17 : AVAIL 22" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_16 : AVAIL 31" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_15 : AVAIL 31" "blue" >}} |
-| {{< os "el8.aarch64" >}} | {{< bg "N/A" "orafce_19 : N/A 0" "gray" >}} | {{< bg "PGDG 4.17.3" "orafce_18 : AVAIL 14" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_17 : AVAIL 22" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_16 : AVAIL 31" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_15 : AVAIL 31" "blue" >}} |
-| {{< os "el9.x86_64" >}} | {{< bg "PGDG 4.17.3" "orafce_19 : AVAIL 9" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_18 : AVAIL 31" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_17 : AVAIL 39" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_16 : AVAIL 48" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_15 : AVAIL 48" "blue" >}} |
-| {{< os "el9.aarch64" >}} | {{< bg "PGDG 4.17.3" "orafce_19 : AVAIL 9" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_18 : AVAIL 31" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_17 : AVAIL 39" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_16 : AVAIL 48" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_15 : AVAIL 48" "blue" >}} |
-| {{< os "el10.x86_64" >}} | {{< bg "PGDG 4.17.3" "orafce_19 : AVAIL 9" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_18 : AVAIL 31" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_17 : AVAIL 32" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_16 : AVAIL 32" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_15 : AVAIL 32" "blue" >}} |
-| {{< os "el10.aarch64" >}} | {{< bg "PGDG 4.17.3" "orafce_19 : AVAIL 9" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_18 : AVAIL 31" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_17 : AVAIL 32" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_16 : AVAIL 32" "blue" >}} | {{< bg "PGDG 4.17.3" "orafce_15 : AVAIL 32" "blue" >}} |
+| {{< os "el8.x86_64" >}} | {{< bg "N/A" "orafce_19 : N/A 0" "gray" >}} | {{< bg "PGDG 4.17.4" "orafce_18 : AVAIL 15" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_17 : AVAIL 23" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_16 : AVAIL 32" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_15 : AVAIL 32" "blue" >}} |
+| {{< os "el8.aarch64" >}} | {{< bg "N/A" "orafce_19 : N/A 0" "gray" >}} | {{< bg "PGDG 4.17.4" "orafce_18 : AVAIL 15" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_17 : AVAIL 23" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_16 : AVAIL 32" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_15 : AVAIL 32" "blue" >}} |
+| {{< os "el9.x86_64" >}} | {{< bg "PGDG 4.17.4" "orafce_19 : AVAIL 10" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_18 : AVAIL 32" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_17 : AVAIL 40" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_16 : AVAIL 49" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_15 : AVAIL 49" "blue" >}} |
+| {{< os "el9.aarch64" >}} | {{< bg "PGDG 4.17.4" "orafce_19 : AVAIL 10" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_18 : AVAIL 32" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_17 : AVAIL 40" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_16 : AVAIL 49" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_15 : AVAIL 49" "blue" >}} |
+| {{< os "el10.x86_64" >}} | {{< bg "PGDG 4.17.4" "orafce_19 : AVAIL 10" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_18 : AVAIL 32" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_17 : AVAIL 33" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_16 : AVAIL 33" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_15 : AVAIL 33" "blue" >}} |
+| {{< os "el10.aarch64" >}} | {{< bg "PGDG 4.17.4" "orafce_19 : AVAIL 10" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_18 : AVAIL 32" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_17 : AVAIL 33" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_16 : AVAIL 33" "blue" >}} | {{< bg "PGDG 4.17.4" "orafce_15 : AVAIL 33" "blue" >}} |
 | {{< os "d12.x86_64" >}} | {{< bg "PGDG 4.17.3" "postgresql-19-orafce : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.17.3" "postgresql-18-orafce : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.17.3" "postgresql-17-orafce : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.17.3" "postgresql-16-orafce : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.17.3" "postgresql-15-orafce : AVAIL 3" "blue" >}} |
 | {{< os "d12.aarch64" >}} | {{< bg "PGDG 4.17.3" "postgresql-19-orafce : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.17.3" "postgresql-18-orafce : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.17.3" "postgresql-17-orafce : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.17.3" "postgresql-16-orafce : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.17.3" "postgresql-15-orafce : AVAIL 3" "blue" >}} |
 | {{< os "d13.x86_64" >}} | {{< bg "PGDG 4.17.3" "postgresql-19-orafce : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.17.3" "postgresql-18-orafce : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.17.3" "postgresql-17-orafce : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.17.3" "postgresql-16-orafce : AVAIL 3" "blue" >}} | {{< bg "PGDG 4.17.3" "postgresql-15-orafce : AVAIL 3" "blue" >}} |
@@ -73,6 +73,7 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `orafce_19` | `4.17.4` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 161.0 KiB | [orafce_19-4.17.4-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/orafce_19-4.17.4-1PGDG.rhel9.9.x86_64.rpm) |
 | `orafce_19` | `4.17.3` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 160.7 KiB | [orafce_19-4.17.3-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/orafce_19-4.17.3-1PGDG.rhel9.9.x86_64.rpm) |
 | `orafce_19` | `4.17.3` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 160.9 KiB | [orafce_19-4.17.3-1PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/orafce_19-4.17.3-1PGDG.rhel9.8.x86_64.rpm) |
 | `orafce_19` | `4.17.3` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 160.7 KiB | [orafce_19-4.17.3-1PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/orafce_19-4.17.3-1PGDG.rhel9.7.x86_64.rpm) |
@@ -82,6 +83,7 @@ page_width: full
 | `orafce_19` | `4.17.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 157.4 KiB | [orafce_19-4.17.1-2PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/orafce_19-4.17.1-2PGDG.rhel9.9.x86_64.rpm) |
 | `orafce_19` | `4.17.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 157.3 KiB | [orafce_19-4.17.1-2PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/orafce_19-4.17.1-2PGDG.rhel9.8.x86_64.rpm) |
 | `orafce_19` | `4.17.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 157.3 KiB | [orafce_19-4.17.1-2PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-x86_64/orafce_19-4.17.1-2PGDG.rhel9.7.x86_64.rpm) |
+| `orafce_19` | `4.17.4` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 156.3 KiB | [orafce_19-4.17.4-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/orafce_19-4.17.4-1PGDG.rhel9.9.aarch64.rpm) |
 | `orafce_19` | `4.17.3` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 156.0 KiB | [orafce_19-4.17.3-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/orafce_19-4.17.3-1PGDG.rhel9.9.aarch64.rpm) |
 | `orafce_19` | `4.17.3` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 155.9 KiB | [orafce_19-4.17.3-1PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/orafce_19-4.17.3-1PGDG.rhel9.8.aarch64.rpm) |
 | `orafce_19` | `4.17.3` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 156.0 KiB | [orafce_19-4.17.3-1PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/orafce_19-4.17.3-1PGDG.rhel9.7.aarch64.rpm) |
@@ -91,6 +93,7 @@ page_width: full
 | `orafce_19` | `4.17.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 151.9 KiB | [orafce_19-4.17.1-2PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/orafce_19-4.17.1-2PGDG.rhel9.9.aarch64.rpm) |
 | `orafce_19` | `4.17.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 151.9 KiB | [orafce_19-4.17.1-2PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/orafce_19-4.17.1-2PGDG.rhel9.8.aarch64.rpm) |
 | `orafce_19` | `4.17.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 151.9 KiB | [orafce_19-4.17.1-2PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-9-aarch64/orafce_19-4.17.1-2PGDG.rhel9.7.aarch64.rpm) |
+| `orafce_19` | `4.17.4` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 162.4 KiB | [orafce_19-4.17.4-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/orafce_19-4.17.4-1PGDG.rhel10.3.x86_64.rpm) |
 | `orafce_19` | `4.17.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 162.1 KiB | [orafce_19-4.17.3-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/orafce_19-4.17.3-1PGDG.rhel10.3.x86_64.rpm) |
 | `orafce_19` | `4.17.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 162.1 KiB | [orafce_19-4.17.3-1PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/orafce_19-4.17.3-1PGDG.rhel10.2.x86_64.rpm) |
 | `orafce_19` | `4.17.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 162.1 KiB | [orafce_19-4.17.3-1PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/orafce_19-4.17.3-1PGDG.rhel10.1.x86_64.rpm) |
@@ -100,6 +103,7 @@ page_width: full
 | `orafce_19` | `4.17.1` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 158.8 KiB | [orafce_19-4.17.1-2PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/orafce_19-4.17.1-2PGDG.rhel10.3.x86_64.rpm) |
 | `orafce_19` | `4.17.1` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 158.7 KiB | [orafce_19-4.17.1-2PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/orafce_19-4.17.1-2PGDG.rhel10.2.x86_64.rpm) |
 | `orafce_19` | `4.17.1` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 158.7 KiB | [orafce_19-4.17.1-2PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-x86_64/orafce_19-4.17.1-2PGDG.rhel10.1.x86_64.rpm) |
+| `orafce_19` | `4.17.4` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 157.6 KiB | [orafce_19-4.17.4-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/orafce_19-4.17.4-1PGDG.rhel10.3.aarch64.rpm) |
 | `orafce_19` | `4.17.3` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 157.2 KiB | [orafce_19-4.17.3-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/orafce_19-4.17.3-1PGDG.rhel10.3.aarch64.rpm) |
 | `orafce_19` | `4.17.3` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 157.0 KiB | [orafce_19-4.17.3-1PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/orafce_19-4.17.3-1PGDG.rhel10.2.aarch64.rpm) |
 | `orafce_19` | `4.17.3` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 157.2 KiB | [orafce_19-4.17.3-1PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/19/redhat/rhel-10-aarch64/orafce_19-4.17.3-1PGDG.rhel10.1.aarch64.rpm) |
@@ -146,6 +150,7 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `orafce_18` | `4.17.4` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 166.2 KiB | [orafce_18-4.17.4-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/orafce_18-4.17.4-1PGDG.rhel8.10.x86_64.rpm) |
 | `orafce_18` | `4.17.3` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 166.0 KiB | [orafce_18-4.17.3-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/orafce_18-4.17.3-1PGDG.rhel8.10.x86_64.rpm) |
 | `orafce_18` | `4.17.2` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 163.7 KiB | [orafce_18-4.17.2-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/orafce_18-4.17.2-1PGDG.rhel8.10.x86_64.rpm) |
 | `orafce_18` | `4.17.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 162.0 KiB | [orafce_18-4.17.1-2PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/orafce_18-4.17.1-2PGDG.rhel8.10.x86_64.rpm) |
@@ -160,6 +165,7 @@ page_width: full
 | `orafce_18` | `4.16.2` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 152.6 KiB | [orafce_18-4.16.2-2PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/orafce_18-4.16.2-2PGDG.rhel8.x86_64.rpm) |
 | `orafce_18` | `4.14.6` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 151.3 KiB | [orafce_18-4.14.6-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/orafce_18-4.14.6-1PGDG.rhel8.x86_64.rpm) |
 | `orafce_18` | `4.14.5` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 151.3 KiB | [orafce_18-4.14.5-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-x86_64/orafce_18-4.14.5-1PGDG.rhel8.x86_64.rpm) |
+| `orafce_18` | `4.17.4` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 158.8 KiB | [orafce_18-4.17.4-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/orafce_18-4.17.4-1PGDG.rhel8.10.aarch64.rpm) |
 | `orafce_18` | `4.17.3` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 158.5 KiB | [orafce_18-4.17.3-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/orafce_18-4.17.3-1PGDG.rhel8.10.aarch64.rpm) |
 | `orafce_18` | `4.17.2` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 156.2 KiB | [orafce_18-4.17.2-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/orafce_18-4.17.2-1PGDG.rhel8.10.aarch64.rpm) |
 | `orafce_18` | `4.17.1` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 154.8 KiB | [orafce_18-4.17.1-2PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/orafce_18-4.17.1-2PGDG.rhel8.10.aarch64.rpm) |
@@ -174,6 +180,7 @@ page_width: full
 | `orafce_18` | `4.16.2` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 148.2 KiB | [orafce_18-4.16.2-2PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/orafce_18-4.16.2-2PGDG.rhel8.aarch64.rpm) |
 | `orafce_18` | `4.14.6` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 146.9 KiB | [orafce_18-4.14.6-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/orafce_18-4.14.6-1PGDG.rhel8.aarch64.rpm) |
 | `orafce_18` | `4.14.5` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 147.0 KiB | [orafce_18-4.14.5-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-8-aarch64/orafce_18-4.14.5-1PGDG.rhel8.aarch64.rpm) |
+| `orafce_18` | `4.17.4` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 161.0 KiB | [orafce_18-4.17.4-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/orafce_18-4.17.4-1PGDG.rhel9.9.x86_64.rpm) |
 | `orafce_18` | `4.17.3` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 160.4 KiB | [orafce_18-4.17.3-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/orafce_18-4.17.3-1PGDG.rhel9.9.x86_64.rpm) |
 | `orafce_18` | `4.17.3` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 160.5 KiB | [orafce_18-4.17.3-1PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/orafce_18-4.17.3-1PGDG.rhel9.8.x86_64.rpm) |
 | `orafce_18` | `4.17.3` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 160.4 KiB | [orafce_18-4.17.3-1PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/orafce_18-4.17.3-1PGDG.rhel9.7.x86_64.rpm) |
@@ -205,6 +212,7 @@ page_width: full
 | `orafce_18` | `4.16.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 150.0 KiB | [orafce_18-4.16.1-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/orafce_18-4.16.1-1PGDG.rhel9.x86_64.rpm) |
 | `orafce_18` | `4.14.6` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 148.9 KiB | [orafce_18-4.14.6-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/orafce_18-4.14.6-1PGDG.rhel9.x86_64.rpm) |
 | `orafce_18` | `4.14.5` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 148.7 KiB | [orafce_18-4.14.5-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-x86_64/orafce_18-4.14.5-1PGDG.rhel9.x86_64.rpm) |
+| `orafce_18` | `4.17.4` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 156.0 KiB | [orafce_18-4.17.4-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/orafce_18-4.17.4-1PGDG.rhel9.9.aarch64.rpm) |
 | `orafce_18` | `4.17.3` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 155.7 KiB | [orafce_18-4.17.3-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/orafce_18-4.17.3-1PGDG.rhel9.9.aarch64.rpm) |
 | `orafce_18` | `4.17.3` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 155.8 KiB | [orafce_18-4.17.3-1PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/orafce_18-4.17.3-1PGDG.rhel9.8.aarch64.rpm) |
 | `orafce_18` | `4.17.3` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 155.7 KiB | [orafce_18-4.17.3-1PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/orafce_18-4.17.3-1PGDG.rhel9.7.aarch64.rpm) |
@@ -236,6 +244,7 @@ page_width: full
 | `orafce_18` | `4.16.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 147.7 KiB | [orafce_18-4.16.1-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/orafce_18-4.16.1-1PGDG.rhel9.aarch64.rpm) |
 | `orafce_18` | `4.14.6` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 146.6 KiB | [orafce_18-4.14.6-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/orafce_18-4.14.6-1PGDG.rhel9.aarch64.rpm) |
 | `orafce_18` | `4.14.5` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 146.6 KiB | [orafce_18-4.14.5-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-9-aarch64/orafce_18-4.14.5-1PGDG.rhel9.aarch64.rpm) |
+| `orafce_18` | `4.17.4` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 161.8 KiB | [orafce_18-4.17.4-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/orafce_18-4.17.4-1PGDG.rhel10.3.x86_64.rpm) |
 | `orafce_18` | `4.17.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 161.5 KiB | [orafce_18-4.17.3-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/orafce_18-4.17.3-1PGDG.rhel10.3.x86_64.rpm) |
 | `orafce_18` | `4.17.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 161.6 KiB | [orafce_18-4.17.3-1PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/orafce_18-4.17.3-1PGDG.rhel10.2.x86_64.rpm) |
 | `orafce_18` | `4.17.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 161.6 KiB | [orafce_18-4.17.3-1PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/orafce_18-4.17.3-1PGDG.rhel10.1.x86_64.rpm) |
@@ -267,6 +276,7 @@ page_width: full
 | `orafce_18` | `4.16.1` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 150.9 KiB | [orafce_18-4.16.1-1PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/orafce_18-4.16.1-1PGDG.rhel10.x86_64.rpm) |
 | `orafce_18` | `4.14.6` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 150.1 KiB | [orafce_18-4.14.6-1PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/orafce_18-4.14.6-1PGDG.rhel10.x86_64.rpm) |
 | `orafce_18` | `4.14.5` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 149.9 KiB | [orafce_18-4.14.5-1PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-x86_64/orafce_18-4.14.5-1PGDG.rhel10.x86_64.rpm) |
+| `orafce_18` | `4.17.4` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 157.3 KiB | [orafce_18-4.17.4-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/orafce_18-4.17.4-1PGDG.rhel10.3.aarch64.rpm) |
 | `orafce_18` | `4.17.3` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 157.1 KiB | [orafce_18-4.17.3-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/orafce_18-4.17.3-1PGDG.rhel10.3.aarch64.rpm) |
 | `orafce_18` | `4.17.3` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 156.9 KiB | [orafce_18-4.17.3-1PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/orafce_18-4.17.3-1PGDG.rhel10.2.aarch64.rpm) |
 | `orafce_18` | `4.17.3` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 157.1 KiB | [orafce_18-4.17.3-1PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/18/redhat/rhel-10-aarch64/orafce_18-4.17.3-1PGDG.rhel10.1.aarch64.rpm) |
@@ -335,6 +345,7 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `orafce_17` | `4.17.4` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 166.2 KiB | [orafce_17-4.17.4-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/orafce_17-4.17.4-1PGDG.rhel8.10.x86_64.rpm) |
 | `orafce_17` | `4.17.3` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 166.0 KiB | [orafce_17-4.17.3-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/orafce_17-4.17.3-1PGDG.rhel8.10.x86_64.rpm) |
 | `orafce_17` | `4.17.2` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 163.8 KiB | [orafce_17-4.17.2-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/orafce_17-4.17.2-1PGDG.rhel8.10.x86_64.rpm) |
 | `orafce_17` | `4.17.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 161.9 KiB | [orafce_17-4.17.1-2PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/orafce_17-4.17.1-2PGDG.rhel8.10.x86_64.rpm) |
@@ -357,6 +368,7 @@ page_width: full
 | `orafce_17` | `4.13.3` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 147.8 KiB | [orafce_17-4.13.3-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/orafce_17-4.13.3-1PGDG.rhel8.x86_64.rpm) |
 | `orafce_17` | `4.13.2` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 147.6 KiB | [orafce_17-4.13.2-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/orafce_17-4.13.2-1PGDG.rhel8.x86_64.rpm) |
 | `orafce_17` | `4.13.0` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 147.4 KiB | [orafce_17-4.13.0-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-x86_64/orafce_17-4.13.0-1PGDG.rhel8.x86_64.rpm) |
+| `orafce_17` | `4.17.4` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 158.7 KiB | [orafce_17-4.17.4-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/orafce_17-4.17.4-1PGDG.rhel8.10.aarch64.rpm) |
 | `orafce_17` | `4.17.3` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 158.4 KiB | [orafce_17-4.17.3-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/orafce_17-4.17.3-1PGDG.rhel8.10.aarch64.rpm) |
 | `orafce_17` | `4.17.2` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 156.1 KiB | [orafce_17-4.17.2-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/orafce_17-4.17.2-1PGDG.rhel8.10.aarch64.rpm) |
 | `orafce_17` | `4.17.1` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 154.6 KiB | [orafce_17-4.17.1-2PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/orafce_17-4.17.1-2PGDG.rhel8.10.aarch64.rpm) |
@@ -379,6 +391,7 @@ page_width: full
 | `orafce_17` | `4.13.3` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 142.6 KiB | [orafce_17-4.13.3-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/orafce_17-4.13.3-1PGDG.rhel8.aarch64.rpm) |
 | `orafce_17` | `4.13.2` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 142.5 KiB | [orafce_17-4.13.2-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/orafce_17-4.13.2-1PGDG.rhel8.aarch64.rpm) |
 | `orafce_17` | `4.13.0` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 142.3 KiB | [orafce_17-4.13.0-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-8-aarch64/orafce_17-4.13.0-1PGDG.rhel8.aarch64.rpm) |
+| `orafce_17` | `4.17.4` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 160.9 KiB | [orafce_17-4.17.4-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/orafce_17-4.17.4-1PGDG.rhel9.9.x86_64.rpm) |
 | `orafce_17` | `4.17.3` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 160.4 KiB | [orafce_17-4.17.3-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/orafce_17-4.17.3-1PGDG.rhel9.9.x86_64.rpm) |
 | `orafce_17` | `4.17.3` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 160.4 KiB | [orafce_17-4.17.3-1PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/orafce_17-4.17.3-1PGDG.rhel9.8.x86_64.rpm) |
 | `orafce_17` | `4.17.3` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 160.4 KiB | [orafce_17-4.17.3-1PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/orafce_17-4.17.3-1PGDG.rhel9.7.x86_64.rpm) |
@@ -418,6 +431,7 @@ page_width: full
 | `orafce_17` | `4.13.3` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 143.4 KiB | [orafce_17-4.13.3-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/orafce_17-4.13.3-1PGDG.rhel9.x86_64.rpm) |
 | `orafce_17` | `4.13.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 143.1 KiB | [orafce_17-4.13.2-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/orafce_17-4.13.2-1PGDG.rhel9.x86_64.rpm) |
 | `orafce_17` | `4.13.0` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 143.1 KiB | [orafce_17-4.13.0-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-x86_64/orafce_17-4.13.0-1PGDG.rhel9.x86_64.rpm) |
+| `orafce_17` | `4.17.4` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 155.9 KiB | [orafce_17-4.17.4-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/orafce_17-4.17.4-1PGDG.rhel9.9.aarch64.rpm) |
 | `orafce_17` | `4.17.3` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 155.6 KiB | [orafce_17-4.17.3-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/orafce_17-4.17.3-1PGDG.rhel9.9.aarch64.rpm) |
 | `orafce_17` | `4.17.3` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 155.7 KiB | [orafce_17-4.17.3-1PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/orafce_17-4.17.3-1PGDG.rhel9.8.aarch64.rpm) |
 | `orafce_17` | `4.17.3` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 155.6 KiB | [orafce_17-4.17.3-1PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/orafce_17-4.17.3-1PGDG.rhel9.7.aarch64.rpm) |
@@ -457,6 +471,7 @@ page_width: full
 | `orafce_17` | `4.13.3` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 141.3 KiB | [orafce_17-4.13.3-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/orafce_17-4.13.3-1PGDG.rhel9.aarch64.rpm) |
 | `orafce_17` | `4.13.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 141.1 KiB | [orafce_17-4.13.2-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/orafce_17-4.13.2-1PGDG.rhel9.aarch64.rpm) |
 | `orafce_17` | `4.13.0` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 140.8 KiB | [orafce_17-4.13.0-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-9-aarch64/orafce_17-4.13.0-1PGDG.rhel9.aarch64.rpm) |
+| `orafce_17` | `4.17.4` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 161.7 KiB | [orafce_17-4.17.4-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/orafce_17-4.17.4-1PGDG.rhel10.3.x86_64.rpm) |
 | `orafce_17` | `4.17.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 161.5 KiB | [orafce_17-4.17.3-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/orafce_17-4.17.3-1PGDG.rhel10.3.x86_64.rpm) |
 | `orafce_17` | `4.17.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 161.5 KiB | [orafce_17-4.17.3-1PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/orafce_17-4.17.3-1PGDG.rhel10.2.x86_64.rpm) |
 | `orafce_17` | `4.17.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 161.5 KiB | [orafce_17-4.17.3-1PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/orafce_17-4.17.3-1PGDG.rhel10.1.x86_64.rpm) |
@@ -489,6 +504,7 @@ page_width: full
 | `orafce_17` | `4.14.6` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 150.0 KiB | [orafce_17-4.14.6-1PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/orafce_17-4.14.6-1PGDG.rhel10.x86_64.rpm) |
 | `orafce_17` | `4.14.4` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 149.7 KiB | [orafce_17-4.14.4-1PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/orafce_17-4.14.4-1PGDG.rhel10.x86_64.rpm) |
 | `orafce_17` | `4.14.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 149.6 KiB | [orafce_17-4.14.3-2PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-x86_64/orafce_17-4.14.3-2PGDG.rhel10.x86_64.rpm) |
+| `orafce_17` | `4.17.4` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 157.3 KiB | [orafce_17-4.17.4-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/orafce_17-4.17.4-1PGDG.rhel10.3.aarch64.rpm) |
 | `orafce_17` | `4.17.3` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 157.0 KiB | [orafce_17-4.17.3-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/orafce_17-4.17.3-1PGDG.rhel10.3.aarch64.rpm) |
 | `orafce_17` | `4.17.3` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 157.0 KiB | [orafce_17-4.17.3-1PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/orafce_17-4.17.3-1PGDG.rhel10.2.aarch64.rpm) |
 | `orafce_17` | `4.17.3` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 157.0 KiB | [orafce_17-4.17.3-1PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/17/redhat/rhel-10-aarch64/orafce_17-4.17.3-1PGDG.rhel10.1.aarch64.rpm) |
@@ -558,6 +574,7 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `orafce_16` | `4.17.4` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 166.3 KiB | [orafce_16-4.17.4-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/orafce_16-4.17.4-1PGDG.rhel8.10.x86_64.rpm) |
 | `orafce_16` | `4.17.3` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 165.9 KiB | [orafce_16-4.17.3-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/orafce_16-4.17.3-1PGDG.rhel8.10.x86_64.rpm) |
 | `orafce_16` | `4.17.2` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 163.7 KiB | [orafce_16-4.17.2-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/orafce_16-4.17.2-1PGDG.rhel8.10.x86_64.rpm) |
 | `orafce_16` | `4.17.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 161.9 KiB | [orafce_16-4.17.1-2PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/orafce_16-4.17.1-2PGDG.rhel8.10.x86_64.rpm) |
@@ -589,6 +606,7 @@ page_width: full
 | `orafce_16` | `4.9.2` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 143.4 KiB | [orafce_16-4.9.2-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/orafce_16-4.9.2-1PGDG.rhel8.x86_64.rpm) |
 | `orafce_16` | `4.9.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 143.4 KiB | [orafce_16-4.9.1-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/orafce_16-4.9.1-1PGDG.rhel8.x86_64.rpm) |
 | `orafce_16` | `4.9.0` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 143.2 KiB | [orafce_16-4.9.0-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-x86_64/orafce_16-4.9.0-1PGDG.rhel8.x86_64.rpm) |
+| `orafce_16` | `4.17.4` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 158.7 KiB | [orafce_16-4.17.4-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/orafce_16-4.17.4-1PGDG.rhel8.10.aarch64.rpm) |
 | `orafce_16` | `4.17.3` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 158.4 KiB | [orafce_16-4.17.3-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/orafce_16-4.17.3-1PGDG.rhel8.10.aarch64.rpm) |
 | `orafce_16` | `4.17.2` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 156.1 KiB | [orafce_16-4.17.2-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/orafce_16-4.17.2-1PGDG.rhel8.10.aarch64.rpm) |
 | `orafce_16` | `4.17.1` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 154.5 KiB | [orafce_16-4.17.1-2PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/orafce_16-4.17.1-2PGDG.rhel8.10.aarch64.rpm) |
@@ -620,6 +638,7 @@ page_width: full
 | `orafce_16` | `4.9.2` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 138.5 KiB | [orafce_16-4.9.2-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/orafce_16-4.9.2-1PGDG.rhel8.aarch64.rpm) |
 | `orafce_16` | `4.9.1` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 138.4 KiB | [orafce_16-4.9.1-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/orafce_16-4.9.1-1PGDG.rhel8.aarch64.rpm) |
 | `orafce_16` | `4.9.0` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 138.2 KiB | [orafce_16-4.9.0-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-8-aarch64/orafce_16-4.9.0-1PGDG.rhel8.aarch64.rpm) |
+| `orafce_16` | `4.17.4` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 160.7 KiB | [orafce_16-4.17.4-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/orafce_16-4.17.4-1PGDG.rhel9.9.x86_64.rpm) |
 | `orafce_16` | `4.17.3` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 160.3 KiB | [orafce_16-4.17.3-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/orafce_16-4.17.3-1PGDG.rhel9.9.x86_64.rpm) |
 | `orafce_16` | `4.17.3` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 160.3 KiB | [orafce_16-4.17.3-1PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/orafce_16-4.17.3-1PGDG.rhel9.8.x86_64.rpm) |
 | `orafce_16` | `4.17.3` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 160.3 KiB | [orafce_16-4.17.3-1PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/orafce_16-4.17.3-1PGDG.rhel9.7.x86_64.rpm) |
@@ -668,6 +687,7 @@ page_width: full
 | `orafce_16` | `4.9.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 139.7 KiB | [orafce_16-4.9.2-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/orafce_16-4.9.2-1PGDG.rhel9.x86_64.rpm) |
 | `orafce_16` | `4.9.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 139.5 KiB | [orafce_16-4.9.1-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/orafce_16-4.9.1-1PGDG.rhel9.x86_64.rpm) |
 | `orafce_16` | `4.9.0` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 139.5 KiB | [orafce_16-4.9.0-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-x86_64/orafce_16-4.9.0-1PGDG.rhel9.x86_64.rpm) |
+| `orafce_16` | `4.17.4` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 155.9 KiB | [orafce_16-4.17.4-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/orafce_16-4.17.4-1PGDG.rhel9.9.aarch64.rpm) |
 | `orafce_16` | `4.17.3` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 155.6 KiB | [orafce_16-4.17.3-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/orafce_16-4.17.3-1PGDG.rhel9.9.aarch64.rpm) |
 | `orafce_16` | `4.17.3` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 155.6 KiB | [orafce_16-4.17.3-1PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/orafce_16-4.17.3-1PGDG.rhel9.8.aarch64.rpm) |
 | `orafce_16` | `4.17.3` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 155.6 KiB | [orafce_16-4.17.3-1PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/orafce_16-4.17.3-1PGDG.rhel9.7.aarch64.rpm) |
@@ -716,6 +736,7 @@ page_width: full
 | `orafce_16` | `4.9.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 137.3 KiB | [orafce_16-4.9.2-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/orafce_16-4.9.2-1PGDG.rhel9.aarch64.rpm) |
 | `orafce_16` | `4.9.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 137.2 KiB | [orafce_16-4.9.1-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/orafce_16-4.9.1-1PGDG.rhel9.aarch64.rpm) |
 | `orafce_16` | `4.9.0` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 137.1 KiB | [orafce_16-4.9.0-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-9-aarch64/orafce_16-4.9.0-1PGDG.rhel9.aarch64.rpm) |
+| `orafce_16` | `4.17.4` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 161.7 KiB | [orafce_16-4.17.4-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/orafce_16-4.17.4-1PGDG.rhel10.3.x86_64.rpm) |
 | `orafce_16` | `4.17.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 161.5 KiB | [orafce_16-4.17.3-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/orafce_16-4.17.3-1PGDG.rhel10.3.x86_64.rpm) |
 | `orafce_16` | `4.17.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 161.6 KiB | [orafce_16-4.17.3-1PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/orafce_16-4.17.3-1PGDG.rhel10.2.x86_64.rpm) |
 | `orafce_16` | `4.17.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 161.6 KiB | [orafce_16-4.17.3-1PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/orafce_16-4.17.3-1PGDG.rhel10.1.x86_64.rpm) |
@@ -748,6 +769,7 @@ page_width: full
 | `orafce_16` | `4.14.6` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 149.8 KiB | [orafce_16-4.14.6-1PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/orafce_16-4.14.6-1PGDG.rhel10.x86_64.rpm) |
 | `orafce_16` | `4.14.4` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 149.6 KiB | [orafce_16-4.14.4-1PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/orafce_16-4.14.4-1PGDG.rhel10.x86_64.rpm) |
 | `orafce_16` | `4.14.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 149.6 KiB | [orafce_16-4.14.3-2PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-x86_64/orafce_16-4.14.3-2PGDG.rhel10.x86_64.rpm) |
+| `orafce_16` | `4.17.4` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 157.3 KiB | [orafce_16-4.17.4-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/orafce_16-4.17.4-1PGDG.rhel10.3.aarch64.rpm) |
 | `orafce_16` | `4.17.3` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 157.0 KiB | [orafce_16-4.17.3-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/orafce_16-4.17.3-1PGDG.rhel10.3.aarch64.rpm) |
 | `orafce_16` | `4.17.3` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 157.0 KiB | [orafce_16-4.17.3-1PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/orafce_16-4.17.3-1PGDG.rhel10.2.aarch64.rpm) |
 | `orafce_16` | `4.17.3` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 157.0 KiB | [orafce_16-4.17.3-1PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/16/redhat/rhel-10-aarch64/orafce_16-4.17.3-1PGDG.rhel10.1.aarch64.rpm) |
@@ -817,6 +839,7 @@ page_width: full
 
 | **软件包** | **版本** | **平台** | **仓库** | **大小** | **下载** |
 |:------------|:-----------:|:------:|:-------:|:--------:|:--------------|
+| `orafce_15` | `4.17.4` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 166.1 KiB | [orafce_15-4.17.4-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/orafce_15-4.17.4-1PGDG.rhel8.10.x86_64.rpm) |
 | `orafce_15` | `4.17.3` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 165.9 KiB | [orafce_15-4.17.3-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/orafce_15-4.17.3-1PGDG.rhel8.10.x86_64.rpm) |
 | `orafce_15` | `4.17.2` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 163.7 KiB | [orafce_15-4.17.2-1PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/orafce_15-4.17.2-1PGDG.rhel8.10.x86_64.rpm) |
 | `orafce_15` | `4.17.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 162.0 KiB | [orafce_15-4.17.1-2PGDG.rhel8.10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/orafce_15-4.17.1-2PGDG.rhel8.10.x86_64.rpm) |
@@ -848,6 +871,7 @@ page_width: full
 | `orafce_15` | `4.9.2` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 145.1 KiB | [orafce_15-4.9.2-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/orafce_15-4.9.2-1PGDG.rhel8.x86_64.rpm) |
 | `orafce_15` | `4.9.1` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 145.0 KiB | [orafce_15-4.9.1-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/orafce_15-4.9.1-1PGDG.rhel8.x86_64.rpm) |
 | `orafce_15` | `4.9.0` | [el8.x86_64](/zh/os/el8.x86_64) | pgdg | 144.9 KiB | [orafce_15-4.9.0-1PGDG.rhel8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-x86_64/orafce_15-4.9.0-1PGDG.rhel8.x86_64.rpm) |
+| `orafce_15` | `4.17.4` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 158.6 KiB | [orafce_15-4.17.4-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/orafce_15-4.17.4-1PGDG.rhel8.10.aarch64.rpm) |
 | `orafce_15` | `4.17.3` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 158.3 KiB | [orafce_15-4.17.3-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/orafce_15-4.17.3-1PGDG.rhel8.10.aarch64.rpm) |
 | `orafce_15` | `4.17.2` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 156.1 KiB | [orafce_15-4.17.2-1PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/orafce_15-4.17.2-1PGDG.rhel8.10.aarch64.rpm) |
 | `orafce_15` | `4.17.1` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 154.7 KiB | [orafce_15-4.17.1-2PGDG.rhel8.10.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/orafce_15-4.17.1-2PGDG.rhel8.10.aarch64.rpm) |
@@ -879,6 +903,7 @@ page_width: full
 | `orafce_15` | `4.9.2` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 140.3 KiB | [orafce_15-4.9.2-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/orafce_15-4.9.2-1PGDG.rhel8.aarch64.rpm) |
 | `orafce_15` | `4.9.1` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 140.1 KiB | [orafce_15-4.9.1-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/orafce_15-4.9.1-1PGDG.rhel8.aarch64.rpm) |
 | `orafce_15` | `4.9.0` | [el8.aarch64](/zh/os/el8.aarch64) | pgdg | 140.0 KiB | [orafce_15-4.9.0-1PGDG.rhel8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-8-aarch64/orafce_15-4.9.0-1PGDG.rhel8.aarch64.rpm) |
+| `orafce_15` | `4.17.4` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 160.9 KiB | [orafce_15-4.17.4-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/orafce_15-4.17.4-1PGDG.rhel9.9.x86_64.rpm) |
 | `orafce_15` | `4.17.3` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 160.6 KiB | [orafce_15-4.17.3-1PGDG.rhel9.9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/orafce_15-4.17.3-1PGDG.rhel9.9.x86_64.rpm) |
 | `orafce_15` | `4.17.3` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 160.6 KiB | [orafce_15-4.17.3-1PGDG.rhel9.8.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/orafce_15-4.17.3-1PGDG.rhel9.8.x86_64.rpm) |
 | `orafce_15` | `4.17.3` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 160.6 KiB | [orafce_15-4.17.3-1PGDG.rhel9.7.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/orafce_15-4.17.3-1PGDG.rhel9.7.x86_64.rpm) |
@@ -927,6 +952,7 @@ page_width: full
 | `orafce_15` | `4.9.2` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 144.2 KiB | [orafce_15-4.9.2-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/orafce_15-4.9.2-1PGDG.rhel9.x86_64.rpm) |
 | `orafce_15` | `4.9.1` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 144.2 KiB | [orafce_15-4.9.1-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/orafce_15-4.9.1-1PGDG.rhel9.x86_64.rpm) |
 | `orafce_15` | `4.9.0` | [el9.x86_64](/zh/os/el9.x86_64) | pgdg | 144.2 KiB | [orafce_15-4.9.0-1PGDG.rhel9.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-x86_64/orafce_15-4.9.0-1PGDG.rhel9.x86_64.rpm) |
+| `orafce_15` | `4.17.4` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 156.0 KiB | [orafce_15-4.17.4-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/orafce_15-4.17.4-1PGDG.rhel9.9.aarch64.rpm) |
 | `orafce_15` | `4.17.3` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 155.7 KiB | [orafce_15-4.17.3-1PGDG.rhel9.9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/orafce_15-4.17.3-1PGDG.rhel9.9.aarch64.rpm) |
 | `orafce_15` | `4.17.3` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 155.8 KiB | [orafce_15-4.17.3-1PGDG.rhel9.8.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/orafce_15-4.17.3-1PGDG.rhel9.8.aarch64.rpm) |
 | `orafce_15` | `4.17.3` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 155.7 KiB | [orafce_15-4.17.3-1PGDG.rhel9.7.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/orafce_15-4.17.3-1PGDG.rhel9.7.aarch64.rpm) |
@@ -975,6 +1001,7 @@ page_width: full
 | `orafce_15` | `4.9.2` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 141.8 KiB | [orafce_15-4.9.2-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/orafce_15-4.9.2-1PGDG.rhel9.aarch64.rpm) |
 | `orafce_15` | `4.9.1` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 141.5 KiB | [orafce_15-4.9.1-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/orafce_15-4.9.1-1PGDG.rhel9.aarch64.rpm) |
 | `orafce_15` | `4.9.0` | [el9.aarch64](/zh/os/el9.aarch64) | pgdg | 141.5 KiB | [orafce_15-4.9.0-1PGDG.rhel9.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-9-aarch64/orafce_15-4.9.0-1PGDG.rhel9.aarch64.rpm) |
+| `orafce_15` | `4.17.4` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 162.2 KiB | [orafce_15-4.17.4-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/orafce_15-4.17.4-1PGDG.rhel10.3.x86_64.rpm) |
 | `orafce_15` | `4.17.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 161.9 KiB | [orafce_15-4.17.3-1PGDG.rhel10.3.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/orafce_15-4.17.3-1PGDG.rhel10.3.x86_64.rpm) |
 | `orafce_15` | `4.17.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 161.9 KiB | [orafce_15-4.17.3-1PGDG.rhel10.2.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/orafce_15-4.17.3-1PGDG.rhel10.2.x86_64.rpm) |
 | `orafce_15` | `4.17.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 161.9 KiB | [orafce_15-4.17.3-1PGDG.rhel10.1.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/orafce_15-4.17.3-1PGDG.rhel10.1.x86_64.rpm) |
@@ -1007,6 +1034,7 @@ page_width: full
 | `orafce_15` | `4.14.6` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 150.2 KiB | [orafce_15-4.14.6-1PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/orafce_15-4.14.6-1PGDG.rhel10.x86_64.rpm) |
 | `orafce_15` | `4.14.4` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 150.1 KiB | [orafce_15-4.14.4-1PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/orafce_15-4.14.4-1PGDG.rhel10.x86_64.rpm) |
 | `orafce_15` | `4.14.3` | [el10.x86_64](/zh/os/el10.x86_64) | pgdg | 150.0 KiB | [orafce_15-4.14.3-2PGDG.rhel10.x86_64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-x86_64/orafce_15-4.14.3-2PGDG.rhel10.x86_64.rpm) |
+| `orafce_15` | `4.17.4` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 157.7 KiB | [orafce_15-4.17.4-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/orafce_15-4.17.4-1PGDG.rhel10.3.aarch64.rpm) |
 | `orafce_15` | `4.17.3` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 157.4 KiB | [orafce_15-4.17.3-1PGDG.rhel10.3.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/orafce_15-4.17.3-1PGDG.rhel10.3.aarch64.rpm) |
 | `orafce_15` | `4.17.3` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 157.4 KiB | [orafce_15-4.17.3-1PGDG.rhel10.2.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/orafce_15-4.17.3-1PGDG.rhel10.2.aarch64.rpm) |
 | `orafce_15` | `4.17.3` | [el10.aarch64](/zh/os/el10.aarch64) | pgdg | 157.4 KiB | [orafce_15-4.17.3-1PGDG.rhel10.1.aarch64.rpm](https://mirrors.cloud.tencent.com/postgresql/repos/yum/15/redhat/rhel-10-aarch64/orafce_15-4.17.3-1PGDG.rhel10.1.aarch64.rpm) |
@@ -1118,14 +1146,16 @@ CREATE EXTENSION "orafce";
 
 来源：
 
-- [README.asciidoc](https://github.com/orafce/orafce/blob/VERSION_4_17_3/README.asciidoc)
-- [orafce.control](https://github.com/orafce/orafce/blob/VERSION_4_17_3/orafce.control)
-- [orafce--4.17.sql](https://github.com/orafce/orafce/blob/VERSION_4_17_3/orafce--4.17.sql)
-- [orafce--4.16--4.17.sql](https://github.com/orafce/orafce/blob/VERSION_4_17_3/orafce--4.16--4.17.sql)
-- [file.c](https://github.com/orafce/orafce/blob/VERSION_4_17_3/file.c)
-- [PGXN 4.17.3](https://pgxn.org/dist/orafce/4.17.3/)
+- [README.asciidoc](https://github.com/orafce/orafce/blob/273288a02a6996882ff1b32b325241e9c85fc861/README.asciidoc)
+- [orafce.control](https://github.com/orafce/orafce/blob/273288a02a6996882ff1b32b325241e9c85fc861/orafce.control)
+- [orafce--4.17.sql](https://github.com/orafce/orafce/blob/273288a02a6996882ff1b32b325241e9c85fc861/orafce--4.17.sql)
+- [orafce--4.16--4.17.sql](https://github.com/orafce/orafce/blob/273288a02a6996882ff1b32b325241e9c85fc861/orafce--4.16--4.17.sql)
+- [file.c](https://github.com/orafce/orafce/blob/273288a02a6996882ff1b32b325241e9c85fc861/file.c)
+- [math.c](https://github.com/orafce/orafce/blob/273288a02a6996882ff1b32b325241e9c85fc861/math.c)
+- [sql/orafce.sql](https://github.com/orafce/orafce/blob/273288a02a6996882ff1b32b325241e9c85fc861/sql/orafce.sql)
+- [PGXN 4.17.4](https://pgxn.org/dist/orafce/4.17.4/)
 
-`orafce` 提供兼容 Oracle 的函数、类型与工具包。发行版 4.17.3 使用控制文件和 SQL 扩展版本 4.17；两个版本号分别描述不同层次。
+`orafce` 提供兼容 Oracle 的函数、类型与工具包。发行版 4.17.4 使用控制文件和 SQL 扩展版本 4.17；两个版本号分别描述不同层次。
 
 ### 核心工作流
 
@@ -1158,3 +1188,11 @@ SELECT * FROM dbms_output.get_line();
 ### 4.17 兼容对象
 
 发行版 4.17.1 新增 `utl_raw` 字节操作，包括 `utl_raw.cast_to_raw`、`utl_raw.cast_to_varchar2`、`utl_raw.substr` 和按位函数。`utl_raw.substr` 会拒绝空值、非法起点、非正长度及越过末尾的范围。还新增 `oracle.hextoraw`、`oracle.rawtohex`、`oracle.empty_clob`、`oracle.empty_blob` 和 `oracle.from_tz`。USER_TABLES 与 USER_TAB_COLUMNS 现仅返回当前模式的对象。安装新发行版后执行 `ALTER EXTENSION orafce UPDATE TO '4.17'`，并重新连接以使用新库。
+
+### 4.17.4 的舍入规则
+
+当商恰好位于两个整数的中点时，`oracle.remainder` 现在选择相邻的偶数来计算余数。依赖这种情况下余数符号的应用应复核结果。下面两个调用依次返回 `1` 和 `-1`。
+
+```sql
+SELECT oracle.remainder(5, 2), oracle.remainder(3, 2);
+```

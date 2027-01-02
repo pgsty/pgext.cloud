@@ -17,7 +17,7 @@ page_width: full
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **100925** | {{< badge content="pg_snowid" link="https://github.com/rixlhq/snowid-postgres" >}} | {{< ext "pg_snowid" >}} | `3.4.5` | {{< category "FUNC" >}} | {{< license "MIT" >}} | {{< language "Rust" >}} |
+| **100925** | {{< badge content="pg_snowid" link="https://github.com/rixlhq/snowid-postgres" >}} | {{< ext "pg_snowid" >}} | `3.5.0` | {{< category "FUNC" >}} | {{< license "MIT" >}} | {{< language "Rust" >}} |
 {.wide .expand}
 
 PostgreSQL · 18, 19
@@ -27,8 +27,10 @@ PostgreSQL · 18, 19
 
 来源：
 
+- [CHANGELOG.md](https://api.pgxn.org/src/pg_snowid/pg_snowid-3.5.0/CHANGELOG.md)
+- [pg_snowid--3.4.5--3.5.0.sql](https://api.pgxn.org/src/pg_snowid/pg_snowid-3.5.0/sql/pg_snowid--3.4.5--3.5.0.sql)
 - [README.md](https://github.com/rixlhq/snowid-postgres/blob/1c6dc7205c698a4b59d0117b5b32246260e53883/README.md)
-- [pg_snowid.control](https://github.com/rixlhq/snowid-postgres/blob/1c6dc7205c698a4b59d0117b5b32246260e53883/pg_snowid.control)
+- [pg_snowid.control](https://api.pgxn.org/src/pg_snowid/pg_snowid-3.5.0/pg_snowid.control)
 - [lib.rs](https://github.com/rixlhq/snowid-postgres/blob/1c6dc7205c698a4b59d0117b5b32246260e53883/src/lib.rs)
 - [generators.rs](https://github.com/rixlhq/snowid-postgres/blob/1c6dc7205c698a4b59d0117b5b32246260e53883/src/generators.rs)
 - [CHANGELOG.md](https://github.com/rixlhq/snowid-postgres/blob/1c6dc7205c698a4b59d0117b5b32246260e53883/CHANGELOG.md)
@@ -81,3 +83,7 @@ FROM event;
 ```
 
 替换与服务端大版本对应的预加载库，重启后检查已安装的 SQL 升级路径。每次重启或故障切换后，应在首次写入前重新设置节点 ID。
+
+### 3.5.0 的 CloudNativePG 支持
+
+此版本新增 CloudNativePG 扩展镜像构建并记录镜像摘要。通过镜像部署时，先核对摘要和 PostgreSQL 主版本。还需配置 `shared_preload_libraries` 并分配唯一节点编号。

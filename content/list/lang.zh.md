@@ -16,7 +16,7 @@ weight: 200
 
 | 语言 | 数量 | 描述 |
 |:-------:|:-----:|:--------------|
-| {{< language "C" >}} | 444 | 传统的 PostgreSQL 扩展开发语言 |
+| {{< language "C" >}} | 445 | 传统的 PostgreSQL 扩展开发语言 |
 | {{< language "SQL" >}} | 87 | 纯 SQL 扩展和函数 |
 | {{< language "Rust" >}} | 71 | 使用 pgrx 框架用 Rust 编写的扩展 |
 | {{< language "C++" >}} | 18 | 使用 C++ 特性和库的扩展 |
@@ -28,7 +28,7 @@ weight: 200
 
 ## C
 
-{{< language "C" >}} {{< badge content="444 个扩展" color="gray" icon="cube" >}}
+{{< language "C" >}} {{< badge content="445 个扩展" color="gray" icon="cube" >}}
 
 传统的 PostgreSQL 扩展开发语言
 
@@ -478,6 +478,7 @@ weight: 200
 | 9830 | {{< alias "pg_bulkload" >}} | 向 PostgreSQL 中高速加载数据 |
 | 9970 | {{< alias "test_decoding" >}} | 基于SQL的WAL逻辑解码样例 |
 | 9980 | {{< alias "pgoutput" >}} | PG内置的逻辑解码输出插件 |
+| 101913 | {{< alias "pg_ladybug" >}} | 通过嵌入式 Ladybug 图引擎对 PostgreSQL 表执行 Cypher 查询（实验性） |
 {.wide .expand}
 
 ## SQL

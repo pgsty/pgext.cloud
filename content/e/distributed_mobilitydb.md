@@ -10,14 +10,14 @@ licenses: ["MIT"]
 page_width: full
 ---
 
-[**distributed_mobilitydb**](https://github.com/mbakli/DistributedMobilityDB) · Distributed spatial and spatiotemporal tiling over Citus and MobilityDB
+[**distributed_mobilitydb**](https://github.com/MobilityDB/DistributedMobilityDB) · Distributed spatial and spatiotemporal tiling over Citus and MobilityDB
 
 
 ## Overview
 
 |    ID    | Extension |  Package   | Version |        Category        |           License            |       Language       |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **102179** | {{< badge content="distributed_mobilitydb" link="https://github.com/mbakli/DistributedMobilityDB" >}} | {{< ext "distributed_mobilitydb" >}} | `1.0` | {{< category "GIS" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
+| **102179** | {{< badge content="distributed_mobilitydb" link="https://github.com/MobilityDB/DistributedMobilityDB" >}} | {{< ext "distributed_mobilitydb" >}} | `1.0` | {{< category "GIS" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 PostgreSQL · 13, 14
@@ -32,12 +32,12 @@ PostgreSQL · 13, 14
 
 Sources:
 
-- [README.md](https://github.com/mbakli/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/README.md)
-- [sql/distributed_mobilitydb--1.0.sql](https://github.com/mbakli/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/sql/distributed_mobilitydb--1.0.sql)
-- [sql/partitioning/tiling.sql](https://github.com/mbakli/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/sql/partitioning/tiling.sql)
-- [CMakeLists.txt](https://github.com/mbakli/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/CMakeLists.txt)
-- [src/general/shared_library_init.c](https://github.com/mbakli/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/src/general/shared_library_init.c)
-- [src/distributed_mobilitydb.control](https://github.com/mbakli/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/src/distributed_mobilitydb.control)
+- [README.md](https://github.com/MobilityDB/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/README.md)
+- [sql/distributed_mobilitydb--1.0.sql](https://github.com/MobilityDB/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/sql/distributed_mobilitydb--1.0.sql)
+- [sql/partitioning/tiling.sql](https://github.com/MobilityDB/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/sql/partitioning/tiling.sql)
+- [CMakeLists.txt](https://github.com/MobilityDB/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/CMakeLists.txt)
+- [src/general/shared_library_init.c](https://github.com/MobilityDB/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/src/general/shared_library_init.c)
+- [src/distributed_mobilitydb.control](https://github.com/MobilityDB/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/src/distributed_mobilitydb.control)
 
 `distributed_mobilitydb` distributes PostGIS and MobilityDB data through Citus. It supplies spatial/temporal tiling, distribution metadata and planner hooks; upstream labels it under development.
 

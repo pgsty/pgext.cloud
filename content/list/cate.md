@@ -4,7 +4,7 @@ weight: 100
 page_width: full
 ---
 
-The 638 packaged PostgreSQL extensions span 16 categories. There are 467 independent package families, excluding contrib.
+The 639 packaged PostgreSQL extensions span 16 categories. There are 468 independent package families, excluding contrib.
 
 
 
@@ -60,7 +60,7 @@ GeoSpatial Data Types, Operators, and Indexes, Hexagonal Indexing, OGR Data FDW,
 | 1550 | {{< alias "ogr_fdw" >}} | 1.1.9 | foreign-data wrapper for GIS data access |
 | 1560 | {{< alias "geoip" >}} | 0.4.0 | IP-based geolocation query |
 | 1570 | {{< alias "pg_polyline" >}} | 0.0.1 | Fast Google Encoded Polyline encoding & decoding for postgres |
-| 1580 | {{< alias "pg_eviltransform" >}} | 0.0.9 | Coordinate transforms for BD09/GCJ02 via PostGIS ST_Transform |
+| 1580 | {{< alias "pg_eviltransform" >}} | 0.1.0 | Coordinate transforms for BD09/GCJ02 via PostGIS ST_Transform |
 | 1590 | {{< alias "pg_geohash" >}} | 1.0 | Handle geohash based functionality for spatial coordinates |
 | 1600 | {{< alias "pghydro" >}} | 6.6 | Drainage network analysis core for PostgreSQL and PostGIS |
 | 1601 | {{< alias "pgh_raster" "pghydro" >}} | 6.6 | Raster hydrology extension for PgHydro |
@@ -111,7 +111,7 @@ ElasticSearch Alternative with BM25, 2-gram/3-gram Fuzzy Search, Zhparser & Huns
 
 | ID | Extension / Package | Version | Description |
 |:---:|:---|:---|:---|
-| 2100 | {{< alias "pg_search" >}} | 0.28.4 | Full text search for PostgreSQL using BM25 |
+| 2100 | {{< alias "pg_search" >}} | 0.28.5 | Full text search for PostgreSQL using BM25 |
 | 2110 | {{< alias "pgroonga" >}} | 4.1.1 | Use Groonga as index, fast full text search platform for all languages! |
 | 2111 | {{< alias "pgroonga_database" "pgroonga" >}} | 4.1.1 | Recovery helper for removing a damaged PGroonga internal database |
 | 2120 | {{< alias "pg_bigm" >}} | 1.2 | create 2-gram (bigram) index for faster full text search. |
@@ -124,7 +124,7 @@ ElasticSearch Alternative with BM25, 2-gram/3-gram Fuzzy Search, Zhparser & Huns
 | 2190 | {{< alias "pg_textsearch" >}} | 1.7.0 | Full-text search with BM25 ranking |
 | 2195 | {{< alias "bm25_native" "pgx-bm25" >}} | 1.0 | Native PostgreSQL BM25/BM25F ranked full-text index access method. |
 | 2200 | {{< alias "pg_pinyin" >}} | 0.0.11 | Pinyin romanization and search helpers for PostgreSQL |
-| 2210 | {{< alias "pg_kazsearch" >}} | 2.3.0 | Kazakh full-text search extension for PostgreSQL |
+| 2210 | {{< alias "pg_kazsearch" >}} | 2.4.0 | Kazakh full-text search extension for PostgreSQL |
 | 2220 | {{< alias "psql_bm25s" >}} | 0.4.14 | PostgreSQL extension for BM25-family lexical retrieval |
 | 2230 | {{< alias "pg_fts" >}} | 1.18.7 | Full-text search with BM25 and BM25F ranking |
 | 2240 | {{< alias "pg_cjk_parser" >}} | 0.1.0 | CJK bigram parser derived from PostgreSQL full-text search |
@@ -226,7 +226,7 @@ OpenCypher with AGE, GraphQL, JsonSchema, Hints & Hypo Index, HLL, Rum, IVM, Che
 | 2840 | {{< alias "pg_ivm" >}} | 1.17 | incremental view maintenance on PostgreSQL |
 | 2845 | {{< alias "kyber" >}} | 0.3.0 | Live queries that stream changes to SELECT results |
 | 2850 | {{< alias "pg_incremental" >}} | 1.6 | Incremental Processing by Crunchy Data |
-| 2860 | {{< alias "pg_trickle" >}} | 0.110.0 | Streaming tables and differential view maintenance for PostgreSQL |
+| 2860 | {{< alias "pg_trickle" >}} | 0.111.0 | Streaming tables and differential view maintenance for PostgreSQL |
 | 2870 | {{< alias "pg_durable" >}} | 0.2.9 | SQL-native durable orchestrations for PostgreSQL |
 | 2880 | {{< alias "pg_disorder" >}} | 0.1.0 | Perturb unordered SELECT row order to expose order-dependent tests |
 | 2890 | {{< alias "pg_local_cache" >}} | 3.1.1 | Transaction-aware shared-memory cache serving PostgreSQL primary-key rows over RESP2 MGET |
@@ -279,6 +279,7 @@ OpenCypher with AGE, GraphQL, JsonSchema, Hints & Hypo Index, HLL, Rum, IVM, Che
 | 2988 | {{< alias "pg_plan_advice" >}} | - | Describe, reproduce, and constrain query plans with plan advice |
 | 2989 | {{< alias "pg_stash_advice" >}} | 1.0 | Store and automatically apply plan advice by query ID |
 | 2990 | {{< alias "bloom" >}} | 1.0 | bloom access method - signature file based index |
+| 101913 | {{< alias "pg_ladybug" >}} | 1.0 | Experimental Cypher queries on PostgreSQL tables using the embedded Ladybug graph engine |
 {.wide .expand}
 
 ## LANG
@@ -378,7 +379,7 @@ Dedicate New Data Types Like: prefix, semver, uint, SIUnit, RoaringBitmap, Ratio
 | 3880 | {{< alias "pg_rrule" >}} | 0.3.0 | RRULE field type for PostgreSQL |
 | 3890 | {{< alias "pgcalendar" >}} | 1.1.0 | Recurring calendar, schedule, and exception management for PostgreSQL |
 | 3900 | {{< alias "timestamp9" >}} | 1.4.0 | timestamp nanosecond resolution |
-| 3910 | {{< alias "pgbson" >}} | 2.2.0 | BSON data type and accessor functions for PostgreSQL |
+| 3910 | {{< alias "pgbson" >}} | 2.2.1 | BSON data type and accessor functions for PostgreSQL |
 | 3920 | {{< alias "chkpass" >}} | 1.0 | data type for auto-encrypted passwords |
 | 3930 | {{< alias "isn" >}} | 1.3 | data types for international product numbering standards |
 | 3940 | {{< alias "seg" >}} | 1.4 | data type for representing line segments or floating-point intervals |
@@ -521,7 +522,7 @@ Utilities for Bloat Control, DirtyRead, BufferInspect, DDL Generate, ChecksumVer
 | 5060 | {{< alias "pgfincore" >}} | 1.4.0 | examine and manage the os buffer cache |
 | 5070 | {{< alias "pg_cooldown" >}} | 0.1 | remove buffered pages for specific relations |
 | 5080 | {{< alias "ddlx" "pg_ddlx" >}} | 0.32 | DDL eXtractor functions |
-| 5090 | {{< alias "pglinter" >}} | 2.0.0 | PostgreSQL Linting and Analysis Extension |
+| 5090 | {{< alias "pglinter" >}} | 2.0.1 | PostgreSQL Linting and Analysis Extension |
 | 5100 | {{< alias "prioritize" "pg_prioritize" >}} | 1.0.4 | get and set the priority of PostgreSQL backends |
 | 5110 | {{< alias "pg_checksums" >}} | 1.4 | Enable/disable checksums offline and verify them online or offline |
 | 5115 | {{< alias "pg_integrity_checksums" >}} | 2.11.0 | Physical and logical checksums for PostgreSQL pages, rows, tables, indexes and databases. |
@@ -546,7 +547,7 @@ Utilities for Bloat Control, DirtyRead, BufferInspect, DDL Generate, ChecksumVer
 | 5290 | {{< alias "cat_tools" >}} | 0.4.0 | Tools for interfacing with the PostgreSQL catalog |
 | 5300 | {{< alias "pg_living_assertions" >}} | 0.5.12 | Executable SQL checks with verdict dates and assertion history |
 | 5310 | {{< alias "pg_promise_guard" >}} | 0.2.12 | Detect unenforced constraints, invalid indexes and disabled triggers in the PostgreSQL catalogs |
-| 5320 | {{< alias "pg_lock_tree" >}} | 1.5.3 | Readable lock-wait trees with root blockers, sampled history and alerts |
+| 5320 | {{< alias "pg_lock_tree" >}} | 1.7.0 | Readable lock-wait trees with root blockers, sampled history and alerts |
 | 5810 | {{< alias "pg_savior" >}} | 0.1.0 | Prevent accidental data loss and risky schema changes |
 | 5815 | {{< alias "pg_circuit" >}} | 0.1.0 | Runtime observation, warnings and blocking for dangerous SQL statements |
 | 5820 | {{< alias "safeupdate" >}} | 1.7 | Require criteria for UPDATE and DELETE |
@@ -725,7 +726,7 @@ Protocol Simulation & heterogeneous DBMS Compatibility: Oracle, MSSQL, DB2, MySQ
 | 9100 | {{< alias "orafce" >}} | 4.17.3 | Functions and operators that emulate a subset of functions and packages from the Oracle RDBMS |
 | 9110 | {{< alias "pgtt" >}} | 4.6 | Extension to add Global Temporary Tables feature to PostgreSQL |
 | 9120 | {{< alias "session_variable" >}} | 3.6 | Registration and manipulation of session variables and constants |
-| 9130 | {{< alias "pg_statement_rollback" >}} | 1.6 | Server side rollback at statement level for PostgreSQL like Oracle or DB2 |
+| 9130 | {{< alias "pg_statement_rollback" >}} | 1.7 | Server side rollback at statement level for PostgreSQL like Oracle or DB2 |
 | 9140 | {{< alias "ivorysql_ora" "ivorysql" >}} | 1.1 | Oracle Compatible extension on Postgres Database |
 | 9150 | {{< alias "ora_btree_gin" "ivorysql" >}} | 1.0 | Support for indexing oracle datatypes in GIN |
 | 9160 | {{< alias "ora_btree_gist" "ivorysql" >}} | 1.0 | Support for oracle indexing common datatypes in GiST |

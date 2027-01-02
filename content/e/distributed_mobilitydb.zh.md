@@ -10,14 +10,14 @@ licenses: ["MIT"]
 page_width: full
 ---
 
-[**distributed_mobilitydb**](https://github.com/mbakli/DistributedMobilityDB) · 基于 Citus 和 MobilityDB 的分布式空间与时空切分
+[**distributed_mobilitydb**](https://github.com/MobilityDB/DistributedMobilityDB) · 基于 Citus 和 MobilityDB 的分布式空间与时空切分
 
 
 ## 概览
 
 | ID | 扩展 | 软件包 | 版本 | 类别 | 许可证 | 编程语言 |
 |:--------:|:---------:|:----------:|:-------:|:----------------------:|:----------------------------:|:--------------------:|
-| **102179** | {{< badge content="distributed_mobilitydb" link="https://github.com/mbakli/DistributedMobilityDB" >}} | {{< ext "distributed_mobilitydb" >}} | `1.0` | {{< category "GIS" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
+| **102179** | {{< badge content="distributed_mobilitydb" link="https://github.com/MobilityDB/DistributedMobilityDB" >}} | {{< ext "distributed_mobilitydb" >}} | `1.0` | {{< category "GIS" >}} | {{< license "MIT" >}} | {{< language "C" >}} |
 {.wide .expand}
 
 PostgreSQL · 13, 14
@@ -32,12 +32,12 @@ PostgreSQL · 13, 14
 
 来源：
 
-- [README.md](https://github.com/mbakli/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/README.md)
-- [sql/distributed_mobilitydb--1.0.sql](https://github.com/mbakli/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/sql/distributed_mobilitydb--1.0.sql)
-- [sql/partitioning/tiling.sql](https://github.com/mbakli/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/sql/partitioning/tiling.sql)
-- [CMakeLists.txt](https://github.com/mbakli/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/CMakeLists.txt)
-- [src/general/shared_library_init.c](https://github.com/mbakli/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/src/general/shared_library_init.c)
-- [src/distributed_mobilitydb.control](https://github.com/mbakli/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/src/distributed_mobilitydb.control)
+- [README.md](https://github.com/MobilityDB/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/README.md)
+- [sql/distributed_mobilitydb--1.0.sql](https://github.com/MobilityDB/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/sql/distributed_mobilitydb--1.0.sql)
+- [sql/partitioning/tiling.sql](https://github.com/MobilityDB/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/sql/partitioning/tiling.sql)
+- [CMakeLists.txt](https://github.com/MobilityDB/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/CMakeLists.txt)
+- [src/general/shared_library_init.c](https://github.com/MobilityDB/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/src/general/shared_library_init.c)
+- [src/distributed_mobilitydb.control](https://github.com/MobilityDB/DistributedMobilityDB/blob/f13cd2f1b4e9aeb8c83a132914560a53aa5c99f9/src/distributed_mobilitydb.control)
 
 `distributed_mobilitydb` 通过 Citus 分布 PostGIS 和 MobilityDB 数据，提供空间/时间切分、分布元数据和规划器钩子，上游标记为开发中。
 

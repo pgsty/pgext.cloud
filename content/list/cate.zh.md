@@ -4,7 +4,7 @@ weight: 100
 page_width: full
 ---
 
-638 个已打包 PostgreSQL 扩展分为 16 个分类，独立扩展包族共 467 个（不含 contrib）。
+639 个已打包 PostgreSQL 扩展分为 16 个分类，独立扩展包族共 468 个（不含 contrib）。
 
 
 
@@ -60,7 +60,7 @@ page_width: full
 | 1550 | {{< alias "ogr_fdw" >}} | 1.1.9 | GIS 数据外部数据源包装器 |
 | 1560 | {{< alias "geoip" >}} | 0.4.0 | IP 地理位置扩展（围绕 MaxMind GeoLite 数据集的包装器） |
 | 1570 | {{< alias "pg_polyline" >}} | 0.0.1 | Google快速Polyline编码解码扩展 |
-| 1580 | {{< alias "pg_eviltransform" >}} | 0.0.9 | 基于PostGIS ST_Transform 的 BD09/GCJ02 坐标转换扩展 |
+| 1580 | {{< alias "pg_eviltransform" >}} | 0.1.0 | 基于PostGIS ST_Transform 的 BD09/GCJ02 坐标转换扩展 |
 | 1590 | {{< alias "pg_geohash" >}} | 1.0 | 使用GeoHash处理空间坐标的函数包 |
 | 1600 | {{< alias "pghydro" >}} | 6.6 | PostgreSQL/PostGIS 排水网络分析核心扩展 |
 | 1601 | {{< alias "pgh_raster" "pghydro" >}} | 6.6 | PgHydro 栅格水文分析扩展 |
@@ -111,7 +111,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 
 | ID | 扩展/包 | 版本 | 描述 |
 |:---:|:---|:---|:---|
-| 2100 | {{< alias "pg_search" >}} | 0.28.4 | 使用 BM25 的 PostgreSQL 全文、分面与混合检索扩展 |
+| 2100 | {{< alias "pg_search" >}} | 0.28.5 | 使用 BM25 的 PostgreSQL 全文、分面与混合检索扩展 |
 | 2110 | {{< alias "pgroonga" >}} | 4.1.1 | 使用Groonga，面向所有语言的高速全文检索平台 |
 | 2111 | {{< alias "pgroonga_database" "pgroonga" >}} | 4.1.1 | 清理损坏的 PGroonga 内部数据库文件的恢复辅助扩展 |
 | 2120 | {{< alias "pg_bigm" >}} | 1.2 | 基于二字组的多语言全文检索扩展 |
@@ -124,7 +124,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 2190 | {{< alias "pg_textsearch" >}} | 1.7.0 | 带有BM25排序的全文搜索扩展 |
 | 2195 | {{< alias "bm25_native" "pgx-bm25" >}} | 1.0 | 原生 PostgreSQL BM25/BM25F 排序全文检索索引访问方法。 |
 | 2200 | {{< alias "pg_pinyin" >}} | 0.0.11 | PostgreSQL 拼音转写与检索辅助扩展 |
-| 2210 | {{< alias "pg_kazsearch" >}} | 2.3.0 | PostgreSQL 哈萨克语全文检索扩展 |
+| 2210 | {{< alias "pg_kazsearch" >}} | 2.4.0 | PostgreSQL 哈萨克语全文检索扩展 |
 | 2220 | {{< alias "psql_bm25s" >}} | 0.4.14 | PostgreSQL BM25 系列全文检索扩展，提供原生索引访问方法和 BM25 排序 |
 | 2230 | {{< alias "pg_fts" >}} | 1.18.7 | 提供 BM25、BM25F 排序与专用倒排索引的全文检索扩展 |
 | 2240 | {{< alias "pg_cjk_parser" >}} | 0.1.0 | 基于 PostgreSQL 默认解析器的中日韩二字组全文检索分词器 |
@@ -226,7 +226,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 2840 | {{< alias "pg_ivm" >}} | 1.17 | 增量维护的物化视图 |
 | 2845 | {{< alias "kyber" >}} | 0.3.0 | 实时订阅 SELECT 查询结果的变化 |
 | 2850 | {{< alias "pg_incremental" >}} | 1.6 | 增量处理流式事件 |
-| 2860 | {{< alias "pg_trickle" >}} | 0.110.0 | 为 PostgreSQL 提供流式表与差分视图维护 |
+| 2860 | {{< alias "pg_trickle" >}} | 0.111.0 | 为 PostgreSQL 提供流式表与差分视图维护 |
 | 2870 | {{< alias "pg_durable" >}} | 0.2.9 | PostgreSQL 内的 SQL 原生持久化工作流编排扩展 |
 | 2880 | {{< alias "pg_disorder" >}} | 0.1.0 | 扰动无 ORDER BY 查询的行序以暴露依赖隐式顺序的测试 |
 | 2890 | {{< alias "pg_local_cache" >}} | 3.1.1 | 通过 RESP2 MGET 提供 PostgreSQL 主键整行读取的事务感知共享内存缓存 |
@@ -279,6 +279,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 2988 | {{< alias "pg_plan_advice" >}} | - | 使用计划建议描述、复现并约束查询执行计划 |
 | 2989 | {{< alias "pg_stash_advice" >}} | 1.0 | 按查询 ID 存储并自动应用执行计划建议 |
 | 2990 | {{< alias "bloom" >}} | 1.0 | bloom 索引-基于指纹的索引 |
+| 101913 | {{< alias "pg_ladybug" >}} | 1.0 | 通过嵌入式 Ladybug 图引擎对 PostgreSQL 表执行 Cypher 查询（实验性） |
 {.wide .expand}
 
 ## LANG
@@ -378,7 +379,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 3880 | {{< alias "pg_rrule" >}} | 0.3.0 | 日历重复规则RRULE数据类型 |
 | 3890 | {{< alias "pgcalendar" >}} | 1.1.0 | 为 PostgreSQL 提供循环日程、投影与例外处理的日历扩展 |
 | 3900 | {{< alias "timestamp9" >}} | 1.4.0 | 纳秒分辨率时间戳 |
-| 3910 | {{< alias "pgbson" >}} | 2.2.0 | 为 PostgreSQL 提供 BSON 数据类型及访问函数 |
+| 3910 | {{< alias "pgbson" >}} | 2.2.1 | 为 PostgreSQL 提供 BSON 数据类型及访问函数 |
 | 3920 | {{< alias "chkpass" >}} | 1.0 | 数据类型：自动加密的密码 |
 | 3930 | {{< alias "isn" >}} | 1.3 | 用于国际产品编号标准的数据类型 |
 | 3940 | {{< alias "seg" >}} | 1.4 | 表示线段或浮点间隔的数据类型 |
@@ -521,7 +522,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 5060 | {{< alias "pgfincore" >}} | 1.4.0 | 检查和管理操作系统缓冲区缓存 |
 | 5070 | {{< alias "pg_cooldown" >}} | 0.1 | 从缓冲区中移除特定关系的页面 |
 | 5080 | {{< alias "ddlx" "pg_ddlx" >}} | 0.32 | 提取数据库对象的DDL |
-| 5090 | {{< alias "pglinter" >}} | 2.0.0 | PG数据库规则检查插件 |
+| 5090 | {{< alias "pglinter" >}} | 2.0.1 | PG数据库规则检查插件 |
 | 5100 | {{< alias "prioritize" "pg_prioritize" >}} | 1.0.4 | 获取和设置 PostgreSQL 后端的优先级 |
 | 5110 | {{< alias "pg_checksums" >}} | 1.4 | 离线启用或禁用校验和，支持在线或离线校验 |
 | 5115 | {{< alias "pg_integrity_checksums" >}} | 2.11.0 | 为 PostgreSQL 页面、行、表、索引与数据库提供物理和逻辑校验和。 |
@@ -546,7 +547,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 5290 | {{< alias "cat_tools" >}} | 0.4.0 | 用于操作 PostgreSQL 系统目录的工具集 |
 | 5300 | {{< alias "pg_living_assertions" >}} | 0.5.12 | 保存可执行 SQL 检查、核验日期和断言变更历史 |
 | 5310 | {{< alias "pg_promise_guard" >}} | 0.2.12 | 从系统目录检查未生效的约束、无效索引和已禁用的触发器 |
-| 5320 | {{< alias "pg_lock_tree" >}} | 1.5.3 | 展示根阻塞者、采样历史与告警的可读锁等待树 |
+| 5320 | {{< alias "pg_lock_tree" >}} | 1.7.0 | 展示根阻塞者、采样历史与告警的可读锁等待树 |
 | 5810 | {{< alias "pg_savior" >}} | 0.1.0 | 拦截无 WHERE 的 UPDATE/DELETE 与高风险 DDL，防止误操作导致数据丢失 |
 | 5815 | {{< alias "pg_circuit" >}} | 0.1.0 | 针对危险 SQL 语句提供运行时观察、告警和拦截 |
 | 5820 | {{< alias "safeupdate" >}} | 1.7 | 强制在 UPDATE 和 DELETE 时提供 Where 条件 |
@@ -725,7 +726,7 @@ AI与RAG扩展插件：向量数据库，DiskANN 向量索引，相似度度量�
 | 9100 | {{< alias "orafce" >}} | 4.17.3 | 模拟 Oracle RDBMS 的一部分函数和包的函数和运算符 |
 | 9110 | {{< alias "pgtt" >}} | 4.6 | 类似Oracle的全局临时表功能 |
 | 9120 | {{< alias "session_variable" >}} | 3.6 | Oracle兼容的会话变量/常量操作函数 |
-| 9130 | {{< alias "pg_statement_rollback" >}} | 1.6 | 在服务端提供类似Oracle/DB2的语句级回滚能力 |
+| 9130 | {{< alias "pg_statement_rollback" >}} | 1.7 | 在服务端提供类似Oracle/DB2的语句级回滚能力 |
 | 9140 | {{< alias "ivorysql_ora" "ivorysql" >}} | 1.1 | Oracle 兼容扩展 |
 | 9150 | {{< alias "ora_btree_gin" "ivorysql" >}} | 1.0 | Oracle 数据类型 GIN 索引支持 |
 | 9160 | {{< alias "ora_btree_gist" "ivorysql" >}} | 1.0 | Oracle 数据类型 GiST 索引支持 |
